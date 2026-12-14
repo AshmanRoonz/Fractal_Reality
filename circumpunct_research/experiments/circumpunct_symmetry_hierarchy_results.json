@@ -1,0 +1,430 @@
+{
+  "variance": 0.2222222222222224,
+  "commutator_error": 6.50333926369705e-16,
+  "base": {
+    "dc": 5,
+    "j": 0.6,
+    "eps": 0.8,
+    "dq": 0.05,
+    "sectors": [
+      {
+        "w": -0.75,
+        "color_ground": -0.0008947739867473103,
+        "fidelity": 0.9999099383070101,
+        "color_ground_casimir": 7.262869733979507e-17,
+        "perturbation": -0.0008888888888888898
+      },
+      {
+        "w": 0.25,
+        "color_ground": -0.02293409477781516,
+        "fidelity": 0.9976387117145712,
+        "color_ground_casimir": 6.971527618529202e-17,
+        "perturbation": -0.022222222222222247
+      }
+    ],
+    "effective_j": 0.5779606792089321,
+    "cuts": [
+      {
+        "cut": 0.15,
+        "states": 3,
+        "color_nontrivial": 0,
+        "weak_nontrivial": 0,
+        "phase_charged": 2
+      },
+      {
+        "cut": 1.0,
+        "states": 12,
+        "color_nontrivial": 0,
+        "weak_nontrivial": 9,
+        "phase_charged": 8
+      },
+      {
+        "cut": 7.0,
+        "states": 204,
+        "color_nontrivial": 192,
+        "weak_nontrivial": 153,
+        "phase_charged": 136
+      },
+      {
+        "cut": 20.0,
+        "states": 972,
+        "color_nontrivial": 948,
+        "weak_nontrivial": 729,
+        "phase_charged": 648
+      }
+    ]
+  },
+  "reverse": {
+    "dc": 0.6,
+    "j": 5,
+    "eps": 0.8,
+    "dq": 0.05,
+    "sectors": [
+      {
+        "w": -0.75,
+        "color_ground": -0.007789597987134078,
+        "fidelity": 0.993220025207811,
+        "color_ground_casimir": 1.8878557677018747e-17,
+        "perturbation": -0.007407407407407415
+      },
+      {
+        "w": 0.25,
+        "color_ground": -0.20697909040995088,
+        "fidelity": 0.8383764840919802,
+        "color_ground_casimir": -6.251003327577109e-17,
+        "perturbation": -0.1851851851851854
+      }
+    ],
+    "effective_j": 4.800810507577183,
+    "cuts": [
+      {
+        "cut": 0.15,
+        "states": 3,
+        "color_nontrivial": 0,
+        "weak_nontrivial": 0,
+        "phase_charged": 2
+      },
+      {
+        "cut": 1.0,
+        "states": 51,
+        "color_nontrivial": 48,
+        "weak_nontrivial": 0,
+        "phase_charged": 34
+      },
+      {
+        "cut": 7.0,
+        "states": 972,
+        "color_nontrivial": 948,
+        "weak_nontrivial": 729,
+        "phase_charged": 648
+      },
+      {
+        "cut": 20.0,
+        "states": 972,
+        "color_nontrivial": 948,
+        "weak_nontrivial": 729,
+        "phase_charged": 648
+      }
+    ]
+  },
+  "coupling_scan": [
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 0,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": 5.329070518200751e-15,
+          "fidelity": 1.0000000000000004,
+          "color_ground_casimir": -9.251858538542564e-17,
+          "perturbation": 0.0
+        },
+        {
+          "w": 0.25,
+          "color_ground": 5.329070518200751e-15,
+          "fidelity": 1.0000000000000004,
+          "color_ground_casimir": -9.251858538542564e-17,
+          "perturbation": 0.0
+        }
+      ],
+      "effective_j": 0.6,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    },
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 0.1,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": -1.3900453279092062e-05,
+          "fidelity": 0.9999986087992061,
+          "color_ground_casimir": 7.405524448908857e-17,
+          "perturbation": -1.3888888888888903e-05
+        },
+        {
+          "w": 0.25,
+          "color_ground": -0.0003486628274167458,
+          "fidelity": 0.9999649902847619,
+          "color_ground_casimir": -1.8736250025980068e-17,
+          "perturbation": -0.0003472222222222226
+        }
+      ],
+      "effective_j": 0.5996652376258623,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    },
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 0.2,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": -5.5647992532215085e-05,
+          "fidelity": 0.9999944259727379,
+          "color_ground_casimir": -3.696021054541101e-17,
+          "perturbation": -5.555555555555561e-05
+        },
+        {
+          "w": 0.25,
+          "color_ground": -0.001400362474660355,
+          "fidelity": 0.9998588268483197,
+          "color_ground_casimir": 1.8842480742427244e-17,
+          "perturbation": -0.0013888888888888905
+        }
+      ],
+      "effective_j": 0.5986552855178718,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    },
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 0.4,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": -0.00022296045256808839,
+          "fidelity": 0.9999776303868719,
+          "color_ground_casimir": 1.7896280579131026e-17,
+          "perturbation": -0.00022222222222222245
+        },
+        {
+          "w": 0.25,
+          "color_ground": -0.005646475207450763,
+          "fidelity": 0.9994264408780281,
+          "color_ground_casimir": -7.491411209735294e-17,
+          "perturbation": -0.005555555555555562
+        }
+      ],
+      "effective_j": 0.5945764852451173,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    },
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 0.8,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": -0.0008947739867473103,
+          "fidelity": 0.9999099383070101,
+          "color_ground_casimir": 7.262869733979507e-17,
+          "perturbation": -0.0008888888888888898
+        },
+        {
+          "w": 0.25,
+          "color_ground": -0.02293409477781516,
+          "fidelity": 0.9976387117145712,
+          "color_ground_casimir": 6.971527618529202e-17,
+          "perturbation": -0.022222222222222247
+        }
+      ],
+      "effective_j": 0.5779606792089321,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    },
+    {
+      "dc": 5,
+      "j": 0.6,
+      "eps": 1.6,
+      "dq": 0.05,
+      "sectors": [
+        {
+          "w": -0.75,
+          "color_ground": -0.0036022884196178495,
+          "fidelity": 0.9996351695975378,
+          "color_ground_casimir": -1.6323361654039886e-17,
+          "perturbation": -0.003555555555555559
+        },
+        {
+          "w": 0.25,
+          "color_ground": -0.09428561902857702,
+          "fidelity": 0.9900980294098038,
+          "color_ground_casimir": -9.287312606915578e-17,
+          "perturbation": -0.08888888888888899
+        }
+      ],
+      "effective_j": 0.5093166693910408,
+      "cuts": [
+        {
+          "cut": 0.15,
+          "states": 3,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 0,
+          "phase_charged": 2
+        },
+        {
+          "cut": 1.0,
+          "states": 12,
+          "color_nontrivial": 0,
+          "weak_nontrivial": 9,
+          "phase_charged": 8
+        },
+        {
+          "cut": 7.0,
+          "states": 204,
+          "color_nontrivial": 192,
+          "weak_nontrivial": 153,
+          "phase_charged": 136
+        },
+        {
+          "cut": 20.0,
+          "states": 972,
+          "color_nontrivial": 948,
+          "weak_nontrivial": 729,
+          "phase_charged": 648
+        }
+      ]
+    }
+  ]
+}

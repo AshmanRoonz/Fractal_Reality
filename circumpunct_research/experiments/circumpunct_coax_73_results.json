@@ -1,0 +1,126 @@
+{
+  "digital": {
+    "0": {
+      "ber": 1.173048048048048e-05,
+      "bits": 255744,
+      "errors": 3,
+      "echo_rms": 0.0
+    },
+    "0.2": {
+      "ber": 0.00014076576576576576,
+      "bits": 255744,
+      "errors": 36,
+      "echo_rms": 0.1880010582380042
+    },
+    "0.5": {
+      "ber": 0.034503253253253256,
+      "bits": 255744,
+      "errors": 8824,
+      "echo_rms": 0.5265000817101353
+    },
+    "0.8": {
+      "ber": 0.21835507382382383,
+      "bits": 255744,
+      "errors": 55843,
+      "echo_rms": 1.1538281828323542
+    }
+  },
+  "digital_replication": {
+    "0": {
+      "ber": 3.91016016016016e-06,
+      "bits": 255744,
+      "errors": 1,
+      "echo_rms": 0.0
+    },
+    "0.2": {
+      "ber": 0.00012903528528528528,
+      "bits": 255744,
+      "errors": 33,
+      "echo_rms": 0.18773176028383817
+    },
+    "0.5": {
+      "ber": 0.03443287037037037,
+      "bits": 255744,
+      "errors": 8806,
+      "echo_rms": 0.5248506172979689
+    },
+    "0.8": {
+      "ber": 0.21952812187187187,
+      "bits": 255744,
+      "errors": 56143,
+      "echo_rms": 1.1506500848143693
+    }
+  },
+  "feedback": {
+    "No control": {
+      "rms": 0.4614671862937229,
+      "outside": 0.07288602941176471
+    },
+    "Matched, 1 step": {
+      "rms": 0.24893068595725357,
+      "outside": 0.009659926470588236
+    },
+    "Matched, 4 steps": {
+      "rms": 0.4340220035349282,
+      "outside": 0.07974264705882353
+    },
+    "Matched, 8 steps": {
+      "rms": 5.569798573880084,
+      "outside": 0.9227205882352941
+    },
+    "Mismatch 0.5, 1 step": {
+      "rms": 16.67651344398212,
+      "outside": 1.0
+    },
+    "Mismatch 0.8, 1 step": {
+      "rms": 16.67290844737456,
+      "outside": 1.0
+    }
+  },
+  "feedback_replication": {
+    "No control": {
+      "rms": 0.4607231851100203,
+      "outside": 0.07161764705882354
+    },
+    "Matched, 1 step": {
+      "rms": 0.24860466145260118,
+      "outside": 0.009908088235294118
+    },
+    "Matched, 4 steps": {
+      "rms": 0.4290605037253528,
+      "outside": 0.07893382352941176
+    },
+    "Matched, 8 steps": {
+      "rms": 5.5548315229986,
+      "outside": 0.917141544117647
+    },
+    "Mismatch 0.5, 1 step": {
+      "rms": 16.686511551161743,
+      "outside": 1.0
+    },
+    "Mismatch 0.8, 1 step": {
+      "rms": 16.68882333802137,
+      "outside": 1.0
+    }
+  },
+  "impulse_arrival_steps": [
+    4,
+    12,
+    20
+  ],
+  "impulse_amplitudes": [
+    0.96,
+    0.221184,
+    0.0509607936
+  ],
+  "settings": {
+    "digital_trials_per_case": 32,
+    "digital_symbols": 4096,
+    "feedback_trials_per_case": 64,
+    "feedback_steps": 1800,
+    "attenuation_one_way": 0.96,
+    "receiver_noise_sd": 0.22,
+    "gain": 0.18,
+    "body_disturbance_sd": 0.12
+  }
+}

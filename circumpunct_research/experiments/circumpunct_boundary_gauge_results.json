@@ -1,0 +1,264 @@
+{
+  "seed": 37,
+  "steps_per_side": 16,
+  "loops": {
+    "1": {
+      "rows": [
+        {
+          "h": 0.2,
+          "loop_distance": 0.07594434064136021,
+          "curvature_error": 0.12552832784348686,
+          "commutator": 0.0,
+          "commutator_scaled": 0.0,
+          "gauge_covariance_error": 8.886119947416683e-16,
+          "max_link_singular_deficit": 7.811584591854714e-05,
+          "unitarity_error": 8.881784197001252e-16
+        },
+        {
+          "h": 0.1,
+          "loop_distance": 0.01973694256113664,
+          "curvature_error": 0.03280891285074597,
+          "commutator": 0.0,
+          "commutator_scaled": 0.0,
+          "gauge_covariance_error": 7.561802698355534e-16,
+          "max_link_singular_deficit": 1.953067781401696e-05,
+          "unitarity_error": 1.1102230246251565e-16
+        },
+        {
+          "h": 0.05,
+          "loop_distance": 0.004983402411024783,
+          "curvature_error": 0.008296306026366012,
+          "commutator": 0.0,
+          "commutator_scaled": 0.0,
+          "gauge_covariance_error": 2.288783399261119e-15,
+          "max_link_singular_deficit": 4.88277673749149e-06,
+          "unitarity_error": 3.6637359812630166e-15
+        },
+        {
+          "h": 0.025,
+          "loop_distance": 0.0012489601774930213,
+          "curvature_error": 0.0020800372632698762,
+          "commutator": 0.0,
+          "commutator_scaled": 0.0,
+          "gauge_covariance_error": 3.885780586188048e-15,
+          "max_link_singular_deficit": 1.2207008898146299e-06,
+          "unitarity_error": 4.6629367034256575e-15
+        },
+        {
+          "h": 0.0125,
+          "loop_distance": 0.0003124349723394134,
+          "curvature_error": 0.0005203831351741994,
+          "commutator": 0.0,
+          "commutator_scaled": 0.0,
+          "gauge_covariance_error": 2.237726045655905e-15,
+          "max_link_singular_deficit": 3.051756415350937e-07,
+          "unitarity_error": 5.329070518200751e-15
+        }
+      ],
+      "curvature_norm": 2.0,
+      "curvature_commutator_norm": 0.0
+    },
+    "2": {
+      "rows": [
+        {
+          "h": 0.2,
+          "loop_distance": 0.05475110623565351,
+          "curvature_error": 0.052818870154452906,
+          "commutator": 0.004237776316616958,
+          "commutator_scaled": 2.6486101978855983,
+          "gauge_covariance_error": 2.8553490202874316e-15,
+          "max_link_singular_deficit": 7.811584591854714e-05,
+          "unitarity_error": 8.083041552599841e-16
+        },
+        {
+          "h": 0.1,
+          "loop_distance": 0.01402546542850927,
+          "curvature_error": 0.01359751267469039,
+          "commutator": 0.000278188314248965,
+          "commutator_scaled": 2.78188314248965,
+          "gauge_covariance_error": 3.81960766359129e-15,
+          "max_link_singular_deficit": 1.953067781401696e-05,
+          "unitarity_error": 6.661381282042741e-16
+        },
+        {
+          "h": 0.05,
+          "loop_distance": 0.0035281921756750894,
+          "curvature_error": 0.003424869984745623,
+          "commutator": 1.7604301061973704e-05,
+          "commutator_scaled": 2.816688169915792,
+          "gauge_covariance_error": 2.360666715701866e-15,
+          "max_link_singular_deficit": 4.88277673749149e-06,
+          "unitarity_error": 9.155214095531985e-16
+        },
+        {
+          "h": 0.025,
+          "loop_distance": 0.0008834238326066506,
+          "curvature_error": 0.0008578260540761578,
+          "commutator": 1.103705427025403e-06,
+          "commutator_scaled": 2.825485893185031,
+          "gauge_covariance_error": 5.235998184465974e-15,
+          "max_link_singular_deficit": 1.2207008898146299e-06,
+          "unitarity_error": 6.447903009638764e-15
+        },
+        {
+          "h": 0.0125,
+          "loop_distance": 0.0002209421290740402,
+          "curvature_error": 0.00021455728661426242,
+          "commutator": 6.903543481790388e-08,
+          "commutator_scaled": 2.8276914101413424,
+          "gauge_covariance_error": 3.615585976561649e-15,
+          "max_link_singular_deficit": 3.051756415350937e-07,
+          "unitarity_error": 2.9624445456471157e-15
+        }
+      ],
+      "curvature_norm": 1.4142135623730951,
+      "curvature_commutator_norm": 2.8284271247461903
+    },
+    "3": {
+      "rows": [
+        {
+          "h": 0.2,
+          "loop_distance": 0.05475110623565351,
+          "curvature_error": 0.052818870154452906,
+          "commutator": 0.002119682276662892,
+          "commutator_scaled": 1.3248014229143072,
+          "gauge_covariance_error": 5.065468337848345e-15,
+          "max_link_singular_deficit": 7.811584591854714e-05,
+          "unitarity_error": 8.083041552599841e-16
+        },
+        {
+          "h": 0.1,
+          "loop_distance": 0.01402546542850927,
+          "curvature_error": 0.01359751267469039,
+          "commutator": 0.0001390975773819815,
+          "commutator_scaled": 1.3909757738198147,
+          "gauge_covariance_error": 4.009110091577543e-15,
+          "max_link_singular_deficit": 1.953067781401696e-05,
+          "unitarity_error": 6.661381282042741e-16
+        },
+        {
+          "h": 0.05,
+          "loop_distance": 0.0035281921756750894,
+          "curvature_error": 0.003424869984745623,
+          "commutator": 8.802164227297807e-06,
+          "commutator_scaled": 1.4083462763676489,
+          "gauge_covariance_error": 8.110348661710411e-15,
+          "max_link_singular_deficit": 4.88277673749149e-06,
+          "unitarity_error": 9.155214095531985e-16
+        },
+        {
+          "h": 0.025,
+          "loop_distance": 0.0008834238326066506,
+          "curvature_error": 0.0008578260540761578,
+          "commutator": 5.518527673485329e-07,
+          "commutator_scaled": 1.412743084412244,
+          "gauge_covariance_error": 5.654709987155592e-15,
+          "max_link_singular_deficit": 1.2207008898146299e-06,
+          "unitarity_error": 6.447903009638764e-15
+        },
+        {
+          "h": 0.0125,
+          "loop_distance": 0.0002209421290740402,
+          "curvature_error": 0.00021455728661426242,
+          "commutator": 3.451771761957651e-08,
+          "commutator_scaled": 1.4138457136978535,
+          "gauge_covariance_error": 6.206771925696264e-15,
+          "max_link_singular_deficit": 3.051756415350937e-07,
+          "unitarity_error": 2.9624445456471157e-15
+        }
+      ],
+      "curvature_norm": 1.4142135623730951,
+      "curvature_commutator_norm": 1.4142135623730951
+    },
+    "4": {
+      "rows": [
+        {
+          "h": 0.2,
+          "loop_distance": 0.05475110623565352,
+          "curvature_error": 0.052818870154455015,
+          "commutator": 0.002119682276662892,
+          "commutator_scaled": 1.3248014229143072,
+          "gauge_covariance_error": 8.17931445537995e-15,
+          "max_link_singular_deficit": 7.811584591854714e-05,
+          "unitarity_error": 9.551003707249904e-16
+        },
+        {
+          "h": 0.1,
+          "loop_distance": 0.014025465428509274,
+          "curvature_error": 0.013597512674682021,
+          "commutator": 0.00013909757738198155,
+          "commutator_scaled": 1.3909757738198152,
+          "gauge_covariance_error": 6.3050609876176035e-15,
+          "max_link_singular_deficit": 1.953067781401696e-05,
+          "unitarity_error": 9.420842240231626e-16
+        },
+        {
+          "h": 0.05,
+          "loop_distance": 0.003528192175675089,
+          "curvature_error": 0.003424869984761899,
+          "commutator": 8.802164227297805e-06,
+          "commutator_scaled": 1.4083462763676486,
+          "gauge_covariance_error": 8.975660009594991e-15,
+          "max_link_singular_deficit": 4.88277673749149e-06,
+          "unitarity_error": 9.93022941969462e-16
+        },
+        {
+          "h": 0.025,
+          "loop_distance": 0.0008834238326066503,
+          "curvature_error": 0.0008578260542704268,
+          "commutator": 5.518527673485327e-07,
+          "commutator_scaled": 1.4127430844122435,
+          "gauge_covariance_error": 8.15095891389755e-15,
+          "max_link_singular_deficit": 1.2207008898146299e-06,
+          "unitarity_error": 6.516358122883115e-15
+        },
+        {
+          "h": 0.0125,
+          "loop_distance": 0.0002209421290740402,
+          "curvature_error": 0.00021455728661426242,
+          "commutator": 3.451771761957651e-08,
+          "commutator_scaled": 1.4138457136978535,
+          "gauge_covariance_error": 7.150753610215054e-15,
+          "max_link_singular_deficit": 3.051756415350937e-07,
+          "unitarity_error": 2.9205408157943953e-15
+        }
+      ],
+      "curvature_norm": 1.4142135623730951,
+      "curvature_commutator_norm": 1.4142135623730951
+    }
+  },
+  "curvature_span": {
+    "1": {
+      "ambient_dimension": 2,
+      "rank": 1,
+      "u_r_dimension": 1
+    },
+    "2": {
+      "ambient_dimension": 3,
+      "rank": 4,
+      "u_r_dimension": 4
+    },
+    "3": {
+      "ambient_dimension": 4,
+      "rank": 9,
+      "u_r_dimension": 9
+    },
+    "4": {
+      "ambient_dimension": 5,
+      "rank": 16,
+      "u_r_dimension": 16
+    }
+  },
+  "checks": {
+    "fixed_subspace_3_3": 3.362697874359585e-15,
+    "fixed_subspace_6_3": 2.50870933642654e-15,
+    "fixed_subspace_2_1": 2.7755575615628914e-16,
+    "mediator_energy_error": 1.7763568394002505e-14,
+    "link_covariance_error": 8.801023433006984e-15,
+    "reciprocity_error": 5.253903240590697e-15,
+    "orthogonal_modes_overlap_singular_values": [
+      0.0,
+      0.0
+    ]
+  }
+}

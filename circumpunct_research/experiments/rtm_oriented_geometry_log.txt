@@ -1,0 +1,15 @@
+phase 2D torus 0 {'phase_agreement': 1.0, 'top_eigenvalue': 1.0, 'dimension_t4': 2.417803, 'dimension_t8': 2.183601}
+phase 2D torus 0.2 {'phase_agreement': 0.990189, 'top_eigenvalue': 0.990533, 'dimension_t4': 2.417803, 'dimension_t8': 2.183601}
+phase 3D torus 0 {'phase_agreement': 1.0, 'top_eigenvalue': 1.0, 'dimension_t4': 3.57717, 'dimension_t8': 3.347584}
+phase 3D torus 0.2 {'phase_agreement': 0.995517, 'top_eigenvalue': 0.987196, 'dimension_t4': 3.57717, 'dimension_t8': 3.347584}
+phase random 6-regular 0 {'phase_agreement': 1.0, 'top_eigenvalue': 1.0, 'dimension_t4': 4.023416, 'dimension_t8': 4.253077}
+phase random 6-regular 0.2 {'phase_agreement': 0.996022, 'top_eigenvalue': 0.98703, 'dimension_t4': 4.023416, 'dimension_t8': 4.253077}
+phase ring 0 {'phase_agreement': 1.0, 'top_eigenvalue': 1.0, 'dimension_t4': 1.091819, 'dimension_t8': 1.036232}
+phase ring 0.2 {'phase_agreement': 0.732397, 'top_eigenvalue': 0.999967, 'dimension_t4': 1.091819, 'dimension_t8': 1.036232}
+reconstruction coherent bearings 0 {'phase_agreement': 1.0, 'relative_position_rmse': 0.0, 'edge_residual': 0.0}
+reconstruction coherent bearings 0.1 {'phase_agreement': 0.995854, 'relative_position_rmse': 0.034535, 'edge_residual': 0.087368}
+reconstruction coherent bearings 0.3 {'phase_agreement': 0.969257, 'relative_position_rmse': 0.113783, 'edge_residual': 0.249869}
+reconstruction shuffled bearings 0 {'phase_agreement': 1.0, 'relative_position_rmse': 0.955703, 'edge_residual': 0.67943}
+reconstruction shuffled bearings 0.1 {'phase_agreement': 0.995854, 'relative_position_rmse': 0.952306, 'edge_residual': 0.678027}
+reconstruction shuffled bearings 0.3 {'phase_agreement': 0.969257, 'relative_position_rmse': 0.944042, 'edge_residual': 0.682409}
+total evaluations 136

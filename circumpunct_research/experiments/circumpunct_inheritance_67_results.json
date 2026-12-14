@@ -1,0 +1,1162 @@
+{
+  "design": {
+    "seeds": 16,
+    "donor_training_inputs": 640,
+    "recipient_calibration_inputs": 128,
+    "held_out_inputs": 256,
+    "network": "10-32-32-1 tanh MLP",
+    "training_steps": 200,
+    "rare_fraction": 0.0625,
+    "parameters_per_donor": 1441
+  },
+  "combined": {
+    "merge": 0.781982421875,
+    "fixed_inherit": 1.0,
+    "bad_rare": 0.2408737464053834,
+    "clean_rare": 1.0,
+    "donor_test": [
+      1.0,
+      1.0,
+      0.950439453125
+    ],
+    "budgets": {
+      "16": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.6591796875,
+        "composition_test": 1.0,
+        "scratch_composition": 0.48388671875,
+        "rare_seen": 0.75,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 0.5625,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "64": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.994384765625,
+        "composition_test": 1.0,
+        "scratch_composition": 0.60107421875,
+        "rare_seen": 3.75,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 0.9375,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "128": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.9998779296875,
+        "composition_test": 1.0,
+        "scratch_composition": 0.946533203125,
+        "rare_seen": 7.6875,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 1.0,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      }
+    }
+  },
+  "primary": {
+    "merge": 0.783203125,
+    "fixed_inherit": 1.0,
+    "bad_rare": 0.17358715630774457,
+    "clean_rare": 1.0,
+    "donor_test": [
+      1.0,
+      1.0,
+      0.94873046875
+    ],
+    "budgets": {
+      "16": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.67578125,
+        "composition_test": 1.0,
+        "scratch_composition": 0.46923828125,
+        "rare_seen": 0.875,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 0.75,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "64": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.99365234375,
+        "composition_test": 1.0,
+        "scratch_composition": 0.6083984375,
+        "rare_seen": 3.5,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 1.0,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "128": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.999755859375,
+        "composition_test": 1.0,
+        "scratch_composition": 0.95263671875,
+        "rare_seen": 8.0,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 1.0,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      }
+    }
+  },
+  "replication": {
+    "merge": 0.78076171875,
+    "fixed_inherit": 1.0,
+    "bad_rare": 0.3081603365030222,
+    "clean_rare": 1.0,
+    "donor_test": [
+      1.0,
+      1.0,
+      0.9521484375
+    ],
+    "budgets": {
+      "16": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.642578125,
+        "composition_test": 1.0,
+        "scratch_composition": 0.49853515625,
+        "rare_seen": 0.625,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 0.375,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "64": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 0.9951171875,
+        "composition_test": 1.0,
+        "scratch_composition": 0.59375,
+        "rare_seen": 4.0,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 0.875,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      },
+      "128": {
+        "selected_test": 1.0,
+        "selected_rare": 1.0,
+        "scratch_test": 1.0,
+        "composition_test": 1.0,
+        "scratch_composition": 0.9404296875,
+        "rare_seen": 7.375,
+        "bad_donor_selected": 0.0,
+        "bad_flag": 1.0,
+        "clean_flag": 0.0,
+        "correct_op": 1.0,
+        "selected_correct_donors": 1.0
+      }
+    }
+  },
+  "trials": [
+    {
+      "seed": 100,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.94921875
+      ],
+      "bad_rare": 0.0,
+      "clean_rare": 1.0,
+      "merge": 0.759765625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.623046875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.4609375,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.54296875,
+          "rare_seen": 5,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.89453125,
+          "rare_seen": 9,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.9609375
+      ],
+      "bad_rare": 0.23076923076923078,
+      "clean_rare": 1.0,
+      "merge": 0.72265625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.693359375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.44921875,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.99609375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.65234375,
+          "rare_seen": 4,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 7,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.9453125
+      ],
+      "bad_rare": 0.17647058823529413,
+      "clean_rare": 1.0,
+      "merge": 0.69140625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.69921875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.51171875,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.990234375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.54296875,
+          "rare_seen": 3,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 8,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.96875
+      ],
+      "bad_rare": 0.2727272727272727,
+      "clean_rare": 1.0,
+      "merge": 0.8359375,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.65234375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.45703125,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.99609375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.51171875,
+          "rare_seen": 3,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.96875,
+          "rare_seen": 7,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 104,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.953125
+      ],
+      "bad_rare": 0.25,
+      "clean_rare": 1.0,
+      "merge": 0.9140625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.701171875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.46875,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.998046875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.859375,
+          "rare_seen": 2,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.9296875,
+          "rare_seen": 8,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 105,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.95703125
+      ],
+      "bad_rare": 0.21428571428571427,
+      "clean_rare": 1.0,
+      "merge": 0.837890625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.673828125,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.44921875,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.96875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.51953125,
+          "rare_seen": 5,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.984375,
+          "rare_seen": 8,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 106,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.90625
+      ],
+      "bad_rare": 0.1111111111111111,
+      "clean_rare": 1.0,
+      "merge": 0.73046875,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.6015625,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.47265625,
+          "rare_seen": 2,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.70703125,
+          "rare_seen": 5,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.998046875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.85546875,
+          "rare_seen": 13,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 107,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.94921875
+      ],
+      "bad_rare": 0.13333333333333333,
+      "clean_rare": 1.0,
+      "merge": 0.7734375,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.76171875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.484375,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.53125,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.98828125,
+          "rare_seen": 4,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 400,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.93359375
+      ],
+      "bad_rare": 0.19047619047619047,
+      "clean_rare": 1.0,
+      "merge": 0.75390625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.669921875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.53125,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.99609375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.5546875,
+          "rare_seen": 3,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 6,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 401,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.9453125
+      ],
+      "bad_rare": 0.06666666666666667,
+      "clean_rare": 1.0,
+      "merge": 0.78125,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.671875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.4375,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.982421875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.88671875,
+          "rare_seen": 4,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 7,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 402,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.97265625
+      ],
+      "bad_rare": 0.7368421052631579,
+      "clean_rare": 1.0,
+      "merge": 0.806640625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.58984375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.49609375,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.828125,
+          "rare_seen": 2,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 4,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 403,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.9375
+      ],
+      "bad_rare": 0.15789473684210525,
+      "clean_rare": 1.0,
+      "merge": 0.71484375,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.65234375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.5390625,
+          "rare_seen": 2,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.51953125,
+          "rare_seen": 4,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.66796875,
+          "rare_seen": 8,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 404,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.96484375
+      ],
+      "bad_rare": 0.3333333333333333,
+      "clean_rare": 1.0,
+      "merge": 0.853515625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.642578125,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.46875,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.9921875,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.48046875,
+          "rare_seen": 6,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 11,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 405,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.96875
+      ],
+      "bad_rare": 0.5294117647058824,
+      "clean_rare": 1.0,
+      "merge": 0.755859375,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.673828125,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.49609375,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.4453125,
+          "rare_seen": 8,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.98046875,
+          "rare_seen": 13,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 406,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.94921875
+      ],
+      "bad_rare": 0.1875,
+      "clean_rare": 1.0,
+      "merge": 0.8359375,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.625,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.484375,
+          "rare_seen": 0,
+          "bad_donor_selected": 0,
+          "bad_flag": 0,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.990234375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.5,
+          "rare_seen": 2,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 1.0,
+          "rare_seen": 3,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    },
+    {
+      "seed": 407,
+      "donor_test": [
+        1.0,
+        1.0,
+        0.9453125
+      ],
+      "bad_rare": 0.2631578947368421,
+      "clean_rare": 1.0,
+      "merge": 0.744140625,
+      "fixed_inherit": 1.0,
+      "budgets": {
+        "16": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 0.615234375,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.53515625,
+          "rare_seen": 1,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "64": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.53515625,
+          "rare_seen": 3,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        },
+        "128": {
+          "selected": [
+            0,
+            1
+          ],
+          "selected_test": 1.0,
+          "selected_rare": 1.0,
+          "scratch_test": 1.0,
+          "composition_test": 1.0,
+          "composition_op": 2,
+          "scratch_composition": 0.875,
+          "rare_seen": 7,
+          "bad_donor_selected": 0,
+          "bad_flag": 1,
+          "clean_flag": 0
+        }
+      }
+    }
+  ]
+}

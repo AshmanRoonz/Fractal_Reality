@@ -1,0 +1,24 @@
+standard
+quadratic mse 0.509 late MSE [0.092, 0.53, 0.092, 0.527] split [0.0, 0.975, 0.0, 0.983] switches 3.75 early 1.094
+threshold mse 0.508 late MSE [0.092, 0.533, 0.092, 0.527] split [0.0, 0.971, 0.0, 0.983] switches 4.0 early 1.088
+single mse 1.346 late MSE [0.092, 2.41, 0.092, 2.447] split [0.0, 0.0, 0.0, 0.0] switches 0.0 early 1.605
+always_split mse 0.522 late MSE [0.095, 0.488, 0.095, 0.5] split [1.0, 1.0, 1.0, 1.0] switches 1.0 early 1.166
+residual_only mse 0.496 late MSE [0.092, 0.488, 0.092, 0.5] split [0.0, 1.0, 0.0, 1.0] switches 3.0 early 1.074
+noisy_context
+quadratic mse 0.948 late MSE [0.092, 1.504, 0.092, 1.523] split [0.0, 0.904, 0.0, 0.9] switches 8.04 early 1.41
+threshold mse 0.948 late MSE [0.092, 1.511, 0.092, 1.533] split [0.0, 0.904, 0.0, 0.887] switches 8.54 early 1.402
+single mse 1.346 late MSE [0.092, 2.411, 0.092, 2.444] split [0.0, 0.0, 0.0, 0.0] switches 0.0 early 1.605
+always_split mse 0.925 late MSE [0.095, 1.392, 0.095, 1.457] split [1.0, 1.0, 1.0, 1.0] switches 1.0 early 1.427
+residual_only mse 0.909 late MSE [0.092, 1.392, 0.092, 1.457] split [0.0, 1.0, 0.0, 1.0] switches 3.0 early 1.374
+noise_only
+quadratic mse 1.303 late MSE [0.092, 2.36, 0.092, 2.336] split [0.0, 0.05, 0.0, 0.042] switches 2.08 early 1.528
+threshold mse 1.304 late MSE [0.092, 2.36, 0.092, 2.337] split [0.0, 0.05, 0.0, 0.062] switches 3.54 early 1.528
+single mse 1.302 late MSE [0.092, 2.349, 0.092, 2.339] split [0.0, 0.0, 0.0, 0.0] switches 0.0 early 1.526
+always_split mse 1.333 late MSE [0.095, 2.422, 0.095, 2.393] split [1.0, 1.0, 1.0, 1.0] switches 1.0 early 1.555
+residual_only mse 1.33 late MSE [0.092, 2.422, 0.092, 2.393] split [0.0, 1.0, 0.0, 1.0] switches 3.0 early 1.549
+rare_group
+quadratic mse 0.535 late MSE [0.092, 0.634, 0.092, 0.56] split [0.0, 0.738, 0.0, 0.846] switches 10.5 early 1.117
+threshold mse 0.535 late MSE [0.092, 0.629, 0.092, 0.56] split [0.0, 0.717, 0.0, 0.833] switches 12.0 early 1.115
+single mse 0.705 late MSE [0.092, 0.946, 0.092, 1.046] split [0.0, 0.0, 0.0, 0.0] switches 0.0 early 1.216
+always_split mse 0.501 late MSE [0.095, 0.487, 0.095, 0.462] split [1.0, 1.0, 1.0, 1.0] switches 1.0 early 1.131
+residual_only mse 0.554 late MSE [0.092, 0.66, 0.092, 0.607] split [0.0, 0.683, 0.0, 0.829] switches 9.58 early 1.128

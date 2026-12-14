@@ -1,0 +1,76 @@
+{
+  "mass_samples": 12001,
+  "mass_range_m_over_mstar": [
+    1e-30,
+    1e+30
+  ],
+  "mstar_kg": 1.538971482543112e-08,
+  "Lstar_m": 2.285729775793662e-35,
+  "planck_mass_kg": 2.1764343427178984e-08,
+  "planck_length_m": 1.6162550244237053e-35,
+  "max_normalized_product_error": 2.220446049250313e-16,
+  "max_exchange_relative_error": 0.0,
+  "models": {
+    "p=0.5": {
+      "minimum_Lstar": 4.0,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 0.5000000418142747,
+      "normalized_crossover_curvature_exact": 0.5,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "p=1": {
+      "minimum_Lstar": 2.0,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 1.0000000831844602,
+      "normalized_crossover_curvature_exact": 1.0,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "p=2": {
+      "minimum_Lstar": 1.414213562373095,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 1.9999996669752966,
+      "normalized_crossover_curvature_exact": 2.0,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "p=4": {
+      "minimum_Lstar": 1.189207115002721,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 3.9999933334791735,
+      "normalized_crossover_curvature_exact": 4.0,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "p=8": {
+      "minimum_Lstar": 1.0905077326652577,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 7.999930667637498,
+      "normalized_crossover_curvature_exact": 8.0,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "deformation a=-0.25": {
+      "minimum_Lstar": 1.5,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 1.66666663877398,
+      "normalized_crossover_curvature_exact": 1.6666666666666667,
+      "asymptote_relative_error_at_30_decades": 0.0
+    },
+    "deformation a=0.25": {
+      "minimum_Lstar": 2.5,
+      "duality_max_relative_error": 0.0,
+      "normalized_crossover_curvature_numeric": 0.600000149475477,
+      "normalized_crossover_curvature_exact": 0.6,
+      "asymptote_relative_error_at_30_decades": 0.0
+    }
+  },
+  "gaussian_check": {
+    "samples": 161,
+    "max_relative_minimizer_error": 9.86523165380504e-08,
+    "a_over_lambda_at_mu_1": 7.519884823893001,
+    "rs_over_a_at_mu_1": 0.1329807601338109,
+    "formal_rs_equals_a_mu": 2.742240839877672,
+    "warning": "Newtonian Gaussian variational ansatz, not valid near relativistic collapse; equality is not a horizon prediction."
+  },
+  "electron": {
+    "mu": 3.503618797581541e-45,
+    "dual_mass_kg": 259999281890711.75
+  }
+}

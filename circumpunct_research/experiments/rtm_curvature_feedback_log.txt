@@ -1,0 +1,11 @@
+Completed L= 24
+Completed L= 36
+24 0.0 K=0.0000 +/-0.0000 neighbor_active=0.2495 +/-0.0035 largest_fraction=0.0684 +/-0.0033 nonzero_block_holonomy=0.6572 +/-0.0064 soft_00=0.5000 +/-0.0000 soft_11=0.5000 +/-0.0000 autocorr100=-0.0002 +/-0.0021
+24 2.0 K=0.8676 +/-0.0000 neighbor_active=0.3854 +/-0.0029 largest_fraction=0.1540 +/-0.0077 nonzero_block_holonomy=0.6271 +/-0.0064 soft_00=0.1192 +/-0.0000 soft_11=0.8808 +/-0.0000 autocorr100=0.0275 +/-0.0045
+24 3.0 K=1.7109 +/-0.0000 neighbor_active=0.6200 +/-0.0067 largest_fraction=0.5236 +/-0.0333 nonzero_block_holonomy=0.4922 +/-0.0083 soft_00=0.0474 +/-0.0000 soft_11=0.9526 +/-0.0000 autocorr100=0.3281 +/-0.0150
+24 4.0 K=2.6500 +/-0.0000 neighbor_active=0.7772 +/-0.0052 largest_fraction=0.5333 +/-0.0409 nonzero_block_holonomy=0.3592 +/-0.0045 soft_00=0.0180 +/-0.0000 soft_11=0.9820 +/-0.0000 autocorr100=0.7693 +/-0.0060
+36 0.0 K=0.0000 +/-0.0000 neighbor_active=0.2514 +/-0.0011 largest_fraction=0.0368 +/-0.0012 nonzero_block_holonomy=0.6575 +/-0.0034 soft_00=0.5000 +/-0.0000 soft_11=0.5000 +/-0.0000 autocorr100=0.0028 +/-0.0023
+36 2.0 K=0.8676 +/-0.0000 neighbor_active=0.3895 +/-0.0019 largest_fraction=0.0855 +/-0.0025 nonzero_block_holonomy=0.6159 +/-0.0062 soft_00=0.1192 +/-0.0000 soft_11=0.8808 +/-0.0000 autocorr100=0.0170 +/-0.0043
+36 3.0 K=1.7109 +/-0.0000 neighbor_active=0.6225 +/-0.0037 largest_fraction=0.3069 +/-0.0229 nonzero_block_holonomy=0.4909 +/-0.0030 soft_00=0.0474 +/-0.0000 soft_11=0.9526 +/-0.0000 autocorr100=0.3263 +/-0.0081
+36 4.0 K=2.6500 +/-0.0000 neighbor_active=0.7653 +/-0.0039 largest_fraction=0.2959 +/-0.0285 nonzero_block_holonomy=0.3654 +/-0.0038 soft_00=0.0180 +/-0.0000 soft_11=0.9820 +/-0.0000 autocorr100=0.7431 +/-0.0072
+Completed 80 simulations in 9.74 seconds; all flux/link reconstruction checks passed.

@@ -1,0 +1,2568 @@
+{
+  "seeds": [
+    12951,
+    12952,
+    12953,
+    12954,
+    12955,
+    12956,
+    12957,
+    12958,
+    12959,
+    12960,
+    12961,
+    12962,
+    12963,
+    12964,
+    12965,
+    12966
+  ],
+  "train": 16000,
+  "test": 4000,
+  "runs": [
+    {
+      "seed": 12951,
+      "conflict_fraction": 0.24475,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.605,
+          "logloss": 1.2455403885863898,
+          "confidence": 0.6275080257730933,
+          "conflict_accuracy": 0.3595505617977528,
+          "agreement_accuracy": 0.6845415425355842,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.6895,
+          "logloss": 1.2019233234903526,
+          "confidence": 0.6866581687008515,
+          "conflict_accuracy": 0.40960163432073543,
+          "agreement_accuracy": 0.7802052300562727,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.70325,
+          "logloss": 1.3380820441887886,
+          "confidence": 0.6874734514676426,
+          "conflict_accuracy": 0.7088866189989785,
+          "agreement_accuracy": 0.7014233697451175,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69625,
+          "logloss": 1.188584221561975,
+          "confidence": 0.6878549884399745,
+          "conflict_accuracy": 0.42390194075587334,
+          "agreement_accuracy": 0.7845084409136047,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.66875,
+          "logloss": 1.2548971204438695,
+          "confidence": 0.6719193196658818,
+          "conflict_accuracy": 0.4616956077630235,
+          "agreement_accuracy": 0.7358490566037735,
+          "conflict_D1": 0.24821246169560776,
+          "agreement_D1": 0.24925521350546176,
+          "conflict_C": 0.22982635342185903,
+          "agreement_C": 0.24760013240648793,
+          "actions": {
+            "C": 0.24325,
+            "D0": 0.2565,
+            "D1": 0.249,
+            "D2": 0.25125
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.605,
+          "logloss": 1.2455403885863898,
+          "confidence": 0.6275080257730933,
+          "conflict_accuracy": 0.3595505617977528,
+          "agreement_accuracy": 0.6845415425355842,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.7295,
+          "logloss": 1.1168991842292058,
+          "confidence": 0.7232499886619921,
+          "conflict_accuracy": 0.7088866189989785,
+          "agreement_accuracy": 0.7361800728235683,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.4998344918901026,
+          "actions": {
+            "C": 0.3775,
+            "D0": 0.19025,
+            "D1": 0.24475,
+            "D2": 0.1875
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.76325,
+          "logloss": 1.1238765392703076,
+          "confidence": 0.7514431610940274,
+          "conflict_accuracy": 0.7088866189989785,
+          "agreement_accuracy": 0.7808672624958622,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.37175,
+            "D1": 0.24475,
+            "D2": 0.3835
+          }
+        }
+      }
+    },
+    {
+      "seed": 12952,
+      "conflict_fraction": 0.24925,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.6205,
+          "logloss": 1.206862098640575,
+          "confidence": 0.6244804929305497,
+          "conflict_accuracy": 0.34704112337011034,
+          "agreement_accuracy": 0.7112887112887113,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68725,
+          "logloss": 1.1913874256994457,
+          "confidence": 0.6872011273539713,
+          "conflict_accuracy": 0.3891675025075226,
+          "agreement_accuracy": 0.7862137862137862,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.69625,
+          "logloss": 1.360787817739364,
+          "confidence": 0.6884044587821567,
+          "conflict_accuracy": 0.6880641925777332,
+          "agreement_accuracy": 0.698967698967699,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.68725,
+          "logloss": 1.199354430770495,
+          "confidence": 0.6850254266294228,
+          "conflict_accuracy": 0.39317953861584753,
+          "agreement_accuracy": 0.7848817848817848,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.669,
+          "logloss": 1.232869648768969,
+          "confidence": 0.667798772859826,
+          "conflict_accuracy": 0.45135406218655966,
+          "agreement_accuracy": 0.7412587412587412,
+          "conflict_D1": 0.2567703109327984,
+          "agreement_D1": 0.25041625041625043,
+          "conflict_C": 0.24172517552657974,
+          "agreement_C": 0.25774225774225773,
+          "actions": {
+            "C": 0.25375,
+            "D0": 0.2455,
+            "D1": 0.252,
+            "D2": 0.24875
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.6205,
+          "logloss": 1.206862098640575,
+          "confidence": 0.6244804929305497,
+          "conflict_accuracy": 0.34704112337011034,
+          "agreement_accuracy": 0.7112887112887113,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.725,
+          "logloss": 1.1208354608623383,
+          "confidence": 0.7159099635443007,
+          "conflict_accuracy": 0.6880641925777332,
+          "agreement_accuracy": 0.7372627372627373,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.6173826173826173,
+          "actions": {
+            "C": 0.4635,
+            "D0": 0.1855,
+            "D1": 0.24925,
+            "D2": 0.10175
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.76275,
+          "logloss": 1.120667824717831,
+          "confidence": 0.7544438857479161,
+          "conflict_accuracy": 0.6880641925777332,
+          "agreement_accuracy": 0.7875457875457875,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.4595,
+            "D1": 0.24925,
+            "D2": 0.29125
+          }
+        }
+      }
+    },
+    {
+      "seed": 12953,
+      "conflict_fraction": 0.24625,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.617,
+          "logloss": 1.2160879054850913,
+          "confidence": 0.6286531802304064,
+          "conflict_accuracy": 0.3532994923857868,
+          "agreement_accuracy": 0.703150912106136,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68875,
+          "logloss": 1.2380779166816158,
+          "confidence": 0.6848033122496302,
+          "conflict_accuracy": 0.40812182741116754,
+          "agreement_accuracy": 0.7804311774461028,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.69,
+          "logloss": 1.3904734297688481,
+          "confidence": 0.693707674493071,
+          "conflict_accuracy": 0.6741116751269035,
+          "agreement_accuracy": 0.6951907131011609,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.68325,
+          "logloss": 1.2472052888134197,
+          "confidence": 0.6863135112928949,
+          "conflict_accuracy": 0.40609137055837563,
+          "agreement_accuracy": 0.7737976782752902,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.6725,
+          "logloss": 1.267610959512008,
+          "confidence": 0.6739613673685949,
+          "conflict_accuracy": 0.4619289340101523,
+          "agreement_accuracy": 0.7412935323383084,
+          "conflict_D1": 0.267005076142132,
+          "agreement_D1": 0.24776119402985075,
+          "conflict_C": 0.265989847715736,
+          "agreement_C": 0.25406301824212274,
+          "actions": {
+            "C": 0.257,
+            "D0": 0.257,
+            "D1": 0.2525,
+            "D2": 0.2335
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.617,
+          "logloss": 1.2160879054850913,
+          "confidence": 0.6286531802304064,
+          "conflict_accuracy": 0.3532994923857868,
+          "agreement_accuracy": 0.703150912106136,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.71625,
+          "logloss": 1.1547329286686658,
+          "confidence": 0.71888568800706,
+          "conflict_accuracy": 0.6741116751269035,
+          "agreement_accuracy": 0.730016583747927,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.6341625207296849,
+          "actions": {
+            "C": 0.478,
+            "D0": 0.095,
+            "D1": 0.24625,
+            "D2": 0.18075
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.7545,
+          "logloss": 1.1698010848811478,
+          "confidence": 0.7541821697374363,
+          "conflict_accuracy": 0.6741116751269035,
+          "agreement_accuracy": 0.7807628524046435,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.47525,
+            "D1": 0.24625,
+            "D2": 0.2785
+          }
+        }
+      }
+    },
+    {
+      "seed": 12954,
+      "conflict_fraction": 0.257,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.6145,
+          "logloss": 1.242474740510508,
+          "confidence": 0.6220619620140287,
+          "conflict_accuracy": 0.38715953307393,
+          "agreement_accuracy": 0.693135935397039,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.681,
+          "logloss": 1.2442508661765834,
+          "confidence": 0.6859243556003601,
+          "conflict_accuracy": 0.41245136186770426,
+          "agreement_accuracy": 0.7738896366083445,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.698,
+          "logloss": 1.3641662301834354,
+          "confidence": 0.6928700538077767,
+          "conflict_accuracy": 0.6945525291828794,
+          "agreement_accuracy": 0.699192462987887,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69175,
+          "logloss": 1.2255236503910458,
+          "confidence": 0.6856195317737267,
+          "conflict_accuracy": 0.41245136186770426,
+          "agreement_accuracy": 0.7883580080753702,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.66375,
+          "logloss": 1.2737860556668024,
+          "confidence": 0.6681379001256418,
+          "conflict_accuracy": 0.47470817120622566,
+          "agreement_accuracy": 0.7291386271870794,
+          "conflict_D1": 0.23443579766536965,
+          "agreement_D1": 0.2520188425302826,
+          "conflict_C": 0.2694552529182879,
+          "agreement_C": 0.2550471063257066,
+          "actions": {
+            "C": 0.25875,
+            "D0": 0.24525,
+            "D1": 0.2475,
+            "D2": 0.2485
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.6145,
+          "logloss": 1.242474740510508,
+          "confidence": 0.6220619620140287,
+          "conflict_accuracy": 0.38715953307393,
+          "agreement_accuracy": 0.693135935397039,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.70725,
+          "logloss": 1.1338187140598857,
+          "confidence": 0.7032090053501734,
+          "conflict_accuracy": 0.6945525291828794,
+          "agreement_accuracy": 0.7116419919246298,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.8633916554508748,
+          "actions": {
+            "C": 0.6415,
+            "D0": 0.1015,
+            "D1": 0.257,
+            "D2": 0.0
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.758,
+          "logloss": 1.141707810724854,
+          "confidence": 0.7522300152930954,
+          "conflict_accuracy": 0.6945525291828794,
+          "agreement_accuracy": 0.7799461641991925,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.293,
+            "D1": 0.257,
+            "D2": 0.45
+          }
+        }
+      }
+    },
+    {
+      "seed": 12955,
+      "conflict_fraction": 0.257,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.61975,
+          "logloss": 1.214473632787415,
+          "confidence": 0.6199856765300288,
+          "conflict_accuracy": 0.3735408560311284,
+          "agreement_accuracy": 0.7049125168236877,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.678,
+          "logloss": 1.2281214804410523,
+          "confidence": 0.6851129014333042,
+          "conflict_accuracy": 0.38132295719844356,
+          "agreement_accuracy": 0.7806191117092867,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.69925,
+          "logloss": 1.3590560905759157,
+          "confidence": 0.6939469236530468,
+          "conflict_accuracy": 0.6857976653696498,
+          "agreement_accuracy": 0.7039030955585465,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.68525,
+          "logloss": 1.1989729166340104,
+          "confidence": 0.6805534876231201,
+          "conflict_accuracy": 0.39980544747081714,
+          "agreement_accuracy": 0.7839838492597577,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.66625,
+          "logloss": 1.2672810221380792,
+          "confidence": 0.6699362120020539,
+          "conflict_accuracy": 0.4601167315175097,
+          "agreement_accuracy": 0.7375504710632571,
+          "conflict_D1": 0.21595330739299612,
+          "agreement_D1": 0.2540376850605653,
+          "conflict_C": 0.25778210116731515,
+          "agreement_C": 0.24057873485868103,
+          "actions": {
+            "C": 0.245,
+            "D0": 0.262,
+            "D1": 0.24425,
+            "D2": 0.24875
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.61975,
+          "logloss": 1.214473632787415,
+          "confidence": 0.6199856765300288,
+          "conflict_accuracy": 0.3735408560311284,
+          "agreement_accuracy": 0.7049125168236877,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.74425,
+          "logloss": 1.134066050381744,
+          "confidence": 0.7413630706386064,
+          "conflict_accuracy": 0.6857976653696498,
+          "agreement_accuracy": 0.7644683714670256,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.24327052489905787,
+          "actions": {
+            "C": 0.18075,
+            "D0": 0.46925,
+            "D1": 0.257,
+            "D2": 0.093
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.75875,
+          "logloss": 1.134527540030509,
+          "confidence": 0.7543420900302761,
+          "conflict_accuracy": 0.6857976653696498,
+          "agreement_accuracy": 0.7839838492597577,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.55825,
+            "D1": 0.257,
+            "D2": 0.18475
+          }
+        }
+      }
+    },
+    {
+      "seed": 12956,
+      "conflict_fraction": 0.26575,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.61225,
+          "logloss": 1.255515613819447,
+          "confidence": 0.6166000309265659,
+          "conflict_accuracy": 0.37723424270931327,
+          "agreement_accuracy": 0.6973101804562478,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.67325,
+          "logloss": 1.2539715951314625,
+          "confidence": 0.6810563128744559,
+          "conflict_accuracy": 0.3988711194731891,
+          "agreement_accuracy": 0.7725570309839973,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.68725,
+          "logloss": 1.3801587590681341,
+          "confidence": 0.6895201149433794,
+          "conflict_accuracy": 0.6754468485418627,
+          "agreement_accuracy": 0.6915219611848825,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.6765,
+          "logloss": 1.2485971901026343,
+          "confidence": 0.6794922401665308,
+          "conflict_accuracy": 0.3951081843838194,
+          "agreement_accuracy": 0.7783452502553626,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.661,
+          "logloss": 1.3077501405327825,
+          "confidence": 0.6664175714862542,
+          "conflict_accuracy": 0.46378174976481656,
+          "agreement_accuracy": 0.7323799795709908,
+          "conflict_D1": 0.25117591721542804,
+          "agreement_D1": 0.24685052774940416,
+          "conflict_C": 0.2464722483537159,
+          "agreement_C": 0.257745999319033,
+          "actions": {
+            "C": 0.25475,
+            "D0": 0.24675,
+            "D1": 0.248,
+            "D2": 0.2505
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.61225,
+          "logloss": 1.255515613819447,
+          "confidence": 0.6166000309265659,
+          "conflict_accuracy": 0.37723424270931327,
+          "agreement_accuracy": 0.6973101804562478,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.73025,
+          "logloss": 1.1639857898306332,
+          "confidence": 0.7276201966668195,
+          "conflict_accuracy": 0.6754468485418627,
+          "agreement_accuracy": 0.7500851208716377,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.3731699012597889,
+          "actions": {
+            "C": 0.274,
+            "D0": 0.182,
+            "D1": 0.26575,
+            "D2": 0.27825
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.751,
+          "logloss": 1.172896645471758,
+          "confidence": 0.7498817679301824,
+          "conflict_accuracy": 0.6754468485418627,
+          "agreement_accuracy": 0.7783452502553626,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.456,
+            "D1": 0.26575,
+            "D2": 0.27825
+          }
+        }
+      }
+    },
+    {
+      "seed": 12957,
+      "conflict_fraction": 0.2505,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.6025,
+          "logloss": 1.236639371207314,
+          "confidence": 0.6242895201222692,
+          "conflict_accuracy": 0.34231536926147704,
+          "agreement_accuracy": 0.6894596397598399,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68775,
+          "logloss": 1.238200792157891,
+          "confidence": 0.6773804852091678,
+          "conflict_accuracy": 0.4181636726546906,
+          "agreement_accuracy": 0.7778519012675117,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.6845,
+          "logloss": 1.3985326793265653,
+          "confidence": 0.6913644429116712,
+          "conflict_accuracy": 0.6786427145708582,
+          "agreement_accuracy": 0.686457638425617,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.67025,
+          "logloss": 1.28297163349618,
+          "confidence": 0.6878331420642618,
+          "conflict_accuracy": 0.38922155688622756,
+          "agreement_accuracy": 0.7641761174116077,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.6585,
+          "logloss": 1.2823518343635933,
+          "confidence": 0.6677948633210754,
+          "conflict_accuracy": 0.4620758483033932,
+          "agreement_accuracy": 0.7241494329553035,
+          "conflict_D1": 0.25848303393213573,
+          "agreement_D1": 0.2438292194796531,
+          "conflict_C": 0.26447105788423153,
+          "agreement_C": 0.2494996664442962,
+          "actions": {
+            "C": 0.25325,
+            "D0": 0.24775,
+            "D1": 0.2475,
+            "D2": 0.2515
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.6025,
+          "logloss": 1.236639371207314,
+          "confidence": 0.6242895201222692,
+          "conflict_accuracy": 0.34231536926147704,
+          "agreement_accuracy": 0.6894596397598399,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.7045,
+          "logloss": 1.1952541326807815,
+          "confidence": 0.7201341604728723,
+          "conflict_accuracy": 0.6786427145708582,
+          "agreement_accuracy": 0.7131420947298199,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.6244162775183456,
+          "actions": {
+            "C": 0.468,
+            "D0": 0.0,
+            "D1": 0.2505,
+            "D2": 0.2815
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.7425,
+          "logloss": 1.2094779131295963,
+          "confidence": 0.7563059797747733,
+          "conflict_accuracy": 0.6786427145708582,
+          "agreement_accuracy": 0.7638425617078052,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.19275,
+            "D1": 0.2505,
+            "D2": 0.55675
+          }
+        }
+      }
+    },
+    {
+      "seed": 12958,
+      "conflict_fraction": 0.2555,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.60675,
+          "logloss": 1.2547423577246655,
+          "confidence": 0.620297619082075,
+          "conflict_accuracy": 0.36203522504892366,
+          "agreement_accuracy": 0.6907320349227669,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.6805,
+          "logloss": 1.2382937527297102,
+          "confidence": 0.6811445128060929,
+          "conflict_accuracy": 0.4207436399217221,
+          "agreement_accuracy": 0.7696440564137005,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.69525,
+          "logloss": 1.3786116453129007,
+          "confidence": 0.6915787173412917,
+          "conflict_accuracy": 0.7015655577299413,
+          "agreement_accuracy": 0.6930826057756884,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69225,
+          "logloss": 1.20886003365734,
+          "confidence": 0.6842930393199865,
+          "conflict_accuracy": 0.410958904109589,
+          "agreement_accuracy": 0.7887844190732035,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.6745,
+          "logloss": 1.2598476634640463,
+          "confidence": 0.6694533625754968,
+          "conflict_accuracy": 0.487279843444227,
+          "agreement_accuracy": 0.7387508394895903,
+          "conflict_D1": 0.26418786692759294,
+          "agreement_D1": 0.24345198119543318,
+          "conflict_C": 0.2455968688845401,
+          "agreement_C": 0.2458025520483546,
+          "actions": {
+            "C": 0.24575,
+            "D0": 0.25425,
+            "D1": 0.24875,
+            "D2": 0.25125
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.60675,
+          "logloss": 1.2547423577246655,
+          "confidence": 0.620297619082075,
+          "conflict_accuracy": 0.36203522504892366,
+          "agreement_accuracy": 0.6907320349227669,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.7315,
+          "logloss": 1.144529891359448,
+          "confidence": 0.7213560962269803,
+          "conflict_accuracy": 0.7015655577299413,
+          "agreement_accuracy": 0.741773002014775,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.49932840832773673,
+          "actions": {
+            "C": 0.37175,
+            "D0": 0.0,
+            "D1": 0.2555,
+            "D2": 0.37275
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.76475,
+          "logloss": 1.1242104975908171,
+          "confidence": 0.7508813002999557,
+          "conflict_accuracy": 0.7015655577299413,
+          "agreement_accuracy": 0.7864338482202821,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.1885,
+            "D1": 0.2555,
+            "D2": 0.556
+          }
+        }
+      }
+    },
+    {
+      "seed": 12959,
+      "conflict_fraction": 0.272,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.614,
+          "logloss": 1.2771597740852387,
+          "confidence": 0.6157435650022627,
+          "conflict_accuracy": 0.3795955882352941,
+          "agreement_accuracy": 0.7015796703296703,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.6825,
+          "logloss": 1.2544031107614055,
+          "confidence": 0.6723721042820503,
+          "conflict_accuracy": 0.41911764705882354,
+          "agreement_accuracy": 0.7809065934065934,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.6865,
+          "logloss": 1.4132802111337641,
+          "confidence": 0.6894855919364166,
+          "conflict_accuracy": 0.6727941176470589,
+          "agreement_accuracy": 0.6916208791208791,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.672,
+          "logloss": 1.265420648922362,
+          "confidence": 0.675019240009083,
+          "conflict_accuracy": 0.4099264705882353,
+          "agreement_accuracy": 0.7699175824175825,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.66175,
+          "logloss": 1.298055338774449,
+          "confidence": 0.6637788739498499,
+          "conflict_accuracy": 0.4632352941176471,
+          "agreement_accuracy": 0.7359203296703297,
+          "conflict_D1": 0.24080882352941177,
+          "agreement_D1": 0.24107142857142858,
+          "conflict_C": 0.265625,
+          "agreement_C": 0.24587912087912087,
+          "actions": {
+            "C": 0.25125,
+            "D0": 0.25725,
+            "D1": 0.241,
+            "D2": 0.2505
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.614,
+          "logloss": 1.2771597740852387,
+          "confidence": 0.6157435650022627,
+          "conflict_accuracy": 0.3795955882352941,
+          "agreement_accuracy": 0.7015796703296703,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.70825,
+          "logloss": 1.1958396276126908,
+          "confidence": 0.7151464531219143,
+          "conflict_accuracy": 0.6727941176470589,
+          "agreement_accuracy": 0.7214972527472527,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.6414835164835165,
+          "actions": {
+            "C": 0.467,
+            "D0": 0.0,
+            "D1": 0.272,
+            "D2": 0.261
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.74325,
+          "logloss": 1.1990565824417772,
+          "confidence": 0.7477387522097257,
+          "conflict_accuracy": 0.6727941176470589,
+          "agreement_accuracy": 0.7695741758241759,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.467,
+            "D1": 0.272,
+            "D2": 0.261
+          }
+        }
+      }
+    },
+    {
+      "seed": 12960,
+      "conflict_fraction": 0.2625,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.618,
+          "logloss": 1.2015679418000627,
+          "confidence": 0.6292984692242374,
+          "conflict_accuracy": 0.35619047619047617,
+          "agreement_accuracy": 0.7111864406779661,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68875,
+          "logloss": 1.1857490297679338,
+          "confidence": 0.6822816570781279,
+          "conflict_accuracy": 0.39904761904761904,
+          "agreement_accuracy": 0.791864406779661,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.711,
+          "logloss": 1.3288700321380298,
+          "confidence": 0.6973883463969732,
+          "conflict_accuracy": 0.6895238095238095,
+          "agreement_accuracy": 0.7186440677966102,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69425,
+          "logloss": 1.1653887645781902,
+          "confidence": 0.6854655455465699,
+          "conflict_accuracy": 0.38857142857142857,
+          "agreement_accuracy": 0.8030508474576271,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.68675,
+          "logloss": 1.204321899390542,
+          "confidence": 0.6738799919122811,
+          "conflict_accuracy": 0.4828571428571429,
+          "agreement_accuracy": 0.7593220338983051,
+          "conflict_D1": 0.26285714285714284,
+          "agreement_D1": 0.25186440677966104,
+          "conflict_C": 0.23142857142857143,
+          "agreement_C": 0.24949152542372882,
+          "actions": {
+            "C": 0.24475,
+            "D0": 0.25675,
+            "D1": 0.25475,
+            "D2": 0.24375
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.618,
+          "logloss": 1.2015679418000627,
+          "confidence": 0.6292984692242374,
+          "conflict_accuracy": 0.35619047619047617,
+          "agreement_accuracy": 0.7111864406779661,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.7465,
+          "logloss": 1.11086451496352,
+          "confidence": 0.7396256108557568,
+          "conflict_accuracy": 0.6895238095238095,
+          "agreement_accuracy": 0.7667796610169492,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.3877966101694915,
+          "actions": {
+            "C": 0.286,
+            "D0": 0.17925,
+            "D1": 0.2625,
+            "D2": 0.27225
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.77125,
+          "logloss": 1.0991304882800008,
+          "confidence": 0.7576976340330087,
+          "conflict_accuracy": 0.6895238095238095,
+          "agreement_accuracy": 0.8003389830508475,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.3695,
+            "D1": 0.2625,
+            "D2": 0.368
+          }
+        }
+      }
+    },
+    {
+      "seed": 12961,
+      "conflict_fraction": 0.25675,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.61325,
+          "logloss": 1.2334592626463476,
+          "confidence": 0.6287185826719189,
+          "conflict_accuracy": 0.3281402142161636,
+          "agreement_accuracy": 0.7117389841910529,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.69275,
+          "logloss": 1.2242730861924351,
+          "confidence": 0.6776783688837557,
+          "conflict_accuracy": 0.4011684518013632,
+          "agreement_accuracy": 0.7934746047763203,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.6935,
+          "logloss": 1.3776288209961334,
+          "confidence": 0.6906964420257126,
+          "conflict_accuracy": 0.6582278481012658,
+          "agreement_accuracy": 0.7056844937773293,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69575,
+          "logloss": 1.2065379237308298,
+          "confidence": 0.6834348606338717,
+          "conflict_accuracy": 0.4060370009737098,
+          "agreement_accuracy": 0.7958291288261016,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.67025,
+          "logloss": 1.265346305519287,
+          "confidence": 0.6680173794273764,
+          "conflict_accuracy": 0.43816942551119764,
+          "agreement_accuracy": 0.7504204507231752,
+          "conflict_D1": 0.22395326192794549,
+          "agreement_D1": 0.24957954927682477,
+          "conflict_C": 0.23758519961051608,
+          "agreement_C": 0.2519340733266061,
+          "actions": {
+            "C": 0.24825,
+            "D0": 0.25725,
+            "D1": 0.243,
+            "D2": 0.2515
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.61325,
+          "logloss": 1.2334592626463476,
+          "confidence": 0.6287185826719189,
+          "conflict_accuracy": 0.3281402142161636,
+          "agreement_accuracy": 0.7117389841910529,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.73175,
+          "logloss": 1.1335600764230995,
+          "confidence": 0.7333127131379522,
+          "conflict_accuracy": 0.6582278481012658,
+          "agreement_accuracy": 0.7571476622939791,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.5005045408678103,
+          "actions": {
+            "C": 0.372,
+            "D0": 0.17775,
+            "D1": 0.25675,
+            "D2": 0.1935
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.75675,
+          "logloss": 1.144300445047647,
+          "confidence": 0.754518944163143,
+          "conflict_accuracy": 0.6582278481012658,
+          "agreement_accuracy": 0.7907837201479987,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.366,
+            "D1": 0.25675,
+            "D2": 0.37725
+          }
+        }
+      }
+    },
+    {
+      "seed": 12962,
+      "conflict_fraction": 0.25025,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.60825,
+          "logloss": 1.261243331514598,
+          "confidence": 0.6327444383000984,
+          "conflict_accuracy": 0.33966033966033965,
+          "agreement_accuracy": 0.6978992997665888,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68525,
+          "logloss": 1.2243520369618197,
+          "confidence": 0.6881180611321484,
+          "conflict_accuracy": 0.4065934065934066,
+          "agreement_accuracy": 0.7782594198066022,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.694,
+          "logloss": 1.3997198089053782,
+          "confidence": 0.6888409940137753,
+          "conflict_accuracy": 0.6823176823176823,
+          "agreement_accuracy": 0.6978992997665888,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.6835,
+          "logloss": 1.2393230591274513,
+          "confidence": 0.6895345984912198,
+          "conflict_accuracy": 0.4075924075924076,
+          "agreement_accuracy": 0.7755918639546515,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.6735,
+          "logloss": 1.2988551892207025,
+          "confidence": 0.6747604523139996,
+          "conflict_accuracy": 0.46853146853146854,
+          "agreement_accuracy": 0.7419139713237746,
+          "conflict_D1": 0.23476523476523475,
+          "agreement_D1": 0.2614204734911637,
+          "conflict_C": 0.24475524475524477,
+          "agreement_C": 0.24574858286095366,
+          "actions": {
+            "C": 0.2455,
+            "D0": 0.24825,
+            "D1": 0.25475,
+            "D2": 0.2515
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.60825,
+          "logloss": 1.261243331514598,
+          "confidence": 0.6327444383000984,
+          "conflict_accuracy": 0.33966033966033965,
+          "agreement_accuracy": 0.6978992997665888,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.71725,
+          "logloss": 1.1677694166786075,
+          "confidence": 0.723106459342062,
+          "conflict_accuracy": 0.6823176823176823,
+          "agreement_accuracy": 0.7289096365455152,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.6098699566522174,
+          "actions": {
+            "C": 0.45725,
+            "D0": 0.0,
+            "D1": 0.25025,
+            "D2": 0.2925
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.759,
+          "logloss": 1.1614531579712122,
+          "confidence": 0.7535394589827233,
+          "conflict_accuracy": 0.6823176823176823,
+          "agreement_accuracy": 0.784594864954985,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.27675,
+            "D1": 0.25025,
+            "D2": 0.473
+          }
+        }
+      }
+    },
+    {
+      "seed": 12963,
+      "conflict_fraction": 0.25775,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.6115,
+          "logloss": 1.204161525093971,
+          "confidence": 0.622599811938748,
+          "conflict_accuracy": 0.36081474296799226,
+          "agreement_accuracy": 0.6985517009093971,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.69375,
+          "logloss": 1.1906068944809958,
+          "confidence": 0.6759817850699473,
+          "conflict_accuracy": 0.4122211445198836,
+          "agreement_accuracy": 0.791512293701583,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.6975,
+          "logloss": 1.3689159641763458,
+          "confidence": 0.6893717870364824,
+          "conflict_accuracy": 0.6808923375363725,
+          "agreement_accuracy": 0.7032670932974066,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.684,
+          "logloss": 1.2196146354230089,
+          "confidence": 0.6837074941805863,
+          "conflict_accuracy": 0.4180407371483996,
+          "agreement_accuracy": 0.7763556753115527,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.67175,
+          "logloss": 1.2451171063283109,
+          "confidence": 0.6696242810288068,
+          "conflict_accuracy": 0.48205625606207564,
+          "agreement_accuracy": 0.7376220949814752,
+          "conflict_D1": 0.2677012609117362,
+          "agreement_D1": 0.25732569888851464,
+          "conflict_C": 0.2405431619786615,
+          "agreement_C": 0.2512630515325025,
+          "actions": {
+            "C": 0.2485,
+            "D0": 0.24725,
+            "D1": 0.26,
+            "D2": 0.24425
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.6115,
+          "logloss": 1.204161525093971,
+          "confidence": 0.622599811938748,
+          "conflict_accuracy": 0.36081474296799226,
+          "agreement_accuracy": 0.6985517009093971,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.69925,
+          "logloss": 1.1260708064889902,
+          "confidence": 0.7037025289374911,
+          "conflict_accuracy": 0.6808923375363725,
+          "agreement_accuracy": 0.7056247894914113,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.8753789154597508,
+          "actions": {
+            "C": 0.64975,
+            "D0": 0.0,
+            "D1": 0.25775,
+            "D2": 0.0925
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.7545,
+          "logloss": 1.1449687382574434,
+          "confidence": 0.7528360065559321,
+          "conflict_accuracy": 0.6808923375363725,
+          "agreement_accuracy": 0.7800606264735601,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.10125,
+            "D1": 0.25775,
+            "D2": 0.641
+          }
+        }
+      }
+    },
+    {
+      "seed": 12964,
+      "conflict_fraction": 0.2565,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.62525,
+          "logloss": 1.1959349402580712,
+          "confidence": 0.6268576818228219,
+          "conflict_accuracy": 0.35769980506822613,
+          "agreement_accuracy": 0.7175521183591123,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.6835,
+          "logloss": 1.1996055359870959,
+          "confidence": 0.6791469400661542,
+          "conflict_accuracy": 0.39766081871345027,
+          "agreement_accuracy": 0.7821116341627438,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.7095,
+          "logloss": 1.3257229085908282,
+          "confidence": 0.6893478688548139,
+          "conflict_accuracy": 0.6949317738791423,
+          "agreement_accuracy": 0.7145258910558171,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.696,
+          "logloss": 1.1817513326474418,
+          "confidence": 0.6835767124782558,
+          "conflict_accuracy": 0.398635477582846,
+          "agreement_accuracy": 0.7985877605917956,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.67425,
+          "logloss": 1.2297637066695457,
+          "confidence": 0.6695175238986376,
+          "conflict_accuracy": 0.4502923976608187,
+          "agreement_accuracy": 0.7515131136516476,
+          "conflict_D1": 0.24269005847953215,
+          "agreement_D1": 0.2599193006052455,
+          "conflict_C": 0.2475633528265107,
+          "agreement_C": 0.25016812373907193,
+          "actions": {
+            "C": 0.2495,
+            "D0": 0.25075,
+            "D1": 0.2555,
+            "D2": 0.24425
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.62525,
+          "logloss": 1.1959349402580712,
+          "confidence": 0.6268576818228219,
+          "conflict_accuracy": 0.35769980506822613,
+          "agreement_accuracy": 0.7175521183591123,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.75675,
+          "logloss": 1.107349906679211,
+          "confidence": 0.7430009334111707,
+          "conflict_accuracy": 0.6949317738791423,
+          "agreement_accuracy": 0.7780766644250168,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.2441156691324815,
+          "actions": {
+            "C": 0.1815,
+            "D0": 0.0935,
+            "D1": 0.2565,
+            "D2": 0.4685
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.77325,
+          "logloss": 1.102450997007399,
+          "confidence": 0.7535780397661543,
+          "conflict_accuracy": 0.6949317738791423,
+          "agreement_accuracy": 0.8002689979825152,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0935,
+            "D1": 0.2565,
+            "D2": 0.65
+          }
+        }
+      }
+    },
+    {
+      "seed": 12965,
+      "conflict_fraction": 0.24725,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.62,
+          "logloss": 1.2201971814920372,
+          "confidence": 0.6263216865524988,
+          "conflict_accuracy": 0.37209302325581395,
+          "agreement_accuracy": 0.7014280969777482,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.68725,
+          "logloss": 1.206308616650943,
+          "confidence": 0.6850141154091323,
+          "conflict_accuracy": 0.4064711830131446,
+          "agreement_accuracy": 0.7794752573895716,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.695,
+          "logloss": 1.3655215329350907,
+          "confidence": 0.6893852562372742,
+          "conflict_accuracy": 0.6764408493427705,
+          "agreement_accuracy": 0.7010959814015277,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.69,
+          "logloss": 1.1800232269340578,
+          "confidence": 0.6833862805757974,
+          "conflict_accuracy": 0.3902932254802831,
+          "agreement_accuracy": 0.7884423779475257,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.67075,
+          "logloss": 1.2590044256911737,
+          "confidence": 0.6719373802589392,
+          "conflict_accuracy": 0.45601617795753285,
+          "agreement_accuracy": 0.7412819661242113,
+          "conflict_D1": 0.23761375126390294,
+          "agreement_D1": 0.2656924609764198,
+          "conflict_C": 0.2750252780586451,
+          "agreement_C": 0.23314513450680838,
+          "actions": {
+            "C": 0.2435,
+            "D0": 0.24725,
+            "D1": 0.25875,
+            "D2": 0.2505
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.62,
+          "logloss": 1.2201971814920372,
+          "confidence": 0.6263216865524988,
+          "conflict_accuracy": 0.37209302325581395,
+          "agreement_accuracy": 0.7014280969777482,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.71075,
+          "logloss": 1.1407859991660825,
+          "confidence": 0.7105643169923039,
+          "conflict_accuracy": 0.6764408493427705,
+          "agreement_accuracy": 0.7220192627034208,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.7545665891730322,
+          "actions": {
+            "C": 0.568,
+            "D0": 0.088,
+            "D1": 0.24725,
+            "D2": 0.09675
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.7555,
+          "logloss": 1.1404069499788643,
+          "confidence": 0.7509631245891542,
+          "conflict_accuracy": 0.6764408493427705,
+          "agreement_accuracy": 0.7814679508468947,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.38175,
+            "D1": 0.24725,
+            "D2": 0.371
+          }
+        }
+      }
+    },
+    {
+      "seed": 12966,
+      "conflict_fraction": 0.248,
+      "metrics": {
+        "fixed_C": {
+          "accuracy": 0.61,
+          "logloss": 1.2407049061347544,
+          "confidence": 0.6265060329990765,
+          "conflict_accuracy": 0.33669354838709675,
+          "agreement_accuracy": 0.7001329787234043,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 1.0,
+          "agreement_C": 1.0,
+          "actions": {
+            "C": 1.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D0": {
+          "accuracy": 0.676,
+          "logloss": 1.2493952539885296,
+          "confidence": 0.6893128136760512,
+          "conflict_accuracy": 0.39213709677419356,
+          "agreement_accuracy": 0.7696143617021277,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D1": {
+          "accuracy": 0.688,
+          "logloss": 1.3864294831214834,
+          "confidence": 0.6891874062727956,
+          "conflict_accuracy": 0.6804435483870968,
+          "agreement_accuracy": 0.6904920212765957,
+          "conflict_D1": 1.0,
+          "agreement_D1": 1.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 1.0,
+            "D2": 0.0
+          }
+        },
+        "fixed_D2": {
+          "accuracy": 0.68675,
+          "logloss": 1.2509157639840558,
+          "confidence": 0.6810240764495765,
+          "conflict_accuracy": 0.39818548387096775,
+          "agreement_accuracy": 0.7819148936170213,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.0,
+            "D1": 0.0,
+            "D2": 1.0
+          }
+        },
+        "random": {
+          "accuracy": 0.666,
+          "logloss": 1.290468119571221,
+          "confidence": 0.6705912438070488,
+          "conflict_accuracy": 0.45060483870967744,
+          "agreement_accuracy": 0.7370345744680851,
+          "conflict_D1": 0.23891129032258066,
+          "agreement_D1": 0.2543218085106383,
+          "conflict_C": 0.2439516129032258,
+          "agreement_C": 0.24168882978723405,
+          "actions": {
+            "C": 0.24225,
+            "D0": 0.25875,
+            "D1": 0.2505,
+            "D2": 0.2485
+          }
+        },
+        "best_fixed": {
+          "accuracy": 0.676,
+          "logloss": 1.2493952539885296,
+          "confidence": 0.6893128136760512,
+          "conflict_accuracy": 0.39213709677419356,
+          "agreement_accuracy": 0.7696143617021277,
+          "conflict_D1": 0.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 1.0,
+            "D1": 0.0,
+            "D2": 0.0
+          }
+        },
+        "adaptive_entropy": {
+          "accuracy": 0.73775,
+          "logloss": 1.1726365288238116,
+          "confidence": 0.740771822862164,
+          "conflict_accuracy": 0.6804435483870968,
+          "agreement_accuracy": 0.7566489361702128,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.24135638297872342,
+          "actions": {
+            "C": 0.1815,
+            "D0": 0.473,
+            "D1": 0.248,
+            "D2": 0.0975
+          }
+        },
+        "adaptive_accuracy": {
+          "accuracy": 0.74725,
+          "logloss": 1.1801968082487657,
+          "confidence": 0.7547109578947964,
+          "conflict_accuracy": 0.6804435483870968,
+          "agreement_accuracy": 0.769281914893617,
+          "conflict_D1": 1.0,
+          "agreement_D1": 0.0,
+          "conflict_C": 0.0,
+          "agreement_C": 0.0,
+          "actions": {
+            "C": 0.0,
+            "D0": 0.6545,
+            "D1": 0.248,
+            "D2": 0.0975
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "fixed_C": {
+        "accuracy": 0.61365625,
+        "logloss": 1.2316728107366555,
+        "confidence": 0.6245416735075424,
+        "conflict_accuracy": 0.35831650885373906,
+        "agreement_accuracy": 0.7009125477015595,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 1.0,
+        "agreement_C": 1.0
+      },
+      "fixed_D0": {
+        "accuracy": 0.6847343749999999,
+        "logloss": 1.2230575448312044,
+        "confidence": 0.6824491888640751,
+        "conflict_accuracy": 0.40455381767981624,
+        "agreement_accuracy": 0.7805394064015129,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D1": {
+        "accuracy": 0.695546875,
+        "logloss": 1.3709973411350629,
+        "confidence": 0.6907855956358925,
+        "conflict_accuracy": 0.6839149855521254,
+        "agreement_accuracy": 0.6995605795774595,
+        "conflict_D1": 1.0,
+        "agreement_D1": 1.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D2": {
+        "accuracy": 0.6865625,
+        "logloss": 1.2193152950484063,
+        "confidence": 0.6838833859796799,
+        "conflict_accuracy": 0.40300003352853325,
+        "agreement_accuracy": 0.783532854891865,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "random": {
+        "accuracy": 0.669328125,
+        "logloss": 1.2648329085034613,
+        "confidence": 0.6698454060001102,
+        "conflict_accuracy": 0.46341899685021676,
+        "agreement_accuracy": 0.739712450956753,
+        "conflict_D1": 0.24659528724759672,
+        "agreement_D1": 0.25180100256667487,
+        "conflict_C": 0.25048727046460256,
+        "agreement_C": 0.24858736934018538
+      },
+      "best_fixed": {
+        "accuracy": 0.61778125,
+        "logloss": 1.2322159574775164,
+        "confidence": 0.6284670972998534,
+        "conflict_accuracy": 0.3617817306279326,
+        "agreement_accuracy": 0.7052551341377298,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.9375,
+        "agreement_C": 0.9375
+      },
+      "adaptive_entropy": {
+        "accuracy": 0.724796875,
+        "logloss": 1.1449374393067946,
+        "confidence": 0.7238099380143512,
+        "conflict_accuracy": 0.6839149855521254,
+        "agreement_accuracy": 0.7388296150147424,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.538126786148452
+      },
+      "adaptive_accuracy": {
+        "accuracy": 0.7572656249999999,
+        "logloss": 1.1480706264406206,
+        "confidence": 0.7530808305063937,
+        "conflict_accuracy": 0.6839149855521254,
+        "agreement_accuracy": 0.7823811756414555,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      }
+    },
+    "primary": {
+      "fixed_C": {
+        "accuracy": 0.6126458333333333,
+        "logloss": 1.2371472015673042,
+        "confidence": 0.6241984635672945,
+        "conflict_accuracy": 0.35881358516505796,
+        "agreement_accuracy": 0.6997446556879409,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 1.0,
+        "agreement_C": 1.0
+      },
+      "fixed_D0": {
+        "accuracy": 0.6846041666666668,
+        "logloss": 1.2269170346826423,
+        "confidence": 0.6824776139669931,
+        "conflict_accuracy": 0.405364236654699,
+        "agreement_accuracy": 0.7804930796223482,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D1": {
+        "accuracy": 0.6948958333333334,
+        "logloss": 1.3741139641114382,
+        "confidence": 0.6912731009810762,
+        "conflict_accuracy": 0.6841609383073851,
+        "agreement_accuracy": 0.6986323571840005,
+        "conflict_D1": 1.0,
+        "agreement_D1": 1.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D2": {
+        "accuracy": 0.6856875000000001,
+        "logloss": 1.2230616468154942,
+        "confidence": 0.6842033009992218,
+        "conflict_accuracy": 0.4035704676978363,
+        "agreement_accuracy": 0.782602080900162,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "random": {
+        "accuracy": 0.668875,
+        "logloss": 1.267747764816261,
+        "confidence": 0.6696546722506943,
+        "conflict_accuracy": 0.46464452326778033,
+        "agreement_accuracy": 0.7389956221735522,
+        "conflict_D1": 0.24655068624864962,
+        "agreement_D1": 0.2492963976738316,
+        "conflict_C": 0.2500594101388831,
+        "agreement_C": 0.2500943974897791
+      },
+      "best_fixed": {
+        "accuracy": 0.6126458333333333,
+        "logloss": 1.2371472015673042,
+        "confidence": 0.6241984635672945,
+        "conflict_accuracy": 0.35881358516505796,
+        "agreement_accuracy": 0.6997446556879409,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 1.0,
+        "agreement_C": 1.0
+      },
+      "adaptive_entropy": {
+        "accuracy": 0.7243541666666667,
+        "logloss": 1.1476796489792183,
+        "confidence": 0.7235766171688742,
+        "conflict_accuracy": 0.6841609383073851,
+        "agreement_accuracy": 0.7382420156204846,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.5412175851359371
+      },
+      "adaptive_accuracy": {
+        "accuracy": 0.7571458333333334,
+        "logloss": 1.1500922107964549,
+        "confidence": 0.7531004299413553,
+        "conflict_accuracy": 0.6841609383073851,
+        "agreement_accuracy": 0.7822516100055584,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      }
+    },
+    "replication": {
+      "fixed_C": {
+        "accuracy": 0.6166874999999999,
+        "logloss": 1.2152496382447084,
+        "confidence": 0.6255713033282863,
+        "conflict_accuracy": 0.35682527991978225,
+        "agreement_accuracy": 0.7044162237424154,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 1.0,
+        "agreement_C": 1.0
+      },
+      "fixed_D0": {
+        "accuracy": 0.6851250000000001,
+        "logloss": 1.211479075276891,
+        "confidence": 0.6823639135553212,
+        "conflict_accuracy": 0.402122560755168,
+        "agreement_accuracy": 0.7806783867390065,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D1": {
+        "accuracy": 0.6975,
+        "logloss": 1.361647472205937,
+        "confidence": 0.6893230796003416,
+        "conflict_accuracy": 0.6831771272863456,
+        "agreement_accuracy": 0.7023452467578368,
+        "conflict_D1": 1.0,
+        "agreement_D1": 1.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "fixed_D2": {
+        "accuracy": 0.6891875,
+        "logloss": 1.208076239747141,
+        "confidence": 0.682923640921054,
+        "conflict_accuracy": 0.4012887310206241,
+        "agreement_accuracy": 0.7863251768669738,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      },
+      "random": {
+        "accuracy": 0.6706875,
+        "logloss": 1.2560883395650628,
+        "confidence": 0.6704176072483581,
+        "conflict_accuracy": 0.45974241759752615,
+        "agreement_accuracy": 0.7418629373063548,
+        "conflict_D1": 0.24672909024443798,
+        "agreement_D1": 0.25931481724520455,
+        "conflict_C": 0.25177085144176076,
+        "agreement_C": 0.24406628489140422
+      },
+      "best_fixed": {
+        "accuracy": 0.6331875,
+        "logloss": 1.2174222252081521,
+        "confidence": 0.64127299849753,
+        "conflict_accuracy": 0.37068616701655643,
+        "agreement_accuracy": 0.7217865694870963,
+        "conflict_D1": 0.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.75,
+        "agreement_C": 0.75
+      },
+      "adaptive_entropy": {
+        "accuracy": 0.726125,
+        "logloss": 1.1367108102895238,
+        "confidence": 0.7245099005507825,
+        "conflict_accuracy": 0.6831771272863456,
+        "agreement_accuracy": 0.7405924131975153,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.528854389185997
+      },
+      "adaptive_accuracy": {
+        "accuracy": 0.757625,
+        "logloss": 1.142005873373118,
+        "confidence": 0.7530220322015093,
+        "conflict_accuracy": 0.6831771272863456,
+        "agreement_accuracy": 0.7827698725491468,
+        "conflict_D1": 1.0,
+        "agreement_D1": 0.0,
+        "conflict_C": 0.0,
+        "agreement_C": 0.0
+      }
+    }
+  }
+}

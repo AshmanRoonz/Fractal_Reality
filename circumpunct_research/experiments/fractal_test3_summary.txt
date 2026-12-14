@@ -1,0 +1,13 @@
+Test 3: field convergence to private centers and emergent feedback
+All amplitudes and time scales are dimensionless model quantities.
+full_fundamental: mean=0.67299024, min=0.67204373, max=0.67430847
+full_second_harmonic: mean=0.019773754, min=0.015537316, max=0.02219502
+full_third_harmonic: mean=0.0052577198, min=0.0040256474, max=0.0077924809
+no_feedback_second_harmonic: mean=2.9956419e-17, min=2.9956419e-17, max=2.9956419e-17
+linear_second_harmonic: mean=2.7032158e-17, min=1.3667962e-17, max=5.5562684e-17
+multi_center_interaction_rms: mean=0.0079321128, min=0.007341783, max=0.0083726438
+interaction_fraction: mean=0.082940461, min=0.080461093, max=0.085239886
+linear_interaction_fraction: mean=0.13174229, min=0.12328452, max=0.14180309
+local_input_spread: mean=0.066773543, min=0.062959127, max=0.070490277
+output_spread: mean=0.12071118, min=0.082583344, max=0.14819921
+This is not evidence for consciousness or new physics; field, coordinates, and nonlinearities are assumed.

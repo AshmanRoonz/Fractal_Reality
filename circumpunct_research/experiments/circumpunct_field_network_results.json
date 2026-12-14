@@ -1,0 +1,5257 @@
+{
+  "runs": [
+    {
+      "n": 24,
+      "seed": 1,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0066096409193568,
+        "sweep_conductance": 0.5112659525665761,
+        "effective_neighbors": 22.803606764954466,
+        "max_weight_over_mean": 1.374129916835393,
+        "spectral_dimension": [
+          0.19908033857784146,
+          0.62224703895538,
+          1.857008702876924,
+          3.0289608308803526,
+          0.014318497334970938
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1248064557362807,
+            "mean_degree": 2.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0561828353931242,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.5332727716052555e-15,
+        "sweep_conductance": 1.6682971959370472e-17,
+        "effective_neighbors": 2.2103634854895047,
+        "max_weight_over_mean": 36.24612710142238,
+        "spectral_dimension": [
+          0.19359450758579777,
+          0.5676428042786164,
+          1.344819520473504,
+          1.1672376561771511,
+          0.23612253623940876
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 0.9926204696344025,
+            "mean_degree": 3.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.40837376899783306,
+            "mean_degree": 6.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.09310940439148145,
+            "mean_degree": 8.5,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006119424726734785,
+      "weight_budget_error": 7.105427357601002e-15,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 10.783778100341019,
+          "relationship_kinetic": 20.794851514048005,
+          "effective_neighbors": 5.568565976837502
+        },
+        {
+          "time": 10.0,
+          "field_energy": 7.1590974492279305,
+          "relationship_kinetic": 22.702626921208648,
+          "effective_neighbors": 3.668176014465763
+        },
+        {
+          "time": 15.0,
+          "field_energy": 6.7866282967738805,
+          "relationship_kinetic": 22.728199965924198,
+          "effective_neighbors": 2.952872329223151
+        },
+        {
+          "time": 20.0,
+          "field_energy": 6.460133225373966,
+          "relationship_kinetic": 23.16916107108121,
+          "effective_neighbors": 2.695333809410068
+        },
+        {
+          "time": 25.0,
+          "field_energy": 6.418007252652114,
+          "relationship_kinetic": 23.016999023455927,
+          "effective_neighbors": 2.293747093713741
+        },
+        {
+          "time": 30.0,
+          "field_energy": 6.434198470334929,
+          "relationship_kinetic": 23.023937824693412,
+          "effective_neighbors": 2.2103634854895047
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0066096409193568,
+        "sweep_conductance": 0.5112659525665761,
+        "effective_neighbors": 22.803606764954466,
+        "max_weight_over_mean": 1.374129916835393,
+        "spectral_dimension": [
+          0.19908033857784146,
+          0.62224703895538,
+          1.857008702876924,
+          3.0289608308803526,
+          0.014318497334970938
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1248064557362807,
+            "mean_degree": 2.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0561828353931242,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.8161888368036281,
+        "sweep_conductance": 0.5064637508710058,
+        "effective_neighbors": 9.990575716334524,
+        "max_weight_over_mean": 6.1473198897469965,
+        "spectral_dimension": [
+          0.1988683450979384,
+          0.6201657073315375,
+          1.8382886598250303,
+          3.014923036299359,
+          0.022234702125748778
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 0.9254897223697208,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.13100601215001006,
+            "mean_degree": 6.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.015106892390208387,
+            "mean_degree": 9.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.000611981377879876,
+      "weight_budget_error": 7.105427357601002e-15,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 16.10966796928414,
+          "relationship_kinetic": 11.04798397387962,
+          "effective_neighbors": 12.460242355130466
+        },
+        {
+          "time": 10.0,
+          "field_energy": 7.663965257979939,
+          "relationship_kinetic": 15.383756899344123,
+          "effective_neighbors": 11.520300620359876
+        },
+        {
+          "time": 15.0,
+          "field_energy": 6.865175525879634,
+          "relationship_kinetic": 15.592164421531892,
+          "effective_neighbors": 10.549891165340824
+        },
+        {
+          "time": 20.0,
+          "field_energy": 6.74312088852033,
+          "relationship_kinetic": 15.807627542641223,
+          "effective_neighbors": 10.405298911088293
+        },
+        {
+          "time": 25.0,
+          "field_energy": 6.6188087108086435,
+          "relationship_kinetic": 15.600417584719684,
+          "effective_neighbors": 10.013839339944004
+        },
+        {
+          "time": 30.0,
+          "field_energy": 6.569298999869618,
+          "relationship_kinetic": 15.67012638582594,
+          "effective_neighbors": 9.990575716334524
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 1,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0066096409193568,
+        "sweep_conductance": 0.5112659525665761,
+        "effective_neighbors": 22.803606764954466,
+        "max_weight_over_mean": 1.374129916835393,
+        "spectral_dimension": [
+          0.19908033857784146,
+          0.62224703895538,
+          1.857008702876924,
+          3.0289608308803526,
+          0.014318497334970938
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1248064557362807,
+            "mean_degree": 2.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0561828353931242,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9648692030681293,
+        "sweep_conductance": 0.5335285381552491,
+        "effective_neighbors": 17.901289799249327,
+        "max_weight_over_mean": 1.9646306771663455,
+        "spectral_dimension": [
+          0.19905464557719224,
+          0.621994692848477,
+          1.854737391344136,
+          3.0275352133617335,
+          0.015123504909328973
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.188819313194783,
+            "mean_degree": 3.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.18693142674800234,
+            "mean_degree": 6.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.005018074766624521,
+            "mean_degree": 8.666666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006117943021430529,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 25.22711088844988,
+          "relationship_kinetic": 2.6566609323258694,
+          "effective_neighbors": 19.559452892284018
+        },
+        {
+          "time": 10.0,
+          "field_energy": 22.099662119314438,
+          "relationship_kinetic": 4.196658271004714,
+          "effective_neighbors": 19.316991042365764
+        },
+        {
+          "time": 15.0,
+          "field_energy": 20.6624706255973,
+          "relationship_kinetic": 4.567159744485482,
+          "effective_neighbors": 18.743300377172158
+        },
+        {
+          "time": 20.0,
+          "field_energy": 20.718644192543856,
+          "relationship_kinetic": 4.7757457534380094,
+          "effective_neighbors": 18.561063582033157
+        },
+        {
+          "time": 25.0,
+          "field_energy": 18.150235029241827,
+          "relationship_kinetic": 5.407954615285658,
+          "effective_neighbors": 18.150170126644124
+        },
+        {
+          "time": 30.0,
+          "field_energy": 17.731997607383757,
+          "relationship_kinetic": 5.403356851796251,
+          "effective_neighbors": 17.901289799249327
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0066096409193568,
+        "sweep_conductance": 0.5112659525665761,
+        "effective_neighbors": 22.803606764954466,
+        "max_weight_over_mean": 1.374129916835393,
+        "spectral_dimension": [
+          0.19908033857784146,
+          0.62224703895538,
+          1.857008702876924,
+          3.0289608308803526,
+          0.014318497334970938
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1248064557362807,
+            "mean_degree": 2.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0561828353931242,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.0066096409193568,
+        "sweep_conductance": 0.5112659525665761,
+        "effective_neighbors": 22.803606764954466,
+        "max_weight_over_mean": 1.374129916835393,
+        "spectral_dimension": [
+          0.19908033857784146,
+          0.62224703895538,
+          1.857008702876924,
+          3.0289608308803526,
+          0.014318497334970938
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1248064557362807,
+            "mean_degree": 2.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0561828353931242,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006523926240022553,
+      "weight_budget_error": 7.105427357601002e-15,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 36.30541935127102,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        },
+        {
+          "time": 10.0,
+          "field_energy": 36.29517000988376,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        },
+        {
+          "time": 15.0,
+          "field_energy": 36.30706443812991,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        },
+        {
+          "time": 20.0,
+          "field_energy": 36.313664984797256,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        },
+        {
+          "time": 25.0,
+          "field_energy": 36.30473877330398,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        },
+        {
+          "time": 30.0,
+          "field_energy": 36.30183950267124,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.80360676495447
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0045757794694956,
+        "sweep_conductance": 0.5103294419514782,
+        "effective_neighbors": 22.76935139170762,
+        "max_weight_over_mean": 1.3308493837460653,
+        "spectral_dimension": [
+          0.19907912292270247,
+          0.6222351140932465,
+          1.8569017983535967,
+          3.0288991112930996,
+          0.014354661270757667
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.239290945909816,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.583333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.03549868122138631,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -2.2468555614818046e-16,
+        "sweep_conductance": 1.2701157651435938e-22,
+        "effective_neighbors": 1.2633127585531911,
+        "max_weight_over_mean": 49.992372414054856,
+        "spectral_dimension": [
+          0.18951752570266928,
+          0.5285310091540956,
+          1.0435529578987737,
+          0.5354096748489714,
+          0.026153757482936888
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 0.6361878240763293,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 0.625
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.7441610955704099,
+            "mean_degree": 5.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.18693142674800234,
+            "mean_degree": 8.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006131079245734419,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 12.870566894176791,
+          "relationship_kinetic": 26.963396526954874,
+          "effective_neighbors": 2.6549305993739263
+        },
+        {
+          "time": 10.0,
+          "field_energy": 9.774011492124115,
+          "relationship_kinetic": 28.832670935819348,
+          "effective_neighbors": 1.5632894607115044
+        },
+        {
+          "time": 15.0,
+          "field_energy": 9.682963682330994,
+          "relationship_kinetic": 28.858066075289145,
+          "effective_neighbors": 1.4557520152608288
+        },
+        {
+          "time": 20.0,
+          "field_energy": 9.775343747296324,
+          "relationship_kinetic": 28.704633148300033,
+          "effective_neighbors": 1.325266820714751
+        },
+        {
+          "time": 25.0,
+          "field_energy": 9.745903785040635,
+          "relationship_kinetic": 28.746702729580363,
+          "effective_neighbors": 1.306196387121377
+        },
+        {
+          "time": 30.0,
+          "field_energy": 9.816475678619453,
+          "relationship_kinetic": 28.773361371836508,
+          "effective_neighbors": 1.2633127585531911
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0045757794694956,
+        "sweep_conductance": 0.5103294419514782,
+        "effective_neighbors": 22.76935139170762,
+        "max_weight_over_mean": 1.3308493837460653,
+        "spectral_dimension": [
+          0.19907912292270247,
+          0.6222351140932465,
+          1.8569017983535967,
+          3.0288991112930996,
+          0.014354661270757667
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.239290945909816,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.583333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.03549868122138631,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.2624409051312937,
+        "sweep_conductance": 0.2645371417730311,
+        "effective_neighbors": 7.388192509278646,
+        "max_weight_over_mean": 7.155825480376418,
+        "spectral_dimension": [
+          0.19784190602013257,
+          0.6099283993899447,
+          1.7385323818192802,
+          2.640684864469062,
+          0.37796884392982216
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.101003318683476,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.18693142674800234,
+            "mean_degree": 6.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.020177881937630274,
+            "mean_degree": 9.083333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006133586675852971,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 19.646225830994155,
+          "relationship_kinetic": 14.828904244343713,
+          "effective_neighbors": 9.16289297966671
+        },
+        {
+          "time": 10.0,
+          "field_energy": 13.17688999920357,
+          "relationship_kinetic": 18.25777751087007,
+          "effective_neighbors": 8.779258782774008
+        },
+        {
+          "time": 15.0,
+          "field_energy": 12.095685224794334,
+          "relationship_kinetic": 18.305590794557563,
+          "effective_neighbors": 8.096601314825415
+        },
+        {
+          "time": 20.0,
+          "field_energy": 11.546837811555012,
+          "relationship_kinetic": 18.740248370930903,
+          "effective_neighbors": 8.030121358528438
+        },
+        {
+          "time": 25.0,
+          "field_energy": 11.553927996976293,
+          "relationship_kinetic": 18.5671300308446,
+          "effective_neighbors": 7.616949917142768
+        },
+        {
+          "time": 30.0,
+          "field_energy": 11.191132992914634,
+          "relationship_kinetic": 18.834879506311257,
+          "effective_neighbors": 7.388192509278646
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0045757794694956,
+        "sweep_conductance": 0.5103294419514782,
+        "effective_neighbors": 22.76935139170762,
+        "max_weight_over_mean": 1.3308493837460653,
+        "spectral_dimension": [
+          0.19907912292270247,
+          0.6222351140932465,
+          1.8569017983535967,
+          3.0288991112930996,
+          0.014354661270757667
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.239290945909816,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.583333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.03549868122138631,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9529992906601495,
+        "sweep_conductance": 0.5045119804605406,
+        "effective_neighbors": 16.03659016480324,
+        "max_weight_over_mean": 2.2550939985195426,
+        "spectral_dimension": [
+          0.19904965916799883,
+          0.6219457099312552,
+          1.8542962570329387,
+          3.0272475691001524,
+          0.015284813598995892
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1497471195046824,
+            "mean_degree": 3.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.14201900487242786,
+            "mean_degree": 5.916666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.0,
+            "mean_degree": 8.666666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006135986242399848,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 27.588745866555623,
+          "relationship_kinetic": 6.892539694907857,
+          "effective_neighbors": 18.17138772125546
+        },
+        {
+          "time": 10.0,
+          "field_energy": 22.84839697594021,
+          "relationship_kinetic": 7.826435770887428,
+          "effective_neighbors": 17.296820475831662
+        },
+        {
+          "time": 15.0,
+          "field_energy": 21.338312516556698,
+          "relationship_kinetic": 7.807295265616885,
+          "effective_neighbors": 16.56821293598423
+        },
+        {
+          "time": 20.0,
+          "field_energy": 20.75485816555008,
+          "relationship_kinetic": 8.146670173673193,
+          "effective_neighbors": 16.369939075830864
+        },
+        {
+          "time": 25.0,
+          "field_energy": 19.967340968262626,
+          "relationship_kinetic": 8.336845841848817,
+          "effective_neighbors": 16.097334938823888
+        },
+        {
+          "time": 30.0,
+          "field_energy": 19.666333245479226,
+          "relationship_kinetic": 8.58106744910591,
+          "effective_neighbors": 16.03659016480324
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0045757794694956,
+        "sweep_conductance": 0.5103294419514782,
+        "effective_neighbors": 22.76935139170762,
+        "max_weight_over_mean": 1.3308493837460653,
+        "spectral_dimension": [
+          0.19907912292270247,
+          0.6222351140932465,
+          1.8569017983535967,
+          3.0288991112930996,
+          0.014354661270757667
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.239290945909816,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.583333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.03549868122138631,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.0045757794694956,
+        "sweep_conductance": 0.5103294419514782,
+        "effective_neighbors": 22.76935139170762,
+        "max_weight_over_mean": 1.3308493837460653,
+        "spectral_dimension": [
+          0.19907912292270247,
+          0.6222351140932465,
+          1.8569017983535967,
+          3.0288991112930996,
+          0.014354661270757667
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.239290945909816,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.49749965947081687,
+            "mean_degree": 4.583333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.03549868122138631,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006555098277173216,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 47.14761978027511,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        },
+        {
+          "time": 10.0,
+          "field_energy": 47.135503417641175,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        },
+        {
+          "time": 15.0,
+          "field_energy": 47.15260225052712,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        },
+        {
+          "time": 20.0,
+          "field_energy": 47.157596599397394,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        },
+        {
+          "time": 25.0,
+          "field_energy": 47.14478904967481,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        },
+        {
+          "time": 30.0,
+          "field_energy": 47.14593736097882,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.76935139170762
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 3,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0060807503938687,
+        "sweep_conductance": 0.5089225556638872,
+        "effective_neighbors": 22.77886346435389,
+        "max_weight_over_mean": 1.3239742668832293,
+        "spectral_dimension": [
+          0.19907963823067534,
+          0.622240184807179,
+          1.856947718842315,
+          3.0289299079190815,
+          0.01433800423451739
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1267571422859388,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.44882581273512734,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.04064198449734608,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 5.541590638332791e-16,
+        "sweep_conductance": 6.484621755860801e-34,
+        "effective_neighbors": 1.2624066188218006,
+        "max_weight_over_mean": 67.14984994429021,
+        "spectral_dimension": [
+          0.19293330489166413,
+          0.5619222787663171,
+          1.3103552179781173,
+          1.0284217170710273,
+          0.1536301796273853
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.156275939930461,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.3370349872775706,
+            "mean_degree": 6.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.08777596008844085,
+            "mean_degree": 9.166666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005965425933684736,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 12.604792780463494,
+          "relationship_kinetic": 37.37622972875295,
+          "effective_neighbors": 3.1288993351909995
+        },
+        {
+          "time": 10.0,
+          "field_energy": 10.394784870033506,
+          "relationship_kinetic": 38.70509088423411,
+          "effective_neighbors": 1.8429851149403447
+        },
+        {
+          "time": 15.0,
+          "field_energy": 10.353986892416742,
+          "relationship_kinetic": 38.71334898462328,
+          "effective_neighbors": 1.4990464833574666
+        },
+        {
+          "time": 20.0,
+          "field_energy": 10.32217748634608,
+          "relationship_kinetic": 38.33021946048535,
+          "effective_neighbors": 1.309898855844011
+        },
+        {
+          "time": 25.0,
+          "field_energy": 10.287241333674102,
+          "relationship_kinetic": 38.991812820116806,
+          "effective_neighbors": 1.383268876835239
+        },
+        {
+          "time": 30.0,
+          "field_energy": 10.331425822791367,
+          "relationship_kinetic": 38.555880592624845,
+          "effective_neighbors": 1.2624066188218006
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0060807503938687,
+        "sweep_conductance": 0.5089225556638872,
+        "effective_neighbors": 22.77886346435389,
+        "max_weight_over_mean": 1.3239742668832293,
+        "spectral_dimension": [
+          0.19907963823067534,
+          0.622240184807179,
+          1.856947718842315,
+          3.0289299079190815,
+          0.01433800423451739
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1267571422859388,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.44882581273512734,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.04064198449734608,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.1848817137095383,
+        "sweep_conductance": 0.19834634254115172,
+        "effective_neighbors": 7.645850293522223,
+        "max_weight_over_mean": 6.212421342196228,
+        "spectral_dimension": [
+          0.19778042895464437,
+          0.6092717572691138,
+          1.728969447222119,
+          2.477696176843571,
+          0.5183804816419906
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 0.9551457642157396,
+            "mean_degree": 3.1666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.13100601215001006,
+            "mean_degree": 6.416666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.015106892390208387,
+            "mean_degree": 9.416666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005969403587116069,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 17.28966574709007,
+          "relationship_kinetic": 26.077936282958724,
+          "effective_neighbors": 9.255553286202735
+        },
+        {
+          "time": 10.0,
+          "field_energy": 10.052497938314238,
+          "relationship_kinetic": 30.115641116672396,
+          "effective_neighbors": 8.731501048353856
+        },
+        {
+          "time": 15.0,
+          "field_energy": 9.58536112396568,
+          "relationship_kinetic": 30.402308901739925,
+          "effective_neighbors": 8.176528013190156
+        },
+        {
+          "time": 20.0,
+          "field_energy": 9.51734119375287,
+          "relationship_kinetic": 30.269909955843264,
+          "effective_neighbors": 7.7109195490728615
+        },
+        {
+          "time": 25.0,
+          "field_energy": 9.526499510674409,
+          "relationship_kinetic": 30.203480414453416,
+          "effective_neighbors": 7.551887617379262
+        },
+        {
+          "time": 30.0,
+          "field_energy": 9.347805395667294,
+          "relationship_kinetic": 30.786007794367226,
+          "effective_neighbors": 7.645850293522222
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 3,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0060807503938687,
+        "sweep_conductance": 0.5089225556638872,
+        "effective_neighbors": 22.77886346435389,
+        "max_weight_over_mean": 1.3239742668832293,
+        "spectral_dimension": [
+          0.19907963823067534,
+          0.622240184807179,
+          1.856947718842315,
+          3.0289299079190815,
+          0.01433800423451739
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1267571422859388,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.44882581273512734,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.04064198449734608,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9092349061427741,
+        "sweep_conductance": 0.5080624143303254,
+        "effective_neighbors": 14.131090689369364,
+        "max_weight_over_mean": 2.6317831475635827,
+        "spectral_dimension": [
+          0.19901371662466869,
+          0.6215913411270901,
+          1.8510668326253625,
+          3.0247015862144706,
+          0.01660727350549452
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1053530001462288,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.22155776985763487,
+            "mean_degree": 6.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.010053664663923084,
+            "mean_degree": 9.0,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005974228720980394,
+      "weight_budget_error": 7.105427357601002e-15,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 30.71811536700691,
+          "relationship_kinetic": 8.77089990237138,
+          "effective_neighbors": 16.29673775691246
+        },
+        {
+          "time": 10.0,
+          "field_energy": 25.02565225703003,
+          "relationship_kinetic": 10.860739123706058,
+          "effective_neighbors": 15.688754259290887
+        },
+        {
+          "time": 15.0,
+          "field_energy": 22.610136709229035,
+          "relationship_kinetic": 11.03380016372715,
+          "effective_neighbors": 14.765168310487601
+        },
+        {
+          "time": 20.0,
+          "field_energy": 22.1350758527645,
+          "relationship_kinetic": 11.568694698754406,
+          "effective_neighbors": 14.680217256479024
+        },
+        {
+          "time": 25.0,
+          "field_energy": 20.367117674160497,
+          "relationship_kinetic": 11.652328971628009,
+          "effective_neighbors": 14.300898563657555
+        },
+        {
+          "time": 30.0,
+          "field_energy": 20.521797363817978,
+          "relationship_kinetic": 12.107644410564248,
+          "effective_neighbors": 14.13109068936936
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 1.0060807503938687,
+        "sweep_conductance": 0.5089225556638872,
+        "effective_neighbors": 22.77886346435389,
+        "max_weight_over_mean": 1.3239742668832293,
+        "spectral_dimension": [
+          0.19907963823067534,
+          0.622240184807179,
+          1.856947718842315,
+          3.0289299079190815,
+          0.01433800423451739
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1267571422859388,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.44882581273512734,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.04064198449734608,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.0060807503938687,
+        "sweep_conductance": 0.5089225556638872,
+        "effective_neighbors": 22.77886346435389,
+        "max_weight_over_mean": 1.3239742668832293,
+        "spectral_dimension": [
+          0.19907963823067534,
+          0.622240184807179,
+          1.856947718842315,
+          3.0289299079190815,
+          0.01433800423451739
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.1267571422859388,
+            "mean_degree": 2.6666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.44882581273512734,
+            "mean_degree": 4.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.04064198449734608,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006490188468210701,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 58.238689901909815,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        },
+        {
+          "time": 10.0,
+          "field_energy": 58.22131509916935,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        },
+        {
+          "time": 15.0,
+          "field_energy": 58.23718641723245,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        },
+        {
+          "time": 20.0,
+          "field_energy": 58.25083115151024,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        },
+        {
+          "time": 25.0,
+          "field_energy": 58.24071203244621,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        },
+        {
+          "time": 30.0,
+          "field_energy": 58.23075016993816,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 22.77886346435389
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940466802376793,
+        "sweep_conductance": 0.5019043020233263,
+        "effective_neighbors": 46.53806372955799,
+        "max_weight_over_mean": 1.4538425371666246,
+        "spectral_dimension": [
+          0.19954885888177093,
+          0.6274314518824152,
+          1.9282244147077143,
+          4.199508530006247,
+          0.035468237084869375
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6738719165833518,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.082462160191973,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4437068421101138,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -1.9405073133244827e-16,
+        "sweep_conductance": 3.3254375380956842e-19,
+        "effective_neighbors": 3.0497483539308914,
+        "max_weight_over_mean": 58.90468286973836,
+        "spectral_dimension": [
+          0.19461574100155288,
+          0.5780327622699725,
+          1.4436259411100756,
+          1.4748301651486155,
+          0.16992736325354885
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.3719687773869578,
+            "mean_degree": 3.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.153962706686324,
+            "mean_degree": 5.875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.5296800652199665,
+            "mean_degree": 9.125,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005984979970310155,
+      "weight_budget_error": 2.842170943040401e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 22.7971509418343,
+          "relationship_kinetic": 42.504305465018355,
+          "effective_neighbors": 6.577976836306554
+        },
+        {
+          "time": 10.0,
+          "field_energy": 13.881518410487336,
+          "relationship_kinetic": 47.07611958886875,
+          "effective_neighbors": 4.369241915162752
+        },
+        {
+          "time": 15.0,
+          "field_energy": 13.64292632207938,
+          "relationship_kinetic": 47.20780715396059,
+          "effective_neighbors": 3.8338547061623687
+        },
+        {
+          "time": 20.0,
+          "field_energy": 13.534587284681098,
+          "relationship_kinetic": 47.329667681691596,
+          "effective_neighbors": 3.3862709719288304
+        },
+        {
+          "time": 25.0,
+          "field_energy": 13.398893444001814,
+          "relationship_kinetic": 47.379748120860846,
+          "effective_neighbors": 3.065667323669112
+        },
+        {
+          "time": 30.0,
+          "field_energy": 13.414160360898931,
+          "relationship_kinetic": 47.29362457679239,
+          "effective_neighbors": 3.0497483539308914
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940466802376793,
+        "sweep_conductance": 0.5019043020233263,
+        "effective_neighbors": 46.53806372955799,
+        "max_weight_over_mean": 1.4538425371666246,
+        "spectral_dimension": [
+          0.19954885888177093,
+          0.6274314518824152,
+          1.9282244147077143,
+          4.199508530006247,
+          0.035468237084869375
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6738719165833518,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.082462160191973,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4437068421101138,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.34702172706829654,
+        "sweep_conductance": 0.37915727182341713,
+        "effective_neighbors": 18.44466810768793,
+        "max_weight_over_mean": 6.353719826280348,
+        "spectral_dimension": [
+          0.19910127731998536,
+          0.6229541567797374,
+          1.883188895769818,
+          3.916541582420206,
+          0.24871709627087749
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.750289706695411,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.7145977811377516,
+            "mean_degree": 6.041666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.16992500144231237,
+            "mean_degree": 9.083333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005984561140866163,
+      "weight_budget_error": 2.842170943040401e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 34.4361911775298,
+          "relationship_kinetic": 21.607747560332704,
+          "effective_neighbors": 23.15884520735486
+        },
+        {
+          "time": 10.0,
+          "field_energy": 17.604492789259048,
+          "relationship_kinetic": 30.137307910079034,
+          "effective_neighbors": 21.436315961891296
+        },
+        {
+          "time": 15.0,
+          "field_energy": 15.099450228549022,
+          "relationship_kinetic": 31.467789927940757,
+          "effective_neighbors": 20.167531234584352
+        },
+        {
+          "time": 20.0,
+          "field_energy": 14.809521082492765,
+          "relationship_kinetic": 31.754494749482326,
+          "effective_neighbors": 19.306859227831357
+        },
+        {
+          "time": 25.0,
+          "field_energy": 14.411171765881685,
+          "relationship_kinetic": 31.936403048045165,
+          "effective_neighbors": 18.803339458570196
+        },
+        {
+          "time": 30.0,
+          "field_energy": 13.889718036395948,
+          "relationship_kinetic": 32.23269694738804,
+          "effective_neighbors": 18.444668107687935
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940466802376793,
+        "sweep_conductance": 0.5019043020233263,
+        "effective_neighbors": 46.53806372955799,
+        "max_weight_over_mean": 1.4538425371666246,
+        "spectral_dimension": [
+          0.19954885888177093,
+          0.6274314518824152,
+          1.9282244147077143,
+          4.199508530006247,
+          0.035468237084869375
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6738719165833518,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.082462160191973,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4437068421101138,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9121100926236957,
+        "sweep_conductance": 0.5088809834607687,
+        "effective_neighbors": 36.40610202203153,
+        "max_weight_over_mean": 2.087270578896377,
+        "spectral_dimension": [
+          0.1995243423345029,
+          0.6271880636861137,
+          1.9259012883362685,
+          4.192027424516496,
+          0.03741232859272848
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183245964533924,
+            "mean_degree": 3.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.8036027871964965,
+            "mean_degree": 5.875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.275107238134369,
+            "mean_degree": 8.666666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005980299836349938,
+      "weight_budget_error": 1.4210854715202004e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 52.95353636423246,
+          "relationship_kinetic": 6.501288428049616,
+          "effective_neighbors": 40.192599132472424
+        },
+        {
+          "time": 10.0,
+          "field_energy": 44.2685478677796,
+          "relationship_kinetic": 9.727558109818833,
+          "effective_neighbors": 39.02309230728812
+        },
+        {
+          "time": 15.0,
+          "field_energy": 43.16432989559695,
+          "relationship_kinetic": 9.799393733955524,
+          "effective_neighbors": 38.20438597774672
+        },
+        {
+          "time": 20.0,
+          "field_energy": 42.55749961971193,
+          "relationship_kinetic": 10.508463390496079,
+          "effective_neighbors": 37.72457869554634
+        },
+        {
+          "time": 25.0,
+          "field_energy": 40.18921151538484,
+          "relationship_kinetic": 11.135116693628913,
+          "effective_neighbors": 36.89899167540326
+        },
+        {
+          "time": 30.0,
+          "field_energy": 38.49699809579155,
+          "relationship_kinetic": 11.934985245707788,
+          "effective_neighbors": 36.406102022031526
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940466802376793,
+        "sweep_conductance": 0.5019043020233263,
+        "effective_neighbors": 46.53806372955799,
+        "max_weight_over_mean": 1.4538425371666246,
+        "spectral_dimension": [
+          0.19954885888177093,
+          0.6274314518824152,
+          1.9282244147077143,
+          4.199508530006247,
+          0.035468237084869375
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6738719165833518,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.082462160191973,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4437068421101138,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9940466802376793,
+        "sweep_conductance": 0.5019043020233263,
+        "effective_neighbors": 46.53806372955799,
+        "max_weight_over_mean": 1.4538425371666246,
+        "spectral_dimension": [
+          0.19954885888177093,
+          0.6274314518824152,
+          1.9282244147077143,
+          4.199508530006247,
+          0.035468237084869375
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6738719165833518,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.082462160191973,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4437068421101138,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006375818071216599,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 75.37268904987012,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        },
+        {
+          "time": 10.0,
+          "field_energy": 75.34815481931857,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        },
+        {
+          "time": 15.0,
+          "field_energy": 75.35800936327402,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        },
+        {
+          "time": 20.0,
+          "field_energy": 75.37926341785153,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        },
+        {
+          "time": 25.0,
+          "field_energy": 75.37756895812845,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        },
+        {
+          "time": 30.0,
+          "field_energy": 75.36507561870673,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.538063729558
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9955058518535767,
+        "sweep_conductance": 0.5042738558096287,
+        "effective_neighbors": 46.52676894291543,
+        "max_weight_over_mean": 1.3659405091176378,
+        "spectral_dimension": [
+          0.19954874490289595,
+          0.627430319699997,
+          1.9282135933306839,
+          4.199473911179644,
+          0.03547697822715467
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.731741587103194,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0227200765000835,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4050534107062217,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -1.4545333302450634e-16,
+        "sweep_conductance": 3.0386688785951475e-23,
+        "effective_neighbors": 2.1711176791938027,
+        "max_weight_over_mean": 77.10287706667282,
+        "spectral_dimension": [
+          0.19294626752207372,
+          0.5616578115506221,
+          1.3022950709368566,
+          1.0971492453542124,
+          0.337403265103894
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.391687012001463,
+            "mean_degree": 3.0416666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.117809445931336,
+            "mean_degree": 6.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.573735245297902,
+            "mean_degree": 9.0,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005952480271461253,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 23.28363381176834,
+          "relationship_kinetic": 52.68100012172045,
+          "effective_neighbors": 4.7224626733434105
+        },
+        {
+          "time": 10.0,
+          "field_energy": 15.877712224384668,
+          "relationship_kinetic": 55.981087691207335,
+          "effective_neighbors": 2.7668362047587944
+        },
+        {
+          "time": 15.0,
+          "field_energy": 15.55249406392244,
+          "relationship_kinetic": 56.33894800873254,
+          "effective_neighbors": 2.3776541380653247
+        },
+        {
+          "time": 20.0,
+          "field_energy": 15.394803926330967,
+          "relationship_kinetic": 56.0628068736414,
+          "effective_neighbors": 2.074271120210618
+        },
+        {
+          "time": 25.0,
+          "field_energy": 15.411965385089351,
+          "relationship_kinetic": 56.242185358862216,
+          "effective_neighbors": 2.053656174663821
+        },
+        {
+          "time": 30.0,
+          "field_energy": 15.42136268786175,
+          "relationship_kinetic": 56.58409304679937,
+          "effective_neighbors": 2.1711176791938027
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9955058518535767,
+        "sweep_conductance": 0.5042738558096287,
+        "effective_neighbors": 46.52676894291543,
+        "max_weight_over_mean": 1.3659405091176378,
+        "spectral_dimension": [
+          0.19954874490289595,
+          0.627430319699997,
+          1.9282135933306839,
+          4.199473911179644,
+          0.03547697822715467
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.731741587103194,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0227200765000835,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4050534107062217,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 4.5479525476600014e-08,
+        "sweep_conductance": 4.548019020242128e-08,
+        "effective_neighbors": 15.123528218046772,
+        "max_weight_over_mean": 6.91900804527954,
+        "spectral_dimension": [
+          0.19728047708117302,
+          0.6046486691243294,
+          1.6920979737126711,
+          2.2996801511974123,
+          0.4461709995257324
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7035561721491919,
+            "mean_degree": 2.9583333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.706400628171132,
+            "mean_degree": 5.916666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.15311671375575847,
+            "mean_degree": 9.041666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005954416503504804,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 32.54333635379605,
+          "relationship_kinetic": 31.10310728957989,
+          "effective_neighbors": 19.438492380830592
+        },
+        {
+          "time": 10.0,
+          "field_energy": 18.799681564818712,
+          "relationship_kinetic": 38.59262600915815,
+          "effective_neighbors": 17.711706088119104
+        },
+        {
+          "time": 15.0,
+          "field_energy": 17.492164251741222,
+          "relationship_kinetic": 38.96856009514405,
+          "effective_neighbors": 16.222551300290572
+        },
+        {
+          "time": 20.0,
+          "field_energy": 16.612813043717384,
+          "relationship_kinetic": 39.53189577126277,
+          "effective_neighbors": 15.945492129501725
+        },
+        {
+          "time": 25.0,
+          "field_energy": 16.277173617204934,
+          "relationship_kinetic": 39.485826450072054,
+          "effective_neighbors": 15.67450907735884
+        },
+        {
+          "time": 30.0,
+          "field_energy": 15.532215620471149,
+          "relationship_kinetic": 39.38647085489534,
+          "effective_neighbors": 15.123528218046772
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9955058518535767,
+        "sweep_conductance": 0.5042738558096287,
+        "effective_neighbors": 46.52676894291543,
+        "max_weight_over_mean": 1.3659405091176378,
+        "spectral_dimension": [
+          0.19954874490289595,
+          0.627430319699997,
+          1.9282135933306839,
+          4.199473911179644,
+          0.03547697822715467
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.731741587103194,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0227200765000835,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4050534107062217,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.8913844836140272,
+        "sweep_conductance": 0.5031382724686975,
+        "effective_neighbors": 30.93609900425749,
+        "max_weight_over_mean": 2.7073552604499045,
+        "spectral_dimension": [
+          0.19950904927254853,
+          0.6270368936436598,
+          1.9244771242851852,
+          4.187642638841175,
+          0.03857919171075465
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7577168716541434,
+            "mean_degree": 3.0833333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.696219251822897,
+            "mean_degree": 5.916666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.2630344058337938,
+            "mean_degree": 8.458333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005955098985516655,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 56.66386130423379,
+          "relationship_kinetic": 8.98607284948506,
+          "effective_neighbors": 37.37180418994995
+        },
+        {
+          "time": 10.0,
+          "field_energy": 45.1188197239226,
+          "relationship_kinetic": 13.020841093182948,
+          "effective_neighbors": 35.492278212057776
+        },
+        {
+          "time": 15.0,
+          "field_energy": 37.475093510123486,
+          "relationship_kinetic": 16.021663818409255,
+          "effective_neighbors": 34.212752817223326
+        },
+        {
+          "time": 20.0,
+          "field_energy": 32.154429758830936,
+          "relationship_kinetic": 17.17723970517951,
+          "effective_neighbors": 32.609590407179645
+        },
+        {
+          "time": 25.0,
+          "field_energy": 30.824559315573005,
+          "relationship_kinetic": 18.49556242875801,
+          "effective_neighbors": 31.76695967421628
+        },
+        {
+          "time": 30.0,
+          "field_energy": 28.0466648709388,
+          "relationship_kinetic": 19.254439132290056,
+          "effective_neighbors": 30.93609900425749
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9955058518535767,
+        "sweep_conductance": 0.5042738558096287,
+        "effective_neighbors": 46.52676894291543,
+        "max_weight_over_mean": 1.3659405091176378,
+        "spectral_dimension": [
+          0.19954874490289595,
+          0.627430319699997,
+          1.9282135933306839,
+          4.199473911179644,
+          0.03547697822715467
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.731741587103194,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0227200765000835,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4050534107062217,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9955058518535767,
+        "sweep_conductance": 0.5042738558096287,
+        "effective_neighbors": 46.52676894291543,
+        "max_weight_over_mean": 1.3659405091176378,
+        "spectral_dimension": [
+          0.19954874490289595,
+          0.627430319699997,
+          1.9282135933306839,
+          4.199473911179644,
+          0.03547697822715467
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.731741587103194,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0227200765000835,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4050534107062217,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006368021827924134,
+      "weight_budget_error": 1.4210854715202004e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 88.3855083113188,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        },
+        {
+          "time": 10.0,
+          "field_energy": 88.35561297039479,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        },
+        {
+          "time": 15.0,
+          "field_energy": 88.36543813325736,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        },
+        {
+          "time": 20.0,
+          "field_energy": 88.39411874801061,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        },
+        {
+          "time": 25.0,
+          "field_energy": 88.39582798670256,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        },
+        {
+          "time": 30.0,
+          "field_energy": 88.37545655353622,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.52676894291543
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940045366317968,
+        "sweep_conductance": 0.501771943196622,
+        "effective_neighbors": 46.56242744449579,
+        "max_weight_over_mean": 1.36445476892647,
+        "spectral_dimension": [
+          0.19954908061732432,
+          0.6274336431650487,
+          1.92824502221047,
+          4.199569450645123,
+          0.03545323296672034
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183499159988593,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1011467234568997,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4301443916690521,
+            "mean_degree": 7.291666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -6.43358889433259e-17,
+        "sweep_conductance": 2.18289351461133e-31,
+        "effective_neighbors": 1.2641708948444983,
+        "max_weight_over_mean": 144.20143020665597,
+        "spectral_dimension": [
+          0.18941964005550138,
+          0.5275331166162475,
+          1.0353772961415961,
+          0.5277365884430555,
+          0.03470045645017698
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.0073795303655975,
+            "mean_degree": 2.9583333333333335,
+            "reachable_fraction": 0.6953125
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.2430309309371024,
+            "mean_degree": 5.708333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.6921667349984243,
+            "mean_degree": 8.833333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005896920636323318,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 24.12961778606104,
+          "relationship_kinetic": 69.06883219579835,
+          "effective_neighbors": 3.0930645449582665
+        },
+        {
+          "time": 10.0,
+          "field_energy": 21.963367021239414,
+          "relationship_kinetic": 69.01272639076542,
+          "effective_neighbors": 1.5141877127007064
+        },
+        {
+          "time": 15.0,
+          "field_energy": 22.121585985109203,
+          "relationship_kinetic": 69.3939279814021,
+          "effective_neighbors": 1.3361303372280782
+        },
+        {
+          "time": 20.0,
+          "field_energy": 22.329262915786575,
+          "relationship_kinetic": 69.16986428678192,
+          "effective_neighbors": 1.3148856010055778
+        },
+        {
+          "time": 25.0,
+          "field_energy": 21.91293139411366,
+          "relationship_kinetic": 69.25852366835001,
+          "effective_neighbors": 1.2886529663822532
+        },
+        {
+          "time": 30.0,
+          "field_energy": 21.956681080267803,
+          "relationship_kinetic": 69.25877160159827,
+          "effective_neighbors": 1.2641708948444983
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940045366317968,
+        "sweep_conductance": 0.501771943196622,
+        "effective_neighbors": 46.56242744449579,
+        "max_weight_over_mean": 1.36445476892647,
+        "spectral_dimension": [
+          0.19954908061732432,
+          0.6274336431650487,
+          1.92824502221047,
+          4.199569450645123,
+          0.03545323296672034
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183499159988593,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1011467234568997,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4301443916690521,
+            "mean_degree": 7.291666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.3123594892790762,
+        "sweep_conductance": 0.3144609828325904,
+        "effective_neighbors": 11.884115553318914,
+        "max_weight_over_mean": 10.35101560174856,
+        "spectral_dimension": [
+          0.1989358796638821,
+          0.6212766190224673,
+          1.8661222897031786,
+          3.827935656162728,
+          0.3187307003647774
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.563834789898806,
+            "mean_degree": 3.4166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.6760695522014898,
+            "mean_degree": 6.416666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.21137228601130112,
+            "mean_degree": 9.458333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005901837108181324,
+      "weight_budget_error": 1.4210854715202004e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 32.578354609814106,
+          "relationship_kinetic": 44.81331277403783,
+          "effective_neighbors": 14.684386689065429
+        },
+        {
+          "time": 10.0,
+          "field_energy": 18.82381215340267,
+          "relationship_kinetic": 51.60330271257002,
+          "effective_neighbors": 13.099898086038996
+        },
+        {
+          "time": 15.0,
+          "field_energy": 19.201420176415404,
+          "relationship_kinetic": 52.50135611282361,
+          "effective_neighbors": 13.0407665036864
+        },
+        {
+          "time": 20.0,
+          "field_energy": 19.06476022262682,
+          "relationship_kinetic": 51.937851875093536,
+          "effective_neighbors": 12.306365018267435
+        },
+        {
+          "time": 25.0,
+          "field_energy": 19.1561405599342,
+          "relationship_kinetic": 52.07089661565377,
+          "effective_neighbors": 12.047197961428447
+        },
+        {
+          "time": 30.0,
+          "field_energy": 18.654801990709068,
+          "relationship_kinetic": 52.37764848305156,
+          "effective_neighbors": 11.884115553318912
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940045366317968,
+        "sweep_conductance": 0.501771943196622,
+        "effective_neighbors": 46.56242744449579,
+        "max_weight_over_mean": 1.36445476892647,
+        "spectral_dimension": [
+          0.19954908061732432,
+          0.6274336431650487,
+          1.92824502221047,
+          4.199569450645123,
+          0.03545323296672034
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183499159988593,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1011467234568997,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4301443916690521,
+            "mean_degree": 7.291666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.8646194002606415,
+        "sweep_conductance": 0.49763925037317097,
+        "effective_neighbors": 27.161180259941204,
+        "max_weight_over_mean": 3.3569774104329224,
+        "spectral_dimension": [
+          0.19947802819390534,
+          0.6267292110084697,
+          1.9215487995320661,
+          4.1781780132156845,
+          0.041164961225191886
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.785759774427011,
+            "mean_degree": 3.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.8457444548235714,
+            "mean_degree": 5.791666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.27662347058174896,
+            "mean_degree": 8.666666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005909056570292497,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 68.68538118183123,
+          "relationship_kinetic": 12.981678256783571,
+          "effective_neighbors": 34.26588694405555
+        },
+        {
+          "time": 10.0,
+          "field_energy": 49.574484151522526,
+          "relationship_kinetic": 19.671269072391013,
+          "effective_neighbors": 31.77145521450659
+        },
+        {
+          "time": 15.0,
+          "field_energy": 38.4047576156731,
+          "relationship_kinetic": 23.512092534727255,
+          "effective_neighbors": 29.721774454235277
+        },
+        {
+          "time": 20.0,
+          "field_energy": 36.34674311130102,
+          "relationship_kinetic": 25.018588937177277,
+          "effective_neighbors": 28.482721614488714
+        },
+        {
+          "time": 25.0,
+          "field_energy": 33.916428089320945,
+          "relationship_kinetic": 25.789702796794828,
+          "effective_neighbors": 27.38718707158647
+        },
+        {
+          "time": 30.0,
+          "field_energy": 32.07166463363106,
+          "relationship_kinetic": 27.07408466270628,
+          "effective_neighbors": 27.161180259941204
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9940045366317968,
+        "sweep_conductance": 0.501771943196622,
+        "effective_neighbors": 46.56242744449579,
+        "max_weight_over_mean": 1.36445476892647,
+        "spectral_dimension": [
+          0.19954908061732432,
+          0.6274336431650487,
+          1.92824502221047,
+          4.199569450645123,
+          0.03545323296672034
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183499159988593,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1011467234568997,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4301443916690521,
+            "mean_degree": 7.291666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9940045366317968,
+        "sweep_conductance": 0.501771943196622,
+        "effective_neighbors": 46.56242744449579,
+        "max_weight_over_mean": 1.36445476892647,
+        "spectral_dimension": [
+          0.19954908061732432,
+          0.6274336431650487,
+          1.92824502221047,
+          4.199569450645123,
+          0.03545323296672034
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7183499159988593,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1011467234568997,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4301443916690521,
+            "mean_degree": 7.291666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.000636053381057688,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 112.49651348404949,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        },
+        {
+          "time": 10.0,
+          "field_energy": 112.45938484450812,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        },
+        {
+          "time": 15.0,
+          "field_energy": 112.47057695562779,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        },
+        {
+          "time": 20.0,
+          "field_energy": 112.50325472703936,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        },
+        {
+          "time": 25.0,
+          "field_energy": 112.50609609642277,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        },
+        {
+          "time": 30.0,
+          "field_energy": 112.48765157381514,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 46.56242744449579
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 1,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.990332891927628,
+        "sweep_conductance": 0.49785526822271775,
+        "effective_neighbors": 94.05733655831096,
+        "max_weight_over_mean": 1.448175120855089,
+        "spectral_dimension": [
+          0.19977663042431956,
+          0.6299639551328285,
+          1.9640516429493773,
+          5.082919553857557,
+          0.07848472670391099
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.9465176697292295,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.8675662576614531,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0686058470190358,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 4.214877824200706e-16,
+        "sweep_conductance": 1.3256680920654431e-18,
+        "effective_neighbors": 4.113360290071976,
+        "max_weight_over_mean": 69.12152533325086,
+        "spectral_dimension": [
+          0.19310883604190332,
+          0.5631033246968444,
+          1.3079596568679281,
+          0.9879314915031348,
+          0.12855455129850432
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6078993119983152,
+            "mean_degree": 2.8125,
+            "reachable_fraction": 0.939453125
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.7956072620747736,
+            "mean_degree": 5.8125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.203201156316611,
+            "mean_degree": 9.041666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005906723824070629,
+      "weight_budget_error": 2.842170943040401e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 41.9030140883537,
+          "relationship_kinetic": 96.38920137054807,
+          "effective_neighbors": 9.678302251267242
+        },
+        {
+          "time": 10.0,
+          "field_energy": 25.885903769356613,
+          "relationship_kinetic": 104.20375233717782,
+          "effective_neighbors": 5.153070365158232
+        },
+        {
+          "time": 15.0,
+          "field_energy": 24.749117500297753,
+          "relationship_kinetic": 104.54087739990284,
+          "effective_neighbors": 4.404718911438885
+        },
+        {
+          "time": 20.0,
+          "field_energy": 24.728207212252848,
+          "relationship_kinetic": 105.43897052019652,
+          "effective_neighbors": 4.474545630284537
+        },
+        {
+          "time": 25.0,
+          "field_energy": 24.814797254214795,
+          "relationship_kinetic": 105.03835423223816,
+          "effective_neighbors": 4.192921869917013
+        },
+        {
+          "time": 30.0,
+          "field_energy": 24.825844047026198,
+          "relationship_kinetic": 104.91133975978235,
+          "effective_neighbors": 4.113360290071976
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.990332891927628,
+        "sweep_conductance": 0.49785526822271775,
+        "effective_neighbors": 94.05733655831096,
+        "max_weight_over_mean": 1.448175120855089,
+        "spectral_dimension": [
+          0.19977663042431956,
+          0.6299639551328285,
+          1.9640516429493773,
+          5.082919553857557,
+          0.07848472670391099
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.9465176697292295,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.8675662576614531,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0686058470190358,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 2.7978106545536908e-05,
+        "sweep_conductance": 2.837729814428745e-05,
+        "effective_neighbors": 34.1849947261174,
+        "max_weight_over_mean": 7.053616999679026,
+        "spectral_dimension": [
+          0.19888097245275124,
+          0.6209115598925306,
+          1.8640942054152034,
+          3.5338378857409927,
+          0.030203616110339594
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.184716486635855,
+            "mean_degree": 3.2083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.4244813146341813,
+            "mean_degree": 6.166666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.6502887485990997,
+            "mean_degree": 9.125,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.000590737503640429,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 63.862290832481854,
+          "relationship_kinetic": 52.407392031623495,
+          "effective_neighbors": 40.96922523070949
+        },
+        {
+          "time": 10.0,
+          "field_energy": 35.864202172505394,
+          "relationship_kinetic": 66.92433284318605,
+          "effective_neighbors": 39.55504592809894
+        },
+        {
+          "time": 15.0,
+          "field_energy": 32.27140552761768,
+          "relationship_kinetic": 67.73605669479241,
+          "effective_neighbors": 37.46511268661153
+        },
+        {
+          "time": 20.0,
+          "field_energy": 31.363301243526045,
+          "relationship_kinetic": 68.49926996115721,
+          "effective_neighbors": 36.66673812491502
+        },
+        {
+          "time": 25.0,
+          "field_energy": 30.528001323410074,
+          "relationship_kinetic": 68.51036744388256,
+          "effective_neighbors": 35.072597785456
+        },
+        {
+          "time": 30.0,
+          "field_energy": 29.74423972728606,
+          "relationship_kinetic": 68.85623692500776,
+          "effective_neighbors": 34.1849947261174
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 1,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.990332891927628,
+        "sweep_conductance": 0.49785526822271775,
+        "effective_neighbors": 94.05733655831096,
+        "max_weight_over_mean": 1.448175120855089,
+        "spectral_dimension": [
+          0.19977663042431956,
+          0.6299639551328285,
+          1.9640516429493773,
+          5.082919553857557,
+          0.07848472670391099
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.9465176697292295,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.8675662576614531,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0686058470190358,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.929897120707756,
+        "sweep_conductance": 0.5012915146824879,
+        "effective_neighbors": 66.55312960862891,
+        "max_weight_over_mean": 3.5066105408539485,
+        "spectral_dimension": [
+          0.19976103590350403,
+          0.6298085979645645,
+          1.9625344498854431,
+          5.0743292067634025,
+          0.08105673506068291
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.1311057525517842,
+            "mean_degree": 3.0416666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.4933416628510965,
+            "mean_degree": 5.875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.7053792511083731,
+            "mean_degree": 8.958333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005905540390781592,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 108.05830595003499,
+          "relationship_kinetic": 14.520144229988961,
+          "effective_neighbors": 78.01596830139185
+        },
+        {
+          "time": 10.0,
+          "field_energy": 85.02230776630208,
+          "relationship_kinetic": 22.163079071244088,
+          "effective_neighbors": 74.1769401766023
+        },
+        {
+          "time": 15.0,
+          "field_energy": 75.30177280624272,
+          "relationship_kinetic": 25.387945911447712,
+          "effective_neighbors": 71.93945165648799
+        },
+        {
+          "time": 20.0,
+          "field_energy": 69.88892835904439,
+          "relationship_kinetic": 27.806525409170277,
+          "effective_neighbors": 69.9092471032494
+        },
+        {
+          "time": 25.0,
+          "field_energy": 63.95426508925712,
+          "relationship_kinetic": 30.575372287977604,
+          "effective_neighbors": 68.36005084735595
+        },
+        {
+          "time": 30.0,
+          "field_energy": 58.792744440187164,
+          "relationship_kinetic": 32.08885907330163,
+          "effective_neighbors": 66.55312960862891
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.990332891927628,
+        "sweep_conductance": 0.49785526822271775,
+        "effective_neighbors": 94.05733655831096,
+        "max_weight_over_mean": 1.448175120855089,
+        "spectral_dimension": [
+          0.19977663042431956,
+          0.6299639551328285,
+          1.9640516429493773,
+          5.082919553857557,
+          0.07848472670391099
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.9465176697292295,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.8675662576614531,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0686058470190358,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.990332891927628,
+        "sweep_conductance": 0.49785526822271775,
+        "effective_neighbors": 94.05733655831096,
+        "max_weight_over_mean": 1.448175120855089,
+        "spectral_dimension": [
+          0.19977663042431956,
+          0.6299639551328285,
+          1.9640516429493773,
+          5.082919553857557,
+          0.07848472670391099
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.9465176697292295,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.8675662576614531,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0686058470190358,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.000631413216434369,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 160.53417777327837,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        },
+        {
+          "time": 10.0,
+          "field_energy": 160.47911197706617,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        },
+        {
+          "time": 15.0,
+          "field_energy": 160.4840536495048,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        },
+        {
+          "time": 20.0,
+          "field_energy": 160.53611042493839,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        },
+        {
+          "time": 25.0,
+          "field_energy": 160.5580579250697,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        },
+        {
+          "time": 30.0,
+          "field_energy": 160.5260831095318,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05733655831098
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 2,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912133591423877,
+        "sweep_conductance": 0.4991116178803683,
+        "effective_neighbors": 94.068151762509,
+        "max_weight_over_mean": 1.4180741079251478,
+        "spectral_dimension": [
+          0.19977665260096034,
+          0.6299641758475726,
+          1.9640537915367489,
+          5.0829315369286325,
+          0.07848123088557982
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0476321005492237,
+            "mean_degree": 2.8541666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.802173555401129,
+            "mean_degree": 5.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0581372656413008,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -4.0598318585014663e-17,
+        "sweep_conductance": 2.646375844119192e-24,
+        "effective_neighbors": 1.9956080845048205,
+        "max_weight_over_mean": 166.55378273563247,
+        "spectral_dimension": [
+          0.19053420607133661,
+          0.5382033248382619,
+          1.1173663385508315,
+          0.7543165519850787,
+          0.19036439130600677
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.2218352886626431,
+            "mean_degree": 2.7708333333333335,
+            "reachable_fraction": 0.482421875
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.7793725095317234,
+            "mean_degree": 5.458333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.4896972645484703,
+            "mean_degree": 8.270833333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005883318931653609,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 42.38397715917532,
+          "relationship_kinetic": 119.41565000352462,
+          "effective_neighbors": 4.726526251080769
+        },
+        {
+          "time": 10.0,
+          "field_energy": 35.81422499092434,
+          "relationship_kinetic": 122.07465492706524,
+          "effective_neighbors": 2.7142545974599663
+        },
+        {
+          "time": 15.0,
+          "field_energy": 35.67397683446148,
+          "relationship_kinetic": 121.90798264255497,
+          "effective_neighbors": 2.356369744006143
+        },
+        {
+          "time": 20.0,
+          "field_energy": 35.86691848973356,
+          "relationship_kinetic": 122.67240772136047,
+          "effective_neighbors": 2.3346290584476805
+        },
+        {
+          "time": 25.0,
+          "field_energy": 35.79544586256464,
+          "relationship_kinetic": 121.97953141788123,
+          "effective_neighbors": 2.131847708240107
+        },
+        {
+          "time": 30.0,
+          "field_energy": 35.50604739641594,
+          "relationship_kinetic": 121.96330423635658,
+          "effective_neighbors": 1.9956080845048205
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912133591423877,
+        "sweep_conductance": 0.4991116178803683,
+        "effective_neighbors": 94.068151762509,
+        "max_weight_over_mean": 1.4180741079251478,
+        "spectral_dimension": [
+          0.19977665260096034,
+          0.6299641758475726,
+          1.9640537915367489,
+          5.0829315369286325,
+          0.07848123088557982
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0476321005492237,
+            "mean_degree": 2.8541666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.802173555401129,
+            "mean_degree": 5.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0581372656413008,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.0172394238863705e-13,
+        "sweep_conductance": 1.0095725775583616e-13,
+        "effective_neighbors": 24.962641917539514,
+        "max_weight_over_mean": 10.4292787889685,
+        "spectral_dimension": [
+          0.19681885698538742,
+          0.6001958565880666,
+          1.6498738239628852,
+          1.961336918447907,
+          0.11100018530152168
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.004116108472232,
+            "mean_degree": 3.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.478437602208976,
+            "mean_degree": 6.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.726981505593584,
+            "mean_degree": 9.0625,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005886181393489275,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 62.819908019294914,
+          "relationship_kinetic": 74.26253246677351,
+          "effective_neighbors": 30.360591235457452
+        },
+        {
+          "time": 10.0,
+          "field_energy": 33.49113388066334,
+          "relationship_kinetic": 89.11408917359519,
+          "effective_neighbors": 27.916295559777314
+        },
+        {
+          "time": 15.0,
+          "field_energy": 31.719725495247033,
+          "relationship_kinetic": 89.58251271592376,
+          "effective_neighbors": 26.677678495433934
+        },
+        {
+          "time": 20.0,
+          "field_energy": 31.771179830656678,
+          "relationship_kinetic": 89.2730921349605,
+          "effective_neighbors": 25.919356506274198
+        },
+        {
+          "time": 25.0,
+          "field_energy": 31.017910710896857,
+          "relationship_kinetic": 89.52508150753475,
+          "effective_neighbors": 25.266329439644107
+        },
+        {
+          "time": 30.0,
+          "field_energy": 31.075090319532446,
+          "relationship_kinetic": 89.43975799678006,
+          "effective_neighbors": 24.962641917539514
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 2,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912133591423877,
+        "sweep_conductance": 0.4991116178803683,
+        "effective_neighbors": 94.068151762509,
+        "max_weight_over_mean": 1.4180741079251478,
+        "spectral_dimension": [
+          0.19977665260096034,
+          0.6299641758475726,
+          1.9640537915367489,
+          5.0829315369286325,
+          0.07848123088557982
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0476321005492237,
+            "mean_degree": 2.8541666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.802173555401129,
+            "mean_degree": 5.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0581372656413008,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9073001506183983,
+        "sweep_conductance": 0.4899971078597434,
+        "effective_neighbors": 60.2378654656596,
+        "max_weight_over_mean": 3.158323690363248,
+        "spectral_dimension": [
+          0.19975057050135364,
+          0.6297045086581164,
+          1.9615230984951921,
+          5.068693319923495,
+          0.08275831156228247
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.13999614816026,
+            "mean_degree": 3.0208333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.5042248335842592,
+            "mean_degree": 6.020833333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.745233809929359,
+            "mean_degree": 8.895833333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.00058892341051308,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 128.0687719275861,
+          "relationship_kinetic": 21.30634850280036,
+          "effective_neighbors": 73.48527491640895
+        },
+        {
+          "time": 10.0,
+          "field_energy": 95.44674351787587,
+          "relationship_kinetic": 33.14392314145543,
+          "effective_neighbors": 68.61525038278559
+        },
+        {
+          "time": 15.0,
+          "field_energy": 84.13975035226674,
+          "relationship_kinetic": 35.67467582868229,
+          "effective_neighbors": 64.59064010246641
+        },
+        {
+          "time": 20.0,
+          "field_energy": 74.65261355202918,
+          "relationship_kinetic": 38.50708317579779,
+          "effective_neighbors": 62.5120184267783
+        },
+        {
+          "time": 25.0,
+          "field_energy": 71.58009210780563,
+          "relationship_kinetic": 40.57845353326479,
+          "effective_neighbors": 61.18813579182324
+        },
+        {
+          "time": 30.0,
+          "field_energy": 67.84027099429497,
+          "relationship_kinetic": 42.343298939071964,
+          "effective_neighbors": 60.2378654656596
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912133591423877,
+        "sweep_conductance": 0.4991116178803683,
+        "effective_neighbors": 94.068151762509,
+        "max_weight_over_mean": 1.4180741079251478,
+        "spectral_dimension": [
+          0.19977665260096034,
+          0.6299641758475726,
+          1.9640537915367489,
+          5.0829315369286325,
+          0.07848123088557982
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0476321005492237,
+            "mean_degree": 2.8541666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.802173555401129,
+            "mean_degree": 5.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0581372656413008,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9912133591423877,
+        "sweep_conductance": 0.4991116178803683,
+        "effective_neighbors": 94.068151762509,
+        "max_weight_over_mean": 1.4180741079251478,
+        "spectral_dimension": [
+          0.19977665260096034,
+          0.6299641758475726,
+          1.9640537915367489,
+          5.0829315369286325,
+          0.07848123088557982
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0476321005492237,
+            "mean_degree": 2.8541666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.802173555401129,
+            "mean_degree": 5.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.0581372656413008,
+            "mean_degree": 7.395833333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006308322631981318,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 197.83976428981873,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        },
+        {
+          "time": 10.0,
+          "field_energy": 197.77198543748173,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        },
+        {
+          "time": 15.0,
+          "field_energy": 197.77577212281705,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        },
+        {
+          "time": 20.0,
+          "field_energy": 197.83904458433932,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        },
+        {
+          "time": 25.0,
+          "field_energy": 197.86909229897992,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        },
+        {
+          "time": 30.0,
+          "field_energy": 197.832228578228,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.06815176250899
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 3,
+      "tau": 0.05,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912067869193557,
+        "sweep_conductance": 0.4994577371281764,
+        "effective_neighbors": 94.05505626294168,
+        "max_weight_over_mean": 1.4673544139776602,
+        "spectral_dimension": [
+          0.19977662300239082,
+          0.6299638805784673,
+          1.9640508959642724,
+          5.082914932441677,
+          0.07848617981513241
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.95345741406297,
+            "mean_degree": 2.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.9282831681084767,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.1187160605275475,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -1.9520048504388107e-15,
+        "sweep_conductance": 8.326638984864024e-24,
+        "effective_neighbors": 2.1589905803862197,
+        "max_weight_over_mean": 159.58033776941917,
+        "spectral_dimension": [
+          0.19249758043514226,
+          0.5573179227227465,
+          1.2673233883275337,
+          1.0060733148881627,
+          0.22392706005880417
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.5192955830721613,
+            "mean_degree": 3.0,
+            "reachable_fraction": 0.830078125
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.764342577095961,
+            "mean_degree": 5.791666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.427521864004512,
+            "mean_degree": 8.604166666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005882700922674794,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 41.86430397898663,
+          "relationship_kinetic": 119.30251296881927,
+          "effective_neighbors": 4.613753401871185
+        },
+        {
+          "time": 10.0,
+          "field_energy": 34.136902439333404,
+          "relationship_kinetic": 122.44221374247121,
+          "effective_neighbors": 2.6023557977428564
+        },
+        {
+          "time": 15.0,
+          "field_energy": 34.060308407544156,
+          "relationship_kinetic": 122.53510790745123,
+          "effective_neighbors": 2.3579796750692643
+        },
+        {
+          "time": 20.0,
+          "field_energy": 34.04949731332725,
+          "relationship_kinetic": 122.71432197324974,
+          "effective_neighbors": 2.288637432077573
+        },
+        {
+          "time": 25.0,
+          "field_energy": 33.851902505148466,
+          "relationship_kinetic": 122.57501975841006,
+          "effective_neighbors": 2.2305551866512388
+        },
+        {
+          "time": 30.0,
+          "field_energy": 33.9182830773631,
+          "relationship_kinetic": 122.39396184217235,
+          "effective_neighbors": 2.1589905803862197
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912067869193557,
+        "sweep_conductance": 0.4994577371281764,
+        "effective_neighbors": 94.05505626294168,
+        "max_weight_over_mean": 1.4673544139776602,
+        "spectral_dimension": [
+          0.19977662300239082,
+          0.6299638805784673,
+          1.9640508959642724,
+          5.082914932441677,
+          0.07848617981513241
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.95345741406297,
+            "mean_degree": 2.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.9282831681084767,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.1187160605275475,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 5.202968839847483e-10,
+        "sweep_conductance": 7.382797078168336e-10,
+        "effective_neighbors": 25.26755390783934,
+        "max_weight_over_mean": 9.995800569369127,
+        "spectral_dimension": [
+          0.19724756199832294,
+          0.6045329986498991,
+          1.6974180914671115,
+          2.4133081374240435,
+          0.4194579843140073
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.0880439872968237,
+            "mean_degree": 3.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.4621826792345274,
+            "mean_degree": 6.1875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.7028289675365653,
+            "mean_degree": 9.229166666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005885480938129583,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 64.75984894675338,
+          "relationship_kinetic": 71.15482877598542,
+          "effective_neighbors": 31.264730839864807
+        },
+        {
+          "time": 10.0,
+          "field_energy": 33.65436850682863,
+          "relationship_kinetic": 87.36881817021127,
+          "effective_neighbors": 27.844316161202723
+        },
+        {
+          "time": 15.0,
+          "field_energy": 33.42483213665399,
+          "relationship_kinetic": 88.1373708993081,
+          "effective_neighbors": 27.28983337156713
+        },
+        {
+          "time": 20.0,
+          "field_energy": 31.087582324529958,
+          "relationship_kinetic": 87.70039593156021,
+          "effective_neighbors": 25.715131220065047
+        },
+        {
+          "time": 25.0,
+          "field_energy": 31.144155841385558,
+          "relationship_kinetic": 88.05485484333474,
+          "effective_neighbors": 25.729405409246954
+        },
+        {
+          "time": 30.0,
+          "field_energy": 30.972250946156922,
+          "relationship_kinetic": 87.95470720928503,
+          "effective_neighbors": 25.267553907839343
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 3,
+      "tau": 1.0,
+      "feedback": true,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912067869193557,
+        "sweep_conductance": 0.4994577371281764,
+        "effective_neighbors": 94.05505626294168,
+        "max_weight_over_mean": 1.4673544139776602,
+        "spectral_dimension": [
+          0.19977662300239082,
+          0.6299638805784673,
+          1.9640508959642724,
+          5.082914932441677,
+          0.07848617981513241
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.95345741406297,
+            "mean_degree": 2.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.9282831681084767,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.1187160605275475,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.8918015345553076,
+        "sweep_conductance": 0.49578762224616274,
+        "effective_neighbors": 61.04114020223678,
+        "max_weight_over_mean": 3.408689837095994,
+        "spectral_dimension": [
+          0.19974698976122887,
+          0.6296688162474985,
+          1.9611736716970583,
+          5.06667131298708,
+          0.08340233522318044
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 2.161403446596459,
+            "mean_degree": 3.1041666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.5672146525709878,
+            "mean_degree": 5.854166666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.772785195206709,
+            "mean_degree": 8.6875,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005888274849122113,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 128.27060019085317,
+          "relationship_kinetic": 19.142285315285744,
+          "effective_neighbors": 73.37560759225208
+        },
+        {
+          "time": 10.0,
+          "field_energy": 96.87688729543078,
+          "relationship_kinetic": 28.52755420462925,
+          "effective_neighbors": 68.44068775634737
+        },
+        {
+          "time": 15.0,
+          "field_energy": 81.32760959390498,
+          "relationship_kinetic": 33.91426669437526,
+          "effective_neighbors": 64.63532005201431
+        },
+        {
+          "time": 20.0,
+          "field_energy": 72.3712656682112,
+          "relationship_kinetic": 37.318165444611175,
+          "effective_neighbors": 62.6585532314017
+        },
+        {
+          "time": 25.0,
+          "field_energy": 69.36229166133762,
+          "relationship_kinetic": 40.610990643602186,
+          "effective_neighbors": 61.92158332192756
+        },
+        {
+          "time": 30.0,
+          "field_energy": 67.27505864019997,
+          "relationship_kinetic": 42.24748981583711,
+          "effective_neighbors": 61.04114020223677
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": false,
+      "channels": 3,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9912067869193557,
+        "sweep_conductance": 0.4994577371281764,
+        "effective_neighbors": 94.05505626294168,
+        "max_weight_over_mean": 1.4673544139776602,
+        "spectral_dimension": [
+          0.19977662300239082,
+          0.6299638805784673,
+          1.9640508959642724,
+          5.082914932441677,
+          0.07848617981513241
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.95345741406297,
+            "mean_degree": 2.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.9282831681084767,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.1187160605275475,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.9912067869193557,
+        "sweep_conductance": 0.4994577371281764,
+        "effective_neighbors": 94.05505626294168,
+        "max_weight_over_mean": 1.4673544139776602,
+        "spectral_dimension": [
+          0.19977662300239082,
+          0.6299638805784673,
+          1.9640508959642724,
+          5.082914932441677,
+          0.07848617981513241
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.95345741406297,
+            "mean_degree": 2.75,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.9282831681084767,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 1.1187160605275475,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006307122188688592,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 195.32865136734378,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        },
+        {
+          "time": 10.0,
+          "field_energy": 195.2613858380596,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        },
+        {
+          "time": 15.0,
+          "field_energy": 195.2644719897823,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        },
+        {
+          "time": 20.0,
+          "field_energy": 195.32812035457408,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        },
+        {
+          "time": 25.0,
+          "field_energy": 195.35982548378058,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        },
+        {
+          "time": 30.0,
+          "field_energy": 195.3218788488506,
+          "relationship_kinetic": 0.0,
+          "effective_neighbors": 94.05505626294168
+        }
+      ]
+    }
+  ],
+  "step_refinement": {
+    "n": 48,
+    "seed": 1,
+    "tau": 0.3,
+    "feedback": true,
+    "channels": 3,
+    "dt": 0.0125,
+    "initial": {
+      "gap": 0.9940466802376793,
+      "sweep_conductance": 0.5019043020233263,
+      "effective_neighbors": 46.53806372955799,
+      "max_weight_over_mean": 1.4538425371666246,
+      "spectral_dimension": [
+        0.19954885888177093,
+        0.6274314518824152,
+        1.9282244147077143,
+        4.199508530006247,
+        0.035468237084869375
+      ],
+      "threshold_diagnostics": [
+        {
+          "k": 2,
+          "growth_2_4": 1.6738719165833518,
+          "mean_degree": 2.7083333333333335,
+          "reachable_fraction": 1.0
+        },
+        {
+          "k": 4,
+          "growth_2_4": 1.082462160191973,
+          "mean_degree": 5.0,
+          "reachable_fraction": 1.0
+        },
+        {
+          "k": 6,
+          "growth_2_4": 0.4437068421101138,
+          "mean_degree": 7.25,
+          "reachable_fraction": 1.0
+        }
+      ]
+    },
+    "final": {
+      "gap": 0.347561886011295,
+      "sweep_conductance": 0.3797629953042645,
+      "effective_neighbors": 18.44273263665211,
+      "max_weight_over_mean": 6.34071953682265,
+      "spectral_dimension": [
+        0.19910168291710512,
+        0.6229582934664322,
+        1.8832362911749623,
+        3.917186634696236,
+        0.24796828074317057
+      ],
+      "threshold_diagnostics": [
+        {
+          "k": 2,
+          "growth_2_4": 1.750289706695411,
+          "mean_degree": 3.25,
+          "reachable_fraction": 1.0
+        },
+        {
+          "k": 4,
+          "growth_2_4": 0.7145977811377516,
+          "mean_degree": 6.041666666666667,
+          "reachable_fraction": 1.0
+        },
+        {
+          "k": 6,
+          "growth_2_4": 0.16992500144231237,
+          "mean_degree": 9.083333333333334,
+          "reachable_fraction": 1.0
+        }
+      ]
+    },
+    "max_relative_energy_drift": 0.00014961652600817396,
+    "weight_budget_error": 0.0,
+    "times": [
+      {
+        "time": 5.0,
+        "field_energy": 34.44307893956798,
+        "relationship_kinetic": 21.612768707700273,
+        "effective_neighbors": 23.15690361793986
+      },
+      {
+        "time": 10.0,
+        "field_energy": 17.607180307076934,
+        "relationship_kinetic": 30.145791918469783,
+        "effective_neighbors": 21.434867259623292
+      },
+      {
+        "time": 15.0,
+        "field_energy": 15.100865711680854,
+        "relationship_kinetic": 31.477897217401317,
+        "effective_neighbors": 20.165840710169665
+      },
+      {
+        "time": 20.0,
+        "field_energy": 14.814396424104565,
+        "relationship_kinetic": 31.760710357069197,
+        "effective_neighbors": 19.30421123979309
+      },
+      {
+        "time": 25.0,
+        "field_energy": 14.416402749732118,
+        "relationship_kinetic": 31.944452829952635,
+        "effective_neighbors": 18.8036347406492
+      },
+      {
+        "time": 30.0,
+        "field_energy": 13.894562301573455,
+        "relationship_kinetic": 32.23588128828112,
+        "effective_neighbors": 18.442732636652106
+      }
+    ]
+  },
+  "channel_controls": [
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 1,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9949979730800771,
+        "sweep_conductance": 0.5016271477854736,
+        "effective_neighbors": 46.54707645839169,
+        "max_weight_over_mean": 1.455442097539438,
+        "spectral_dimension": [
+          0.199548936156789,
+          0.6274322125135953,
+          1.9282314766437647,
+          4.19952801644883,
+          0.03546355529659689
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.4925350604363885,
+            "mean_degree": 2.5833333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.16024349606165,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.44711747027276566,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": -1.028427836142897e-17,
+        "sweep_conductance": 4.832061582792086e-28,
+        "effective_neighbors": 24.081966431731974,
+        "max_weight_over_mean": 4.497927449614326,
+        "spectral_dimension": [
+          0.1969996074991873,
+          0.6017756988265691,
+          1.6585445729425565,
+          1.9189381805638577,
+          0.11007639375518873
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.5115504141013212,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0368151575234377,
+            "mean_degree": 5.5,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.5260688116675876,
+            "mean_degree": 8.166666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005740800269266801,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 15.66676881907467,
+          "relationship_kinetic": 44.84609404501254,
+          "effective_neighbors": 24.95200211122055
+        },
+        {
+          "time": 10.0,
+          "field_energy": 8.31642922393804,
+          "relationship_kinetic": 49.205526308493006,
+          "effective_neighbors": 24.82143125857473
+        },
+        {
+          "time": 15.0,
+          "field_energy": 8.163887465360775,
+          "relationship_kinetic": 49.31309482630443,
+          "effective_neighbors": 24.24347969592309
+        },
+        {
+          "time": 20.0,
+          "field_energy": 8.256903724947646,
+          "relationship_kinetic": 49.77544726154047,
+          "effective_neighbors": 24.52965994426567
+        },
+        {
+          "time": 25.0,
+          "field_energy": 8.374848283105521,
+          "relationship_kinetic": 49.51741257075858,
+          "effective_neighbors": 24.20856292308186
+        },
+        {
+          "time": 30.0,
+          "field_energy": 8.450581706146865,
+          "relationship_kinetic": 49.546060197979614,
+          "effective_neighbors": 24.08196643173197
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 1,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9949531046721833,
+        "sweep_conductance": 0.504335484406332,
+        "effective_neighbors": 46.52908231436114,
+        "max_weight_over_mean": 1.3632827024195342,
+        "spectral_dimension": [
+          0.199548775562978,
+          0.6274306261862753,
+          1.928216581093126,
+          4.199484372707491,
+          0.0354742559731899
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6815524738475995,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0614005446641432,
+            "mean_degree": 5.041666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4386059704172484,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 2.747640582843023e-16,
+        "sweep_conductance": 1.4197627381385627e-18,
+        "effective_neighbors": 19.789565474132292,
+        "max_weight_over_mean": 6.451462956936636,
+        "spectral_dimension": [
+          0.1977296075824425,
+          0.6090779305419122,
+          1.732160983982258,
+          2.3276272920392236,
+          0.022898907088349657
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.5151571416865026,
+            "mean_degree": 2.9583333333333335,
+            "reachable_fraction": 0.8828125
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.9148964316235828,
+            "mean_degree": 5.666666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.37550913509220646,
+            "mean_degree": 8.541666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005716466689065302,
+      "weight_budget_error": 1.4210854715202004e-14,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 24.7825573986891,
+          "relationship_kinetic": 42.25229756246753,
+          "effective_neighbors": 20.324756345064674
+        },
+        {
+          "time": 10.0,
+          "field_energy": 12.969645277521984,
+          "relationship_kinetic": 51.50455296251479,
+          "effective_neighbors": 20.859867715063256
+        },
+        {
+          "time": 15.0,
+          "field_energy": 11.314074225498977,
+          "relationship_kinetic": 52.61444410531384,
+          "effective_neighbors": 20.74845372675558
+        },
+        {
+          "time": 20.0,
+          "field_energy": 10.464516610196794,
+          "relationship_kinetic": 52.80819122042649,
+          "effective_neighbors": 20.125317493604655
+        },
+        {
+          "time": 25.0,
+          "field_energy": 10.360456850836036,
+          "relationship_kinetic": 52.90540019219856,
+          "effective_neighbors": 19.85059785871417
+        },
+        {
+          "time": 30.0,
+          "field_energy": 9.79061325596219,
+          "relationship_kinetic": 53.16942353213476,
+          "effective_neighbors": 19.789565474132292
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 1,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9946016715817471,
+        "sweep_conductance": 0.5039327674734101,
+        "effective_neighbors": 46.54949046580774,
+        "max_weight_over_mean": 1.364343908244581,
+        "spectral_dimension": [
+          0.1995489424204223,
+          0.6274322747849679,
+          1.928232073200484,
+          4.199529933090071,
+          0.03546307556086924
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.584962500721156,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.075914977212378,
+            "mean_degree": 5.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4386059704172484,
+            "mean_degree": 7.25,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.6280438046155613e-16,
+        "sweep_conductance": 4.69337351791535e-19,
+        "effective_neighbors": 19.17899810553625,
+        "max_weight_over_mean": 5.716023121892169,
+        "spectral_dimension": [
+          0.19691439481193762,
+          0.6009222185746396,
+          1.650074400168222,
+          1.871092384175732,
+          0.01620282540078142
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6034115378209324,
+            "mean_degree": 2.9583333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.7797560452421289,
+            "mean_degree": 6.041666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.25553986928686945,
+            "mean_degree": 9.125,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005857279230805612,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 21.92415465812239,
+          "relationship_kinetic": 74.86629739860597,
+          "effective_neighbors": 20.158418368553694
+        },
+        {
+          "time": 10.0,
+          "field_energy": 15.162115711453055,
+          "relationship_kinetic": 80.05566278334679,
+          "effective_neighbors": 20.513591024560405
+        },
+        {
+          "time": 15.0,
+          "field_energy": 13.26830963931216,
+          "relationship_kinetic": 81.03075813265133,
+          "effective_neighbors": 19.907733348000384
+        },
+        {
+          "time": 20.0,
+          "field_energy": 12.873562471115457,
+          "relationship_kinetic": 81.32582735003183,
+          "effective_neighbors": 19.67590590999525
+        },
+        {
+          "time": 25.0,
+          "field_energy": 12.44776060126202,
+          "relationship_kinetic": 81.52366650525079,
+          "effective_neighbors": 19.53332360011734
+        },
+        {
+          "time": 30.0,
+          "field_energy": 12.420730859445365,
+          "relationship_kinetic": 81.27600292200177,
+          "effective_neighbors": 19.17899810553625
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 2,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9938692122331911,
+        "sweep_conductance": 0.5022439689616077,
+        "effective_neighbors": 46.54293192557608,
+        "max_weight_over_mean": 1.4553699419285355,
+        "spectral_dimension": [
+          0.1995489296485125,
+          0.6274321505880444,
+          1.9282309665130164,
+          4.199527621793542,
+          0.03546355376600835
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7280403643867221,
+            "mean_degree": 2.7916666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.9580367068963088,
+            "mean_degree": 5.166666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.33229706827090766,
+            "mean_degree": 7.583333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 3.0154192310068718e-05,
+        "sweep_conductance": 3.012113212301195e-05,
+        "effective_neighbors": 20.969886063661253,
+        "max_weight_over_mean": 4.895347514441702,
+        "spectral_dimension": [
+          0.19733062947583813,
+          0.6051202625328801,
+          1.6944187310700063,
+          2.2058960884616887,
+          0.17656858125166053
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7097592242013706,
+            "mean_degree": 3.1666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.7228417752326601,
+            "mean_degree": 6.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.16851680704950384,
+            "mean_degree": 9.166666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005858565067311613,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 24.870521633001466,
+          "relationship_kinetic": 28.435553626337196,
+          "effective_neighbors": 24.194722569193484
+        },
+        {
+          "time": 10.0,
+          "field_energy": 12.22890463780525,
+          "relationship_kinetic": 35.82580995260997,
+          "effective_neighbors": 22.679389062313927
+        },
+        {
+          "time": 15.0,
+          "field_energy": 10.996037988058992,
+          "relationship_kinetic": 36.30622600930204,
+          "effective_neighbors": 21.640981168225682
+        },
+        {
+          "time": 20.0,
+          "field_energy": 11.053886448500911,
+          "relationship_kinetic": 36.431108096012466,
+          "effective_neighbors": 21.301965922508483
+        },
+        {
+          "time": 25.0,
+          "field_energy": 11.228931306714896,
+          "relationship_kinetic": 36.58709971570489,
+          "effective_neighbors": 21.306248728727756
+        },
+        {
+          "time": 30.0,
+          "field_energy": 10.888934389059589,
+          "relationship_kinetic": 36.590907374772065,
+          "effective_neighbors": 20.96988606366126
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 2,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9935819052761774,
+        "sweep_conductance": 0.5013477260204122,
+        "effective_neighbors": 46.52563796234909,
+        "max_weight_over_mean": 1.3648958500846695,
+        "spectral_dimension": [
+          0.19954871142487196,
+          0.6274299852583014,
+          1.928210337944458,
+          4.199462505550837,
+          0.035479976282620826
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6361602777973727,
+            "mean_degree": 2.625,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1531167137557585,
+            "mean_degree": 4.875,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4694852833012204,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 5.639340823138909e-07,
+        "sweep_conductance": 5.631327123720786e-07,
+        "effective_neighbors": 16.826926511653262,
+        "max_weight_over_mean": 6.217851949867219,
+        "spectral_dimension": [
+          0.19791987457758425,
+          0.6110720378743884,
+          1.7586759710544928,
+          2.779516351608018,
+          0.24896717479978056
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7505688959660268,
+            "mean_degree": 3.0833333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.7797560452421289,
+            "mean_degree": 6.0,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.23475995183861736,
+            "mean_degree": 8.791666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005844579306055932,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 32.03792136086398,
+          "relationship_kinetic": 33.20856647724575,
+          "effective_neighbors": 19.34205807706098
+        },
+        {
+          "time": 10.0,
+          "field_energy": 16.652767880697212,
+          "relationship_kinetic": 43.408797242326266,
+          "effective_neighbors": 18.22023436606221
+        },
+        {
+          "time": 15.0,
+          "field_energy": 14.996014861946142,
+          "relationship_kinetic": 44.517843627735154,
+          "effective_neighbors": 18.073417195682307
+        },
+        {
+          "time": 20.0,
+          "field_energy": 14.240138780087332,
+          "relationship_kinetic": 44.574993696577906,
+          "effective_neighbors": 17.266728455447446
+        },
+        {
+          "time": 25.0,
+          "field_energy": 13.934808964696021,
+          "relationship_kinetic": 45.24260995995794,
+          "effective_neighbors": 17.067181898959433
+        },
+        {
+          "time": 30.0,
+          "field_energy": 13.752839396018983,
+          "relationship_kinetic": 45.28452198306683,
+          "effective_neighbors": 16.826926511653262
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 2,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9948667839939759,
+        "sweep_conductance": 0.5028375491784752,
+        "effective_neighbors": 46.559888297592806,
+        "max_weight_over_mean": 1.3626873103079238,
+        "spectral_dimension": [
+          0.19954904282484123,
+          0.6274332666991687,
+          1.9282413914070253,
+          4.199557310441077,
+          0.03545635232861078
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7204354892437201,
+            "mean_degree": 2.8333333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0458036896131246,
+            "mean_degree": 5.125,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4781814822710375,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 3.253056227245991e-16,
+        "sweep_conductance": 1.985137793842458e-17,
+        "effective_neighbors": 12.8138955083082,
+        "max_weight_over_mean": 9.17597063941182,
+        "spectral_dimension": [
+          0.19768102608153587,
+          0.6086198491930136,
+          1.7288061163069721,
+          2.3353497289977594,
+          0.019641922887082303
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7071499397306447,
+            "mean_degree": 3.0833333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.8014185399346206,
+            "mean_degree": 5.916666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.25553986928686945,
+            "mean_degree": 8.875,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0005806637773010592,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 25.527000566378426,
+          "relationship_kinetic": 56.89728558959094,
+          "effective_neighbors": 15.626784716433292
+        },
+        {
+          "time": 10.0,
+          "field_energy": 12.088837937970892,
+          "relationship_kinetic": 65.65356717502371,
+          "effective_neighbors": 14.976332613689783
+        },
+        {
+          "time": 15.0,
+          "field_energy": 10.303166119994382,
+          "relationship_kinetic": 66.10470052691672,
+          "effective_neighbors": 13.689306532562368
+        },
+        {
+          "time": 20.0,
+          "field_energy": 9.611580894781733,
+          "relationship_kinetic": 66.1509495128709,
+          "effective_neighbors": 13.014390763547945
+        },
+        {
+          "time": 25.0,
+          "field_energy": 9.311306073173586,
+          "relationship_kinetic": 66.45586212364422,
+          "effective_neighbors": 12.979163942322693
+        },
+        {
+          "time": 30.0,
+          "field_energy": 9.393417555148682,
+          "relationship_kinetic": 66.55548700472893,
+          "effective_neighbors": 12.813895508308198
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 1,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 4,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9924052996084626,
+        "sweep_conductance": 0.5027476261095976,
+        "effective_neighbors": 46.53152951340507,
+        "max_weight_over_mean": 1.4522425172300484,
+        "spectral_dimension": [
+          0.19954878204416174,
+          0.6274306783669747,
+          1.928216710011886,
+          4.19947899728899,
+          0.03547615587510394
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.678433981922391,
+            "mean_degree": 2.9166666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.0535810402048442,
+            "mean_degree": 5.041666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.43352307012402236,
+            "mean_degree": 7.125,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.5586128471942741,
+        "sweep_conductance": 0.5038233439343567,
+        "effective_neighbors": 17.190164036919146,
+        "max_weight_over_mean": 7.525643531571414,
+        "spectral_dimension": [
+          0.19922249310905535,
+          0.6241817048861825,
+          1.8966987153492176,
+          4.070155396132395,
+          0.09002934975379101
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.7411615109606848,
+            "mean_degree": 3.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.5442161583778471,
+            "mean_degree": 6.416666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.11464256594112268,
+            "mean_degree": 9.583333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.000605479257827351,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 39.033358458506214,
+          "relationship_kinetic": 19.663922918701957,
+          "effective_neighbors": 21.77397494252132
+        },
+        {
+          "time": 10.0,
+          "field_energy": 20.782201817485255,
+          "relationship_kinetic": 28.437150715306956,
+          "effective_neighbors": 19.547619261645277
+        },
+        {
+          "time": 15.0,
+          "field_energy": 18.71770734322031,
+          "relationship_kinetic": 29.553118134698295,
+          "effective_neighbors": 19.178853737468735
+        },
+        {
+          "time": 20.0,
+          "field_energy": 18.213271128208184,
+          "relationship_kinetic": 29.5694743711784,
+          "effective_neighbors": 18.184093481332898
+        },
+        {
+          "time": 25.0,
+          "field_energy": 17.606887647285316,
+          "relationship_kinetic": 29.943848200053715,
+          "effective_neighbors": 17.65342837638603
+        },
+        {
+          "time": 30.0,
+          "field_energy": 17.515370316809765,
+          "relationship_kinetic": 29.8892029307621,
+          "effective_neighbors": 17.190164036919146
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 2,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 4,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.994107088557068,
+        "sweep_conductance": 0.5030289969140602,
+        "effective_neighbors": 46.52435881655497,
+        "max_weight_over_mean": 1.3659436066862596,
+        "spectral_dimension": [
+          0.19954871911484803,
+          0.6274300671454731,
+          1.9282112871369246,
+          4.199468135359023,
+          0.03547831604281411
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.5623610717840237,
+            "mean_degree": 2.625,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.1475571884138576,
+            "mean_degree": 4.958333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.45053618050023014,
+            "mean_degree": 7.166666666666667,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 1.4966760471082862e-05,
+        "sweep_conductance": 1.4966833799222886e-05,
+        "effective_neighbors": 13.870822084422244,
+        "max_weight_over_mean": 8.366548112642366,
+        "spectral_dimension": [
+          0.19730504245899189,
+          0.6048886040359273,
+          1.693764161151751,
+          2.2492206529958323,
+          0.11409367830712658
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.66706358093605,
+            "mean_degree": 3.1666666666666665,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.5924961734065637,
+            "mean_degree": 6.25,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.1461706481428954,
+            "mean_degree": 9.416666666666666,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006079952058111978,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 35.525701720225754,
+          "relationship_kinetic": 25.20228619439719,
+          "effective_neighbors": 16.55255493723493
+        },
+        {
+          "time": 10.0,
+          "field_energy": 17.464450280022575,
+          "relationship_kinetic": 33.180976167071286,
+          "effective_neighbors": 15.573338679633842
+        },
+        {
+          "time": 15.0,
+          "field_energy": 17.398542768626996,
+          "relationship_kinetic": 34.10834430703805,
+          "effective_neighbors": 15.579513543265142
+        },
+        {
+          "time": 20.0,
+          "field_energy": 16.735975085615706,
+          "relationship_kinetic": 33.91035493329569,
+          "effective_neighbors": 14.636168026863617
+        },
+        {
+          "time": 25.0,
+          "field_energy": 16.855491810017547,
+          "relationship_kinetic": 33.54949216715876,
+          "effective_neighbors": 14.155662528559866
+        },
+        {
+          "time": 30.0,
+          "field_energy": 16.543506630092068,
+          "relationship_kinetic": 33.993379325516784,
+          "effective_neighbors": 13.87082208442225
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "seed": 3,
+      "tau": 0.3,
+      "feedback": true,
+      "channels": 4,
+      "dt": 0.025,
+      "initial": {
+        "gap": 0.9939055124331332,
+        "sweep_conductance": 0.5015751111643637,
+        "effective_neighbors": 46.5637516665734,
+        "max_weight_over_mean": 1.3641771934150535,
+        "spectral_dimension": [
+          0.19954910599193887,
+          0.6274338969586171,
+          1.928247500453522,
+          4.199578183929595,
+          0.03545095867223347
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.6342519077176276,
+            "mean_degree": 2.7083333333333335,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 1.083863730327869,
+            "mean_degree": 5.083333333333333,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.4200555740454685,
+            "mean_degree": 7.208333333333333,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "final": {
+        "gap": 0.005020103121527998,
+        "sweep_conductance": 0.0050315211149058415,
+        "effective_neighbors": 10.88532499791829,
+        "max_weight_over_mean": 10.458080599353027,
+        "spectral_dimension": [
+          0.19841881447682796,
+          0.6160746622007726,
+          1.808898173057144,
+          3.033494015865743,
+          0.08259164480398552
+        ],
+        "threshold_diagnostics": [
+          {
+            "k": 2,
+            "growth_2_4": 1.708899312222408,
+            "mean_degree": 3.375,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 4,
+            "growth_2_4": 0.5405683813627028,
+            "mean_degree": 6.416666666666667,
+            "reachable_fraction": 1.0
+          },
+          {
+            "k": 6,
+            "growth_2_4": 0.1351260388650448,
+            "mean_degree": 9.708333333333334,
+            "reachable_fraction": 1.0
+          }
+        ]
+      },
+      "max_relative_energy_drift": 0.0006005635323812077,
+      "weight_budget_error": 0.0,
+      "times": [
+        {
+          "time": 5.0,
+          "field_energy": 43.64318787042112,
+          "relationship_kinetic": 29.842918991483963,
+          "effective_neighbors": 16.567408602270042
+        },
+        {
+          "time": 10.0,
+          "field_energy": 19.506643811840096,
+          "relationship_kinetic": 40.220534816595574,
+          "effective_neighbors": 13.621997302293982
+        },
+        {
+          "time": 15.0,
+          "field_energy": 18.270435140231587,
+          "relationship_kinetic": 40.76092363660622,
+          "effective_neighbors": 12.423066451487458
+        },
+        {
+          "time": 20.0,
+          "field_energy": 18.61307965558529,
+          "relationship_kinetic": 40.91319593048294,
+          "effective_neighbors": 11.872673104791835
+        },
+        {
+          "time": 25.0,
+          "field_energy": 18.534737131379885,
+          "relationship_kinetic": 41.26092573125841,
+          "effective_neighbors": 11.54536744488905
+        },
+        {
+          "time": 30.0,
+          "field_energy": 17.342986317072462,
+          "relationship_kinetic": 41.34852889502942,
+          "effective_neighbors": 10.885324997918287
+        }
+      ]
+    }
+  ],
+  "diffusion_times": [
+    0.1,
+    0.316227766,
+    1,
+    3.16227766,
+    10
+  ]
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "seed": 11,
+    "b": 0,
+    "c": 0,
+    "dt": 0.05,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 63866,
+        "components": 166,
+        "largest": 63008,
+        "junctions": 11247,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04505934938788414,
+        "space_counts": [
+          52468,
+          7998,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 800,
+        "components": 8,
+        "largest": 620,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.8328959345817566,
+        "space_counts": [
+          800,
+          398,
+          196,
+          78
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 20,
+        "segments": 428,
+        "components": 3,
+        "largest": 300,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9095332622528076,
+        "space_counts": [
+          428,
+          215,
+          104,
+          45
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 30,
+        "segments": 270,
+        "components": 2,
+        "largest": 216,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9376232624053955,
+        "space_counts": [
+          270,
+          135,
+          62,
+          31
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 40,
+        "segments": 168,
+        "components": 1,
+        "largest": 168,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9578539133071899,
+        "space_counts": [
+          168,
+          84,
+          42,
+          22
+        ],
+        "long_chain_fraction": 1.0
+      }
+    ],
+    "space_slope": 0.9798657412424402,
+    "spacetime_counts": [
+      5934,
+      1654,
+      436,
+      113
+    ],
+    "spacetime_slope": 1.906738994158962,
+    "space_local_slopes": [
+      1.0,
+      1.0,
+      0.932885804141463
+    ],
+    "regime": "relaxation"
+  },
+  {
+    "seed": 11,
+    "b": 0,
+    "c": 0.7,
+    "dt": 0.025,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 63866,
+        "components": 166,
+        "largest": 63008,
+        "junctions": 11247,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04505934938788414,
+        "space_counts": [
+          52468,
+          7998,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 736,
+        "components": 7,
+        "largest": 294,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.8222749829292297,
+        "space_counts": [
+          736,
+          365,
+          186,
+          73
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 20,
+        "segments": 392,
+        "components": 4,
+        "largest": 172,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9015578627586365,
+        "space_counts": [
+          392,
+          197,
+          96,
+          43
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 30,
+        "segments": 224,
+        "components": 3,
+        "largest": 140,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9274134635925293,
+        "space_counts": [
+          224,
+          110,
+          51,
+          27
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 40,
+        "segments": 178,
+        "components": 2,
+        "largest": 122,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9405876398086548,
+        "space_counts": [
+          178,
+          88,
+          46,
+          24
+        ],
+        "long_chain_fraction": 1.0
+      }
+    ],
+    "space_slope": 0.9608182453316026,
+    "spacetime_counts": [
+      5316,
+      1487,
+      409,
+      102
+    ],
+    "spacetime_slope": 1.8973332041024729,
+    "space_local_slopes": [
+      1.0163018123291006,
+      0.9358696625802845,
+      0.9385994553358568
+    ],
+    "regime": "spiral"
+  },
+  {
+    "seed": 11,
+    "b": 0,
+    "c": 0.7,
+    "dt": 0.05,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 63866,
+        "components": 166,
+        "largest": 63008,
+        "junctions": 11247,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04505934938788414,
+        "space_counts": [
+          52468,
+          7998,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 736,
+        "components": 7,
+        "largest": 294,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.8221012949943542,
+        "space_counts": [
+          736,
+          365,
+          186,
+          73
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 20,
+        "segments": 392,
+        "components": 4,
+        "largest": 172,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.901385486125946,
+        "space_counts": [
+          392,
+          197,
+          96,
+          43
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 30,
+        "segments": 224,
+        "components": 3,
+        "largest": 140,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9272407293319702,
+        "space_counts": [
+          224,
+          110,
+          51,
+          27
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 40,
+        "segments": 178,
+        "components": 2,
+        "largest": 122,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9404017329216003,
+        "space_counts": [
+          178,
+          88,
+          46,
+          24
+        ],
+        "long_chain_fraction": 1.0
+      }
+    ],
+    "space_slope": 0.9608182453316026,
+    "spacetime_counts": [
+      5314,
+      1487,
+      409,
+      102
+    ],
+    "spacetime_slope": 1.8971703410667728,
+    "space_local_slopes": [
+      1.0163018123291006,
+      0.9358696625802845,
+      0.9385994553358568
+    ],
+    "regime": "spiral"
+  },
+  {
+    "seed": 22,
+    "b": 0,
+    "c": 0.7,
+    "dt": 0.05,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 64280,
+        "components": 175,
+        "largest": 63418,
+        "junctions": 11519,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04497750103473663,
+        "space_counts": [
+          52595,
+          7999,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 814,
+        "components": 7,
+        "largest": 534,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.8210540413856506,
+        "space_counts": [
+          814,
+          398,
+          187,
+          78
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 20,
+        "segments": 310,
+        "components": 1,
+        "largest": 310,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9169913530349731,
+        "space_counts": [
+          310,
+          155,
+          76,
+          34
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 30,
+        "segments": 220,
+        "components": 1,
+        "largest": 220,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9375835657119751,
+        "space_counts": [
+          220,
+          110,
+          54,
+          26
+        ],
+        "long_chain_fraction": 1.0
+      },
+      {
+        "t": 40,
+        "segments": 154,
+        "components": 1,
+        "largest": 154,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 1.0,
+        "amp": 0.9488669633865356,
+        "space_counts": [
+          154,
+          78,
+          35,
+          17
+        ],
+        "long_chain_fraction": 1.0
+      }
+    ],
+    "space_slope": 1.0694090300250987,
+    "spacetime_counts": [
+      4672,
+      1325,
+      352,
+      84
+    ],
+    "spacetime_slope": 1.930486643400442,
+    "space_local_slopes": [
+      0.9813843218326531,
+      1.156119201917282,
+      1.0418201756946268
+    ],
+    "regime": "spiral"
+  },
+  {
+    "seed": 11,
+    "b": 2,
+    "c": -1.5,
+    "dt": 0.05,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 63866,
+        "components": 166,
+        "largest": 63008,
+        "junctions": 11247,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04505934938788414,
+        "space_counts": [
+          52468,
+          7998,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 826,
+        "components": 3,
+        "largest": 720,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 0.6888619854721549,
+        "amp": 0.5010354518890381,
+        "space_counts": [
+          826,
+          409,
+          202,
+          80
+        ],
+        "long_chain_fraction": 0.5314769975786925
+      },
+      {
+        "t": 20,
+        "segments": 1092,
+        "components": 8,
+        "largest": 608,
+        "junctions": 3,
+        "ends": 0,
+        "overlap": 0.6391184573002755,
+        "amp": 0.4741917848587036,
+        "space_counts": [
+          1089,
+          534,
+          251,
+          93
+        ],
+        "long_chain_fraction": 0.14325068870523416
+      },
+      {
+        "t": 30,
+        "segments": 1028,
+        "components": 7,
+        "largest": 840,
+        "junctions": 1,
+        "ends": 0,
+        "overlap": 0.6153846153846154,
+        "amp": 0.48221147060394287,
+        "space_counts": [
+          1027,
+          509,
+          243,
+          96
+        ],
+        "long_chain_fraction": 0.15579357351509251
+      },
+      {
+        "t": 40,
+        "segments": 910,
+        "components": 7,
+        "largest": 618,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 0.7153846153846154,
+        "amp": 0.47815239429473877,
+        "space_counts": [
+          910,
+          445,
+          213,
+          84
+        ],
+        "long_chain_fraction": 0.310989010989011
+      }
+    ],
+    "space_slope": 1.1375167842549816,
+    "spacetime_counts": [
+      19984,
+      8070,
+      2475,
+      366
+    ],
+    "spacetime_slope": 1.9017713918282577,
+    "space_local_slopes": [
+      1.0320612092322985,
+      1.062951905627922,
+      1.3423921974470778
+    ],
+    "regime": "unstable"
+  },
+  {
+    "seed": 22,
+    "b": 2,
+    "c": -1.5,
+    "dt": 0.05,
+    "n": 40,
+    "rows": [
+      {
+        "t": 0,
+        "segments": 64280,
+        "components": 175,
+        "largest": 63418,
+        "junctions": 11519,
+        "ends": 0,
+        "overlap": null,
+        "amp": 0.04497750103473663,
+        "space_counts": [
+          52595,
+          7999,
+          1000,
+          125
+        ],
+        "long_chain_fraction": 0.0
+      },
+      {
+        "t": 10,
+        "segments": 928,
+        "components": 8,
+        "largest": 230,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 0.6831896551724138,
+        "amp": 0.4672471582889557,
+        "space_counts": [
+          928,
+          466,
+          222,
+          82
+        ],
+        "long_chain_fraction": 0.48060344827586204
+      },
+      {
+        "t": 20,
+        "segments": 1048,
+        "components": 10,
+        "largest": 316,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 0.7166030534351145,
+        "amp": 0.486451655626297,
+        "space_counts": [
+          1048,
+          519,
+          237,
+          89
+        ],
+        "long_chain_fraction": 0.2681297709923664
+      },
+      {
+        "t": 30,
+        "segments": 926,
+        "components": 9,
+        "largest": 418,
+        "junctions": 0,
+        "ends": 0,
+        "overlap": 0.7505399568034558,
+        "amp": 0.4805416464805603,
+        "space_counts": [
+          926,
+          467,
+          226,
+          87
+        ],
+        "long_chain_fraction": 0.2602591792656587
+      },
+      {
+        "t": 40,
+        "segments": 992,
+        "components": 8,
+        "largest": 350,
+        "junctions": 1,
+        "ends": 0,
+        "overlap": 0.7739656912209889,
+        "amp": 0.485174298286438,
+        "space_counts": [
+          991,
+          481,
+          226,
+          90
+        ],
+        "long_chain_fraction": 0.3329969727547931
+      }
+    ],
+    "space_slope": 1.1472378573925317,
+    "spacetime_counts": [
+      21468,
+      8537,
+      2582,
+      371
+    ],
+    "spacetime_slope": 1.9289114567083354,
+    "space_local_slopes": [
+      1.0428481634164464,
+      1.0897141213548542,
+      1.328325866085513
+    ],
+    "regime": "unstable"
+  }
+]

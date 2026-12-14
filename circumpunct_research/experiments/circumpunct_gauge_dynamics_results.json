@@ -1,0 +1,150 @@
+{
+  "random_gauge_tests": [
+    {
+      "n": 5,
+      "d": 2,
+      "vertices": 25,
+      "edges": 50,
+      "faces": 25,
+      "invariant_error": 1.7763568394002505e-15,
+      "relative_energy_error": 2.023195722881945e-16,
+      "force_error": 3.1086244689504383e-15
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "vertices": 64,
+      "edges": 192,
+      "faces": 192,
+      "invariant_error": 2.220446049250313e-15,
+      "relative_energy_error": 2.7858408418093365e-16,
+      "force_error": 5.329070518200751e-15
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "vertices": 512,
+      "edges": 1536,
+      "faces": 1536,
+      "invariant_error": 3.1086244689504383e-15,
+      "relative_energy_error": 2.7734765505775905e-16,
+      "force_error": 5.773159728050814e-15
+    }
+  ],
+  "dynamics": [
+    {
+      "n": 5,
+      "d": 2,
+      "coarse": {
+        "relative_energy_error": 0.00024721869062861035,
+        "gauss_drift": 3.885780586188048e-15,
+        "gauss_initial_max": 0.0
+      },
+      "fine": {
+        "relative_energy_error": 6.18116291688703e-05,
+        "gauss_drift": 6.161737786669619e-15,
+        "gauss_initial_max": 0.0
+      },
+      "gauge_equivariance_error": 1.1046719095020308e-14,
+      "boundary_charge_plus_flux": 1.9984014443252818e-15
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "coarse": {
+        "relative_energy_error": 0.00029584437766363774,
+        "gauss_drift": 4.551914400963142e-15,
+        "gauss_initial_max": 0.0
+      },
+      "fine": {
+        "relative_energy_error": 7.397609011425259e-05,
+        "gauss_drift": 1.021405182655144e-14,
+        "gauss_initial_max": 0.0
+      },
+      "gauge_equivariance_error": 1.4876988529977098e-14,
+      "boundary_charge_plus_flux": 6.661338147750939e-15
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "coarse": {
+        "relative_energy_error": 0.0003979247129835773,
+        "gauss_drift": 7.382983113757291e-15,
+        "gauss_initial_max": 0.0
+      },
+      "fine": {
+        "relative_energy_error": 9.956802763271128e-05,
+        "gauss_drift": 1.0769163338864018e-14,
+        "gauss_initial_max": 0.0
+      },
+      "gauge_equivariance_error": 1.9317880628477724e-14,
+      "boundary_charge_plus_flux": 2.2648549702353193e-14
+    }
+  ],
+  "dispersion": [
+    {
+      "n": 8,
+      "omega_lattice": 0.7653668647301796,
+      "omega_over_k": 0.9744953584044327,
+      "relative_dispersion_error": 0.025504641595567312,
+      "mode_residuals": [
+        9.549155667304652e-17,
+        9.549155667304652e-17
+      ],
+      "divergence_errors": [
+        0.0,
+        0.0
+      ],
+      "numerical_frequencies": [
+        0.7653668647301796,
+        0.7653668647301796
+      ]
+    },
+    {
+      "n": 16,
+      "omega_lattice": 0.3901806440322565,
+      "omega_over_k": 0.9935868511442058,
+      "relative_dispersion_error": 0.006413148855794248,
+      "mode_residuals": [
+        4.338823874958934e-16,
+        4.338823874958934e-16
+      ],
+      "divergence_errors": [
+        0.0,
+        0.0
+      ],
+      "numerical_frequencies": [
+        0.39018064403225616,
+        0.39018064403225616
+      ]
+    },
+    {
+      "n": 32,
+      "omega_lattice": 0.1960342806591212,
+      "omega_over_k": 0.9983943930356184,
+      "relative_dispersion_error": 0.0016056069643816118
+    },
+    {
+      "n": 64,
+      "omega_lattice": 0.09813534865483603,
+      "omega_over_k": 0.9995984531496791,
+      "relative_dispersion_error": 0.00040154685032089965
+    },
+    {
+      "n": 128,
+      "omega_lattice": 0.049082457045824576,
+      "omega_over_k": 0.9998996042161418,
+      "relative_dispersion_error": 0.00010039578385823145
+    }
+  ],
+  "nonzero_gauss_sector": {
+    "relative_energy_error": 0.0002586521408958209,
+    "gauss_drift": 1.6653345369377348e-15,
+    "gauss_initial_max": 1.0
+  },
+  "tetrahedron": {
+    "curl_gradient_max": 0.0,
+    "closed_surface_boundary_max": 0.0
+  },
+  "recursive_flux_max_error": 2.220446049250313e-15
+}

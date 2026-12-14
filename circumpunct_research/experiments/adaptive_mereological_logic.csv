@@ -1,0 +1,1801 @@
+seed,system,task_family,target_mask,solved,first_candidate,module_formula_size,total_candidates,distinct_functions
+0,NAND only,Compositional,35978,1,37899,8,200000,13195
+0,NAND only,Compositional,36584,0,,,200000,13195
+0,NAND only,Compositional,38310,0,,,200000,13195
+0,NAND only,Compositional,39530,0,,,200000,13195
+0,NAND only,Compositional,39590,0,,,200000,13195
+0,NAND only,Compositional,40134,0,,,200000,13195
+0,NAND only,Compositional,41900,1,90624,9,200000,13195
+0,NAND only,Compositional,42342,0,,,200000,13195
+0,NAND only,Compositional,42582,0,,,200000,13195
+0,NAND only,Compositional,42650,0,,,200000,13195
+0,NAND only,Compositional,43208,1,19490,7,200000,13195
+0,NAND only,Compositional,43244,1,796,5,200000,13195
+0,NAND only,Compositional,43370,0,,,200000,13195
+0,NAND only,Compositional,43430,0,,,200000,13195
+0,NAND only,Compositional,43752,0,,,200000,13195
+0,NAND only,Compositional,44192,1,2789,6,200000,13195
+0,NAND only,Compositional,44202,1,36418,8,200000,13195
+0,NAND only,Compositional,46290,0,,,200000,13195
+0,NAND only,Compositional,47240,1,3047,6,200000,13195
+0,NAND only,Compositional,47784,0,,,200000,13195
+0,NAND only,Compositional,47792,1,1530,5,200000,13195
+0,NAND only,Compositional,48450,0,,,200000,13195
+0,NAND only,Compositional,48660,1,111043,9,200000,13195
+0,NAND only,Compositional,50844,0,,,200000,13195
+0,NAND only,Compositional,51612,0,,,200000,13195
+0,NAND only,Compositional,51654,0,,,200000,13195
+0,NAND only,Compositional,51884,0,,,200000,13195
+0,NAND only,Compositional,51962,1,6123,6,200000,13195
+0,NAND only,Compositional,52384,1,3578,6,200000,13195
+0,NAND only,Compositional,53880,0,,,200000,13195
+0,NAND only,Compositional,55432,1,3012,6,200000,13195
+0,NAND only,Compositional,55524,0,,,200000,13195
+0,NAND only,Compositional,55752,1,37303,8,200000,13195
+0,NAND only,Compositional,56520,0,,,200000,13195
+0,NAND only,Compositional,57540,1,101806,9,200000,13195
+0,NAND only,Compositional,57780,0,,,200000,13195
+0,NAND only,Compositional,58040,0,,,200000,13195
+0,NAND only,Compositional,58608,1,36058,8,200000,13195
+0,NAND only,Compositional,59160,0,,,200000,13195
+0,NAND only,Compositional,59596,1,38112,8,200000,13195
+0,NAND only,Compositional,59632,1,36898,8,200000,13195
+0,NAND only,Compositional,60690,0,,,200000,13195
+0,NAND only,Compositional,60744,0,,,200000,13195
+0,NAND only,Compositional,61154,1,12286,7,200000,13195
+0,NAND only,Compositional,61226,1,5171,6,200000,13195
+0,NAND only,Compositional,61312,1,40696,8,200000,13195
+0,NAND only,Compositional,61954,1,20125,7,200000,13195
+0,NAND only,Compositional,62700,1,14183,7,200000,13195
+0,NAND only,Compositional,63712,1,91727,9,200000,13195
+0,NAND only,Compositional,63888,0,,,200000,13195
+0,NAND only,Compositional,64068,1,46420,8,200000,13195
+0,NAND only,Compositional,64192,1,3784,6,200000,13195
+0,NAND only,Compositional,64384,1,38792,8,200000,13195
+0,NAND only,Compositional,64672,1,2891,6,200000,13195
+0,NAND only,Compositional,64896,1,38248,8,200000,13195
+0,NAND only,Compositional,64936,1,13845,7,200000,13195
+0,NAND only,Compositional,65032,0,,,200000,13195
+0,NAND only,Compositional,65088,0,,,200000,13195
+0,NAND only,Compositional,65152,1,96867,9,200000,13195
+0,NAND only,Compositional,65220,1,45876,8,200000,13195
+0,NAND only,Uniform random,3204,0,,,200000,13195
+0,NAND only,Uniform random,3655,0,,,200000,13195
+0,NAND only,Uniform random,3968,1,162869,9,200000,13195
+0,NAND only,Uniform random,4340,0,,,200000,13195
+0,NAND only,Uniform random,5951,1,26031,7,200000,13195
+0,NAND only,Uniform random,7545,0,,,200000,13195
+0,NAND only,Uniform random,9190,0,,,200000,13195
+0,NAND only,Uniform random,11558,0,,,200000,13195
+0,NAND only,Uniform random,14077,0,,,200000,13195
+0,NAND only,Uniform random,16780,0,,,200000,13195
+0,NAND only,Uniform random,22925,0,,,200000,13195
+0,NAND only,Uniform random,23083,0,,,200000,13195
+0,NAND only,Uniform random,23177,0,,,200000,13195
+0,NAND only,Uniform random,23363,0,,,200000,13195
+0,NAND only,Uniform random,24243,0,,,200000,13195
+0,NAND only,Uniform random,26790,0,,,200000,13195
+0,NAND only,Uniform random,27834,0,,,200000,13195
+0,NAND only,Uniform random,28069,0,,,200000,13195
+0,NAND only,Uniform random,29498,0,,,200000,13195
+0,NAND only,Uniform random,29566,0,,,200000,13195
+0,NAND only,Uniform random,29662,0,,,200000,13195
+0,NAND only,Uniform random,30359,0,,,200000,13195
+0,NAND only,Uniform random,32232,0,,,200000,13195
+0,NAND only,Uniform random,32346,0,,,200000,13195
+0,NAND only,Uniform random,33314,0,,,200000,13195
+0,NAND only,Uniform random,33482,0,,,200000,13195
+0,NAND only,Uniform random,34343,0,,,200000,13195
+0,NAND only,Uniform random,34565,0,,,200000,13195
+0,NAND only,Uniform random,36791,0,,,200000,13195
+0,NAND only,Uniform random,37374,0,,,200000,13195
+0,NAND only,Uniform random,37775,1,142973,9,200000,13195
+0,NAND only,Uniform random,38327,1,136303,9,200000,13195
+0,NAND only,Uniform random,38593,0,,,200000,13195
+0,NAND only,Uniform random,39190,0,,,200000,13195
+0,NAND only,Uniform random,40159,1,116765,9,200000,13195
+0,NAND only,Uniform random,40884,0,,,200000,13195
+0,NAND only,Uniform random,42905,0,,,200000,13195
+0,NAND only,Uniform random,43094,0,,,200000,13195
+0,NAND only,Uniform random,43366,0,,,200000,13195
+0,NAND only,Uniform random,44245,0,,,200000,13195
+0,NAND only,Uniform random,44861,0,,,200000,13195
+0,NAND only,Uniform random,49139,1,33341,8,200000,13195
+0,NAND only,Uniform random,49428,0,,,200000,13195
+0,NAND only,Uniform random,50661,1,41449,8,200000,13195
+0,NAND only,Uniform random,52614,0,,,200000,13195
+0,NAND only,Uniform random,52852,0,,,200000,13195
+0,NAND only,Uniform random,52871,0,,,200000,13195
+0,NAND only,Uniform random,53255,0,,,200000,13195
+0,NAND only,Uniform random,54402,0,,,200000,13195
+0,NAND only,Uniform random,55467,0,,,200000,13195
+0,NAND only,Uniform random,55807,1,29181,8,200000,13195
+0,NAND only,Uniform random,58238,0,,,200000,13195
+0,NAND only,Uniform random,59772,0,,,200000,13195
+0,NAND only,Uniform random,60526,1,158093,9,200000,13195
+0,NAND only,Uniform random,60632,0,,,200000,13195
+0,NAND only,Uniform random,63084,0,,,200000,13195
+0,NAND only,Uniform random,63600,1,6210,6,200000,13195
+0,NAND only,Uniform random,63821,0,,,200000,13195
+0,NAND only,Uniform random,64586,0,,,200000,13195
+0,NAND only,Uniform random,64966,0,,,200000,13195
+0,Learned library,Compositional,35978,1,2678,2,200000,10777
+0,Learned library,Compositional,36584,1,2265,2,200000,10777
+0,Learned library,Compositional,38310,1,294,2,200000,10777
+0,Learned library,Compositional,39530,1,798,2,200000,10777
+0,Learned library,Compositional,39590,1,470,2,200000,10777
+0,Learned library,Compositional,40134,1,486,2,200000,10777
+0,Learned library,Compositional,41900,1,6001,2,200000,10777
+0,Learned library,Compositional,42342,1,958,2,200000,10777
+0,Learned library,Compositional,42582,1,978,2,200000,10777
+0,Learned library,Compositional,42650,1,466,2,200000,10777
+0,Learned library,Compositional,43208,1,2713,2,200000,10777
+0,Learned library,Compositional,43244,1,2089,2,200000,10777
+0,Learned library,Compositional,43370,1,462,2,200000,10777
+0,Learned library,Compositional,43430,1,806,2,200000,10777
+0,Learned library,Compositional,43752,1,1447,2,200000,10777
+0,Learned library,Compositional,44192,1,5992,2,200000,10777
+0,Learned library,Compositional,44202,1,2954,2,200000,10777
+0,Learned library,Compositional,46290,1,450,2,200000,10777
+0,Learned library,Compositional,47240,1,6213,2,200000,10777
+0,Learned library,Compositional,47784,1,1252,2,200000,10777
+0,Learned library,Compositional,47792,1,2504,2,200000,10777
+0,Learned library,Compositional,48450,1,670,2,200000,10777
+0,Learned library,Compositional,48660,1,6281,2,200000,10777
+0,Learned library,Compositional,50844,1,481,2,200000,10777
+0,Learned library,Compositional,51612,1,353,2,200000,10777
+0,Learned library,Compositional,51654,1,950,2,200000,10777
+0,Learned library,Compositional,51884,1,1681,2,200000,10777
+0,Learned library,Compositional,51962,1,3214,2,200000,10777
+0,Learned library,Compositional,52384,1,5720,2,200000,10777
+0,Learned library,Compositional,53880,1,769,2,200000,10777
+0,Learned library,Compositional,55432,1,6371,2,200000,10777
+0,Learned library,Compositional,55524,1,1444,2,200000,10777
+0,Learned library,Compositional,55752,1,6364,2,200000,10777
+0,Learned library,Compositional,56520,1,1213,2,200000,10777
+0,Learned library,Compositional,57540,1,2177,2,200000,10777
+0,Learned library,Compositional,57780,1,764,2,200000,10777
+0,Learned library,Compositional,58040,1,1465,2,200000,10777
+0,Learned library,Compositional,58608,1,2884,2,200000,10777
+0,Learned library,Compositional,59160,1,668,2,200000,10777
+0,Learned library,Compositional,59596,1,1393,2,200000,10777
+0,Learned library,Compositional,59632,1,1405,2,200000,10777
+0,Learned library,Compositional,60690,1,574,2,200000,10777
+0,Learned library,Compositional,60744,1,1196,2,200000,10777
+0,Learned library,Compositional,61154,1,3294,2,200000,10777
+0,Learned library,Compositional,61226,1,2526,2,200000,10777
+0,Learned library,Compositional,61312,1,1221,2,200000,10777
+0,Learned library,Compositional,61954,1,5860,2,200000,10777
+0,Learned library,Compositional,62700,1,2209,2,200000,10777
+0,Learned library,Compositional,63712,1,1150,2,200000,10777
+0,Learned library,Compositional,63888,1,2415,2,200000,10777
+0,Learned library,Compositional,64068,1,6298,2,200000,10777
+0,Learned library,Compositional,64192,1,1123,2,200000,10777
+0,Learned library,Compositional,64384,1,1148,2,200000,10777
+0,Learned library,Compositional,64672,1,1131,2,200000,10777
+0,Learned library,Compositional,64896,1,1165,2,200000,10777
+0,Learned library,Compositional,64936,1,3535,2,200000,10777
+0,Learned library,Compositional,65032,1,1226,2,200000,10777
+0,Learned library,Compositional,65088,1,1156,2,200000,10777
+0,Learned library,Compositional,65152,1,1136,2,200000,10777
+0,Learned library,Compositional,65220,1,2749,2,200000,10777
+0,Learned library,Uniform random,3204,0,,,200000,10777
+0,Learned library,Uniform random,3655,0,,,200000,10777
+0,Learned library,Uniform random,3968,0,,,200000,10777
+0,Learned library,Uniform random,4340,1,80725,3,200000,10777
+0,Learned library,Uniform random,5951,1,75199,3,200000,10777
+0,Learned library,Uniform random,7545,0,,,200000,10777
+0,Learned library,Uniform random,9190,0,,,200000,10777
+0,Learned library,Uniform random,11558,0,,,200000,10777
+0,Learned library,Uniform random,14077,0,,,200000,10777
+0,Learned library,Uniform random,16780,0,,,200000,10777
+0,Learned library,Uniform random,22925,0,,,200000,10777
+0,Learned library,Uniform random,23083,0,,,200000,10777
+0,Learned library,Uniform random,23177,0,,,200000,10777
+0,Learned library,Uniform random,23363,0,,,200000,10777
+0,Learned library,Uniform random,24243,0,,,200000,10777
+0,Learned library,Uniform random,26790,0,,,200000,10777
+0,Learned library,Uniform random,27834,0,,,200000,10777
+0,Learned library,Uniform random,28069,0,,,200000,10777
+0,Learned library,Uniform random,29498,0,,,200000,10777
+0,Learned library,Uniform random,29566,0,,,200000,10777
+0,Learned library,Uniform random,29662,0,,,200000,10777
+0,Learned library,Uniform random,30359,0,,,200000,10777
+0,Learned library,Uniform random,32232,0,,,200000,10777
+0,Learned library,Uniform random,32346,0,,,200000,10777
+0,Learned library,Uniform random,33314,1,18754,3,200000,10777
+0,Learned library,Uniform random,33482,0,,,200000,10777
+0,Learned library,Uniform random,34343,0,,,200000,10777
+0,Learned library,Uniform random,34565,0,,,200000,10777
+0,Learned library,Uniform random,36791,0,,,200000,10777
+0,Learned library,Uniform random,37374,0,,,200000,10777
+0,Learned library,Uniform random,37775,0,,,200000,10777
+0,Learned library,Uniform random,38327,1,111750,3,200000,10777
+0,Learned library,Uniform random,38593,0,,,200000,10777
+0,Learned library,Uniform random,39190,0,,,200000,10777
+0,Learned library,Uniform random,40159,1,35015,3,200000,10777
+0,Learned library,Uniform random,40884,0,,,200000,10777
+0,Learned library,Uniform random,42905,0,,,200000,10777
+0,Learned library,Uniform random,43094,0,,,200000,10777
+0,Learned library,Uniform random,43366,1,8566,3,200000,10777
+0,Learned library,Uniform random,44245,0,,,200000,10777
+0,Learned library,Uniform random,44861,0,,,200000,10777
+0,Learned library,Uniform random,49139,0,,,200000,10777
+0,Learned library,Uniform random,49428,0,,,200000,10777
+0,Learned library,Uniform random,50661,0,,,200000,10777
+0,Learned library,Uniform random,52614,0,,,200000,10777
+0,Learned library,Uniform random,52852,0,,,200000,10777
+0,Learned library,Uniform random,52871,0,,,200000,10777
+0,Learned library,Uniform random,53255,0,,,200000,10777
+0,Learned library,Uniform random,54402,0,,,200000,10777
+0,Learned library,Uniform random,55467,0,,,200000,10777
+0,Learned library,Uniform random,55807,0,,,200000,10777
+0,Learned library,Uniform random,58238,0,,,200000,10777
+0,Learned library,Uniform random,59772,0,,,200000,10777
+0,Learned library,Uniform random,60526,0,,,200000,10777
+0,Learned library,Uniform random,60632,1,56524,3,200000,10777
+0,Learned library,Uniform random,63084,0,,,200000,10777
+0,Learned library,Uniform random,63600,1,1935,2,200000,10777
+0,Learned library,Uniform random,63821,0,,,200000,10777
+0,Learned library,Uniform random,64586,0,,,200000,10777
+0,Learned library,Uniform random,64966,0,,,200000,10777
+0,Untrained library,Compositional,35978,1,141762,3,200000,11792
+0,Untrained library,Compositional,36584,0,,,200000,11792
+0,Untrained library,Compositional,38310,0,,,200000,11792
+0,Untrained library,Compositional,39530,0,,,200000,11792
+0,Untrained library,Compositional,39590,0,,,200000,11792
+0,Untrained library,Compositional,40134,0,,,200000,11792
+0,Untrained library,Compositional,41900,1,132990,3,200000,11792
+0,Untrained library,Compositional,42342,0,,,200000,11792
+0,Untrained library,Compositional,42582,0,,,200000,11792
+0,Untrained library,Compositional,42650,0,,,200000,11792
+0,Untrained library,Compositional,43208,0,,,200000,11792
+0,Untrained library,Compositional,43244,1,5208,2,200000,11792
+0,Untrained library,Compositional,43370,0,,,200000,11792
+0,Untrained library,Compositional,43430,1,149608,3,200000,11792
+0,Untrained library,Compositional,43752,0,,,200000,11792
+0,Untrained library,Compositional,44192,1,108419,3,200000,11792
+0,Untrained library,Compositional,44202,1,47675,3,200000,11792
+0,Untrained library,Compositional,46290,0,,,200000,11792
+0,Untrained library,Compositional,47240,1,107128,3,200000,11792
+0,Untrained library,Compositional,47784,0,,,200000,11792
+0,Untrained library,Compositional,47792,1,5203,2,200000,11792
+0,Untrained library,Compositional,48450,0,,,200000,11792
+0,Untrained library,Compositional,48660,1,148763,3,200000,11792
+0,Untrained library,Compositional,50844,0,,,200000,11792
+0,Untrained library,Compositional,51612,1,137770,3,200000,11792
+0,Untrained library,Compositional,51654,1,137180,3,200000,11792
+0,Untrained library,Compositional,51884,0,,,200000,11792
+0,Untrained library,Compositional,51962,1,14934,2,200000,11792
+0,Untrained library,Compositional,52384,1,72164,3,200000,11792
+0,Untrained library,Compositional,53880,0,,,200000,11792
+0,Untrained library,Compositional,55432,1,110857,3,200000,11792
+0,Untrained library,Compositional,55524,0,,,200000,11792
+0,Untrained library,Compositional,55752,1,51349,3,200000,11792
+0,Untrained library,Compositional,56520,0,,,200000,11792
+0,Untrained library,Compositional,57540,0,,,200000,11792
+0,Untrained library,Compositional,57780,1,128598,3,200000,11792
+0,Untrained library,Compositional,58040,0,,,200000,11792
+0,Untrained library,Compositional,58608,1,17911,3,200000,11792
+0,Untrained library,Compositional,59160,0,,,200000,11792
+0,Untrained library,Compositional,59596,0,,,200000,11792
+0,Untrained library,Compositional,59632,0,,,200000,11792
+0,Untrained library,Compositional,60690,1,119529,3,200000,11792
+0,Untrained library,Compositional,60744,0,,,200000,11792
+0,Untrained library,Compositional,61154,1,54117,3,200000,11792
+0,Untrained library,Compositional,61226,1,24240,3,200000,11792
+0,Untrained library,Compositional,61312,0,,,200000,11792
+0,Untrained library,Compositional,61954,1,9296,2,200000,11792
+0,Untrained library,Compositional,62700,0,,,200000,11792
+0,Untrained library,Compositional,63712,0,,,200000,11792
+0,Untrained library,Compositional,63888,0,,,200000,11792
+0,Untrained library,Compositional,64068,1,49115,3,200000,11792
+0,Untrained library,Compositional,64192,1,120664,3,200000,11792
+0,Untrained library,Compositional,64384,0,,,200000,11792
+0,Untrained library,Compositional,64672,1,121708,3,200000,11792
+0,Untrained library,Compositional,64896,0,,,200000,11792
+0,Untrained library,Compositional,64936,1,24346,3,200000,11792
+0,Untrained library,Compositional,65032,0,,,200000,11792
+0,Untrained library,Compositional,65088,0,,,200000,11792
+0,Untrained library,Compositional,65152,0,,,200000,11792
+0,Untrained library,Compositional,65220,1,120824,3,200000,11792
+0,Untrained library,Uniform random,3204,0,,,200000,11792
+0,Untrained library,Uniform random,3655,0,,,200000,11792
+0,Untrained library,Uniform random,3968,0,,,200000,11792
+0,Untrained library,Uniform random,4340,0,,,200000,11792
+0,Untrained library,Uniform random,5951,0,,,200000,11792
+0,Untrained library,Uniform random,7545,0,,,200000,11792
+0,Untrained library,Uniform random,9190,0,,,200000,11792
+0,Untrained library,Uniform random,11558,0,,,200000,11792
+0,Untrained library,Uniform random,14077,0,,,200000,11792
+0,Untrained library,Uniform random,16780,0,,,200000,11792
+0,Untrained library,Uniform random,22925,0,,,200000,11792
+0,Untrained library,Uniform random,23083,0,,,200000,11792
+0,Untrained library,Uniform random,23177,0,,,200000,11792
+0,Untrained library,Uniform random,23363,0,,,200000,11792
+0,Untrained library,Uniform random,24243,0,,,200000,11792
+0,Untrained library,Uniform random,26790,0,,,200000,11792
+0,Untrained library,Uniform random,27834,0,,,200000,11792
+0,Untrained library,Uniform random,28069,0,,,200000,11792
+0,Untrained library,Uniform random,29498,0,,,200000,11792
+0,Untrained library,Uniform random,29566,0,,,200000,11792
+0,Untrained library,Uniform random,29662,0,,,200000,11792
+0,Untrained library,Uniform random,30359,0,,,200000,11792
+0,Untrained library,Uniform random,32232,0,,,200000,11792
+0,Untrained library,Uniform random,32346,0,,,200000,11792
+0,Untrained library,Uniform random,33314,1,29872,3,200000,11792
+0,Untrained library,Uniform random,33482,0,,,200000,11792
+0,Untrained library,Uniform random,34343,0,,,200000,11792
+0,Untrained library,Uniform random,34565,0,,,200000,11792
+0,Untrained library,Uniform random,36791,0,,,200000,11792
+0,Untrained library,Uniform random,37374,0,,,200000,11792
+0,Untrained library,Uniform random,37775,0,,,200000,11792
+0,Untrained library,Uniform random,38327,0,,,200000,11792
+0,Untrained library,Uniform random,38593,0,,,200000,11792
+0,Untrained library,Uniform random,39190,0,,,200000,11792
+0,Untrained library,Uniform random,40159,0,,,200000,11792
+0,Untrained library,Uniform random,40884,0,,,200000,11792
+0,Untrained library,Uniform random,42905,0,,,200000,11792
+0,Untrained library,Uniform random,43094,0,,,200000,11792
+0,Untrained library,Uniform random,43366,1,15838,2,200000,11792
+0,Untrained library,Uniform random,44245,0,,,200000,11792
+0,Untrained library,Uniform random,44861,0,,,200000,11792
+0,Untrained library,Uniform random,49139,1,121614,3,200000,11792
+0,Untrained library,Uniform random,49428,0,,,200000,11792
+0,Untrained library,Uniform random,50661,1,20091,3,200000,11792
+0,Untrained library,Uniform random,52614,0,,,200000,11792
+0,Untrained library,Uniform random,52852,0,,,200000,11792
+0,Untrained library,Uniform random,52871,0,,,200000,11792
+0,Untrained library,Uniform random,53255,1,25190,3,200000,11792
+0,Untrained library,Uniform random,54402,0,,,200000,11792
+0,Untrained library,Uniform random,55467,0,,,200000,11792
+0,Untrained library,Uniform random,55807,1,47467,3,200000,11792
+0,Untrained library,Uniform random,58238,0,,,200000,11792
+0,Untrained library,Uniform random,59772,0,,,200000,11792
+0,Untrained library,Uniform random,60526,0,,,200000,11792
+0,Untrained library,Uniform random,60632,0,,,200000,11792
+0,Untrained library,Uniform random,63084,0,,,200000,11792
+0,Untrained library,Uniform random,63600,0,,,200000,11792
+0,Untrained library,Uniform random,63821,0,,,200000,11792
+0,Untrained library,Uniform random,64586,0,,,200000,11792
+0,Untrained library,Uniform random,64966,1,126300,3,200000,11792
+1,NAND only,Compositional,35978,1,51347,8,200000,13223
+1,NAND only,Compositional,36584,0,,,200000,13223
+1,NAND only,Compositional,38310,0,,,200000,13223
+1,NAND only,Compositional,39530,0,,,200000,13223
+1,NAND only,Compositional,39590,0,,,200000,13223
+1,NAND only,Compositional,40134,0,,,200000,13223
+1,NAND only,Compositional,41900,1,156004,9,200000,13223
+1,NAND only,Compositional,42342,0,,,200000,13223
+1,NAND only,Compositional,42582,0,,,200000,13223
+1,NAND only,Compositional,42650,0,,,200000,13223
+1,NAND only,Compositional,43208,1,9671,7,200000,13223
+1,NAND only,Compositional,43244,1,2206,5,200000,13223
+1,NAND only,Compositional,43370,0,,,200000,13223
+1,NAND only,Compositional,43430,0,,,200000,13223
+1,NAND only,Compositional,43752,0,,,200000,13223
+1,NAND only,Compositional,44192,1,3448,6,200000,13223
+1,NAND only,Compositional,44202,1,46607,8,200000,13223
+1,NAND only,Compositional,46290,0,,,200000,13223
+1,NAND only,Compositional,47240,1,3113,6,200000,13223
+1,NAND only,Compositional,47784,0,,,200000,13223
+1,NAND only,Compositional,47792,1,2000,5,200000,13223
+1,NAND only,Compositional,48450,0,,,200000,13223
+1,NAND only,Compositional,48660,1,148775,9,200000,13223
+1,NAND only,Compositional,50844,0,,,200000,13223
+1,NAND only,Compositional,51612,0,,,200000,13223
+1,NAND only,Compositional,51654,0,,,200000,13223
+1,NAND only,Compositional,51884,0,,,200000,13223
+1,NAND only,Compositional,51962,1,7420,6,200000,13223
+1,NAND only,Compositional,52384,1,3773,6,200000,13223
+1,NAND only,Compositional,53880,0,,,200000,13223
+1,NAND only,Compositional,55432,1,2953,6,200000,13223
+1,NAND only,Compositional,55524,0,,,200000,13223
+1,NAND only,Compositional,55752,1,51223,8,200000,13223
+1,NAND only,Compositional,56520,0,,,200000,13223
+1,NAND only,Compositional,57540,1,163751,9,200000,13223
+1,NAND only,Compositional,57780,0,,,200000,13223
+1,NAND only,Compositional,58040,0,,,200000,13223
+1,NAND only,Compositional,58608,1,47966,8,200000,13223
+1,NAND only,Compositional,59160,0,,,200000,13223
+1,NAND only,Compositional,59596,1,51553,8,200000,13223
+1,NAND only,Compositional,59632,1,53225,8,200000,13223
+1,NAND only,Compositional,60690,0,,,200000,13223
+1,NAND only,Compositional,60744,0,,,200000,13223
+1,NAND only,Compositional,61154,1,22975,7,200000,13223
+1,NAND only,Compositional,61226,1,7176,6,200000,13223
+1,NAND only,Compositional,61312,1,50082,8,200000,13223
+1,NAND only,Compositional,61954,1,13909,7,200000,13223
+1,NAND only,Compositional,62700,1,11125,7,200000,13223
+1,NAND only,Compositional,63712,1,154709,9,200000,13223
+1,NAND only,Compositional,63888,0,,,200000,13223
+1,NAND only,Compositional,64068,1,50143,8,200000,13223
+1,NAND only,Compositional,64192,1,2775,6,200000,13223
+1,NAND only,Compositional,64384,1,50338,8,200000,13223
+1,NAND only,Compositional,64672,1,3385,6,200000,13223
+1,NAND only,Compositional,64896,1,55702,8,200000,13223
+1,NAND only,Compositional,64936,1,26669,7,200000,13223
+1,NAND only,Compositional,65032,0,,,200000,13223
+1,NAND only,Compositional,65088,0,,,200000,13223
+1,NAND only,Compositional,65152,1,149171,9,200000,13223
+1,NAND only,Compositional,65220,1,50396,8,200000,13223
+1,NAND only,Uniform random,3204,0,,,200000,13223
+1,NAND only,Uniform random,3655,0,,,200000,13223
+1,NAND only,Uniform random,3968,1,81375,9,200000,13223
+1,NAND only,Uniform random,4340,0,,,200000,13223
+1,NAND only,Uniform random,5951,1,19211,7,200000,13223
+1,NAND only,Uniform random,7545,0,,,200000,13223
+1,NAND only,Uniform random,9190,0,,,200000,13223
+1,NAND only,Uniform random,11558,0,,,200000,13223
+1,NAND only,Uniform random,14077,0,,,200000,13223
+1,NAND only,Uniform random,16780,0,,,200000,13223
+1,NAND only,Uniform random,22925,0,,,200000,13223
+1,NAND only,Uniform random,23083,0,,,200000,13223
+1,NAND only,Uniform random,23177,0,,,200000,13223
+1,NAND only,Uniform random,23363,0,,,200000,13223
+1,NAND only,Uniform random,24243,0,,,200000,13223
+1,NAND only,Uniform random,26790,0,,,200000,13223
+1,NAND only,Uniform random,27834,0,,,200000,13223
+1,NAND only,Uniform random,28069,0,,,200000,13223
+1,NAND only,Uniform random,29498,0,,,200000,13223
+1,NAND only,Uniform random,29566,0,,,200000,13223
+1,NAND only,Uniform random,29662,0,,,200000,13223
+1,NAND only,Uniform random,30359,0,,,200000,13223
+1,NAND only,Uniform random,32232,0,,,200000,13223
+1,NAND only,Uniform random,32346,0,,,200000,13223
+1,NAND only,Uniform random,33314,0,,,200000,13223
+1,NAND only,Uniform random,33482,0,,,200000,13223
+1,NAND only,Uniform random,34343,0,,,200000,13223
+1,NAND only,Uniform random,34565,0,,,200000,13223
+1,NAND only,Uniform random,36791,0,,,200000,13223
+1,NAND only,Uniform random,37374,0,,,200000,13223
+1,NAND only,Uniform random,37775,1,138740,9,200000,13223
+1,NAND only,Uniform random,38327,1,123365,9,200000,13223
+1,NAND only,Uniform random,38593,0,,,200000,13223
+1,NAND only,Uniform random,39190,0,,,200000,13223
+1,NAND only,Uniform random,40159,1,134585,9,200000,13223
+1,NAND only,Uniform random,40884,0,,,200000,13223
+1,NAND only,Uniform random,42905,0,,,200000,13223
+1,NAND only,Uniform random,43094,0,,,200000,13223
+1,NAND only,Uniform random,43366,0,,,200000,13223
+1,NAND only,Uniform random,44245,0,,,200000,13223
+1,NAND only,Uniform random,44861,0,,,200000,13223
+1,NAND only,Uniform random,49139,1,32641,8,200000,13223
+1,NAND only,Uniform random,49428,0,,,200000,13223
+1,NAND only,Uniform random,50661,1,57494,8,200000,13223
+1,NAND only,Uniform random,52614,0,,,200000,13223
+1,NAND only,Uniform random,52852,0,,,200000,13223
+1,NAND only,Uniform random,52871,0,,,200000,13223
+1,NAND only,Uniform random,53255,0,,,200000,13223
+1,NAND only,Uniform random,54402,0,,,200000,13223
+1,NAND only,Uniform random,55467,0,,,200000,13223
+1,NAND only,Uniform random,55807,1,29057,8,200000,13223
+1,NAND only,Uniform random,58238,0,,,200000,13223
+1,NAND only,Uniform random,59772,0,,,200000,13223
+1,NAND only,Uniform random,60526,1,102423,9,200000,13223
+1,NAND only,Uniform random,60632,0,,,200000,13223
+1,NAND only,Uniform random,63084,0,,,200000,13223
+1,NAND only,Uniform random,63600,1,8348,6,200000,13223
+1,NAND only,Uniform random,63821,0,,,200000,13223
+1,NAND only,Uniform random,64586,0,,,200000,13223
+1,NAND only,Uniform random,64966,0,,,200000,13223
+1,Learned library,Compositional,35978,1,5806,2,200000,9185
+1,Learned library,Compositional,36584,1,6049,2,200000,9185
+1,Learned library,Compositional,38310,1,2894,2,200000,9185
+1,Learned library,Compositional,39530,1,2574,2,200000,9185
+1,Learned library,Compositional,39590,1,2814,2,200000,9185
+1,Learned library,Compositional,40134,1,2286,2,200000,9185
+1,Learned library,Compositional,41900,1,7736,2,200000,9185
+1,Learned library,Compositional,42342,1,2310,2,200000,9185
+1,Learned library,Compositional,42582,1,2570,2,200000,9185
+1,Learned library,Compositional,42650,1,2810,2,200000,9185
+1,Learned library,Compositional,43208,1,6033,2,200000,9185
+1,Learned library,Compositional,43244,1,5761,2,200000,9185
+1,Learned library,Compositional,43370,1,2806,2,200000,9185
+1,Learned library,Compositional,43430,1,2566,2,200000,9185
+1,Learned library,Compositional,43752,1,812,2,200000,9185
+1,Learned library,Compositional,44192,1,7718,2,200000,9185
+1,Learned library,Compositional,44202,1,3114,2,200000,9185
+1,Learned library,Compositional,46290,1,2954,2,200000,9185
+1,Learned library,Compositional,47240,1,7935,2,200000,9185
+1,Learned library,Compositional,47784,1,630,2,200000,9185
+1,Learned library,Compositional,47792,1,6432,2,200000,9185
+1,Learned library,Compositional,48450,1,2742,2,200000,9185
+1,Learned library,Compositional,48660,1,8000,2,200000,9185
+1,Learned library,Compositional,50844,1,2281,2,200000,9185
+1,Learned library,Compositional,51612,1,2649,2,200000,9185
+1,Learned library,Compositional,51654,1,2350,2,200000,9185
+1,Learned library,Compositional,51884,1,1040,2,200000,9185
+1,Learned library,Compositional,51962,1,3438,2,200000,9185
+1,Learned library,Compositional,52384,1,7447,2,200000,9185
+1,Learned library,Compositional,53880,1,2532,2,200000,9185
+1,Learned library,Compositional,55432,1,8092,2,200000,9185
+1,Learned library,Compositional,55524,1,763,2,200000,9185
+1,Learned library,Compositional,55752,1,8133,2,200000,9185
+1,Learned library,Compositional,56520,1,546,2,200000,9185
+1,Learned library,Compositional,57540,1,6409,2,200000,9185
+1,Learned library,Compositional,57780,1,2537,2,200000,9185
+1,Learned library,Compositional,58040,1,824,2,200000,9185
+1,Learned library,Compositional,58608,1,3128,2,200000,9185
+1,Learned library,Compositional,59160,1,2740,2,200000,9185
+1,Learned library,Compositional,59596,1,758,2,200000,9185
+1,Learned library,Compositional,59632,1,756,2,200000,9185
+1,Learned library,Compositional,60690,1,2324,2,200000,9185
+1,Learned library,Compositional,60744,1,570,2,200000,9185
+1,Learned library,Compositional,61154,1,3598,2,200000,9185
+1,Learned library,Compositional,61226,1,6454,2,200000,9185
+1,Learned library,Compositional,61312,1,539,2,200000,9185
+1,Learned library,Compositional,61954,1,7558,2,200000,9185
+1,Learned library,Compositional,62700,1,5737,2,200000,9185
+1,Learned library,Compositional,63712,1,510,2,200000,9185
+1,Learned library,Compositional,63888,1,5924,2,200000,9185
+1,Learned library,Compositional,64068,1,7989,2,200000,9185
+1,Learned library,Compositional,64192,1,479,2,200000,9185
+1,Learned library,Compositional,64384,1,513,2,200000,9185
+1,Learned library,Compositional,64672,1,474,2,200000,9185
+1,Learned library,Compositional,64896,1,497,2,200000,9185
+1,Learned library,Compositional,64936,1,3759,2,200000,9185
+1,Learned library,Compositional,65032,1,572,2,200000,9185
+1,Learned library,Compositional,65088,1,524,2,200000,9185
+1,Learned library,Compositional,65152,1,523,2,200000,9185
+1,Learned library,Compositional,65220,1,6325,2,200000,9185
+1,Learned library,Uniform random,3204,1,17321,3,200000,9185
+1,Learned library,Uniform random,3655,0,,,200000,9185
+1,Learned library,Uniform random,3968,0,,,200000,9185
+1,Learned library,Uniform random,4340,1,155849,3,200000,9185
+1,Learned library,Uniform random,5951,1,47029,3,200000,9185
+1,Learned library,Uniform random,7545,0,,,200000,9185
+1,Learned library,Uniform random,9190,0,,,200000,9185
+1,Learned library,Uniform random,11558,0,,,200000,9185
+1,Learned library,Uniform random,14077,0,,,200000,9185
+1,Learned library,Uniform random,16780,0,,,200000,9185
+1,Learned library,Uniform random,22925,0,,,200000,9185
+1,Learned library,Uniform random,23083,0,,,200000,9185
+1,Learned library,Uniform random,23177,0,,,200000,9185
+1,Learned library,Uniform random,23363,0,,,200000,9185
+1,Learned library,Uniform random,24243,0,,,200000,9185
+1,Learned library,Uniform random,26790,0,,,200000,9185
+1,Learned library,Uniform random,27834,0,,,200000,9185
+1,Learned library,Uniform random,28069,0,,,200000,9185
+1,Learned library,Uniform random,29498,0,,,200000,9185
+1,Learned library,Uniform random,29566,0,,,200000,9185
+1,Learned library,Uniform random,29662,0,,,200000,9185
+1,Learned library,Uniform random,30359,0,,,200000,9185
+1,Learned library,Uniform random,32232,0,,,200000,9185
+1,Learned library,Uniform random,32346,0,,,200000,9185
+1,Learned library,Uniform random,33314,1,21358,3,200000,9185
+1,Learned library,Uniform random,33482,0,,,200000,9185
+1,Learned library,Uniform random,34343,0,,,200000,9185
+1,Learned library,Uniform random,34565,0,,,200000,9185
+1,Learned library,Uniform random,36791,0,,,200000,9185
+1,Learned library,Uniform random,37374,0,,,200000,9185
+1,Learned library,Uniform random,37775,0,,,200000,9185
+1,Learned library,Uniform random,38327,0,,,200000,9185
+1,Learned library,Uniform random,38593,0,,,200000,9185
+1,Learned library,Uniform random,39190,0,,,200000,9185
+1,Learned library,Uniform random,40159,0,,,200000,9185
+1,Learned library,Uniform random,40884,0,,,200000,9185
+1,Learned library,Uniform random,42905,0,,,200000,9185
+1,Learned library,Uniform random,43094,0,,,200000,9185
+1,Learned library,Uniform random,43366,1,28123,3,200000,9185
+1,Learned library,Uniform random,44245,0,,,200000,9185
+1,Learned library,Uniform random,44861,0,,,200000,9185
+1,Learned library,Uniform random,49139,0,,,200000,9185
+1,Learned library,Uniform random,49428,0,,,200000,9185
+1,Learned library,Uniform random,50661,0,,,200000,9185
+1,Learned library,Uniform random,52614,0,,,200000,9185
+1,Learned library,Uniform random,52852,0,,,200000,9185
+1,Learned library,Uniform random,52871,0,,,200000,9185
+1,Learned library,Uniform random,53255,0,,,200000,9185
+1,Learned library,Uniform random,54402,0,,,200000,9185
+1,Learned library,Uniform random,55467,0,,,200000,9185
+1,Learned library,Uniform random,55807,0,,,200000,9185
+1,Learned library,Uniform random,58238,0,,,200000,9185
+1,Learned library,Uniform random,59772,0,,,200000,9185
+1,Learned library,Uniform random,60526,1,22921,3,200000,9185
+1,Learned library,Uniform random,60632,1,94217,3,200000,9185
+1,Learned library,Uniform random,63084,0,,,200000,9185
+1,Learned library,Uniform random,63600,1,3636,2,200000,9185
+1,Learned library,Uniform random,63821,0,,,200000,9185
+1,Learned library,Uniform random,64586,0,,,200000,9185
+1,Learned library,Uniform random,64966,0,,,200000,9185
+1,Untrained library,Compositional,35978,1,27832,3,200000,11319
+1,Untrained library,Compositional,36584,0,,,200000,11319
+1,Untrained library,Compositional,38310,0,,,200000,11319
+1,Untrained library,Compositional,39530,0,,,200000,11319
+1,Untrained library,Compositional,39590,0,,,200000,11319
+1,Untrained library,Compositional,40134,0,,,200000,11319
+1,Untrained library,Compositional,41900,1,29868,3,200000,11319
+1,Untrained library,Compositional,42342,0,,,200000,11319
+1,Untrained library,Compositional,42582,0,,,200000,11319
+1,Untrained library,Compositional,42650,0,,,200000,11319
+1,Untrained library,Compositional,43208,0,,,200000,11319
+1,Untrained library,Compositional,43244,1,12700,2,200000,11319
+1,Untrained library,Compositional,43370,0,,,200000,11319
+1,Untrained library,Compositional,43430,1,18780,3,200000,11319
+1,Untrained library,Compositional,43752,0,,,200000,11319
+1,Untrained library,Compositional,44192,1,22268,3,200000,11319
+1,Untrained library,Compositional,44202,1,51724,3,200000,11319
+1,Untrained library,Compositional,46290,0,,,200000,11319
+1,Untrained library,Compositional,47240,1,17597,3,200000,11319
+1,Untrained library,Compositional,47784,0,,,200000,11319
+1,Untrained library,Compositional,47792,1,12811,2,200000,11319
+1,Untrained library,Compositional,48450,0,,,200000,11319
+1,Untrained library,Compositional,48660,1,27970,3,200000,11319
+1,Untrained library,Compositional,50844,0,,,200000,11319
+1,Untrained library,Compositional,51612,1,25882,3,200000,11319
+1,Untrained library,Compositional,51654,1,23640,3,200000,11319
+1,Untrained library,Compositional,51884,0,,,200000,11319
+1,Untrained library,Compositional,51962,1,15414,2,200000,11319
+1,Untrained library,Compositional,52384,1,19735,3,200000,11319
+1,Untrained library,Compositional,53880,0,,,200000,11319
+1,Untrained library,Compositional,55432,1,23258,3,200000,11319
+1,Untrained library,Compositional,55524,0,,,200000,11319
+1,Untrained library,Compositional,55752,1,27402,3,200000,11319
+1,Untrained library,Compositional,56520,0,,,200000,11319
+1,Untrained library,Compositional,57540,0,,,200000,11319
+1,Untrained library,Compositional,57780,1,40662,3,200000,11319
+1,Untrained library,Compositional,58040,0,,,200000,11319
+1,Untrained library,Compositional,58608,1,31542,3,200000,11319
+1,Untrained library,Compositional,59160,0,,,200000,11319
+1,Untrained library,Compositional,59596,0,,,200000,11319
+1,Untrained library,Compositional,59632,0,,,200000,11319
+1,Untrained library,Compositional,60690,1,23169,3,200000,11319
+1,Untrained library,Compositional,60744,0,,,200000,11319
+1,Untrained library,Compositional,61154,0,,,200000,11319
+1,Untrained library,Compositional,61226,0,,,200000,11319
+1,Untrained library,Compositional,61312,0,,,200000,11319
+1,Untrained library,Compositional,61954,1,5788,2,200000,11319
+1,Untrained library,Compositional,62700,0,,,200000,11319
+1,Untrained library,Compositional,63712,0,,,200000,11319
+1,Untrained library,Compositional,63888,0,,,200000,11319
+1,Untrained library,Compositional,64068,1,46258,3,200000,11319
+1,Untrained library,Compositional,64192,0,,,200000,11319
+1,Untrained library,Compositional,64384,0,,,200000,11319
+1,Untrained library,Compositional,64672,0,,,200000,11319
+1,Untrained library,Compositional,64896,0,,,200000,11319
+1,Untrained library,Compositional,64936,1,191863,3,200000,11319
+1,Untrained library,Compositional,65032,0,,,200000,11319
+1,Untrained library,Compositional,65088,0,,,200000,11319
+1,Untrained library,Compositional,65152,0,,,200000,11319
+1,Untrained library,Compositional,65220,0,,,200000,11319
+1,Untrained library,Uniform random,3204,0,,,200000,11319
+1,Untrained library,Uniform random,3655,0,,,200000,11319
+1,Untrained library,Uniform random,3968,0,,,200000,11319
+1,Untrained library,Uniform random,4340,0,,,200000,11319
+1,Untrained library,Uniform random,5951,0,,,200000,11319
+1,Untrained library,Uniform random,7545,0,,,200000,11319
+1,Untrained library,Uniform random,9190,0,,,200000,11319
+1,Untrained library,Uniform random,11558,0,,,200000,11319
+1,Untrained library,Uniform random,14077,0,,,200000,11319
+1,Untrained library,Uniform random,16780,0,,,200000,11319
+1,Untrained library,Uniform random,22925,0,,,200000,11319
+1,Untrained library,Uniform random,23083,0,,,200000,11319
+1,Untrained library,Uniform random,23177,0,,,200000,11319
+1,Untrained library,Uniform random,23363,0,,,200000,11319
+1,Untrained library,Uniform random,24243,0,,,200000,11319
+1,Untrained library,Uniform random,26790,0,,,200000,11319
+1,Untrained library,Uniform random,27834,0,,,200000,11319
+1,Untrained library,Uniform random,28069,0,,,200000,11319
+1,Untrained library,Uniform random,29498,0,,,200000,11319
+1,Untrained library,Uniform random,29566,0,,,200000,11319
+1,Untrained library,Uniform random,29662,0,,,200000,11319
+1,Untrained library,Uniform random,30359,0,,,200000,11319
+1,Untrained library,Uniform random,32232,0,,,200000,11319
+1,Untrained library,Uniform random,32346,0,,,200000,11319
+1,Untrained library,Uniform random,33314,1,19969,3,200000,11319
+1,Untrained library,Uniform random,33482,0,,,200000,11319
+1,Untrained library,Uniform random,34343,0,,,200000,11319
+1,Untrained library,Uniform random,34565,1,19010,3,200000,11319
+1,Untrained library,Uniform random,36791,0,,,200000,11319
+1,Untrained library,Uniform random,37374,0,,,200000,11319
+1,Untrained library,Uniform random,37775,0,,,200000,11319
+1,Untrained library,Uniform random,38327,0,,,200000,11319
+1,Untrained library,Uniform random,38593,0,,,200000,11319
+1,Untrained library,Uniform random,39190,0,,,200000,11319
+1,Untrained library,Uniform random,40159,0,,,200000,11319
+1,Untrained library,Uniform random,40884,0,,,200000,11319
+1,Untrained library,Uniform random,42905,0,,,200000,11319
+1,Untrained library,Uniform random,43094,0,,,200000,11319
+1,Untrained library,Uniform random,43366,1,10234,2,200000,11319
+1,Untrained library,Uniform random,44245,0,,,200000,11319
+1,Untrained library,Uniform random,44861,0,,,200000,11319
+1,Untrained library,Uniform random,49139,1,193011,3,200000,11319
+1,Untrained library,Uniform random,49428,0,,,200000,11319
+1,Untrained library,Uniform random,50661,1,23782,3,200000,11319
+1,Untrained library,Uniform random,52614,1,25816,3,200000,11319
+1,Untrained library,Uniform random,52852,0,,,200000,11319
+1,Untrained library,Uniform random,52871,0,,,200000,11319
+1,Untrained library,Uniform random,53255,0,,,200000,11319
+1,Untrained library,Uniform random,54402,0,,,200000,11319
+1,Untrained library,Uniform random,55467,0,,,200000,11319
+1,Untrained library,Uniform random,55807,1,125379,3,200000,11319
+1,Untrained library,Uniform random,58238,0,,,200000,11319
+1,Untrained library,Uniform random,59772,0,,,200000,11319
+1,Untrained library,Uniform random,60526,0,,,200000,11319
+1,Untrained library,Uniform random,60632,0,,,200000,11319
+1,Untrained library,Uniform random,63084,0,,,200000,11319
+1,Untrained library,Uniform random,63600,0,,,200000,11319
+1,Untrained library,Uniform random,63821,0,,,200000,11319
+1,Untrained library,Uniform random,64586,0,,,200000,11319
+1,Untrained library,Uniform random,64966,0,,,200000,11319
+2,NAND only,Compositional,35978,1,44376,8,200000,13184
+2,NAND only,Compositional,36584,0,,,200000,13184
+2,NAND only,Compositional,38310,0,,,200000,13184
+2,NAND only,Compositional,39530,0,,,200000,13184
+2,NAND only,Compositional,39590,0,,,200000,13184
+2,NAND only,Compositional,40134,0,,,200000,13184
+2,NAND only,Compositional,41900,1,172738,9,200000,13184
+2,NAND only,Compositional,42342,0,,,200000,13184
+2,NAND only,Compositional,42582,0,,,200000,13184
+2,NAND only,Compositional,42650,0,,,200000,13184
+2,NAND only,Compositional,43208,1,13252,7,200000,13184
+2,NAND only,Compositional,43244,1,2074,5,200000,13184
+2,NAND only,Compositional,43370,0,,,200000,13184
+2,NAND only,Compositional,43430,0,,,200000,13184
+2,NAND only,Compositional,43752,0,,,200000,13184
+2,NAND only,Compositional,44192,1,8049,6,200000,13184
+2,NAND only,Compositional,44202,1,41619,8,200000,13184
+2,NAND only,Compositional,46290,0,,,200000,13184
+2,NAND only,Compositional,47240,1,8489,6,200000,13184
+2,NAND only,Compositional,47784,0,,,200000,13184
+2,NAND only,Compositional,47792,1,1952,5,200000,13184
+2,NAND only,Compositional,48450,0,,,200000,13184
+2,NAND only,Compositional,48660,1,171285,9,200000,13184
+2,NAND only,Compositional,50844,0,,,200000,13184
+2,NAND only,Compositional,51612,0,,,200000,13184
+2,NAND only,Compositional,51654,0,,,200000,13184
+2,NAND only,Compositional,51884,0,,,200000,13184
+2,NAND only,Compositional,51962,1,5941,6,200000,13184
+2,NAND only,Compositional,52384,1,7362,6,200000,13184
+2,NAND only,Compositional,53880,0,,,200000,13184
+2,NAND only,Compositional,55432,1,8433,6,200000,13184
+2,NAND only,Compositional,55524,0,,,200000,13184
+2,NAND only,Compositional,55752,1,44014,8,200000,13184
+2,NAND only,Compositional,56520,0,,,200000,13184
+2,NAND only,Compositional,57540,1,168288,9,200000,13184
+2,NAND only,Compositional,57780,0,,,200000,13184
+2,NAND only,Compositional,58040,0,,,200000,13184
+2,NAND only,Compositional,58608,1,41946,8,200000,13184
+2,NAND only,Compositional,59160,0,,,200000,13184
+2,NAND only,Compositional,59596,1,39501,8,200000,13184
+2,NAND only,Compositional,59632,1,40210,8,200000,13184
+2,NAND only,Compositional,60690,0,,,200000,13184
+2,NAND only,Compositional,60744,0,,,200000,13184
+2,NAND only,Compositional,61154,1,18165,7,200000,13184
+2,NAND only,Compositional,61226,1,6806,6,200000,13184
+2,NAND only,Compositional,61312,1,38675,8,200000,13184
+2,NAND only,Compositional,61954,1,13482,7,200000,13184
+2,NAND only,Compositional,62700,1,12197,7,200000,13184
+2,NAND only,Compositional,63712,1,169203,9,200000,13184
+2,NAND only,Compositional,63888,0,,,200000,13184
+2,NAND only,Compositional,64068,1,41083,8,200000,13184
+2,NAND only,Compositional,64192,1,7650,6,200000,13184
+2,NAND only,Compositional,64384,1,41065,8,200000,13184
+2,NAND only,Compositional,64672,1,7430,6,200000,13184
+2,NAND only,Compositional,64896,1,39099,8,200000,13184
+2,NAND only,Compositional,64936,1,18883,7,200000,13184
+2,NAND only,Compositional,65032,0,,,200000,13184
+2,NAND only,Compositional,65088,0,,,200000,13184
+2,NAND only,Compositional,65152,1,167274,9,200000,13184
+2,NAND only,Compositional,65220,1,40791,8,200000,13184
+2,NAND only,Uniform random,3204,0,,,200000,13184
+2,NAND only,Uniform random,3655,0,,,200000,13184
+2,NAND only,Uniform random,3968,1,127959,9,200000,13184
+2,NAND only,Uniform random,4340,0,,,200000,13184
+2,NAND only,Uniform random,5951,1,15367,7,200000,13184
+2,NAND only,Uniform random,7545,0,,,200000,13184
+2,NAND only,Uniform random,9190,0,,,200000,13184
+2,NAND only,Uniform random,11558,0,,,200000,13184
+2,NAND only,Uniform random,14077,0,,,200000,13184
+2,NAND only,Uniform random,16780,0,,,200000,13184
+2,NAND only,Uniform random,22925,0,,,200000,13184
+2,NAND only,Uniform random,23083,0,,,200000,13184
+2,NAND only,Uniform random,23177,0,,,200000,13184
+2,NAND only,Uniform random,23363,0,,,200000,13184
+2,NAND only,Uniform random,24243,0,,,200000,13184
+2,NAND only,Uniform random,26790,0,,,200000,13184
+2,NAND only,Uniform random,27834,0,,,200000,13184
+2,NAND only,Uniform random,28069,0,,,200000,13184
+2,NAND only,Uniform random,29498,0,,,200000,13184
+2,NAND only,Uniform random,29566,0,,,200000,13184
+2,NAND only,Uniform random,29662,0,,,200000,13184
+2,NAND only,Uniform random,30359,0,,,200000,13184
+2,NAND only,Uniform random,32232,0,,,200000,13184
+2,NAND only,Uniform random,32346,0,,,200000,13184
+2,NAND only,Uniform random,33314,0,,,200000,13184
+2,NAND only,Uniform random,33482,0,,,200000,13184
+2,NAND only,Uniform random,34343,0,,,200000,13184
+2,NAND only,Uniform random,34565,0,,,200000,13184
+2,NAND only,Uniform random,36791,0,,,200000,13184
+2,NAND only,Uniform random,37374,0,,,200000,13184
+2,NAND only,Uniform random,37775,1,115629,9,200000,13184
+2,NAND only,Uniform random,38327,1,87043,9,200000,13184
+2,NAND only,Uniform random,38593,0,,,200000,13184
+2,NAND only,Uniform random,39190,0,,,200000,13184
+2,NAND only,Uniform random,40159,1,112666,9,200000,13184
+2,NAND only,Uniform random,40884,0,,,200000,13184
+2,NAND only,Uniform random,42905,0,,,200000,13184
+2,NAND only,Uniform random,43094,0,,,200000,13184
+2,NAND only,Uniform random,43366,0,,,200000,13184
+2,NAND only,Uniform random,44245,0,,,200000,13184
+2,NAND only,Uniform random,44861,0,,,200000,13184
+2,NAND only,Uniform random,49139,1,31956,8,200000,13184
+2,NAND only,Uniform random,49428,0,,,200000,13184
+2,NAND only,Uniform random,50661,1,40098,8,200000,13184
+2,NAND only,Uniform random,52614,0,,,200000,13184
+2,NAND only,Uniform random,52852,0,,,200000,13184
+2,NAND only,Uniform random,52871,0,,,200000,13184
+2,NAND only,Uniform random,53255,0,,,200000,13184
+2,NAND only,Uniform random,54402,0,,,200000,13184
+2,NAND only,Uniform random,55467,0,,,200000,13184
+2,NAND only,Uniform random,55807,1,29211,8,200000,13184
+2,NAND only,Uniform random,58238,0,,,200000,13184
+2,NAND only,Uniform random,59772,0,,,200000,13184
+2,NAND only,Uniform random,60526,1,131292,9,200000,13184
+2,NAND only,Uniform random,60632,0,,,200000,13184
+2,NAND only,Uniform random,63084,0,,,200000,13184
+2,NAND only,Uniform random,63600,1,6334,6,200000,13184
+2,NAND only,Uniform random,63821,0,,,200000,13184
+2,NAND only,Uniform random,64586,0,,,200000,13184
+2,NAND only,Uniform random,64966,0,,,200000,13184
+2,Learned library,Compositional,35978,1,4542,2,200000,9662
+2,Learned library,Compositional,36584,1,4193,2,200000,9662
+2,Learned library,Compositional,38310,1,1902,2,200000,9662
+2,Learned library,Compositional,39530,1,1406,2,200000,9662
+2,Learned library,Compositional,39590,1,1534,2,200000,9662
+2,Learned library,Compositional,40134,1,1678,2,200000,9662
+2,Learned library,Compositional,41900,1,816,2,200000,9662
+2,Learned library,Compositional,42342,1,1718,2,200000,9662
+2,Learned library,Compositional,42582,1,1402,2,200000,9662
+2,Learned library,Compositional,42650,1,1530,2,200000,9662
+2,Learned library,Compositional,43208,1,4001,2,200000,9662
+2,Learned library,Compositional,43244,1,4033,2,200000,9662
+2,Learned library,Compositional,43370,1,1526,2,200000,9662
+2,Learned library,Compositional,43430,1,841,2,200000,9662
+2,Learned library,Compositional,43752,1,602,2,200000,9662
+2,Learned library,Compositional,44192,1,801,2,200000,9662
+2,Learned library,Compositional,44202,1,845,2,200000,9662
+2,Learned library,Compositional,46290,1,1386,2,200000,9662
+2,Learned library,Compositional,47240,1,1020,2,200000,9662
+2,Learned library,Compositional,47784,1,1037,2,200000,9662
+2,Learned library,Compositional,47792,1,4080,2,200000,9662
+2,Learned library,Compositional,48450,1,1622,2,200000,9662
+2,Learned library,Compositional,48660,1,1072,2,200000,9662
+2,Learned library,Compositional,50844,1,1673,2,200000,9662
+2,Learned library,Compositional,51612,1,1194,2,200000,9662
+2,Learned library,Compositional,51654,1,787,2,200000,9662
+2,Learned library,Compositional,51884,1,5250,2,200000,9662
+2,Learned library,Compositional,51962,1,3246,2,200000,9662
+2,Learned library,Compositional,52384,1,551,2,200000,9662
+2,Learned library,Compositional,53880,1,1481,2,200000,9662
+2,Learned library,Compositional,55432,1,1195,2,200000,9662
+2,Learned library,Compositional,55524,1,5133,2,200000,9662
+2,Learned library,Compositional,55752,1,1213,2,200000,9662
+2,Learned library,Compositional,56520,1,1190,2,200000,9662
+2,Learned library,Compositional,57540,1,3977,2,200000,9662
+2,Learned library,Compositional,57780,1,1140,2,200000,9662
+2,Learned library,Compositional,58040,1,5034,2,200000,9662
+2,Learned library,Compositional,58608,1,1125,2,200000,9662
+2,Learned library,Compositional,59160,1,1620,2,200000,9662
+2,Learned library,Compositional,59596,1,3097,2,200000,9662
+2,Learned library,Compositional,59632,1,3096,2,200000,9662
+2,Learned library,Compositional,60690,1,882,2,200000,9662
+2,Learned library,Compositional,60744,1,4865,2,200000,9662
+2,Learned library,Compositional,61154,1,3462,2,200000,9662
+2,Learned library,Compositional,61226,1,4230,2,200000,9662
+2,Learned library,Compositional,61312,1,3251,2,200000,9662
+2,Learned library,Compositional,61954,1,658,2,200000,9662
+2,Learned library,Compositional,62700,1,4265,2,200000,9662
+2,Learned library,Compositional,63712,1,4824,2,200000,9662
+2,Learned library,Compositional,63888,1,3959,2,200000,9662
+2,Learned library,Compositional,64068,1,1094,2,200000,9662
+2,Learned library,Compositional,64192,1,4784,2,200000,9662
+2,Learned library,Compositional,64384,1,3539,2,200000,9662
+2,Learned library,Compositional,64672,1,4792,2,200000,9662
+2,Learned library,Compositional,64896,1,3719,2,200000,9662
+2,Learned library,Compositional,64936,1,3691,2,200000,9662
+2,Learned library,Compositional,65032,1,641,2,200000,9662
+2,Learned library,Compositional,65088,1,1082,2,200000,9662
+2,Learned library,Compositional,65152,1,4764,2,200000,9662
+2,Learned library,Compositional,65220,1,4197,2,200000,9662
+2,Learned library,Uniform random,3204,0,,,200000,9662
+2,Learned library,Uniform random,3655,0,,,200000,9662
+2,Learned library,Uniform random,3968,0,,,200000,9662
+2,Learned library,Uniform random,4340,1,131780,3,200000,9662
+2,Learned library,Uniform random,5951,0,,,200000,9662
+2,Learned library,Uniform random,7545,0,,,200000,9662
+2,Learned library,Uniform random,9190,0,,,200000,9662
+2,Learned library,Uniform random,11558,0,,,200000,9662
+2,Learned library,Uniform random,14077,0,,,200000,9662
+2,Learned library,Uniform random,16780,0,,,200000,9662
+2,Learned library,Uniform random,22925,0,,,200000,9662
+2,Learned library,Uniform random,23083,0,,,200000,9662
+2,Learned library,Uniform random,23177,0,,,200000,9662
+2,Learned library,Uniform random,23363,0,,,200000,9662
+2,Learned library,Uniform random,24243,0,,,200000,9662
+2,Learned library,Uniform random,26790,0,,,200000,9662
+2,Learned library,Uniform random,27834,0,,,200000,9662
+2,Learned library,Uniform random,28069,0,,,200000,9662
+2,Learned library,Uniform random,29498,0,,,200000,9662
+2,Learned library,Uniform random,29566,0,,,200000,9662
+2,Learned library,Uniform random,29662,0,,,200000,9662
+2,Learned library,Uniform random,30359,0,,,200000,9662
+2,Learned library,Uniform random,32232,0,,,200000,9662
+2,Learned library,Uniform random,32346,0,,,200000,9662
+2,Learned library,Uniform random,33314,1,30494,3,200000,9662
+2,Learned library,Uniform random,33482,0,,,200000,9662
+2,Learned library,Uniform random,34343,0,,,200000,9662
+2,Learned library,Uniform random,34565,0,,,200000,9662
+2,Learned library,Uniform random,36791,0,,,200000,9662
+2,Learned library,Uniform random,37374,0,,,200000,9662
+2,Learned library,Uniform random,37775,0,,,200000,9662
+2,Learned library,Uniform random,38327,0,,,200000,9662
+2,Learned library,Uniform random,38593,0,,,200000,9662
+2,Learned library,Uniform random,39190,0,,,200000,9662
+2,Learned library,Uniform random,40159,1,17210,3,200000,9662
+2,Learned library,Uniform random,40884,0,,,200000,9662
+2,Learned library,Uniform random,42905,0,,,200000,9662
+2,Learned library,Uniform random,43094,0,,,200000,9662
+2,Learned library,Uniform random,43366,1,10345,3,200000,9662
+2,Learned library,Uniform random,44245,0,,,200000,9662
+2,Learned library,Uniform random,44861,0,,,200000,9662
+2,Learned library,Uniform random,49139,0,,,200000,9662
+2,Learned library,Uniform random,49428,0,,,200000,9662
+2,Learned library,Uniform random,50661,0,,,200000,9662
+2,Learned library,Uniform random,52614,0,,,200000,9662
+2,Learned library,Uniform random,52852,0,,,200000,9662
+2,Learned library,Uniform random,52871,0,,,200000,9662
+2,Learned library,Uniform random,53255,0,,,200000,9662
+2,Learned library,Uniform random,54402,0,,,200000,9662
+2,Learned library,Uniform random,55467,0,,,200000,9662
+2,Learned library,Uniform random,55807,0,,,200000,9662
+2,Learned library,Uniform random,58238,0,,,200000,9662
+2,Learned library,Uniform random,59772,0,,,200000,9662
+2,Learned library,Uniform random,60526,0,,,200000,9662
+2,Learned library,Uniform random,60632,1,59740,3,200000,9662
+2,Learned library,Uniform random,63084,0,,,200000,9662
+2,Learned library,Uniform random,63600,1,3632,2,200000,9662
+2,Learned library,Uniform random,63821,0,,,200000,9662
+2,Learned library,Uniform random,64586,0,,,200000,9662
+2,Learned library,Uniform random,64966,0,,,200000,9662
+2,Untrained library,Compositional,35978,1,94392,3,200000,9766
+2,Untrained library,Compositional,36584,0,,,200000,9766
+2,Untrained library,Compositional,38310,0,,,200000,9766
+2,Untrained library,Compositional,39530,0,,,200000,9766
+2,Untrained library,Compositional,39590,0,,,200000,9766
+2,Untrained library,Compositional,40134,0,,,200000,9766
+2,Untrained library,Compositional,41900,1,78060,3,200000,9766
+2,Untrained library,Compositional,42342,0,,,200000,9766
+2,Untrained library,Compositional,42582,0,,,200000,9766
+2,Untrained library,Compositional,42650,0,,,200000,9766
+2,Untrained library,Compositional,43208,0,,,200000,9766
+2,Untrained library,Compositional,43244,1,11288,2,200000,9766
+2,Untrained library,Compositional,43370,0,,,200000,9766
+2,Untrained library,Compositional,43430,1,84732,3,200000,9766
+2,Untrained library,Compositional,43752,0,,,200000,9766
+2,Untrained library,Compositional,44192,1,36381,3,200000,9766
+2,Untrained library,Compositional,44202,1,29601,3,200000,9766
+2,Untrained library,Compositional,46290,0,,,200000,9766
+2,Untrained library,Compositional,47240,1,46360,3,200000,9766
+2,Untrained library,Compositional,47784,0,,,200000,9766
+2,Untrained library,Compositional,47792,1,11155,2,200000,9766
+2,Untrained library,Compositional,48450,0,,,200000,9766
+2,Untrained library,Compositional,48660,1,90210,3,200000,9766
+2,Untrained library,Compositional,50844,0,,,200000,9766
+2,Untrained library,Compositional,51612,1,85290,3,200000,9766
+2,Untrained library,Compositional,51654,1,84648,3,200000,9766
+2,Untrained library,Compositional,51884,0,,,200000,9766
+2,Untrained library,Compositional,51962,1,8102,2,200000,9766
+2,Untrained library,Compositional,52384,1,55870,3,200000,9766
+2,Untrained library,Compositional,53880,0,,,200000,9766
+2,Untrained library,Compositional,55432,1,46351,3,200000,9766
+2,Untrained library,Compositional,55524,0,,,200000,9766
+2,Untrained library,Compositional,55752,1,98474,3,200000,9766
+2,Untrained library,Compositional,56520,0,,,200000,9766
+2,Untrained library,Compositional,57540,0,,,200000,9766
+2,Untrained library,Compositional,57780,1,77606,3,200000,9766
+2,Untrained library,Compositional,58040,0,,,200000,9766
+2,Untrained library,Compositional,58608,1,30969,3,200000,9766
+2,Untrained library,Compositional,59160,0,,,200000,9766
+2,Untrained library,Compositional,59596,0,,,200000,9766
+2,Untrained library,Compositional,59632,0,,,200000,9766
+2,Untrained library,Compositional,60690,1,77841,3,200000,9766
+2,Untrained library,Compositional,60744,0,,,200000,9766
+2,Untrained library,Compositional,61154,0,,,200000,9766
+2,Untrained library,Compositional,61226,1,62590,3,200000,9766
+2,Untrained library,Compositional,61312,0,,,200000,9766
+2,Untrained library,Compositional,61954,1,16704,2,200000,9766
+2,Untrained library,Compositional,62700,0,,,200000,9766
+2,Untrained library,Compositional,63712,0,,,200000,9766
+2,Untrained library,Compositional,63888,0,,,200000,9766
+2,Untrained library,Compositional,64068,1,96914,3,200000,9766
+2,Untrained library,Compositional,64192,0,,,200000,9766
+2,Untrained library,Compositional,64384,0,,,200000,9766
+2,Untrained library,Compositional,64672,0,,,200000,9766
+2,Untrained library,Compositional,64896,0,,,200000,9766
+2,Untrained library,Compositional,64936,0,,,200000,9766
+2,Untrained library,Compositional,65032,0,,,200000,9766
+2,Untrained library,Compositional,65088,0,,,200000,9766
+2,Untrained library,Compositional,65152,0,,,200000,9766
+2,Untrained library,Compositional,65220,0,,,200000,9766
+2,Untrained library,Uniform random,3204,0,,,200000,9766
+2,Untrained library,Uniform random,3655,0,,,200000,9766
+2,Untrained library,Uniform random,3968,0,,,200000,9766
+2,Untrained library,Uniform random,4340,0,,,200000,9766
+2,Untrained library,Uniform random,5951,0,,,200000,9766
+2,Untrained library,Uniform random,7545,0,,,200000,9766
+2,Untrained library,Uniform random,9190,0,,,200000,9766
+2,Untrained library,Uniform random,11558,0,,,200000,9766
+2,Untrained library,Uniform random,14077,0,,,200000,9766
+2,Untrained library,Uniform random,16780,0,,,200000,9766
+2,Untrained library,Uniform random,22925,0,,,200000,9766
+2,Untrained library,Uniform random,23083,0,,,200000,9766
+2,Untrained library,Uniform random,23177,0,,,200000,9766
+2,Untrained library,Uniform random,23363,0,,,200000,9766
+2,Untrained library,Uniform random,24243,0,,,200000,9766
+2,Untrained library,Uniform random,26790,0,,,200000,9766
+2,Untrained library,Uniform random,27834,0,,,200000,9766
+2,Untrained library,Uniform random,28069,0,,,200000,9766
+2,Untrained library,Uniform random,29498,0,,,200000,9766
+2,Untrained library,Uniform random,29566,0,,,200000,9766
+2,Untrained library,Uniform random,29662,0,,,200000,9766
+2,Untrained library,Uniform random,30359,0,,,200000,9766
+2,Untrained library,Uniform random,32232,0,,,200000,9766
+2,Untrained library,Uniform random,32346,0,,,200000,9766
+2,Untrained library,Uniform random,33314,1,89889,3,200000,9766
+2,Untrained library,Uniform random,33482,0,,,200000,9766
+2,Untrained library,Uniform random,34343,0,,,200000,9766
+2,Untrained library,Uniform random,34565,1,95584,3,200000,9766
+2,Untrained library,Uniform random,36791,0,,,200000,9766
+2,Untrained library,Uniform random,37374,0,,,200000,9766
+2,Untrained library,Uniform random,37775,0,,,200000,9766
+2,Untrained library,Uniform random,38327,0,,,200000,9766
+2,Untrained library,Uniform random,38593,0,,,200000,9766
+2,Untrained library,Uniform random,39190,0,,,200000,9766
+2,Untrained library,Uniform random,40159,0,,,200000,9766
+2,Untrained library,Uniform random,40884,0,,,200000,9766
+2,Untrained library,Uniform random,42905,0,,,200000,9766
+2,Untrained library,Uniform random,43094,0,,,200000,9766
+2,Untrained library,Uniform random,43366,1,6654,2,200000,9766
+2,Untrained library,Uniform random,44245,0,,,200000,9766
+2,Untrained library,Uniform random,44861,0,,,200000,9766
+2,Untrained library,Uniform random,49139,0,,,200000,9766
+2,Untrained library,Uniform random,49428,0,,,200000,9766
+2,Untrained library,Uniform random,50661,1,96134,3,200000,9766
+2,Untrained library,Uniform random,52614,1,109032,3,200000,9766
+2,Untrained library,Uniform random,52852,0,,,200000,9766
+2,Untrained library,Uniform random,52871,0,,,200000,9766
+2,Untrained library,Uniform random,53255,0,,,200000,9766
+2,Untrained library,Uniform random,54402,0,,,200000,9766
+2,Untrained library,Uniform random,55467,0,,,200000,9766
+2,Untrained library,Uniform random,55807,1,70072,3,200000,9766
+2,Untrained library,Uniform random,58238,0,,,200000,9766
+2,Untrained library,Uniform random,59772,0,,,200000,9766
+2,Untrained library,Uniform random,60526,0,,,200000,9766
+2,Untrained library,Uniform random,60632,0,,,200000,9766
+2,Untrained library,Uniform random,63084,0,,,200000,9766
+2,Untrained library,Uniform random,63600,0,,,200000,9766
+2,Untrained library,Uniform random,63821,0,,,200000,9766
+2,Untrained library,Uniform random,64586,0,,,200000,9766
+2,Untrained library,Uniform random,64966,0,,,200000,9766
+3,NAND only,Compositional,35978,1,36198,8,200000,13216
+3,NAND only,Compositional,36584,0,,,200000,13216
+3,NAND only,Compositional,38310,0,,,200000,13216
+3,NAND only,Compositional,39530,0,,,200000,13216
+3,NAND only,Compositional,39590,0,,,200000,13216
+3,NAND only,Compositional,40134,0,,,200000,13216
+3,NAND only,Compositional,41900,1,91796,9,200000,13216
+3,NAND only,Compositional,42342,0,,,200000,13216
+3,NAND only,Compositional,42582,0,,,200000,13216
+3,NAND only,Compositional,42650,0,,,200000,13216
+3,NAND only,Compositional,43208,1,26625,7,200000,13216
+3,NAND only,Compositional,43244,1,1595,5,200000,13216
+3,NAND only,Compositional,43370,0,,,200000,13216
+3,NAND only,Compositional,43430,0,,,200000,13216
+3,NAND only,Compositional,43752,0,,,200000,13216
+3,NAND only,Compositional,44192,1,4048,6,200000,13216
+3,NAND only,Compositional,44202,1,34036,8,200000,13216
+3,NAND only,Compositional,46290,0,,,200000,13216
+3,NAND only,Compositional,47240,1,4439,6,200000,13216
+3,NAND only,Compositional,47784,0,,,200000,13216
+3,NAND only,Compositional,47792,1,1262,5,200000,13216
+3,NAND only,Compositional,48450,0,,,200000,13216
+3,NAND only,Compositional,48660,1,82697,9,200000,13216
+3,NAND only,Compositional,50844,0,,,200000,13216
+3,NAND only,Compositional,51612,0,,,200000,13216
+3,NAND only,Compositional,51654,0,,,200000,13216
+3,NAND only,Compositional,51884,0,,,200000,13216
+3,NAND only,Compositional,51962,1,8482,6,200000,13216
+3,NAND only,Compositional,52384,1,4763,6,200000,13216
+3,NAND only,Compositional,53880,0,,,200000,13216
+3,NAND only,Compositional,55432,1,4515,6,200000,13216
+3,NAND only,Compositional,55524,0,,,200000,13216
+3,NAND only,Compositional,55752,1,36600,8,200000,13216
+3,NAND only,Compositional,56520,0,,,200000,13216
+3,NAND only,Compositional,57540,1,88554,9,200000,13216
+3,NAND only,Compositional,57780,0,,,200000,13216
+3,NAND only,Compositional,58040,0,,,200000,13216
+3,NAND only,Compositional,58608,1,33888,8,200000,13216
+3,NAND only,Compositional,59160,0,,,200000,13216
+3,NAND only,Compositional,59596,1,33129,8,200000,13216
+3,NAND only,Compositional,59632,1,33109,8,200000,13216
+3,NAND only,Compositional,60690,0,,,200000,13216
+3,NAND only,Compositional,60744,0,,,200000,13216
+3,NAND only,Compositional,61154,1,16863,7,200000,13216
+3,NAND only,Compositional,61226,1,7285,6,200000,13216
+3,NAND only,Compositional,61312,1,29742,8,200000,13216
+3,NAND only,Compositional,61954,1,22064,7,200000,13216
+3,NAND only,Compositional,62700,1,13389,7,200000,13216
+3,NAND only,Compositional,63712,1,78861,9,200000,13216
+3,NAND only,Compositional,63888,0,,,200000,13216
+3,NAND only,Compositional,64068,1,29779,8,200000,13216
+3,NAND only,Compositional,64192,1,3167,6,200000,13216
+3,NAND only,Compositional,64384,1,27443,8,200000,13216
+3,NAND only,Compositional,64672,1,4020,6,200000,13216
+3,NAND only,Compositional,64896,1,27273,8,200000,13216
+3,NAND only,Compositional,64936,1,15895,7,200000,13216
+3,NAND only,Compositional,65032,0,,,200000,13216
+3,NAND only,Compositional,65088,0,,,200000,13216
+3,NAND only,Compositional,65152,1,77598,9,200000,13216
+3,NAND only,Compositional,65220,1,30227,8,200000,13216
+3,NAND only,Uniform random,3204,0,,,200000,13216
+3,NAND only,Uniform random,3655,0,,,200000,13216
+3,NAND only,Uniform random,3968,1,108795,9,200000,13216
+3,NAND only,Uniform random,4340,0,,,200000,13216
+3,NAND only,Uniform random,5951,1,20434,7,200000,13216
+3,NAND only,Uniform random,7545,0,,,200000,13216
+3,NAND only,Uniform random,9190,0,,,200000,13216
+3,NAND only,Uniform random,11558,0,,,200000,13216
+3,NAND only,Uniform random,14077,0,,,200000,13216
+3,NAND only,Uniform random,16780,0,,,200000,13216
+3,NAND only,Uniform random,22925,0,,,200000,13216
+3,NAND only,Uniform random,23083,0,,,200000,13216
+3,NAND only,Uniform random,23177,0,,,200000,13216
+3,NAND only,Uniform random,23363,0,,,200000,13216
+3,NAND only,Uniform random,24243,0,,,200000,13216
+3,NAND only,Uniform random,26790,0,,,200000,13216
+3,NAND only,Uniform random,27834,0,,,200000,13216
+3,NAND only,Uniform random,28069,0,,,200000,13216
+3,NAND only,Uniform random,29498,0,,,200000,13216
+3,NAND only,Uniform random,29566,0,,,200000,13216
+3,NAND only,Uniform random,29662,0,,,200000,13216
+3,NAND only,Uniform random,30359,0,,,200000,13216
+3,NAND only,Uniform random,32232,0,,,200000,13216
+3,NAND only,Uniform random,32346,0,,,200000,13216
+3,NAND only,Uniform random,33314,0,,,200000,13216
+3,NAND only,Uniform random,33482,0,,,200000,13216
+3,NAND only,Uniform random,34343,0,,,200000,13216
+3,NAND only,Uniform random,34565,0,,,200000,13216
+3,NAND only,Uniform random,36791,0,,,200000,13216
+3,NAND only,Uniform random,37374,0,,,200000,13216
+3,NAND only,Uniform random,37775,1,148823,9,200000,13216
+3,NAND only,Uniform random,38327,1,135474,9,200000,13216
+3,NAND only,Uniform random,38593,0,,,200000,13216
+3,NAND only,Uniform random,39190,0,,,200000,13216
+3,NAND only,Uniform random,40159,1,160289,9,200000,13216
+3,NAND only,Uniform random,40884,0,,,200000,13216
+3,NAND only,Uniform random,42905,0,,,200000,13216
+3,NAND only,Uniform random,43094,0,,,200000,13216
+3,NAND only,Uniform random,43366,0,,,200000,13216
+3,NAND only,Uniform random,44245,0,,,200000,13216
+3,NAND only,Uniform random,44861,0,,,200000,13216
+3,NAND only,Uniform random,49139,1,49281,8,200000,13216
+3,NAND only,Uniform random,49428,0,,,200000,13216
+3,NAND only,Uniform random,50661,1,33443,8,200000,13216
+3,NAND only,Uniform random,52614,0,,,200000,13216
+3,NAND only,Uniform random,52852,0,,,200000,13216
+3,NAND only,Uniform random,52871,0,,,200000,13216
+3,NAND only,Uniform random,53255,0,,,200000,13216
+3,NAND only,Uniform random,54402,0,,,200000,13216
+3,NAND only,Uniform random,55467,0,,,200000,13216
+3,NAND only,Uniform random,55807,1,36489,8,200000,13216
+3,NAND only,Uniform random,58238,0,,,200000,13216
+3,NAND only,Uniform random,59772,0,,,200000,13216
+3,NAND only,Uniform random,60526,1,104688,9,200000,13216
+3,NAND only,Uniform random,60632,0,,,200000,13216
+3,NAND only,Uniform random,63084,0,,,200000,13216
+3,NAND only,Uniform random,63600,1,7105,6,200000,13216
+3,NAND only,Uniform random,63821,0,,,200000,13216
+3,NAND only,Uniform random,64586,0,,,200000,13216
+3,NAND only,Uniform random,64966,0,,,200000,13216
+3,Learned library,Compositional,35978,1,2246,2,200000,11107
+3,Learned library,Compositional,36584,1,2537,2,200000,11107
+3,Learned library,Compositional,38310,1,1630,2,200000,11107
+3,Learned library,Compositional,39530,1,1246,2,200000,11107
+3,Learned library,Compositional,39590,1,1626,2,200000,11107
+3,Learned library,Compositional,40134,1,1634,2,200000,11107
+3,Learned library,Compositional,41900,1,6018,2,200000,11107
+3,Learned library,Compositional,42342,1,1262,2,200000,11107
+3,Learned library,Compositional,42582,1,1450,2,200000,11107
+3,Learned library,Compositional,42650,1,1410,2,200000,11107
+3,Learned library,Compositional,43208,1,2601,2,200000,11107
+3,Learned library,Compositional,43244,1,2105,2,200000,11107
+3,Learned library,Compositional,43370,1,1194,2,200000,11107
+3,Learned library,Compositional,43430,1,1234,2,200000,11107
+3,Learned library,Compositional,43752,1,214,2,200000,11107
+3,Learned library,Compositional,44192,1,5984,2,200000,11107
+3,Learned library,Compositional,44202,1,6002,2,200000,11107
+3,Learned library,Compositional,46290,1,1290,2,200000,11107
+3,Learned library,Compositional,47240,1,6204,2,200000,11107
+3,Learned library,Compositional,47784,1,402,2,200000,11107
+3,Learned library,Compositional,47792,1,2296,2,200000,11107
+3,Learned library,Compositional,48450,1,1086,2,200000,11107
+3,Learned library,Compositional,48660,1,6257,2,200000,11107
+3,Learned library,Compositional,50844,1,1417,2,200000,11107
+3,Learned library,Compositional,51612,1,1273,2,200000,11107
+3,Learned library,Compositional,51654,1,1137,2,200000,11107
+3,Learned library,Compositional,51884,1,806,2,200000,11107
+3,Learned library,Compositional,51962,1,7582,2,200000,11107
+3,Learned library,Compositional,52384,1,5725,2,200000,11107
+3,Learned library,Compositional,53880,1,1224,2,200000,11107
+3,Learned library,Compositional,55432,1,6366,2,200000,11107
+3,Learned library,Compositional,55524,1,961,2,200000,11107
+3,Learned library,Compositional,55752,1,6391,2,200000,11107
+3,Learned library,Compositional,56520,1,833,2,200000,11107
+3,Learned library,Compositional,57540,1,1953,2,200000,11107
+3,Learned library,Compositional,57780,1,1156,2,200000,11107
+3,Learned library,Compositional,58040,1,802,2,200000,11107
+3,Learned library,Compositional,58608,1,6313,2,200000,11107
+3,Learned library,Compositional,59160,1,1084,2,200000,11107
+3,Learned library,Compositional,59596,1,241,2,200000,11107
+3,Learned library,Compositional,59632,1,209,2,200000,11107
+3,Learned library,Compositional,60690,1,1122,2,200000,11107
+3,Learned library,Compositional,60744,1,925,2,200000,11107
+3,Learned library,Compositional,61154,1,7798,2,200000,11107
+3,Learned library,Compositional,61226,1,2638,2,200000,11107
+3,Learned library,Compositional,61312,1,509,2,200000,11107
+3,Learned library,Compositional,61954,1,5855,2,200000,11107
+3,Learned library,Compositional,62700,1,2465,2,200000,11107
+3,Learned library,Compositional,63712,1,268,2,200000,11107
+3,Learned library,Compositional,63888,1,2031,2,200000,11107
+3,Learned library,Compositional,64068,1,6299,2,200000,11107
+3,Learned library,Compositional,64192,1,236,2,200000,11107
+3,Learned library,Compositional,64384,1,396,2,200000,11107
+3,Learned library,Compositional,64672,1,540,2,200000,11107
+3,Learned library,Compositional,64896,1,669,2,200000,11107
+3,Learned library,Compositional,64936,1,7995,2,200000,11107
+3,Learned library,Compositional,65032,1,477,2,200000,11107
+3,Learned library,Compositional,65088,1,556,2,200000,11107
+3,Learned library,Compositional,65152,1,220,2,200000,11107
+3,Learned library,Compositional,65220,1,2205,2,200000,11107
+3,Learned library,Uniform random,3204,1,143297,3,200000,11107
+3,Learned library,Uniform random,3655,0,,,200000,11107
+3,Learned library,Uniform random,3968,0,,,200000,11107
+3,Learned library,Uniform random,4340,1,40532,3,200000,11107
+3,Learned library,Uniform random,5951,0,,,200000,11107
+3,Learned library,Uniform random,7545,0,,,200000,11107
+3,Learned library,Uniform random,9190,0,,,200000,11107
+3,Learned library,Uniform random,11558,0,,,200000,11107
+3,Learned library,Uniform random,14077,0,,,200000,11107
+3,Learned library,Uniform random,16780,0,,,200000,11107
+3,Learned library,Uniform random,22925,0,,,200000,11107
+3,Learned library,Uniform random,23083,0,,,200000,11107
+3,Learned library,Uniform random,23177,0,,,200000,11107
+3,Learned library,Uniform random,23363,0,,,200000,11107
+3,Learned library,Uniform random,24243,0,,,200000,11107
+3,Learned library,Uniform random,26790,0,,,200000,11107
+3,Learned library,Uniform random,27834,0,,,200000,11107
+3,Learned library,Uniform random,28069,0,,,200000,11107
+3,Learned library,Uniform random,29498,0,,,200000,11107
+3,Learned library,Uniform random,29566,0,,,200000,11107
+3,Learned library,Uniform random,29662,0,,,200000,11107
+3,Learned library,Uniform random,30359,0,,,200000,11107
+3,Learned library,Uniform random,32232,0,,,200000,11107
+3,Learned library,Uniform random,32346,0,,,200000,11107
+3,Learned library,Uniform random,33314,1,68706,3,200000,11107
+3,Learned library,Uniform random,33482,0,,,200000,11107
+3,Learned library,Uniform random,34343,0,,,200000,11107
+3,Learned library,Uniform random,34565,0,,,200000,11107
+3,Learned library,Uniform random,36791,0,,,200000,11107
+3,Learned library,Uniform random,37374,0,,,200000,11107
+3,Learned library,Uniform random,37775,0,,,200000,11107
+3,Learned library,Uniform random,38327,1,18577,3,200000,11107
+3,Learned library,Uniform random,38593,0,,,200000,11107
+3,Learned library,Uniform random,39190,0,,,200000,11107
+3,Learned library,Uniform random,40159,1,113574,3,200000,11107
+3,Learned library,Uniform random,40884,0,,,200000,11107
+3,Learned library,Uniform random,42905,0,,,200000,11107
+3,Learned library,Uniform random,43094,0,,,200000,11107
+3,Learned library,Uniform random,43366,1,46490,3,200000,11107
+3,Learned library,Uniform random,44245,0,,,200000,11107
+3,Learned library,Uniform random,44861,0,,,200000,11107
+3,Learned library,Uniform random,49139,0,,,200000,11107
+3,Learned library,Uniform random,49428,0,,,200000,11107
+3,Learned library,Uniform random,50661,0,,,200000,11107
+3,Learned library,Uniform random,52614,0,,,200000,11107
+3,Learned library,Uniform random,52852,0,,,200000,11107
+3,Learned library,Uniform random,52871,0,,,200000,11107
+3,Learned library,Uniform random,53255,0,,,200000,11107
+3,Learned library,Uniform random,54402,0,,,200000,11107
+3,Learned library,Uniform random,55467,0,,,200000,11107
+3,Learned library,Uniform random,55807,0,,,200000,11107
+3,Learned library,Uniform random,58238,0,,,200000,11107
+3,Learned library,Uniform random,59772,0,,,200000,11107
+3,Learned library,Uniform random,60526,1,147481,3,200000,11107
+3,Learned library,Uniform random,60632,1,188908,3,200000,11107
+3,Learned library,Uniform random,63084,0,,,200000,11107
+3,Learned library,Uniform random,63600,1,2015,2,200000,11107
+3,Learned library,Uniform random,63821,0,,,200000,11107
+3,Learned library,Uniform random,64586,0,,,200000,11107
+3,Learned library,Uniform random,64966,0,,,200000,11107
+3,Untrained library,Compositional,35978,1,159951,3,200000,15394
+3,Untrained library,Compositional,36584,0,,,200000,15394
+3,Untrained library,Compositional,38310,0,,,200000,15394
+3,Untrained library,Compositional,39530,0,,,200000,15394
+3,Untrained library,Compositional,39590,0,,,200000,15394
+3,Untrained library,Compositional,40134,0,,,200000,15394
+3,Untrained library,Compositional,41900,1,156180,3,200000,15394
+3,Untrained library,Compositional,42342,0,,,200000,15394
+3,Untrained library,Compositional,42582,0,,,200000,15394
+3,Untrained library,Compositional,42650,0,,,200000,15394
+3,Untrained library,Compositional,43208,0,,,200000,15394
+3,Untrained library,Compositional,43244,1,15076,2,200000,15394
+3,Untrained library,Compositional,43370,0,,,200000,15394
+3,Untrained library,Compositional,43430,1,160964,3,200000,15394
+3,Untrained library,Compositional,43752,0,,,200000,15394
+3,Untrained library,Compositional,44192,1,147031,3,200000,15394
+3,Untrained library,Compositional,44202,1,79449,3,200000,15394
+3,Untrained library,Compositional,46290,0,,,200000,15394
+3,Untrained library,Compositional,47240,1,121264,3,200000,15394
+3,Untrained library,Compositional,47784,0,,,200000,15394
+3,Untrained library,Compositional,47792,1,14723,2,200000,15394
+3,Untrained library,Compositional,48450,0,,,200000,15394
+3,Untrained library,Compositional,48660,1,159098,3,200000,15394
+3,Untrained library,Compositional,50844,0,,,200000,15394
+3,Untrained library,Compositional,51612,1,159474,3,200000,15394
+3,Untrained library,Compositional,51654,1,164512,3,200000,15394
+3,Untrained library,Compositional,51884,0,,,200000,15394
+3,Untrained library,Compositional,51962,1,3186,2,200000,15394
+3,Untrained library,Compositional,52384,1,124458,3,200000,15394
+3,Untrained library,Compositional,53880,0,,,200000,15394
+3,Untrained library,Compositional,55432,1,121272,3,200000,15394
+3,Untrained library,Compositional,55524,0,,,200000,15394
+3,Untrained library,Compositional,55752,1,64115,3,200000,15394
+3,Untrained library,Compositional,56520,0,,,200000,15394
+3,Untrained library,Compositional,57540,0,,,200000,15394
+3,Untrained library,Compositional,57780,1,173966,3,200000,15394
+3,Untrained library,Compositional,58040,0,,,200000,15394
+3,Untrained library,Compositional,58608,1,66873,3,200000,15394
+3,Untrained library,Compositional,59160,0,,,200000,15394
+3,Untrained library,Compositional,59596,0,,,200000,15394
+3,Untrained library,Compositional,59632,0,,,200000,15394
+3,Untrained library,Compositional,60690,1,174697,3,200000,15394
+3,Untrained library,Compositional,60744,0,,,200000,15394
+3,Untrained library,Compositional,61154,1,53674,3,200000,15394
+3,Untrained library,Compositional,61226,1,59691,3,200000,15394
+3,Untrained library,Compositional,61312,0,,,200000,15394
+3,Untrained library,Compositional,61954,1,12272,2,200000,15394
+3,Untrained library,Compositional,62700,0,,,200000,15394
+3,Untrained library,Compositional,63712,0,,,200000,15394
+3,Untrained library,Compositional,63888,0,,,200000,15394
+3,Untrained library,Compositional,64068,1,70869,3,200000,15394
+3,Untrained library,Compositional,64192,1,68699,3,200000,15394
+3,Untrained library,Compositional,64384,0,,,200000,15394
+3,Untrained library,Compositional,64672,1,73927,3,200000,15394
+3,Untrained library,Compositional,64896,0,,,200000,15394
+3,Untrained library,Compositional,64936,1,57099,3,200000,15394
+3,Untrained library,Compositional,65032,0,,,200000,15394
+3,Untrained library,Compositional,65088,0,,,200000,15394
+3,Untrained library,Compositional,65152,0,,,200000,15394
+3,Untrained library,Compositional,65220,0,,,200000,15394
+3,Untrained library,Uniform random,3204,0,,,200000,15394
+3,Untrained library,Uniform random,3655,0,,,200000,15394
+3,Untrained library,Uniform random,3968,0,,,200000,15394
+3,Untrained library,Uniform random,4340,0,,,200000,15394
+3,Untrained library,Uniform random,5951,0,,,200000,15394
+3,Untrained library,Uniform random,7545,0,,,200000,15394
+3,Untrained library,Uniform random,9190,0,,,200000,15394
+3,Untrained library,Uniform random,11558,0,,,200000,15394
+3,Untrained library,Uniform random,14077,0,,,200000,15394
+3,Untrained library,Uniform random,16780,0,,,200000,15394
+3,Untrained library,Uniform random,22925,0,,,200000,15394
+3,Untrained library,Uniform random,23083,0,,,200000,15394
+3,Untrained library,Uniform random,23177,0,,,200000,15394
+3,Untrained library,Uniform random,23363,0,,,200000,15394
+3,Untrained library,Uniform random,24243,0,,,200000,15394
+3,Untrained library,Uniform random,26790,0,,,200000,15394
+3,Untrained library,Uniform random,27834,0,,,200000,15394
+3,Untrained library,Uniform random,28069,0,,,200000,15394
+3,Untrained library,Uniform random,29498,0,,,200000,15394
+3,Untrained library,Uniform random,29566,0,,,200000,15394
+3,Untrained library,Uniform random,29662,0,,,200000,15394
+3,Untrained library,Uniform random,30359,0,,,200000,15394
+3,Untrained library,Uniform random,32232,0,,,200000,15394
+3,Untrained library,Uniform random,32346,0,,,200000,15394
+3,Untrained library,Uniform random,33314,1,171977,3,200000,15394
+3,Untrained library,Uniform random,33482,0,,,200000,15394
+3,Untrained library,Uniform random,34343,0,,,200000,15394
+3,Untrained library,Uniform random,34565,1,179592,3,200000,15394
+3,Untrained library,Uniform random,36791,0,,,200000,15394
+3,Untrained library,Uniform random,37374,0,,,200000,15394
+3,Untrained library,Uniform random,37775,0,,,200000,15394
+3,Untrained library,Uniform random,38327,0,,,200000,15394
+3,Untrained library,Uniform random,38593,0,,,200000,15394
+3,Untrained library,Uniform random,39190,0,,,200000,15394
+3,Untrained library,Uniform random,40159,0,,,200000,15394
+3,Untrained library,Uniform random,40884,0,,,200000,15394
+3,Untrained library,Uniform random,42905,0,,,200000,15394
+3,Untrained library,Uniform random,43094,0,,,200000,15394
+3,Untrained library,Uniform random,43366,1,1338,2,200000,15394
+3,Untrained library,Uniform random,44245,1,103349,3,200000,15394
+3,Untrained library,Uniform random,44861,0,,,200000,15394
+3,Untrained library,Uniform random,49139,1,54326,3,200000,15394
+3,Untrained library,Uniform random,49428,0,,,200000,15394
+3,Untrained library,Uniform random,50661,1,70069,3,200000,15394
+3,Untrained library,Uniform random,52614,1,163248,3,200000,15394
+3,Untrained library,Uniform random,52852,0,,,200000,15394
+3,Untrained library,Uniform random,52871,0,,,200000,15394
+3,Untrained library,Uniform random,53255,0,,,200000,15394
+3,Untrained library,Uniform random,54402,0,,,200000,15394
+3,Untrained library,Uniform random,55467,1,61638,3,200000,15394
+3,Untrained library,Uniform random,55807,1,55310,3,200000,15394
+3,Untrained library,Uniform random,58238,0,,,200000,15394
+3,Untrained library,Uniform random,59772,0,,,200000,15394
+3,Untrained library,Uniform random,60526,0,,,200000,15394
+3,Untrained library,Uniform random,60632,0,,,200000,15394
+3,Untrained library,Uniform random,63084,0,,,200000,15394
+3,Untrained library,Uniform random,63600,1,80336,3,200000,15394
+3,Untrained library,Uniform random,63821,0,,,200000,15394
+3,Untrained library,Uniform random,64586,0,,,200000,15394
+3,Untrained library,Uniform random,64966,1,53485,3,200000,15394
+4,NAND only,Compositional,35978,1,44615,8,200000,13038
+4,NAND only,Compositional,36584,0,,,200000,13038
+4,NAND only,Compositional,38310,0,,,200000,13038
+4,NAND only,Compositional,39530,0,,,200000,13038
+4,NAND only,Compositional,39590,0,,,200000,13038
+4,NAND only,Compositional,40134,0,,,200000,13038
+4,NAND only,Compositional,41900,1,149715,9,200000,13038
+4,NAND only,Compositional,42342,0,,,200000,13038
+4,NAND only,Compositional,42582,0,,,200000,13038
+4,NAND only,Compositional,42650,0,,,200000,13038
+4,NAND only,Compositional,43208,1,18694,7,200000,13038
+4,NAND only,Compositional,43244,1,1069,5,200000,13038
+4,NAND only,Compositional,43370,0,,,200000,13038
+4,NAND only,Compositional,43430,0,,,200000,13038
+4,NAND only,Compositional,43752,0,,,200000,13038
+4,NAND only,Compositional,44192,1,5369,6,200000,13038
+4,NAND only,Compositional,44202,1,41437,8,200000,13038
+4,NAND only,Compositional,46290,0,,,200000,13038
+4,NAND only,Compositional,47240,1,4868,6,200000,13038
+4,NAND only,Compositional,47784,0,,,200000,13038
+4,NAND only,Compositional,47792,1,1144,5,200000,13038
+4,NAND only,Compositional,48450,0,,,200000,13038
+4,NAND only,Compositional,48660,1,153159,9,200000,13038
+4,NAND only,Compositional,50844,0,,,200000,13038
+4,NAND only,Compositional,51612,0,,,200000,13038
+4,NAND only,Compositional,51654,0,,,200000,13038
+4,NAND only,Compositional,51884,0,,,200000,13038
+4,NAND only,Compositional,51962,1,2759,6,200000,13038
+4,NAND only,Compositional,52384,1,6609,6,200000,13038
+4,NAND only,Compositional,53880,0,,,200000,13038
+4,NAND only,Compositional,55432,1,4805,6,200000,13038
+4,NAND only,Compositional,55524,0,,,200000,13038
+4,NAND only,Compositional,55752,1,43703,8,200000,13038
+4,NAND only,Compositional,56520,0,,,200000,13038
+4,NAND only,Compositional,57540,1,161539,9,200000,13038
+4,NAND only,Compositional,57780,0,,,200000,13038
+4,NAND only,Compositional,58040,0,,,200000,13038
+4,NAND only,Compositional,58608,1,40009,8,200000,13038
+4,NAND only,Compositional,59160,0,,,200000,13038
+4,NAND only,Compositional,59596,1,31348,8,200000,13038
+4,NAND only,Compositional,59632,1,35624,8,200000,13038
+4,NAND only,Compositional,60690,0,,,200000,13038
+4,NAND only,Compositional,60744,0,,,200000,13038
+4,NAND only,Compositional,61154,1,13963,7,200000,13038
+4,NAND only,Compositional,61226,1,4163,6,200000,13038
+4,NAND only,Compositional,61312,1,31878,8,200000,13038
+4,NAND only,Compositional,61954,1,22572,7,200000,13038
+4,NAND only,Compositional,62700,1,18200,7,200000,13038
+4,NAND only,Compositional,63712,1,82425,9,200000,13038
+4,NAND only,Compositional,63888,0,,,200000,13038
+4,NAND only,Compositional,64068,1,48180,8,200000,13038
+4,NAND only,Compositional,64192,1,5617,6,200000,13038
+4,NAND only,Compositional,64384,1,32084,8,200000,13038
+4,NAND only,Compositional,64672,1,5485,6,200000,13038
+4,NAND only,Compositional,64896,1,32710,8,200000,13038
+4,NAND only,Compositional,64936,1,15902,7,200000,13038
+4,NAND only,Compositional,65032,0,,,200000,13038
+4,NAND only,Compositional,65088,0,,,200000,13038
+4,NAND only,Compositional,65152,1,78162,9,200000,13038
+4,NAND only,Compositional,65220,1,43061,8,200000,13038
+4,NAND only,Uniform random,3204,0,,,200000,13038
+4,NAND only,Uniform random,3655,0,,,200000,13038
+4,NAND only,Uniform random,3968,0,,,200000,13038
+4,NAND only,Uniform random,4340,0,,,200000,13038
+4,NAND only,Uniform random,5951,1,26946,7,200000,13038
+4,NAND only,Uniform random,7545,0,,,200000,13038
+4,NAND only,Uniform random,9190,0,,,200000,13038
+4,NAND only,Uniform random,11558,0,,,200000,13038
+4,NAND only,Uniform random,14077,0,,,200000,13038
+4,NAND only,Uniform random,16780,0,,,200000,13038
+4,NAND only,Uniform random,22925,0,,,200000,13038
+4,NAND only,Uniform random,23083,0,,,200000,13038
+4,NAND only,Uniform random,23177,0,,,200000,13038
+4,NAND only,Uniform random,23363,0,,,200000,13038
+4,NAND only,Uniform random,24243,0,,,200000,13038
+4,NAND only,Uniform random,26790,0,,,200000,13038
+4,NAND only,Uniform random,27834,0,,,200000,13038
+4,NAND only,Uniform random,28069,0,,,200000,13038
+4,NAND only,Uniform random,29498,0,,,200000,13038
+4,NAND only,Uniform random,29566,0,,,200000,13038
+4,NAND only,Uniform random,29662,0,,,200000,13038
+4,NAND only,Uniform random,30359,0,,,200000,13038
+4,NAND only,Uniform random,32232,0,,,200000,13038
+4,NAND only,Uniform random,32346,0,,,200000,13038
+4,NAND only,Uniform random,33314,0,,,200000,13038
+4,NAND only,Uniform random,33482,0,,,200000,13038
+4,NAND only,Uniform random,34343,0,,,200000,13038
+4,NAND only,Uniform random,34565,0,,,200000,13038
+4,NAND only,Uniform random,36791,0,,,200000,13038
+4,NAND only,Uniform random,37374,0,,,200000,13038
+4,NAND only,Uniform random,37775,1,116579,9,200000,13038
+4,NAND only,Uniform random,38327,1,114399,9,200000,13038
+4,NAND only,Uniform random,38593,0,,,200000,13038
+4,NAND only,Uniform random,39190,0,,,200000,13038
+4,NAND only,Uniform random,40159,1,123199,9,200000,13038
+4,NAND only,Uniform random,40884,0,,,200000,13038
+4,NAND only,Uniform random,42905,0,,,200000,13038
+4,NAND only,Uniform random,43094,0,,,200000,13038
+4,NAND only,Uniform random,43366,0,,,200000,13038
+4,NAND only,Uniform random,44245,0,,,200000,13038
+4,NAND only,Uniform random,44861,0,,,200000,13038
+4,NAND only,Uniform random,49139,1,37151,8,200000,13038
+4,NAND only,Uniform random,49428,0,,,200000,13038
+4,NAND only,Uniform random,50661,1,52353,8,200000,13038
+4,NAND only,Uniform random,52614,0,,,200000,13038
+4,NAND only,Uniform random,52852,0,,,200000,13038
+4,NAND only,Uniform random,52871,0,,,200000,13038
+4,NAND only,Uniform random,53255,0,,,200000,13038
+4,NAND only,Uniform random,54402,0,,,200000,13038
+4,NAND only,Uniform random,55467,0,,,200000,13038
+4,NAND only,Uniform random,55807,1,33557,8,200000,13038
+4,NAND only,Uniform random,58238,0,,,200000,13038
+4,NAND only,Uniform random,59772,0,,,200000,13038
+4,NAND only,Uniform random,60526,1,198950,9,200000,13038
+4,NAND only,Uniform random,60632,0,,,200000,13038
+4,NAND only,Uniform random,63084,0,,,200000,13038
+4,NAND only,Uniform random,63600,1,4350,6,200000,13038
+4,NAND only,Uniform random,63821,0,,,200000,13038
+4,NAND only,Uniform random,64586,0,,,200000,13038
+4,NAND only,Uniform random,64966,0,,,200000,13038
+4,Learned library,Compositional,35978,1,1734,2,200000,10705
+4,Learned library,Compositional,36584,1,1158,2,200000,10705
+4,Learned library,Compositional,38310,1,6110,2,200000,10705
+4,Learned library,Compositional,39530,1,606,2,200000,10705
+4,Learned library,Compositional,39590,1,5774,2,200000,10705
+4,Learned library,Compositional,40134,1,6366,2,200000,10705
+4,Learned library,Compositional,41900,1,5145,2,200000,10705
+4,Learned library,Compositional,42342,1,6310,2,200000,10705
+4,Learned library,Compositional,42582,1,5674,2,200000,10705
+4,Learned library,Compositional,42650,1,5770,2,200000,10705
+4,Learned library,Compositional,43208,1,1145,2,200000,10705
+4,Learned library,Compositional,43244,1,1561,2,200000,10705
+4,Learned library,Compositional,43370,1,5766,2,200000,10705
+4,Learned library,Compositional,43430,1,5163,2,200000,10705
+4,Learned library,Compositional,43752,1,2086,2,200000,10705
+4,Learned library,Compositional,44192,1,5117,2,200000,10705
+4,Learned library,Compositional,44202,1,386,2,200000,10705
+4,Learned library,Compositional,46290,1,5978,2,200000,10705
+4,Learned library,Compositional,47240,1,5337,2,200000,10705
+4,Learned library,Compositional,47784,1,2110,2,200000,10705
+4,Learned library,Compositional,47792,1,1592,2,200000,10705
+4,Learned library,Compositional,48450,1,6294,2,200000,10705
+4,Learned library,Compositional,48660,1,5390,2,200000,10705
+4,Learned library,Compositional,50844,1,6361,2,200000,10705
+4,Learned library,Compositional,51612,1,5523,2,200000,10705
+4,Learned library,Compositional,51654,1,5109,2,200000,10705
+4,Learned library,Compositional,51884,1,2390,2,200000,10705
+4,Learned library,Compositional,51962,1,422,2,200000,10705
+4,Learned library,Compositional,52384,1,4887,2,200000,10705
+4,Learned library,Compositional,53880,1,964,2,200000,10705
+4,Learned library,Compositional,55432,1,5503,2,200000,10705
+4,Learned library,Compositional,55524,1,2673,2,200000,10705
+4,Learned library,Compositional,55752,1,5526,2,200000,10705
+4,Learned library,Compositional,56520,1,2161,2,200000,10705
+4,Learned library,Compositional,57540,1,1441,2,200000,10705
+4,Learned library,Compositional,57780,1,5469,2,200000,10705
+4,Learned library,Compositional,58040,1,2386,2,200000,10705
+4,Learned library,Compositional,58608,1,336,2,200000,10705
+4,Learned library,Compositional,59160,1,6292,2,200000,10705
+4,Learned library,Compositional,59596,1,377,2,200000,10705
+4,Learned library,Compositional,59632,1,376,2,200000,10705
+4,Learned library,Compositional,60690,1,5176,2,200000,10705
+4,Learned library,Compositional,60744,1,2013,2,200000,10705
+4,Learned library,Compositional,61154,1,638,2,200000,10705
+4,Learned library,Compositional,61226,1,1886,2,200000,10705
+4,Learned library,Compositional,61312,1,511,2,200000,10705
+4,Learned library,Compositional,61954,1,4980,2,200000,10705
+4,Learned library,Compositional,62700,1,1825,2,200000,10705
+4,Learned library,Compositional,63712,1,2098,2,200000,10705
+4,Learned library,Compositional,63888,1,1119,2,200000,10705
+4,Learned library,Compositional,64068,1,5431,2,200000,10705
+4,Learned library,Compositional,64192,1,2236,2,200000,10705
+4,Learned library,Compositional,64384,1,823,2,200000,10705
+4,Learned library,Compositional,64672,1,2028,2,200000,10705
+4,Learned library,Compositional,64896,1,891,2,200000,10705
+4,Learned library,Compositional,64936,1,895,2,200000,10705
+4,Learned library,Compositional,65032,1,1998,2,200000,10705
+4,Learned library,Compositional,65088,1,2189,2,200000,10705
+4,Learned library,Compositional,65152,1,2094,2,200000,10705
+4,Learned library,Compositional,65220,1,1197,2,200000,10705
+4,Learned library,Uniform random,3204,0,,,200000,10705
+4,Learned library,Uniform random,3655,0,,,200000,10705
+4,Learned library,Uniform random,3968,0,,,200000,10705
+4,Learned library,Uniform random,4340,1,15300,3,200000,10705
+4,Learned library,Uniform random,5951,1,77856,3,200000,10705
+4,Learned library,Uniform random,7545,0,,,200000,10705
+4,Learned library,Uniform random,9190,0,,,200000,10705
+4,Learned library,Uniform random,11558,0,,,200000,10705
+4,Learned library,Uniform random,14077,0,,,200000,10705
+4,Learned library,Uniform random,16780,0,,,200000,10705
+4,Learned library,Uniform random,22925,0,,,200000,10705
+4,Learned library,Uniform random,23083,0,,,200000,10705
+4,Learned library,Uniform random,23177,0,,,200000,10705
+4,Learned library,Uniform random,23363,0,,,200000,10705
+4,Learned library,Uniform random,24243,0,,,200000,10705
+4,Learned library,Uniform random,26790,0,,,200000,10705
+4,Learned library,Uniform random,27834,0,,,200000,10705
+4,Learned library,Uniform random,28069,0,,,200000,10705
+4,Learned library,Uniform random,29498,0,,,200000,10705
+4,Learned library,Uniform random,29566,0,,,200000,10705
+4,Learned library,Uniform random,29662,0,,,200000,10705
+4,Learned library,Uniform random,30359,0,,,200000,10705
+4,Learned library,Uniform random,32232,0,,,200000,10705
+4,Learned library,Uniform random,32346,0,,,200000,10705
+4,Learned library,Uniform random,33314,1,21694,3,200000,10705
+4,Learned library,Uniform random,33482,0,,,200000,10705
+4,Learned library,Uniform random,34343,0,,,200000,10705
+4,Learned library,Uniform random,34565,0,,,200000,10705
+4,Learned library,Uniform random,36791,0,,,200000,10705
+4,Learned library,Uniform random,37374,0,,,200000,10705
+4,Learned library,Uniform random,37775,0,,,200000,10705
+4,Learned library,Uniform random,38327,1,84223,3,200000,10705
+4,Learned library,Uniform random,38593,0,,,200000,10705
+4,Learned library,Uniform random,39190,0,,,200000,10705
+4,Learned library,Uniform random,40159,1,171574,3,200000,10705
+4,Learned library,Uniform random,40884,0,,,200000,10705
+4,Learned library,Uniform random,42905,0,,,200000,10705
+4,Learned library,Uniform random,43094,0,,,200000,10705
+4,Learned library,Uniform random,43366,1,18966,3,200000,10705
+4,Learned library,Uniform random,44245,0,,,200000,10705
+4,Learned library,Uniform random,44861,0,,,200000,10705
+4,Learned library,Uniform random,49139,0,,,200000,10705
+4,Learned library,Uniform random,49428,0,,,200000,10705
+4,Learned library,Uniform random,50661,0,,,200000,10705
+4,Learned library,Uniform random,52614,0,,,200000,10705
+4,Learned library,Uniform random,52852,0,,,200000,10705
+4,Learned library,Uniform random,52871,0,,,200000,10705
+4,Learned library,Uniform random,53255,0,,,200000,10705
+4,Learned library,Uniform random,54402,0,,,200000,10705
+4,Learned library,Uniform random,55467,0,,,200000,10705
+4,Learned library,Uniform random,55807,0,,,200000,10705
+4,Learned library,Uniform random,58238,0,,,200000,10705
+4,Learned library,Uniform random,59772,0,,,200000,10705
+4,Learned library,Uniform random,60526,0,,,200000,10705
+4,Learned library,Uniform random,60632,0,,,200000,10705
+4,Learned library,Uniform random,63084,0,,,200000,10705
+4,Learned library,Uniform random,63600,1,700,2,200000,10705
+4,Learned library,Uniform random,63821,0,,,200000,10705
+4,Learned library,Uniform random,64586,0,,,200000,10705
+4,Learned library,Uniform random,64966,0,,,200000,10705
+4,Untrained library,Compositional,35978,1,71534,3,200000,10268
+4,Untrained library,Compositional,36584,0,,,200000,10268
+4,Untrained library,Compositional,38310,0,,,200000,10268
+4,Untrained library,Compositional,39530,0,,,200000,10268
+4,Untrained library,Compositional,39590,0,,,200000,10268
+4,Untrained library,Compositional,40134,0,,,200000,10268
+4,Untrained library,Compositional,41900,1,62942,3,200000,10268
+4,Untrained library,Compositional,42342,0,,,200000,10268
+4,Untrained library,Compositional,42582,0,,,200000,10268
+4,Untrained library,Compositional,42650,0,,,200000,10268
+4,Untrained library,Compositional,43208,1,161127,3,200000,10268
+4,Untrained library,Compositional,43244,1,1728,2,200000,10268
+4,Untrained library,Compositional,43370,0,,,200000,10268
+4,Untrained library,Compositional,43430,1,82488,3,200000,10268
+4,Untrained library,Compositional,43752,0,,,200000,10268
+4,Untrained library,Compositional,44192,1,67758,3,200000,10268
+4,Untrained library,Compositional,44202,1,74250,3,200000,10268
+4,Untrained library,Compositional,46290,0,,,200000,10268
+4,Untrained library,Compositional,47240,1,72734,3,200000,10268
+4,Untrained library,Compositional,47784,0,,,200000,10268
+4,Untrained library,Compositional,47792,1,1935,2,200000,10268
+4,Untrained library,Compositional,48450,0,,,200000,10268
+4,Untrained library,Compositional,48660,1,80267,3,200000,10268
+4,Untrained library,Compositional,50844,0,,,200000,10268
+4,Untrained library,Compositional,51612,1,75446,3,200000,10268
+4,Untrained library,Compositional,51654,1,71980,3,200000,10268
+4,Untrained library,Compositional,51884,0,,,200000,10268
+4,Untrained library,Compositional,51962,1,7270,2,200000,10268
+4,Untrained library,Compositional,52384,1,54605,3,200000,10268
+4,Untrained library,Compositional,53880,0,,,200000,10268
+4,Untrained library,Compositional,55432,1,77362,3,200000,10268
+4,Untrained library,Compositional,55524,0,,,200000,10268
+4,Untrained library,Compositional,55752,1,71608,3,200000,10268
+4,Untrained library,Compositional,56520,0,,,200000,10268
+4,Untrained library,Compositional,57540,0,,,200000,10268
+4,Untrained library,Compositional,57780,1,63394,3,200000,10268
+4,Untrained library,Compositional,58040,0,,,200000,10268
+4,Untrained library,Compositional,58608,1,72172,3,200000,10268
+4,Untrained library,Compositional,59160,0,,,200000,10268
+4,Untrained library,Compositional,59596,0,,,200000,10268
+4,Untrained library,Compositional,59632,0,,,200000,10268
+4,Untrained library,Compositional,60690,1,54049,3,200000,10268
+4,Untrained library,Compositional,60744,0,,,200000,10268
+4,Untrained library,Compositional,61154,1,74792,3,200000,10268
+4,Untrained library,Compositional,61226,0,,,200000,10268
+4,Untrained library,Compositional,61312,0,,,200000,10268
+4,Untrained library,Compositional,61954,1,13312,2,200000,10268
+4,Untrained library,Compositional,62700,0,,,200000,10268
+4,Untrained library,Compositional,63712,0,,,200000,10268
+4,Untrained library,Compositional,63888,0,,,200000,10268
+4,Untrained library,Compositional,64068,1,55604,3,200000,10268
+4,Untrained library,Compositional,64192,1,56172,3,200000,10268
+4,Untrained library,Compositional,64384,0,,,200000,10268
+4,Untrained library,Compositional,64672,1,53368,3,200000,10268
+4,Untrained library,Compositional,64896,0,,,200000,10268
+4,Untrained library,Compositional,64936,1,80933,3,200000,10268
+4,Untrained library,Compositional,65032,0,,,200000,10268
+4,Untrained library,Compositional,65088,0,,,200000,10268
+4,Untrained library,Compositional,65152,0,,,200000,10268
+4,Untrained library,Compositional,65220,1,53172,3,200000,10268
+4,Untrained library,Uniform random,3204,0,,,200000,10268
+4,Untrained library,Uniform random,3655,0,,,200000,10268
+4,Untrained library,Uniform random,3968,0,,,200000,10268
+4,Untrained library,Uniform random,4340,0,,,200000,10268
+4,Untrained library,Uniform random,5951,0,,,200000,10268
+4,Untrained library,Uniform random,7545,0,,,200000,10268
+4,Untrained library,Uniform random,9190,0,,,200000,10268
+4,Untrained library,Uniform random,11558,0,,,200000,10268
+4,Untrained library,Uniform random,14077,0,,,200000,10268
+4,Untrained library,Uniform random,16780,0,,,200000,10268
+4,Untrained library,Uniform random,22925,0,,,200000,10268
+4,Untrained library,Uniform random,23083,0,,,200000,10268
+4,Untrained library,Uniform random,23177,0,,,200000,10268
+4,Untrained library,Uniform random,23363,0,,,200000,10268
+4,Untrained library,Uniform random,24243,0,,,200000,10268
+4,Untrained library,Uniform random,26790,0,,,200000,10268
+4,Untrained library,Uniform random,27834,0,,,200000,10268
+4,Untrained library,Uniform random,28069,0,,,200000,10268
+4,Untrained library,Uniform random,29498,0,,,200000,10268
+4,Untrained library,Uniform random,29566,0,,,200000,10268
+4,Untrained library,Uniform random,29662,0,,,200000,10268
+4,Untrained library,Uniform random,30359,0,,,200000,10268
+4,Untrained library,Uniform random,32232,0,,,200000,10268
+4,Untrained library,Uniform random,32346,0,,,200000,10268
+4,Untrained library,Uniform random,33314,0,,,200000,10268
+4,Untrained library,Uniform random,33482,0,,,200000,10268
+4,Untrained library,Uniform random,34343,0,,,200000,10268
+4,Untrained library,Uniform random,34565,0,,,200000,10268
+4,Untrained library,Uniform random,36791,0,,,200000,10268
+4,Untrained library,Uniform random,37374,0,,,200000,10268
+4,Untrained library,Uniform random,37775,0,,,200000,10268
+4,Untrained library,Uniform random,38327,0,,,200000,10268
+4,Untrained library,Uniform random,38593,0,,,200000,10268
+4,Untrained library,Uniform random,39190,0,,,200000,10268
+4,Untrained library,Uniform random,40159,0,,,200000,10268
+4,Untrained library,Uniform random,40884,0,,,200000,10268
+4,Untrained library,Uniform random,42905,0,,,200000,10268
+4,Untrained library,Uniform random,43094,0,,,200000,10268
+4,Untrained library,Uniform random,43366,1,10110,2,200000,10268
+4,Untrained library,Uniform random,44245,0,,,200000,10268
+4,Untrained library,Uniform random,44861,0,,,200000,10268
+4,Untrained library,Uniform random,49139,1,56582,3,200000,10268
+4,Untrained library,Uniform random,49428,0,,,200000,10268
+4,Untrained library,Uniform random,50661,1,63973,3,200000,10268
+4,Untrained library,Uniform random,52614,0,,,200000,10268
+4,Untrained library,Uniform random,52852,0,,,200000,10268
+4,Untrained library,Uniform random,52871,0,,,200000,10268
+4,Untrained library,Uniform random,53255,0,,,200000,10268
+4,Untrained library,Uniform random,54402,0,,,200000,10268
+4,Untrained library,Uniform random,55467,0,,,200000,10268
+4,Untrained library,Uniform random,55807,1,72288,3,200000,10268
+4,Untrained library,Uniform random,58238,0,,,200000,10268
+4,Untrained library,Uniform random,59772,0,,,200000,10268
+4,Untrained library,Uniform random,60526,0,,,200000,10268
+4,Untrained library,Uniform random,60632,0,,,200000,10268
+4,Untrained library,Uniform random,63084,0,,,200000,10268
+4,Untrained library,Uniform random,63600,0,,,200000,10268
+4,Untrained library,Uniform random,63821,0,,,200000,10268
+4,Untrained library,Uniform random,64586,0,,,200000,10268
+4,Untrained library,Uniform random,64966,1,57409,3,200000,10268

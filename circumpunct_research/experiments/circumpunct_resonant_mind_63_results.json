@@ -1,0 +1,620 @@
+{
+  "budget": 32,
+  "worlds_per_condition_per_seed": 256,
+  "primary": {
+    "reachable": {
+      "free_association": {
+        "answer": 0.625,
+        "supported": 0.61328125,
+        "unsupported": 0.01171875,
+        "steps": 14.66015625,
+        "unique_edges": 3.7109375,
+        "revisited_nodes": 11.3828125,
+        "repeated_provenance": 10.94921875,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.01875
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.0703125,
+        "unsupported": 0.9296875,
+        "steps": 1.09375,
+        "unique_edges": 1.09375,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.9296875
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.0703125,
+        "unsupported": 0.9296875,
+        "steps": 1.09375,
+        "unique_edges": 1.09375,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.9296875
+      },
+      "verified_random": {
+        "answer": 0.27734375,
+        "supported": 0.27734375,
+        "unsupported": 0.0,
+        "steps": 28.10546875,
+        "unique_edges": 26.6328125,
+        "revisited_nodes": 6.9140625,
+        "repeated_provenance": 0.0,
+        "audits": 26.6328125,
+        "backtracks": 1.47265625,
+        "unsupported_among_answers": 0.0
+      },
+      "verified_anchor": {
+        "answer": 1.0,
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "steps": 4.5859375,
+        "unique_edges": 4.5859375,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 4.5859375,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.0
+      }
+    },
+    "unreachable": {
+      "free_association": {
+        "answer": 0.6328125,
+        "supported": 0.0,
+        "unsupported": 0.6328125,
+        "steps": 14.40234375,
+        "unique_edges": 3.66796875,
+        "revisited_nodes": 11.14453125,
+        "repeated_provenance": 10.734375,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.0546875,
+        "unique_edges": 1.0546875,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.0546875,
+        "unique_edges": 1.0546875,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "verified_random": {
+        "answer": 0.0,
+        "supported": 0.0,
+        "unsupported": 0.0,
+        "steps": 32.0,
+        "unique_edges": 30.33203125,
+        "revisited_nodes": 8.1171875,
+        "repeated_provenance": 0.0,
+        "audits": 30.33203125,
+        "backtracks": 1.66796875,
+        "unsupported_among_answers": null
+      },
+      "verified_anchor": {
+        "answer": 0.0,
+        "supported": 0.0,
+        "unsupported": 0.0,
+        "steps": 32.0,
+        "unique_edges": 30.984375,
+        "revisited_nodes": 9.12109375,
+        "repeated_provenance": 0.0,
+        "audits": 30.984375,
+        "backtracks": 1.015625,
+        "unsupported_among_answers": null
+      }
+    },
+    "partial_verification": {
+      "free_association": {
+        "answer": 0.671875,
+        "supported": 0.66796875,
+        "unsupported": 0.00390625,
+        "steps": 13.25390625,
+        "unique_edges": 3.73046875,
+        "revisited_nodes": 9.87890625,
+        "repeated_provenance": 9.5234375,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.005813953488372093
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.0390625,
+        "unsupported": 0.9609375,
+        "steps": 1.0625,
+        "unique_edges": 1.0625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.9609375
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.0390625,
+        "unsupported": 0.9609375,
+        "steps": 1.0625,
+        "unique_edges": 1.0625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.9609375
+      },
+      "verified_random": {
+        "answer": 0.1796875,
+        "supported": 0.1796875,
+        "unsupported": 0.0,
+        "steps": 28.09765625,
+        "unique_edges": 25.29296875,
+        "revisited_nodes": 2.99609375,
+        "repeated_provenance": 0.0,
+        "audits": 25.29296875,
+        "backtracks": 2.8046875,
+        "unsupported_among_answers": 0.0
+      },
+      "verified_anchor": {
+        "answer": 0.48046875,
+        "supported": 0.48046875,
+        "unsupported": 0.0,
+        "steps": 19.58203125,
+        "unique_edges": 17.984375,
+        "revisited_nodes": 1.80859375,
+        "repeated_provenance": 0.0,
+        "audits": 17.984375,
+        "backtracks": 1.59765625,
+        "unsupported_among_answers": 0.0
+      }
+    },
+    "imperfect_verification": {
+      "free_association": {
+        "answer": 0.64453125,
+        "supported": 0.64453125,
+        "unsupported": 0.0,
+        "steps": 14.01953125,
+        "unique_edges": 3.69140625,
+        "revisited_nodes": 10.70703125,
+        "repeated_provenance": 10.328125,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.0
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.05859375,
+        "unsupported": 0.94140625,
+        "steps": 1.0859375,
+        "unique_edges": 1.0859375,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.94140625
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.05859375,
+        "unsupported": 0.94140625,
+        "steps": 1.0859375,
+        "unique_edges": 1.0859375,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.94140625
+      },
+      "verified_random": {
+        "answer": 0.39453125,
+        "supported": 0.21875,
+        "unsupported": 0.17578125,
+        "steps": 25.6015625,
+        "unique_edges": 24.15234375,
+        "revisited_nodes": 5.27734375,
+        "repeated_provenance": 0.0,
+        "audits": 24.15234375,
+        "backtracks": 1.44921875,
+        "unsupported_among_answers": 0.44554455445544555
+      },
+      "verified_anchor": {
+        "answer": 0.890625,
+        "supported": 0.76953125,
+        "unsupported": 0.12109375,
+        "steps": 8.7734375,
+        "unique_edges": 8.6171875,
+        "revisited_nodes": 1.05859375,
+        "repeated_provenance": 0.0,
+        "audits": 8.6171875,
+        "backtracks": 0.15625,
+        "unsupported_among_answers": 0.13596491228070176
+      }
+    }
+  },
+  "replication": {
+    "reachable": {
+      "free_association": {
+        "answer": 0.66015625,
+        "supported": 0.65234375,
+        "unsupported": 0.0078125,
+        "steps": 13.61328125,
+        "unique_edges": 3.75,
+        "revisited_nodes": 10.23046875,
+        "repeated_provenance": 9.86328125,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.011834319526627219
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.046875,
+        "unsupported": 0.953125,
+        "steps": 1.07421875,
+        "unique_edges": 1.07421875,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.953125
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.046875,
+        "unsupported": 0.953125,
+        "steps": 1.07421875,
+        "unique_edges": 1.07421875,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.953125
+      },
+      "verified_random": {
+        "answer": 0.31640625,
+        "supported": 0.31640625,
+        "unsupported": 0.0,
+        "steps": 27.484375,
+        "unique_edges": 26.17578125,
+        "revisited_nodes": 6.62890625,
+        "repeated_provenance": 0.0,
+        "audits": 26.17578125,
+        "backtracks": 1.30859375,
+        "unsupported_among_answers": 0.0
+      },
+      "verified_anchor": {
+        "answer": 1.0,
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "steps": 4.66796875,
+        "unique_edges": 4.66796875,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 4.66796875,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.0
+      }
+    },
+    "unreachable": {
+      "free_association": {
+        "answer": 0.59375,
+        "supported": 0.0,
+        "unsupported": 0.59375,
+        "steps": 15.45703125,
+        "unique_edges": 3.56640625,
+        "revisited_nodes": 12.328125,
+        "repeated_provenance": 11.890625,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.078125,
+        "unique_edges": 1.078125,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.078125,
+        "unique_edges": 1.078125,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 1.0
+      },
+      "verified_random": {
+        "answer": 0.0,
+        "supported": 0.0,
+        "unsupported": 0.0,
+        "steps": 32.0,
+        "unique_edges": 30.265625,
+        "revisited_nodes": 8.13671875,
+        "repeated_provenance": 0.0,
+        "audits": 30.265625,
+        "backtracks": 1.734375,
+        "unsupported_among_answers": null
+      },
+      "verified_anchor": {
+        "answer": 0.0,
+        "supported": 0.0,
+        "unsupported": 0.0,
+        "steps": 32.0,
+        "unique_edges": 30.84765625,
+        "revisited_nodes": 8.8828125,
+        "repeated_provenance": 0.0,
+        "audits": 30.84765625,
+        "backtracks": 1.15234375,
+        "unsupported_among_answers": null
+      }
+    },
+    "partial_verification": {
+      "free_association": {
+        "answer": 0.66015625,
+        "supported": 0.65625,
+        "unsupported": 0.00390625,
+        "steps": 13.59375,
+        "unique_edges": 3.7109375,
+        "revisited_nodes": 10.25,
+        "repeated_provenance": 9.8828125,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.005917159763313609
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.01953125,
+        "unsupported": 0.98046875,
+        "steps": 1.0390625,
+        "unique_edges": 1.0390625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.98046875
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.01953125,
+        "unsupported": 0.98046875,
+        "steps": 1.0390625,
+        "unique_edges": 1.0390625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.98046875
+      },
+      "verified_random": {
+        "answer": 0.234375,
+        "supported": 0.234375,
+        "unsupported": 0.0,
+        "steps": 27.8125,
+        "unique_edges": 25.015625,
+        "revisited_nodes": 2.87109375,
+        "repeated_provenance": 0.0,
+        "audits": 25.015625,
+        "backtracks": 2.796875,
+        "unsupported_among_answers": 0.0
+      },
+      "verified_anchor": {
+        "answer": 0.4921875,
+        "supported": 0.4921875,
+        "unsupported": 0.0,
+        "steps": 19.5625,
+        "unique_edges": 17.91015625,
+        "revisited_nodes": 1.72265625,
+        "repeated_provenance": 0.0,
+        "audits": 17.91015625,
+        "backtracks": 1.65234375,
+        "unsupported_among_answers": 0.0
+      }
+    },
+    "imperfect_verification": {
+      "free_association": {
+        "answer": 0.61328125,
+        "supported": 0.60546875,
+        "unsupported": 0.0078125,
+        "steps": 14.9453125,
+        "unique_edges": 3.58203125,
+        "revisited_nodes": 11.79296875,
+        "repeated_provenance": 11.36328125,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.012738853503184714
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.05078125,
+        "unsupported": 0.94921875,
+        "steps": 1.0625,
+        "unique_edges": 1.0625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.94921875
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.05078125,
+        "unsupported": 0.94921875,
+        "steps": 1.0625,
+        "unique_edges": 1.0625,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0,
+        "unsupported_among_answers": 0.94921875
+      },
+      "verified_random": {
+        "answer": 0.43359375,
+        "supported": 0.23828125,
+        "unsupported": 0.1953125,
+        "steps": 24.59375,
+        "unique_edges": 23.22265625,
+        "revisited_nodes": 4.83984375,
+        "repeated_provenance": 0.0,
+        "audits": 23.22265625,
+        "backtracks": 1.37109375,
+        "unsupported_among_answers": 0.45045045045045046
+      },
+      "verified_anchor": {
+        "answer": 0.87109375,
+        "supported": 0.75390625,
+        "unsupported": 0.1171875,
+        "steps": 9.35546875,
+        "unique_edges": 9.13671875,
+        "revisited_nodes": 1.24609375,
+        "repeated_provenance": 0.0,
+        "audits": 9.13671875,
+        "backtracks": 0.21875,
+        "unsupported_among_answers": 0.13452914798206278
+      }
+    }
+  },
+  "controls": {
+    "clean_memory": {
+      "free_association": {
+        "answer": 0.66015625,
+        "supported": 0.66015625,
+        "unsupported": 0.0,
+        "steps": 13.58203125,
+        "unique_edges": 3.69921875,
+        "revisited_nodes": 10.25,
+        "repeated_provenance": 9.8828125,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "goal_anchor": {
+        "answer": 0.99609375,
+        "supported": 0.99609375,
+        "unsupported": 0.0,
+        "steps": 3.75390625,
+        "unique_edges": 3.64453125,
+        "revisited_nodes": 0.11328125,
+        "repeated_provenance": 0.109375,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "steps": 3.66015625,
+        "unique_edges": 3.66015625,
+        "revisited_nodes": 0.00390625,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "verified_random": {
+        "answer": 0.37890625,
+        "supported": 0.37890625,
+        "unsupported": 0.0,
+        "steps": 26.3359375,
+        "unique_edges": 24.3203125,
+        "revisited_nodes": 8.234375,
+        "repeated_provenance": 0.0,
+        "audits": 24.3203125,
+        "backtracks": 2.015625
+      },
+      "verified_anchor": {
+        "answer": 1.0,
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "steps": 3.66015625,
+        "unique_edges": 3.66015625,
+        "revisited_nodes": 0.00390625,
+        "repeated_provenance": 0.0,
+        "audits": 3.66015625,
+        "backtracks": 0.0
+      }
+    },
+    "shuffled_context": {
+      "free_association": {
+        "answer": 0.3046875,
+        "supported": 0.0234375,
+        "unsupported": 0.28125,
+        "steps": 22.94921875,
+        "unique_edges": 4.60546875,
+        "revisited_nodes": 19.13671875,
+        "repeated_provenance": 18.34375,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "goal_anchor": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.0,
+        "unique_edges": 1.0,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "anchor_novelty": {
+        "answer": 1.0,
+        "supported": 0.0,
+        "unsupported": 1.0,
+        "steps": 1.0,
+        "unique_edges": 1.0,
+        "revisited_nodes": 0.0,
+        "repeated_provenance": 0.0,
+        "audits": 0.0,
+        "backtracks": 0.0
+      },
+      "verified_random": {
+        "answer": 0.296875,
+        "supported": 0.296875,
+        "unsupported": 0.0,
+        "steps": 27.3515625,
+        "unique_edges": 26.01953125,
+        "revisited_nodes": 6.6953125,
+        "repeated_provenance": 0.0,
+        "audits": 26.01953125,
+        "backtracks": 1.33203125
+      },
+      "verified_anchor": {
+        "answer": 0.61328125,
+        "supported": 0.61328125,
+        "unsupported": 0.0,
+        "steps": 21.171875,
+        "unique_edges": 20.44921875,
+        "revisited_nodes": 4.76171875,
+        "repeated_provenance": 0.0,
+        "audits": 20.44921875,
+        "backtracks": 0.72265625
+      }
+    }
+  }
+}

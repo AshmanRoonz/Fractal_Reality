@@ -1,0 +1,1102 @@
+{
+  "parameters": {
+    "n": 36,
+    "steps": 4000,
+    "dt": 0.05,
+    "seeds_per_population": 6,
+    "channels": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "coupling": 3.2,
+    "edge_probability": 0.28
+  },
+  "stage1": [
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "ordinary",
+      "eligible": 129,
+      "harmonic": 0,
+      "ordinary": 23,
+      "edges": 164
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "fixed_harmonic",
+      "eligible": 129,
+      "harmonic": 7,
+      "ordinary": 23,
+      "edges": 164
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "adaptive_harmonic",
+      "eligible": 129,
+      "harmonic": 112,
+      "ordinary": 52,
+      "edges": 164
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "ordinary",
+      "eligible": 155,
+      "harmonic": 0,
+      "ordinary": 102,
+      "edges": 187
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "fixed_harmonic",
+      "eligible": 155,
+      "harmonic": 15,
+      "ordinary": 21,
+      "edges": 187
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "adaptive_harmonic",
+      "eligible": 155,
+      "harmonic": 126,
+      "ordinary": 61,
+      "edges": 187
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "ordinary",
+      "eligible": 161,
+      "harmonic": 0,
+      "ordinary": 25,
+      "edges": 199
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "fixed_harmonic",
+      "eligible": 161,
+      "harmonic": 21,
+      "ordinary": 25,
+      "edges": 199
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "adaptive_harmonic",
+      "eligible": 161,
+      "harmonic": 134,
+      "ordinary": 62,
+      "edges": 199
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "ordinary",
+      "eligible": 143,
+      "harmonic": 0,
+      "ordinary": 19,
+      "edges": 180
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "fixed_harmonic",
+      "eligible": 143,
+      "harmonic": 3,
+      "ordinary": 30,
+      "edges": 180
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "adaptive_harmonic",
+      "eligible": 143,
+      "harmonic": 117,
+      "ordinary": 57,
+      "edges": 180
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "ordinary",
+      "eligible": 145,
+      "harmonic": 0,
+      "ordinary": 80,
+      "edges": 167
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "fixed_harmonic",
+      "eligible": 145,
+      "harmonic": 12,
+      "ordinary": 22,
+      "edges": 167
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "adaptive_harmonic",
+      "eligible": 145,
+      "harmonic": 118,
+      "ordinary": 46,
+      "edges": 167
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "ordinary",
+      "eligible": 139,
+      "harmonic": 0,
+      "ordinary": 36,
+      "edges": 191
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "fixed_harmonic",
+      "eligible": 139,
+      "harmonic": 6,
+      "ordinary": 40,
+      "edges": 191
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "adaptive_harmonic",
+      "eligible": 139,
+      "harmonic": 121,
+      "ordinary": 64,
+      "edges": 191
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "ordinary",
+      "eligible": 156,
+      "harmonic": 0,
+      "ordinary": 117,
+      "edges": 165
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "fixed_harmonic",
+      "eligible": 156,
+      "harmonic": 0,
+      "ordinary": 6,
+      "edges": 165
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "adaptive_harmonic",
+      "eligible": 156,
+      "harmonic": 30,
+      "ordinary": 18,
+      "edges": 165
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "ordinary",
+      "eligible": 174,
+      "harmonic": 0,
+      "ordinary": 122,
+      "edges": 191
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "fixed_harmonic",
+      "eligible": 174,
+      "harmonic": 8,
+      "ordinary": 10,
+      "edges": 191
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "adaptive_harmonic",
+      "eligible": 174,
+      "harmonic": 45,
+      "ordinary": 28,
+      "edges": 191
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "ordinary",
+      "eligible": 156,
+      "harmonic": 0,
+      "ordinary": 15,
+      "edges": 167
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "fixed_harmonic",
+      "eligible": 156,
+      "harmonic": 1,
+      "ordinary": 5,
+      "edges": 167
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "adaptive_harmonic",
+      "eligible": 156,
+      "harmonic": 72,
+      "ordinary": 26,
+      "edges": 167
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "ordinary",
+      "eligible": 165,
+      "harmonic": 0,
+      "ordinary": 132,
+      "edges": 176
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "fixed_harmonic",
+      "eligible": 165,
+      "harmonic": 2,
+      "ordinary": 1,
+      "edges": 176
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "adaptive_harmonic",
+      "eligible": 165,
+      "harmonic": 71,
+      "ordinary": 35,
+      "edges": 176
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "ordinary",
+      "eligible": 163,
+      "harmonic": 0,
+      "ordinary": 175,
+      "edges": 175
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "fixed_harmonic",
+      "eligible": 163,
+      "harmonic": 5,
+      "ordinary": 10,
+      "edges": 175
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "adaptive_harmonic",
+      "eligible": 163,
+      "harmonic": 48,
+      "ordinary": 40,
+      "edges": 175
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "ordinary",
+      "eligible": 169,
+      "harmonic": 0,
+      "ordinary": 175,
+      "edges": 175
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "fixed_harmonic",
+      "eligible": 169,
+      "harmonic": 1,
+      "ordinary": 5,
+      "edges": 175
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "adaptive_harmonic",
+      "eligible": 169,
+      "harmonic": 44,
+      "ordinary": 40,
+      "edges": 175
+    }
+  ],
+  "stage2": [
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "readout",
+      "sizes": [
+        10,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.8682314440406153,
+      "freq": [
+        2.910630794706684,
+        1.940422624715735,
+        0.9702123666337226
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "recursive",
+      "sizes": [
+        10,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9287134906027484,
+      "freq": [
+        2.9286482131883993,
+        1.9524885081278873,
+        0.9762394212183766
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 0,
+      "model": "extra_flat",
+      "sizes": [
+        10,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.8733032757575949,
+      "freq": [
+        2.914258516017356,
+        1.9428563224719255,
+        0.9444319130382136
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "readout",
+      "sizes": [
+        12,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9401706463322853,
+      "freq": [
+        1.9522471945021407,
+        0.9761232855721592,
+        2.9283707875508407
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "recursive",
+      "sizes": [
+        12,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.7459922658550538,
+      "freq": [
+        1.9480268880182254,
+        0.9740079395389785,
+        2.9220130454662976
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 1,
+      "model": "extra_flat",
+      "sizes": [
+        12,
+        11,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.8152722376899885,
+      "freq": [
+        1.9522472244084383,
+        0.9761235651269525,
+        2.9283707164817376
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "readout",
+      "sizes": [
+        12,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9096638779253041,
+      "freq": [
+        1.9455159080382485,
+        2.918273857565394,
+        0.9727579575709265
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "recursive",
+      "sizes": [
+        12,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.8248764503278877,
+      "freq": [
+        1.9454129996402694,
+        2.9181194997733533,
+        0.9727064994350081
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 2,
+      "model": "extra_flat",
+      "sizes": [
+        12,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.8338667837252616,
+      "freq": [
+        1.948264520092426,
+        2.922435741360143,
+        0.9470469140899664
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "readout",
+      "sizes": [
+        10,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.7915362803503738,
+      "freq": [
+        0.9562147113674289,
+        2.9422441368361296,
+        1.9615658859147362
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "recursive",
+      "sizes": [
+        10,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9016923097704591,
+      "freq": [
+        0.9815430296834227,
+        2.9446289878494745,
+        1.9630861510041018
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 3,
+      "model": "extra_flat",
+      "sizes": [
+        10,
+        12,
+        12
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.9377874560572973,
+      "freq": [
+        0.918364866613062,
+        2.9516124275225932,
+        1.9677399317032978
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "readout",
+      "sizes": [
+        9,
+        6,
+        11,
+        5
+      ],
+      "edges": 5,
+      "harmonic": 5,
+      "ordinary": 0,
+      "coherence": 0.7391409526526455,
+      "freq": [
+        2.9087186720647784,
+        0.9695601089131654,
+        1.9391045057455443,
+        0.9695609381142045
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "recursive",
+      "sizes": [
+        9,
+        6,
+        11,
+        5
+      ],
+      "edges": 5,
+      "harmonic": 5,
+      "ordinary": 0,
+      "coherence": 0.8615651566461688,
+      "freq": [
+        2.9211392257262805,
+        0.9736562507241827,
+        1.9472654089287424,
+        0.9736683966017227
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 4,
+      "model": "extra_flat",
+      "sizes": [
+        9,
+        6,
+        11,
+        5
+      ],
+      "edges": 5,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.856079606010667,
+      "freq": [
+        2.911292878620061,
+        0.9164912480359951,
+        1.9408518017274727,
+        0.9704203142970416
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "readout",
+      "sizes": [
+        12,
+        12,
+        11
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.8051935795239299,
+      "freq": [
+        2.8954657143906197,
+        1.9303318127626456,
+        0.965118103242553
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "recursive",
+      "sizes": [
+        12,
+        12,
+        11
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.789461727489626,
+      "freq": [
+        2.893974513648588,
+        1.9293161544775157,
+        0.964657962664049
+      ]
+    },
+    {
+      "pop": "near_harmonic",
+      "seed": 5,
+      "model": "extra_flat",
+      "sizes": [
+        12,
+        12,
+        11
+      ],
+      "edges": 3,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.8130435394532952,
+      "freq": [
+        2.8954688984843076,
+        1.9303126205234826,
+        0.9651563179109193
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "readout",
+      "sizes": [
+        3,
+        3,
+        6,
+        4
+      ],
+      "edges": 6,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.8121557630514953,
+      "freq": [
+        3.035658948829269,
+        2.5027582229835525,
+        2.16428097794502,
+        3.177709973778762
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "recursive",
+      "sizes": [
+        3,
+        3,
+        6,
+        4
+      ],
+      "edges": 6,
+      "harmonic": 2,
+      "ordinary": 1,
+      "coherence": 0.9168886097355669,
+      "freq": [
+        3.1238665464236073,
+        2.533645903679533,
+        2.082293807217608,
+        3.124022009278872
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 0,
+      "model": "extra_flat",
+      "sizes": [
+        3,
+        3,
+        6,
+        4
+      ],
+      "edges": 6,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.9195292415791667,
+      "freq": [
+        2.8328789682634388,
+        2.4012639634036117,
+        2.1836428080983072,
+        3.277009289895871
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "readout",
+      "sizes": [
+        5,
+        6,
+        3,
+        3,
+        4
+      ],
+      "edges": 10,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.8041941656958322,
+      "freq": [
+        2.2976214774297374,
+        2.867093328892679,
+        1.1940730086526543,
+        1.4353427046826333,
+        3.1186065821982347
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "recursive",
+      "sizes": [
+        5,
+        6,
+        3,
+        3,
+        4
+      ],
+      "edges": 10,
+      "harmonic": 4,
+      "ordinary": 1,
+      "coherence": 0.9390220056595238,
+      "freq": [
+        2.2779789933269505,
+        3.037977947563184,
+        1.1384530448651442,
+        1.51900710983257,
+        3.0377035827719676
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 1,
+      "model": "extra_flat",
+      "sizes": [
+        5,
+        6,
+        3,
+        3,
+        4
+      ],
+      "edges": 10,
+      "harmonic": 2,
+      "ordinary": 1,
+      "coherence": 0.8307975541570032,
+      "freq": [
+        2.178163374925523,
+        2.964606033199674,
+        1.2363236011666305,
+        1.479439281427515,
+        2.965072414800419
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "readout",
+      "sizes": [
+        9,
+        5,
+        7,
+        3
+      ],
+      "edges": 6,
+      "harmonic": 2,
+      "ordinary": 0,
+      "coherence": 0.9256523826470336,
+      "freq": [
+        2.0730210700417855,
+        1.036312439533386,
+        3.1085150792375194,
+        2.549136885493265
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "recursive",
+      "sizes": [
+        9,
+        5,
+        7,
+        3
+      ],
+      "edges": 6,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9037238248495288,
+      "freq": [
+        2.0695234720929196,
+        1.0347506077332582,
+        3.1042826677695627,
+        2.5491102037207716
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 2,
+      "model": "extra_flat",
+      "sizes": [
+        9,
+        5,
+        7,
+        3
+      ],
+      "edges": 6,
+      "harmonic": 3,
+      "ordinary": 0,
+      "coherence": 0.9293700641169371,
+      "freq": [
+        2.0633796676357727,
+        1.031875003825385,
+        3.095140776140944,
+        2.582575025611751
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "readout",
+      "sizes": [
+        6,
+        11,
+        3,
+        3,
+        3
+      ],
+      "edges": 10,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.8350747283502595,
+      "freq": [
+        0.8507672403009168,
+        1.2727350100817756,
+        2.2806559610038084,
+        1.8446250062166478,
+        2.9399219704647157
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "recursive",
+      "sizes": [
+        6,
+        11,
+        3,
+        3,
+        3
+      ],
+      "edges": 10,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.9161509547774636,
+      "freq": [
+        0.7998480137477033,
+        1.2018195947539483,
+        2.4018423903967,
+        1.6003985945044867,
+        2.9693979750354322
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 3,
+      "model": "extra_flat",
+      "sizes": [
+        6,
+        11,
+        3,
+        3,
+        3
+      ],
+      "edges": 10,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.8990886185535235,
+      "freq": [
+        0.8375983167208005,
+        1.2870697319071411,
+        2.307751358438794,
+        1.8296387801818867,
+        2.725660854020088
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "readout",
+      "sizes": [
+        14,
+        7,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.8139836813143623,
+      "freq": [
+        2.636081140533861,
+        1.9924295390945852,
+        1.7039533269731244
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "recursive",
+      "sizes": [
+        14,
+        7,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 2,
+      "ordinary": 1,
+      "coherence": 0.8478765775992084,
+      "freq": [
+        2.7160555577268117,
+        1.8107099012247236,
+        1.8107082585911523
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 4,
+      "model": "extra_flat",
+      "sizes": [
+        14,
+        7,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.8727013234405375,
+      "freq": [
+        2.650161054012704,
+        1.9581121967041704,
+        1.7098355423418996
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "readout",
+      "sizes": [
+        14,
+        8,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 0,
+      "ordinary": 0,
+      "coherence": 0.7060062160904798,
+      "freq": [
+        2.328010753790688,
+        1.524039951231316,
+        1.861628658172626
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "recursive",
+      "sizes": [
+        14,
+        8,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.937226583833156,
+      "freq": [
+        2.291977816889615,
+        1.5274029567780054,
+        1.9052006379020372
+      ]
+    },
+    {
+      "pop": "uniform",
+      "seed": 5,
+      "model": "extra_flat",
+      "sizes": [
+        14,
+        8,
+        3
+      ],
+      "edges": 3,
+      "harmonic": 1,
+      "ordinary": 0,
+      "coherence": 0.8837426347090154,
+      "freq": [
+        2.282371251217698,
+        1.521498503800712,
+        1.9051219519428355
+      ]
+    }
+  ]
+}

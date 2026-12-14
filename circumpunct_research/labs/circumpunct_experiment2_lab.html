@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circumpunct Experiment 2 | Local Interface Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--surface:#121c2d;--edge:#28374d;--text:#edf4ff;--muted:#9cabc3;--teal:#4de0ce;--gold:#ffce89;--lav:#b6a6ff}
+*{box-sizing:border-box}body{font:15px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif;margin:0;color:var(--text);background:radial-gradient(circle at 85% -20%,#153c49 0,transparent 45%),var(--bg)}
+.wrap{max-width:1230px;margin:auto;padding:30px 22px 70px}h1{font-size:clamp(30px,4.5vw,52px);line-height:1.12;letter-spacing:-.035em;margin:5px 0 12px}h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:0 0 6px}p{margin:6px 0 15px;color:var(--muted)}.eyebrow{color:var(--teal);font-weight:750;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.lead{max-width:750px;font-size:16px}.bar,.panel{border:1px solid var(--edge);background:#121d2ddd;border-radius:16px;padding:18px}.bar{margin:22px 0 16px}.flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select{font:inherit}button{border-radius:10px;background:#1b2c40;border:1px solid #3a4c63;color:#f3f7ff;padding:10px 15px;cursor:pointer;font-weight:650;transition:background .15s}button:hover{background:#294059}button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:3px}button.primary{background:#17675f;color:#edfffc;border-color:#328a80}button.primary:hover{background:#1d8278}button.warn{border-color:#65523f;background:#34291f;color:var(--gold)}.separator{height:1px;background:var(--edge);margin:16px 0}input[type=range]{accent-color:var(--teal);width:180px}.controlset{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.controlset label{font-size:13px;color:var(--muted)}.controls{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px 0 18px}.stat{background:#111f30;border:1px solid var(--edge);padding:13px;border-radius:12px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:27px;line-height:1.3;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:15px}.map{padding:15px}.map canvas{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated;border-radius:10px;background:#02070d;cursor:crosshair;touch-action:none}.legend{font-size:12px;color:var(--muted);margin:6px 0 0}.detail{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.equation{font-size:13px;line-height:1.85;overflow-wrap:anywhere;background:#090f1a;padding:13px;border-radius:10px;border:1px solid #233347;color:#d4e9fc}code{color:#90e4da}.note{font-size:13px;color:var(--muted)}.badge{font-size:11px;font-weight:700;letter-spacing:.06em;border:1px solid #28685f;background:#10352f;color:#8ae0d4;border-radius:100px;padding:4px 9px;white-space:nowrap}.footer{margin-top:16px;color:var(--muted);font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:1fr 1fr}.grid .map:first-child{grid-column:1/-1}.stats{grid-template-columns:1fr 1fr}.detail{grid-template-columns:1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}.grid .map:first-child{grid-column:auto}.controls{display:block}.controlset{margin-top:12px}.wrap{padding:22px 12px}.bar,.panel{padding:13px}.stat strong{font-size:23px}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow">Circumpunct · original computational model · experiment 02</div>
+<h1>When does a boundary<br>help a whole survive?</h1>
+<p class="lead">Three local states create persistent domains. Damage the domains, adjust how strongly their edges protect their current state, and see the tradeoff between stability and repair.</p>
+<section class="bar" aria-label="Simulation controls">
+ <div class="controls">
+  <div class="flex"><button id="play" class="primary" type="button">▶ Play</button><button id="step" type="button">Step +1</button><button id="settle" type="button">Advance to 80</button><button id="reset" type="button">New random start</button></div>
+  <div class="controlset"><label for="weight">Interface feedback</label><input id="weight" type="range" min="0" max="2" step="0.1" value="0.8"><strong id="wval">0.8</strong></div>
+ </div>
+ <div class="separator"></div>
+ <div class="flex"><span class="badge">DAMAGE TESTS</span><button id="core" type="button" class="warn">Delete core cell</button><button id="edge" type="button" class="warn">Delete edge cell</button><button id="injure" type="button" class="warn">Remove 20% of largest domain</button><button id="advance25" type="button">Advance +25</button></div>
+ <p id="status" role="status" style="margin:10px 0 0;font-size:13px">Initial random field. Try “Advance to 80”, then remove cells.</p>
+</section>
+<div class="stats" aria-label="Simulation statistics"><div class="stat"><small>Generation</small><strong id="generation">0</strong></div><div class="stat"><small>Active locations</small><strong id="active">0</strong></div><div class="stat"><small>Connected domains</small><strong id="domains">0</strong></div><div class="stat"><small>Deleted cells restored</small><strong id="recovery">—</strong></div></div>
+<div class="grid">
+ <section class="panel map"><h2>• Activity + ○ interface</h2><canvas id="activity" width="128" height="128" aria-label="Current active cells, interface signal, and unrecovered damage"></canvas><p class="legend">Gold = active · cyan = interface · magenta = damaged site still empty. Click or drag to erase.</p></section>
+ <section class="panel map"><h2>○ Interface response</h2><canvas id="boundary" width="128" height="128" aria-label="Local mismatch signal"></canvas><p class="legend">Brighter turquoise means a stronger response to disagreement with neighboring activity.</p></section>
+ <section class="panel map"><h2>Φ Resource field</h2><canvas id="field" width="128" height="128" aria-label="Local diffusing resource field"></canvas><p class="legend">Green = available resource · purple = depleted resource.</p></section>
+</div>
+<div class="detail">
+ <section class="panel"><h2>The local law</h2><p>Every location updates simultaneously. It reads only its eight nearest neighbors; there is no pre-defined circle, island, repair instruction, or goal state.</p><div class="equation">Let <code>a ∈ {0,1}</code> be activity, <code>b ∈ [0,1]</code> be interface response, <code>f ∈ [0,1]</code> be the diffusing field, and <code>⟨x⟩</code> be the mean of eight neighbors.<br><br>
+<code>b′ = clip(0.72b + 0.28|a − ⟨a⟩| + 0.10(⟨b⟩ − b))</code><br>
+<code>f′ = clip(f + 0.18(⟨f⟩ − f) + 0.04(1 − f) − 0.08af)</code><br>
+<code>s = 8⟨a⟩ + 0.65(2a − 1) + wb(2a − 1) + 0.5(f − 0.5) − 4.25</code><br>
+<code>a′ = 1 if s ≥ 0; otherwise 0</code></div><p class="note" style="margin-top:10px">The slider changes <code>w</code>. The mismatch formula explicitly favors response at interfaces; the shapes of the resulting domains are not specified.</p></section>
+ <section class="panel"><h2>What to test</h2><p><strong>1. Emergent organization.</strong> Advance to generation 80. The random active locations settle into separate, stable shapes.</p><p><strong>2. Repair asymmetry.</strong> Delete one deep-interior cell, then advance one step. Try an edge cell. Internal and exposed positions behave differently.</p><p><strong>3. The correction tradeoff.</strong> Remove 20% of the largest domain. Try feedback <strong>0</strong> and <strong>0.8</strong> with separate fresh starts, or use the accompanying Python code for matched-state comparisons.</p><p><strong>4. Look for fractals.</strong> Zoom mentally from a domain to its parts. Persistent patterns here do <em>not</em> automatically imply scale self-similarity.</p><p class="note">This is a model of local relationships and structural persistence, not a simulation of souls, agency, living membranes, or consciousness.</p></section>
+</div>
+<p class="footer">Reproduction note: this browser lab implements the same update equations as the 30-trial Python experiment, but uses a different random-number generator for its initial field. Wrapped (periodic) boundaries; 128 × 128 lattice. All dynamics remain local.</p>
+</main>
+<script>
+'use strict';
+const S=128,L=S*S;let a,b,f,gen=0,paused=true,weight=.8,removed=new Set(),runningFrame=0,seedCounter=1,paint=false;
+const $=id=>document.getElementById(id);const wrap=x=>(x+S)%S;const clamp=x=>Math.min(1,Math.max(0,x));
+const neighborOffsets=[];for(let di=-1;di<=1;di++)for(let dj=-1;dj<=1;dj++)if(di||dj)neighborOffsets.push([di,dj]);
+let rand=()=>Math.random();
+function rng(seed){let x=seed>>>0;return ()=>{x+=0x6D2B79F5;let t=x;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296}}
+function reset(){pause();rand=rng(seedCounter++*1337);a=new Uint8Array(L);b=new Float64Array(L);f=new Float64Array(L).fill(1);for(let i=16;i<S-16;i++)for(let j=16;j<S-16;j++)a[i*S+j]=rand()<.43?1:0;gen=0;removed.clear();status('Random initial conditions. Advance to generation 80 to allow stable domains to form.');draw()}
+function next(){const aa=new Uint8Array(L),bb=new Float64Array(L),ff=new Float64Array(L);for(let i=0;i<S;i++){let ip=(i+1)%S,im=(i+S-1)%S;for(let j=0;j<S;j++){let jp=(j+1)%S,jm=(j+S-1)%S,k=i*S+j;let inds=[im*S+jm,im*S+j,im*S+jp,i*S+jm,i*S+jp,ip*S+jm,ip*S+j,ip*S+jp];let su=0,sb=0,sf=0;for(let q=0;q<8;q++){const m=inds[q];su+=a[m];sb+=b[m];sf+=f[m]}let un=su/8,bn=sb/8,fn=sf/8,ui=a[k],bi=b[k],fi=f[k];bb[k]=clamp(.72*bi+.28*Math.abs(ui-un)+.1*(bn-bi));ff[k]=clamp(fi+.18*(fn-fi)+.04*(1-fi)-.08*ui*fi);let score=8*un+.65*(2*ui-1)+weight*bi*(2*ui-1)+.5*(fi-.5)-4.25;aa[k]=score>=0?1:0;}}a=aa;b=bb;f=ff;gen++}
+function run(n){for(let q=0;q<n;q++)next();draw()}
+function pause(){paused=true;cancelAnimationFrame(runningFrame);$('play').textContent='▶ Play'}
+let tickTime=0;function frame(t){if(paused)return;if(t-tickTime>=75){run(1);tickTime=t}runningFrame=requestAnimationFrame(frame)}
+function togglePlay(){if(!paused){pause();return}paused=false;$('play').textContent='Ⅱ Pause';tickTime=0;runningFrame=requestAnimationFrame(frame)}
+function components(){const seen=new Uint8Array(L);let count=0,largest=[];const q=new Int32Array(L);for(let k=0;k<L;k++){if(!a[k]||seen[k])continue;count++;let head=0,tail=1;q[0]=k;seen[k]=1;let group=[];while(head<tail){let p=q[head++];group.push(p);let i=(p/S)|0,j=p%S;for(let [di,dj] of [[1,0],[-1,0],[0,1],[0,-1]]){let ni=i+di,nj=j+dj;if(ni<0||ni>=S||nj<0||nj>=S)continue;let v=ni*S+nj;if(a[v]&&!seen[v]){seen[v]=1;q[tail++]=v}}}if(group.length>largest.length)largest=group}return {count,largest}}
+function neighborCount(k){let i=(k/S)|0,j=k%S,n=0;for(const [di,dj] of neighborOffsets)n+=a[wrap(i+di)*S+wrap(j+dj)];return n}
+function status(t){$('status').textContent=t}
+function damage(kind){pause();const {largest}=components();if(!largest.length){status('No active domain found.');return}let site=[];
+ if(kind==='random'){const copy=largest.slice();for(let i=copy.length-1;i>0;i--){const j=(rand()*(i+1))|0;[copy[i],copy[j]]=[copy[j],copy[i]]}site=copy.slice(0,Math.max(1,Math.round(largest.length*.2)))}
+ else{let eligible=largest.filter(k=>kind==='core'?neighborCount(k)===8:(neighborCount(k)>=3&&neighborCount(k)<=5));if(!eligible.length){status('No eligible '+kind+' location in the largest domain. Try a new seed.');return}site=[eligible[(rand()*eligible.length)|0]]}
+ for(const k of site){a[k]=0;removed.add(k)}
+ draw();status('Removed '+site.length+' '+(kind==='random'?'cells from the largest domain':kind+' cell')+'. Advance +25 and inspect recovery.')
+}
+function clickErase(ev){if(!paint)return;const rect=$('activity').getBoundingClientRect();let j=Math.floor((ev.clientX-rect.left)/rect.width*S),i=Math.floor((ev.clientY-rect.top)/rect.height*S);if(i<0||i>=S||j<0||j>=S)return;let k=i*S+j;if(a[k]){a[k]=0;removed.add(k);draw();status('Manual damage applied. Advance time to test local response.')}}
+function renderCanvas(id,color){const c=$(id),ctx=c.getContext('2d'),im=ctx.createImageData(S,S);for(let k=0;k<L;k++){let [r,g,bl]=color(k);let x=k*4;im.data[x]=r;im.data[x+1]=g;im.data[x+2]=bl;im.data[x+3]=255}ctx.putImageData(im,0,0)}
+function draw(){renderCanvas('activity',k=>{const u=a[k],m=b[k],unrecovered=removed.has(k)&&!u;return unrecovered?[180,33,145]:[Math.round(9+245*u),Math.round(14+190*u+Math.min(35,90*m)),Math.round(26+116*u+Math.min(220,320*m))]});
+ renderCanvas('boundary',k=>{const t=Math.min(1,b[k]*2.7);return [Math.round(4+30*t),Math.round(9+220*t),Math.round(20+195*t)]});
+ renderCanvas('field',k=>{const t=f[k];return [Math.round(82+10*t),Math.round(31+180*t),Math.round(117-23*t)]});
+ let mass=0;for(let k=0;k<L;k++)mass+=a[k];$('generation').textContent=gen.toLocaleString();$('active').textContent=mass.toLocaleString();$('domains').textContent=components().count.toLocaleString();let restored=0;for(const k of removed)restored+=a[k];$('recovery').textContent=removed.size?Math.round(100*restored/removed.size)+'%':'—';}
+$('play').addEventListener('click',togglePlay);$('step').addEventListener('click',()=>{pause();run(1)});$('settle').addEventListener('click',()=>{pause();run(Math.max(0,80-gen));status('At generation '+gen+'. You can delete cells to test repair.');});$('reset').addEventListener('click',reset);$('advance25').addEventListener('click',()=>{pause();run(25);status('Advanced 25 local updates. Compare restored sites and persistent domains.');});
+$('core').addEventListener('click',()=>damage('core'));$('edge').addEventListener('click',()=>damage('edge'));$('injure').addEventListener('click',()=>damage('random'));
+$('weight').addEventListener('input',e=>{weight=Number(e.target.value);$('wval').textContent=weight.toFixed(1);status('Interface feedback changed to '+weight.toFixed(1)+'. Dynamics now use the updated coupling.');});
+$('activity').addEventListener('pointerdown',ev=>{paint=true;$('activity').setPointerCapture(ev.pointerId);clickErase(ev)});$('activity').addEventListener('pointermove',clickErase);$('activity').addEventListener('pointerup',()=>paint=false);$('activity').addEventListener('pointercancel',()=>paint=false);
+reset();
+</script></body></html>

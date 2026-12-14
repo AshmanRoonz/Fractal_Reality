@@ -1,0 +1,594 @@
+{
+  "primary": {
+    "nested": {
+      "before": {
+        "root_rate": 0.28125,
+        "local_rate": 0.8098958333333334,
+        "leaf_rate": 0.8113541666666667,
+        "root_period": 3.6155251256142917,
+        "local_period": 1.2334721433921654,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7291666666666666,
+        "local_max_rate": 0.8479166666666668
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8861111111111111,
+        "leaf_rate": 0.8831944444444445,
+        "root_period": null,
+        "local_period": 1.1344057401763534,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8166666666666668,
+        "local_max_rate": 0.9583333333333334
+      },
+      "after": {
+        "root_rate": 0.13749999999999998,
+        "local_rate": 0.8385416666666666,
+        "leaf_rate": 0.8375,
+        "root_period": 3.6320774227390267,
+        "local_period": 1.1875912935241484,
+        "root_coverage": 0.27499999999999997,
+        "participation": 3.0,
+        "local_min_rate": 0.7708333333333334,
+        "local_max_rate": 0.8916666666666667
+      },
+      "late": {
+        "root_rate": 0.21458333333333335,
+        "local_rate": 0.8203125,
+        "leaf_rate": 0.8239583333333335,
+        "root_period": 3.6276931131213184,
+        "local_period": 1.2187085430435811,
+        "root_coverage": 0.775,
+        "participation": 3.0,
+        "local_min_rate": 0.74375,
+        "local_max_rate": 0.8625000000000002
+      },
+      "wake_fraction": 0.8333333333333334,
+      "wake_median": 13.001807876533022,
+      "sustained_late": 0.75
+    },
+    "no_top_feedback": {
+      "before": {
+        "root_rate": 0.08333333333333333,
+        "local_rate": 0.8822916666666666,
+        "leaf_rate": 0.8819791666666665,
+        "root_period": 4.33334361803379,
+        "local_period": 1.1346618543565419,
+        "root_coverage": 0.3083333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.8166666666666668,
+        "local_max_rate": 0.9499999999999998
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8854166666666666,
+        "leaf_rate": 0.8843055555555556,
+        "root_period": null,
+        "local_period": 1.1349580267616182,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8277777777777778,
+        "local_max_rate": 0.9499999999999998
+      },
+      "after": {
+        "root_rate": 0.07916666666666666,
+        "local_rate": 0.8791666666666668,
+        "leaf_rate": 0.8814583333333333,
+        "root_period": 3.3015107683294374,
+        "local_period": 1.1346176766243041,
+        "root_coverage": 0.15833333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.8125,
+        "local_max_rate": 0.9458333333333333
+      },
+      "late": {
+        "root_rate": 0.07708333333333334,
+        "local_rate": 0.8822916666666667,
+        "leaf_rate": 0.8811458333333334,
+        "root_period": 4.611999053826037,
+        "local_period": 1.134612517499712,
+        "root_coverage": 0.26666666666666666,
+        "participation": 3.0,
+        "local_min_rate": 0.8166666666666668,
+        "local_max_rate": 0.9520833333333334
+      },
+      "wake_fraction": 0.8333333333333334,
+      "wake_median": 8.600556845119002,
+      "sustained_late": 0.125
+    },
+    "no_divider": {
+      "before": {
+        "root_rate": 0.78125,
+        "local_rate": 0.7734375,
+        "leaf_rate": 0.7820833333333334,
+        "root_period": 1.2759326971394929,
+        "local_period": 1.2923306515648578,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7374999999999999,
+        "local_max_rate": 0.7875000000000001
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8833333333333333,
+        "leaf_rate": 0.882361111111111,
+        "root_period": null,
+        "local_period": 1.1347735376228991,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.813888888888889,
+        "local_max_rate": 0.9444444444444443
+      },
+      "after": {
+        "root_rate": 0.7916666666666666,
+        "local_rate": 0.7875,
+        "leaf_rate": 0.7977083333333335,
+        "root_period": 1.2759326971394973,
+        "local_period": 1.2917552306171924,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.75,
+        "local_max_rate": 0.8083333333333335
+      },
+      "late": {
+        "root_rate": 0.7875000000000001,
+        "local_rate": 0.7765625000000002,
+        "leaf_rate": 0.78625,
+        "root_period": 1.2759326971394973,
+        "local_period": 1.2925743346673741,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7416666666666667,
+        "local_max_rate": 0.7916666666666666
+      },
+      "wake_fraction": 1.0,
+      "wake_median": 0.709414570171262,
+      "sustained_late": 1.0
+    },
+    "local_sleep": {
+      "before": {
+        "root_rate": 0.28125,
+        "local_rate": 0.8098958333333334,
+        "leaf_rate": 0.8113541666666667,
+        "root_period": 3.6155251256142917,
+        "local_period": 1.2334721433921654,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7291666666666666,
+        "local_max_rate": 0.8479166666666668
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.17569444444444446,
+        "leaf_rate": 1.01125,
+        "root_period": null,
+        "local_period": 1.244824498868997,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.016666666666666666,
+        "local_max_rate": 0.4083333333333334
+      },
+      "after": {
+        "root_rate": 0.012499999999999999,
+        "local_rate": 0.4208333333333334,
+        "leaf_rate": 0.9447916666666666,
+        "root_period": 3.8508271038956394,
+        "local_period": 1.1434847537858515,
+        "root_coverage": 0.024999999999999998,
+        "participation": 3.0,
+        "local_min_rate": 0.075,
+        "local_max_rate": 0.8249999999999998
+      },
+      "late": {
+        "root_rate": 0.06666666666666667,
+        "local_rate": 0.6552083333333333,
+        "leaf_rate": 0.8923958333333334,
+        "root_period": 3.618068995549502,
+        "local_period": 1.15868225265507,
+        "root_coverage": 0.2333333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.23750000000000002,
+        "local_max_rate": 0.8958333333333334
+      },
+      "wake_fraction": 0.2916666666666667,
+      "wake_median": 27.822057906485597,
+      "sustained_late": 0.20833333333333334
+    },
+    "frequency_shift": {
+      "before": {
+        "root_rate": 0.28125,
+        "local_rate": 0.8098958333333334,
+        "leaf_rate": 0.8113541666666667,
+        "root_period": 3.6155251256142917,
+        "local_period": 1.2334721433921654,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7291666666666666,
+        "local_max_rate": 0.8479166666666668
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8861111111111111,
+        "leaf_rate": 0.8831944444444445,
+        "root_period": null,
+        "local_period": 1.1344057401763534,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8166666666666668,
+        "local_max_rate": 0.9583333333333334
+      },
+      "after": {
+        "root_rate": 0.13749999999999998,
+        "local_rate": 0.8385416666666666,
+        "leaf_rate": 0.8375,
+        "root_period": 3.6320774227390267,
+        "local_period": 1.1875912935241484,
+        "root_coverage": 0.27499999999999997,
+        "participation": 3.0,
+        "local_min_rate": 0.7708333333333334,
+        "local_max_rate": 0.8916666666666667
+      },
+      "late": {
+        "root_rate": 0.12708333333333333,
+        "local_rate": 0.6348958333333333,
+        "leaf_rate": 0.6384375,
+        "root_period": 4.677143014065112,
+        "local_period": 1.5708078908966463,
+        "root_coverage": 0.5083333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.5645833333333333,
+        "local_max_rate": 0.6812499999999999
+      },
+      "wake_fraction": 0.75,
+      "wake_median": 9.677887422486357,
+      "sustained_late": 0.5416666666666666
+    },
+    "one_group_shift": {
+      "before": {
+        "root_rate": 0.28125,
+        "local_rate": 0.8098958333333334,
+        "leaf_rate": 0.8113541666666667,
+        "root_period": 3.6155251256142917,
+        "local_period": 1.2334721433921654,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7291666666666666,
+        "local_max_rate": 0.8479166666666668
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8861111111111111,
+        "leaf_rate": 0.8831944444444445,
+        "root_period": null,
+        "local_period": 1.1344057401763534,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8166666666666668,
+        "local_max_rate": 0.9583333333333334
+      },
+      "after": {
+        "root_rate": 0.13749999999999998,
+        "local_rate": 0.8385416666666666,
+        "leaf_rate": 0.8375,
+        "root_period": 3.6320774227390267,
+        "local_period": 1.1875912935241484,
+        "root_coverage": 0.27499999999999997,
+        "participation": 3.0,
+        "local_min_rate": 0.7708333333333334,
+        "local_max_rate": 0.8916666666666667
+      },
+      "late": {
+        "root_rate": 0.18958333333333335,
+        "local_rate": 0.7697916666666668,
+        "leaf_rate": 0.7699999999999999,
+        "root_period": 4.381092624861661,
+        "local_period": 1.3001337935061703,
+        "root_coverage": 0.6916666666666668,
+        "participation": 3.0,
+        "local_min_rate": 0.5875,
+        "local_max_rate": 0.8604166666666666
+      },
+      "wake_fraction": 0.9166666666666666,
+      "wake_median": 14.580559788842436,
+      "sustained_late": 0.6666666666666666
+    }
+  },
+  "replication": {
+    "nested": {
+      "before": {
+        "root_rate": 0.2625,
+        "local_rate": 0.7947916666666668,
+        "leaf_rate": 0.8108333333333334,
+        "root_period": 3.60556728427559,
+        "local_period": 1.2611755002968432,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.6666666666666666,
+        "local_max_rate": 0.8458333333333333
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8819444444444445,
+        "leaf_rate": 0.8827777777777778,
+        "root_period": null,
+        "local_period": 1.1395797013016982,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8055555555555557,
+        "local_max_rate": 0.9500000000000001
+      },
+      "after": {
+        "root_rate": 0.041666666666666664,
+        "local_rate": 0.8624999999999999,
+        "leaf_rate": 0.8629166666666667,
+        "root_period": 3.5024023858190034,
+        "local_period": 1.158190310787121,
+        "root_coverage": 0.08333333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.7666666666666666,
+        "local_max_rate": 0.9416666666666668
+      },
+      "late": {
+        "root_rate": 0.19166666666666668,
+        "local_rate": 0.8135416666666666,
+        "leaf_rate": 0.823125,
+        "root_period": 3.6018734214925527,
+        "local_period": 1.2306864054084803,
+        "root_coverage": 0.7166666666666667,
+        "participation": 3.0,
+        "local_min_rate": 0.6875,
+        "local_max_rate": 0.8708333333333335
+      },
+      "wake_fraction": 0.8333333333333334,
+      "wake_median": 33.72951477304085,
+      "sustained_late": 0.6666666666666666
+    },
+    "no_top_feedback": {
+      "before": {
+        "root_rate": 0.037500000000000006,
+        "local_rate": 0.8781249999999999,
+        "leaf_rate": 0.8760416666666666,
+        "root_period": 7.0921886027721035,
+        "local_period": 1.1401043649266647,
+        "root_coverage": 0.13333333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.8083333333333335,
+        "local_max_rate": 0.9375
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8791666666666668,
+        "leaf_rate": 0.8805555555555554,
+        "root_period": null,
+        "local_period": 1.1397322596748158,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8111111111111112,
+        "local_max_rate": 0.938888888888889
+      },
+      "after": {
+        "root_rate": 0.07500000000000001,
+        "local_rate": 0.875,
+        "leaf_rate": 0.8754166666666667,
+        "root_period": 3.489976365869186,
+        "local_period": 1.1389719269592122,
+        "root_coverage": 0.15000000000000002,
+        "participation": 3.0,
+        "local_min_rate": 0.8000000000000003,
+        "local_max_rate": 0.9500000000000001
+      },
+      "late": {
+        "root_rate": 0.06250000000000001,
+        "local_rate": 0.8802083333333334,
+        "leaf_rate": 0.8791666666666665,
+        "root_period": 3.7422669288975867,
+        "local_period": 1.139361552568445,
+        "root_coverage": 0.2333333333333334,
+        "participation": 3.0,
+        "local_min_rate": 0.8041666666666667,
+        "local_max_rate": 0.9583333333333334
+      },
+      "wake_fraction": 0.9166666666666666,
+      "wake_median": 5.6960488086211285,
+      "sustained_late": 0.0
+    },
+    "no_divider": {
+      "before": {
+        "root_rate": 0.7791666666666668,
+        "local_rate": 0.7760416666666666,
+        "leaf_rate": 0.7843749999999999,
+        "root_period": 1.2765085295385066,
+        "local_period": 1.2854790089169934,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7458333333333332,
+        "local_max_rate": 0.7958333333333334
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8847222222222221,
+        "leaf_rate": 0.8822222222222224,
+        "root_period": null,
+        "local_period": 1.1395459255842304,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8111111111111112,
+        "local_max_rate": 0.9500000000000001
+      },
+      "after": {
+        "root_rate": 0.7916666666666669,
+        "local_rate": 0.7791666666666668,
+        "leaf_rate": 0.7795833333333334,
+        "root_period": 1.2765085295385188,
+        "local_period": 1.287743331498633,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7500000000000001,
+        "local_max_rate": 0.8000000000000002
+      },
+      "late": {
+        "root_rate": 0.7791666666666668,
+        "local_rate": 0.7812500000000001,
+        "leaf_rate": 0.7895833333333334,
+        "root_period": 1.2765085295385188,
+        "local_period": 1.2852116234928328,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.7541666666666668,
+        "local_max_rate": 0.7916666666666669
+      },
+      "wake_fraction": 1.0,
+      "wake_median": 0.8095201016305182,
+      "sustained_late": 1.0
+    },
+    "local_sleep": {
+      "before": {
+        "root_rate": 0.2625,
+        "local_rate": 0.7947916666666668,
+        "leaf_rate": 0.8108333333333334,
+        "root_period": 3.60556728427559,
+        "local_period": 1.2611755002968432,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.6666666666666666,
+        "local_max_rate": 0.8458333333333333
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.14583333333333331,
+        "leaf_rate": 0.9997222222222222,
+        "root_period": null,
+        "local_period": 1.5249498373854589,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.0,
+        "local_max_rate": 0.39999999999999997
+      },
+      "after": {
+        "root_rate": 0.024999999999999998,
+        "local_rate": 0.38749999999999996,
+        "leaf_rate": 0.9304166666666666,
+        "root_period": 3.6903502070766905,
+        "local_period": 1.1462796172902043,
+        "root_coverage": 0.049999999999999996,
+        "participation": 3.0,
+        "local_min_rate": 0.06666666666666667,
+        "local_max_rate": 0.8416666666666668
+      },
+      "late": {
+        "root_rate": 0.06666666666666667,
+        "local_rate": 0.6604166666666667,
+        "leaf_rate": 0.886875,
+        "root_period": 3.5898654737746987,
+        "local_period": 1.1724675289765332,
+        "root_coverage": 0.26666666666666666,
+        "participation": 3.0,
+        "local_min_rate": 0.24583333333333335,
+        "local_max_rate": 0.9041666666666667
+      },
+      "wake_fraction": 0.4166666666666667,
+      "wake_median": 41.48535696653474,
+      "sustained_late": 0.25
+    },
+    "frequency_shift": {
+      "before": {
+        "root_rate": 0.2625,
+        "local_rate": 0.7947916666666668,
+        "leaf_rate": 0.8108333333333334,
+        "root_period": 3.60556728427559,
+        "local_period": 1.2611755002968432,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.6666666666666666,
+        "local_max_rate": 0.8458333333333333
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8819444444444445,
+        "leaf_rate": 0.8827777777777778,
+        "root_period": null,
+        "local_period": 1.1395797013016982,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8055555555555557,
+        "local_max_rate": 0.9500000000000001
+      },
+      "after": {
+        "root_rate": 0.041666666666666664,
+        "local_rate": 0.8624999999999999,
+        "leaf_rate": 0.8629166666666667,
+        "root_period": 3.5024023858190034,
+        "local_period": 1.158190310787121,
+        "root_coverage": 0.08333333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.7666666666666666,
+        "local_max_rate": 0.9416666666666668
+      },
+      "late": {
+        "root_rate": 0.09166666666666667,
+        "local_rate": 0.6354166666666666,
+        "leaf_rate": 0.6370833333333333,
+        "root_period": 4.666134001194547,
+        "local_period": 1.5744768645635705,
+        "root_coverage": 0.3666666666666667,
+        "participation": 3.0,
+        "local_min_rate": 0.5541666666666667,
+        "local_max_rate": 0.6833333333333335
+      },
+      "wake_fraction": 0.5,
+      "wake_median": 25.439786847600587,
+      "sustained_late": 0.4166666666666667
+    },
+    "one_group_shift": {
+      "before": {
+        "root_rate": 0.2625,
+        "local_rate": 0.7947916666666668,
+        "leaf_rate": 0.8108333333333334,
+        "root_period": 3.60556728427559,
+        "local_period": 1.2611755002968432,
+        "root_coverage": 1.0,
+        "participation": 3.0,
+        "local_min_rate": 0.6666666666666666,
+        "local_max_rate": 0.8458333333333333
+      },
+      "sleep": {
+        "root_rate": 0.0,
+        "local_rate": 0.8819444444444445,
+        "leaf_rate": 0.8827777777777778,
+        "root_period": null,
+        "local_period": 1.1395797013016982,
+        "root_coverage": 0.0,
+        "participation": null,
+        "local_min_rate": 0.8055555555555557,
+        "local_max_rate": 0.9500000000000001
+      },
+      "after": {
+        "root_rate": 0.041666666666666664,
+        "local_rate": 0.8624999999999999,
+        "leaf_rate": 0.8629166666666667,
+        "root_period": 3.5024023858190034,
+        "local_period": 1.158190310787121,
+        "root_coverage": 0.08333333333333333,
+        "participation": 3.0,
+        "local_min_rate": 0.7666666666666666,
+        "local_max_rate": 0.9416666666666668
+      },
+      "late": {
+        "root_rate": 0.18333333333333335,
+        "local_rate": 0.7708333333333334,
+        "leaf_rate": 0.7691666666666666,
+        "root_period": 3.705306687656998,
+        "local_period": 1.2959760952447081,
+        "root_coverage": 0.7166666666666668,
+        "participation": 3.0,
+        "local_min_rate": 0.5625,
+        "local_max_rate": 0.8666666666666667
+      },
+      "wake_fraction": 0.9166666666666666,
+      "wake_median": 29.50158302664552,
+      "sustained_late": 0.6666666666666666
+    }
+  }
+}

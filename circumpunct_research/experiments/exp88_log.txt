@@ -1,0 +1,382 @@
+{
+  "grammar_size": 3876,
+  "shallow_size": 28,
+  "primary": {
+    "clean": {
+      "nearest": 0.6041666666666666,
+      "shallow": 0.642361111111111,
+      "shallow_exact": 0.3333333333333333,
+      "shallow_ambiguous": 0.06076388888888889,
+      "shallow_certain_wrong": 0.3294270833333333,
+      "shallow_fit_error": 1.2239583333333333,
+      "recursive": 0.9171006944444443,
+      "recursive_exact": 0.8046875,
+      "recursive_ambiguous": 0.10980902777777778,
+      "recursive_certain_wrong": 0.05121527777777777,
+      "recursive_fit_error": 0.0,
+      "by_task": {
+        "negation": {
+          "nearest": 0.8880208333333334,
+          "shallow": 1.0,
+          "recursive": 1.0,
+          "recursive_exact": 1.0,
+          "recursive_ambiguous": 0.0
+        },
+        "implication": {
+          "nearest": 0.796875,
+          "shallow": 0.5494791666666666,
+          "recursive": 0.9244791666666667,
+          "recursive_exact": 0.84375,
+          "recursive_ambiguous": 0.05208333333333333
+        },
+        "conditional_flip": {
+          "nearest": 0.4921875,
+          "shallow": 1.0,
+          "recursive": 1.0,
+          "recursive_exact": 1.0,
+          "recursive_ambiguous": 0.0
+        },
+        "nested": {
+          "nearest": 0.6822916666666666,
+          "shallow": 0.5520833333333333,
+          "recursive": 0.6536458333333333,
+          "recursive_exact": 0.171875,
+          "recursive_ambiguous": 0.43750000000000006
+        },
+        "gated_xor": {
+          "nearest": 0.671875,
+          "shallow": 0.5572916666666666,
+          "recursive": 0.9296875,
+          "recursive_exact": 0.828125,
+          "recursive_ambiguous": 0.12760416666666666
+        },
+        "three_way": {
+          "nearest": 0.09375,
+          "shallow": 0.1953125,
+          "recursive": 0.9947916666666667,
+          "recursive_exact": 0.984375,
+          "recursive_ambiguous": 0.041666666666666664
+        }
+      }
+    },
+    "one_error": {
+      "nearest": 0.5915798611111112,
+      "shallow": 0.6623263888888888,
+      "shallow_exact": 0.328125,
+      "shallow_ambiguous": 0.08289930555555557,
+      "shallow_certain_wrong": 0.2999131944444444,
+      "shallow_fit_error": 1.5651041666666667,
+      "recursive": 0.6414930555555556,
+      "recursive_exact": 0.078125,
+      "recursive_ambiguous": 0.28862847222222227,
+      "recursive_certain_wrong": 0.234375,
+      "recursive_fit_error": 0.044270833333333336,
+      "by_task": {
+        "negation": {
+          "nearest": 0.7942708333333334,
+          "shallow": 0.9713541666666667,
+          "recursive": 0.734375,
+          "recursive_exact": 0.125,
+          "recursive_ambiguous": 0.2942708333333333
+        },
+        "implication": {
+          "nearest": 0.7135416666666666,
+          "shallow": 0.6119791666666665,
+          "recursive": 0.6484375,
+          "recursive_exact": 0.09375,
+          "recursive_ambiguous": 0.19791666666666666
+        },
+        "conditional_flip": {
+          "nearest": 0.5130208333333334,
+          "shallow": 1.0,
+          "recursive": 0.7005208333333334,
+          "recursive_exact": 0.078125,
+          "recursive_ambiguous": 0.31510416666666663
+        },
+        "nested": {
+          "nearest": 0.6510416666666667,
+          "shallow": 0.5390625,
+          "recursive": 0.5677083333333333,
+          "recursive_exact": 0.015625,
+          "recursive_ambiguous": 0.2864583333333333
+        },
+        "gated_xor": {
+          "nearest": 0.6536458333333333,
+          "shallow": 0.5755208333333334,
+          "recursive": 0.6041666666666666,
+          "recursive_exact": 0.078125,
+          "recursive_ambiguous": 0.2942708333333333
+        },
+        "three_way": {
+          "nearest": 0.22395833333333334,
+          "shallow": 0.27604166666666663,
+          "recursive": 0.59375,
+          "recursive_exact": 0.078125,
+          "recursive_ambiguous": 0.34375
+        }
+      }
+    },
+    "correction": {
+      "global": {
+        "accuracy": 0.45703125,
+        "unique": 0.0,
+        "remaining": 1.5
+      },
+      "random": {
+        "accuracy": 0.890625,
+        "unique": 0.671875,
+        "remaining": 1.328125
+      },
+      "active": {
+        "accuracy": 1.0,
+        "unique": 1.0,
+        "remaining": 1.0
+      }
+    },
+    "communication": {
+      "random": [
+        {
+          "accuracy": 0.0625,
+          "unique": 0.0,
+          "remaining": 384.0
+        },
+        {
+          "accuracy": 0.26666666666666666,
+          "unique": 0.0,
+          "remaining": 24.0
+        },
+        {
+          "accuracy": 0.4430803571428571,
+          "unique": 0.0,
+          "remaining": 6.53125
+        },
+        {
+          "accuracy": 0.6742788461538463,
+          "unique": 0.125,
+          "remaining": 2.53125
+        },
+        {
+          "accuracy": 0.875,
+          "unique": 0.625,
+          "remaining": 1.375
+        }
+      ],
+      "active": [
+        {
+          "accuracy": 0.0625,
+          "unique": 0.0,
+          "remaining": 384.0
+        },
+        {
+          "accuracy": 0.26666666666666666,
+          "unique": 0.0,
+          "remaining": 24.0
+        },
+        {
+          "accuracy": 0.5,
+          "unique": 0.0,
+          "remaining": 4.0
+        },
+        {
+          "accuracy": 1.0,
+          "unique": 1.0,
+          "remaining": 1.0
+        },
+        {
+          "accuracy": 1.0,
+          "unique": 1.0,
+          "remaining": 1.0
+        }
+      ]
+    }
+  },
+  "replication": {
+    "clean": {
+      "nearest": 0.6171875,
+      "shallow": 0.6380208333333334,
+      "shallow_exact": 0.3333333333333333,
+      "shallow_ambiguous": 0.07378472222222222,
+      "shallow_certain_wrong": 0.31684027777777773,
+      "shallow_fit_error": 1.2395833333333333,
+      "recursive": 0.9001736111111112,
+      "recursive_exact": 0.7916666666666666,
+      "recursive_ambiguous": 0.0685763888888889,
+      "recursive_certain_wrong": 0.07465277777777778,
+      "recursive_fit_error": 0.0,
+      "by_task": {
+        "negation": {
+          "nearest": 0.8958333333333334,
+          "shallow": 1.0,
+          "recursive": 1.0,
+          "recursive_exact": 1.0,
+          "recursive_ambiguous": 0.0
+        },
+        "implication": {
+          "nearest": 0.828125,
+          "shallow": 0.5729166666666666,
+          "recursive": 0.9270833333333333,
+          "recursive_exact": 0.875,
+          "recursive_ambiguous": 0.03125
+        },
+        "conditional_flip": {
+          "nearest": 0.515625,
+          "shallow": 1.0,
+          "recursive": 1.0,
+          "recursive_exact": 1.0,
+          "recursive_ambiguous": 0.0
+        },
+        "nested": {
+          "nearest": 0.6927083333333333,
+          "shallow": 0.5208333333333333,
+          "recursive": 0.5989583333333333,
+          "recursive_exact": 0.125,
+          "recursive_ambiguous": 0.28125
+        },
+        "gated_xor": {
+          "nearest": 0.6510416666666666,
+          "shallow": 0.5625,
+          "recursive": 0.8854166666666666,
+          "recursive_exact": 0.78125,
+          "recursive_ambiguous": 0.078125
+        },
+        "three_way": {
+          "nearest": 0.11979166666666666,
+          "shallow": 0.17187499999999997,
+          "recursive": 0.9895833333333333,
+          "recursive_exact": 0.96875,
+          "recursive_ambiguous": 0.020833333333333332
+        }
+      }
+    },
+    "one_error": {
+      "nearest": 0.6006944444444445,
+      "shallow": 0.6684027777777777,
+      "shallow_exact": 0.34375,
+      "shallow_ambiguous": 0.1015625,
+      "shallow_certain_wrong": 0.2916666666666667,
+      "shallow_fit_error": 1.6197916666666667,
+      "recursive": 0.638888888888889,
+      "recursive_exact": 0.08854166666666667,
+      "recursive_ambiguous": 0.30902777777777773,
+      "recursive_certain_wrong": 0.2456597222222222,
+      "recursive_fit_error": 0.052083333333333336,
+      "by_task": {
+        "negation": {
+          "nearest": 0.7864583333333333,
+          "shallow": 1.0,
+          "recursive": 0.671875,
+          "recursive_exact": 0.0625,
+          "recursive_ambiguous": 0.24479166666666663
+        },
+        "implication": {
+          "nearest": 0.75,
+          "shallow": 0.578125,
+          "recursive": 0.6041666666666667,
+          "recursive_exact": 0.0625,
+          "recursive_ambiguous": 0.23958333333333331
+        },
+        "conditional_flip": {
+          "nearest": 0.5416666666666667,
+          "shallow": 0.984375,
+          "recursive": 0.65625,
+          "recursive_exact": 0.03125,
+          "recursive_ambiguous": 0.26041666666666663
+        },
+        "nested": {
+          "nearest": 0.6041666666666666,
+          "shallow": 0.546875,
+          "recursive": 0.5260416666666667,
+          "recursive_exact": 0.0625,
+          "recursive_ambiguous": 0.328125
+        },
+        "gated_xor": {
+          "nearest": 0.6614583333333333,
+          "shallow": 0.640625,
+          "recursive": 0.671875,
+          "recursive_exact": 0.0625,
+          "recursive_ambiguous": 0.3177083333333333
+        },
+        "three_way": {
+          "nearest": 0.26041666666666663,
+          "shallow": 0.26041666666666663,
+          "recursive": 0.703125,
+          "recursive_exact": 0.25,
+          "recursive_ambiguous": 0.46354166666666663
+        }
+      }
+    },
+    "correction": {
+      "global": {
+        "accuracy": 0.44791666666666674,
+        "unique": 0.0,
+        "remaining": 1.46875
+      },
+      "random": {
+        "accuracy": 0.90625,
+        "unique": 0.6875,
+        "remaining": 1.375
+      },
+      "active": {
+        "accuracy": 1.0,
+        "unique": 1.0,
+        "remaining": 1.0
+      }
+    },
+    "communication": {
+      "random": [
+        {
+          "accuracy": 0.0625,
+          "unique": 0.0,
+          "remaining": 384.0
+        },
+        {
+          "accuracy": 0.26666666666666666,
+          "unique": 0.0,
+          "remaining": 24.0
+        },
+        {
+          "accuracy": 0.4419642857142857,
+          "unique": 0.0,
+          "remaining": 6.375
+        },
+        {
+          "accuracy": 0.6778846153846153,
+          "unique": 0.09375,
+          "remaining": 2.40625
+        },
+        {
+          "accuracy": 0.8958333333333333,
+          "unique": 0.6875,
+          "remaining": 1.3125
+        }
+      ],
+      "active": [
+        {
+          "accuracy": 0.0625,
+          "unique": 0.0,
+          "remaining": 384.0
+        },
+        {
+          "accuracy": 0.26666666666666666,
+          "unique": 0.0,
+          "remaining": 24.0
+        },
+        {
+          "accuracy": 0.5,
+          "unique": 0.0,
+          "remaining": 4.0
+        },
+        {
+          "accuracy": 1.0,
+          "unique": 1.0,
+          "remaining": 1.0
+        },
+        {
+          "accuracy": 1.0,
+          "unique": 1.0,
+          "remaining": 1.0
+        }
+      ]
+    }
+  }
+}

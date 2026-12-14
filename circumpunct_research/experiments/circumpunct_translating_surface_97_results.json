@@ -1,0 +1,718 @@
+{
+  "primary": {
+    "native": 0.991015625,
+    "transfer": {
+      "existing": {
+        "pair": 0.5974663628472222,
+        "surface": 0.5927870008680556,
+        "label_message": 0.24873860677083331,
+        "shuffled": 0.24788411458333331
+      },
+      "new": {
+        "pair": 0.6559855143229167,
+        "surface": 0.6002400716145833,
+        "label_message": 0.25258382161458337,
+        "shuffled": 0.25069173177083337
+      }
+    },
+    "normalized_mse": {
+      "existing": {
+        "pair": 0.23364756216257068,
+        "surface": 0.23573079128563937,
+        "label_message": 0.9469780192284059,
+        "shuffled": 1.787696847130487
+      },
+      "new": {
+        "pair": 0.23896420783821037,
+        "surface": 0.2605551105150563,
+        "label_message": 0.9277393543648479,
+        "shuffled": 1.7506622952864102
+      }
+    },
+    "three_hop": {
+      "pair": 0.4943508572048611,
+      "surface_reencode": 0.4928453233506944,
+      "surface_retained": 0.5927870008680556
+    },
+    "corruption": {
+      "auc": 0.9903187638667387,
+      "corrupt_source": 0.23564947223722693,
+      "consensus": 0.546228268846929,
+      "clean_consensus": 0.5906575520833334
+    },
+    "routing": {
+      "fixed": 0.5055338541666667,
+      "mean": 0.5699869791666667,
+      "agreement_routed": 0.5714518229166667,
+      "median": 0.5714518229166666,
+      "select_clean": 0.99462890625
+    }
+  },
+  "replication": {
+    "native": 0.9922526041666667,
+    "transfer": {
+      "existing": {
+        "pair": 0.6154513888888888,
+        "surface": 0.6131998697916667,
+        "label_message": 0.251708984375,
+        "shuffled": 0.2529839409722222
+      },
+      "new": {
+        "pair": 0.6647135416666666,
+        "surface": 0.60009765625,
+        "label_message": 0.24918619791666669,
+        "shuffled": 0.25264485677083337
+      }
+    },
+    "normalized_mse": {
+      "existing": {
+        "pair": 0.22007532286575815,
+        "surface": 0.22263631125153419,
+        "label_message": 0.9457961967278914,
+        "shuffled": 1.7925977805698836
+      },
+      "new": {
+        "pair": 0.2418914456335483,
+        "surface": 0.26760941092746626,
+        "label_message": 0.9248215537929305,
+        "shuffled": 1.7341341004833029
+      }
+    },
+    "three_hop": {
+      "pair": 0.4792616102430556,
+      "surface_reencode": 0.4814588758680556,
+      "surface_retained": 0.6131998697916667
+    },
+    "corruption": {
+      "auc": 0.9881390169241843,
+      "corrupt_source": 0.2610832726122871,
+      "consensus": 0.5845288468572104,
+      "clean_consensus": 0.6201171875000001
+    },
+    "routing": {
+      "fixed": 0.4755859375,
+      "mean": 0.5738932291666666,
+      "agreement_routed": 0.5745442708333333,
+      "median": 0.5732421875,
+      "select_clean": 0.9954427083333333
+    }
+  },
+  "seeds": [
+    9700,
+    9701,
+    9702,
+    9703,
+    9704,
+    9705,
+    9706,
+    9707,
+    9708,
+    9709,
+    9710,
+    9711
+  ],
+  "per_seed": [
+    {
+      "native": 0.9880208333333333,
+      "transfer": {
+        "existing": {
+          "pair": 0.5862630208333334,
+          "surface": 0.5870225694444444,
+          "label_message": 0.24229600694444445,
+          "shuffled": 0.24685329861111113
+        },
+        "new": {
+          "pair": 0.6897786458333333,
+          "surface": 0.609375,
+          "label_message": 0.24283854166666666,
+          "shuffled": 0.25146484375
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.2591023095505356,
+          "surface": 0.26114318989999313,
+          "label_message": 0.9511316634148944,
+          "shuffled": 1.7681051865382766
+        },
+        "new": {
+          "pair": 0.25114123484504125,
+          "surface": 0.2895787387489185,
+          "label_message": 0.9444880415545449,
+          "shuffled": 1.708148259974039
+        }
+      },
+      "three_hop": {
+        "pair": 0.4704861111111111,
+        "surface_reencode": 0.46799045138888884,
+        "surface_retained": 0.5870225694444445
+      },
+      "corruption": {
+        "auc": 0.990238125449393,
+        "corrupt_source": 0.2347417840375587,
+        "consensus": 0.5492957746478874,
+        "clean_consensus": 0.6731770833333334
+      },
+      "routing": {
+        "fixed": 0.5338541666666666,
+        "mean": 0.6067708333333334,
+        "agreement_routed": 0.60546875,
+        "median": 0.58984375,
+        "select_clean": 0.9973958333333334
+      }
+    },
+    {
+      "native": 0.9908854166666667,
+      "transfer": {
+        "existing": {
+          "pair": 0.6243489583333334,
+          "surface": 0.6137152777777778,
+          "label_message": 0.2523871527777778,
+          "shuffled": 0.248046875
+        },
+        "new": {
+          "pair": 0.6529947916666667,
+          "surface": 0.5817057291666666,
+          "label_message": 0.24983723958333331,
+          "shuffled": 0.24772135416666663
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.22576633685558578,
+          "surface": 0.2292518310718302,
+          "label_message": 0.9483226593190078,
+          "shuffled": 1.7921910865553639
+        },
+        "new": {
+          "pair": 0.2594157726637163,
+          "surface": 0.2780798666315566,
+          "label_message": 0.9312905384253523,
+          "shuffled": 1.727947021196481
+        }
+      },
+      "three_hop": {
+        "pair": 0.4597981770833333,
+        "surface_reencode": 0.4597981770833333,
+        "surface_retained": 0.6137152777777777
+      },
+      "corruption": {
+        "auc": 0.9933197591300957,
+        "corrupt_source": 0.22439024390243903,
+        "consensus": 0.551219512195122,
+        "clean_consensus": 0.57421875
+      },
+      "routing": {
+        "fixed": 0.4986979166666667,
+        "mean": 0.5520833333333334,
+        "agreement_routed": 0.5716145833333334,
+        "median": 0.578125,
+        "select_clean": 0.9947916666666666
+      }
+    },
+    {
+      "native": 0.9924479166666667,
+      "transfer": {
+        "existing": {
+          "pair": 0.5738932291666666,
+          "surface": 0.5711805555555555,
+          "label_message": 0.2517361111111111,
+          "shuffled": 0.24663628472222224
+        },
+        "new": {
+          "pair": 0.658203125,
+          "surface": 0.5960286458333334,
+          "label_message": 0.26106770833333337,
+          "shuffled": 0.24560546875
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.25066448763875915,
+          "surface": 0.2523029404308618,
+          "label_message": 0.9539950984530873,
+          "shuffled": 1.7814695638437472
+        },
+        "new": {
+          "pair": 0.2411063289611663,
+          "surface": 0.26105518208677203,
+          "label_message": 0.9169651490838773,
+          "shuffled": 1.7588083234022194
+        }
+      },
+      "three_hop": {
+        "pair": 0.4800889756944445,
+        "surface_reencode": 0.4825303819444444,
+        "surface_retained": 0.5711805555555555
+      },
+      "corruption": {
+        "auc": 0.9923421723563467,
+        "corrupt_source": 0.20855614973262032,
+        "consensus": 0.48128342245989303,
+        "clean_consensus": 0.5494791666666666
+      },
+      "routing": {
+        "fixed": 0.4869791666666667,
+        "mean": 0.53125,
+        "agreement_routed": 0.546875,
+        "median": 0.5533854166666666,
+        "select_clean": 0.9921875
+      }
+    },
+    {
+      "native": 0.9919270833333333,
+      "transfer": {
+        "existing": {
+          "pair": 0.596462673611111,
+          "surface": 0.5924479166666666,
+          "label_message": 0.24283854166666666,
+          "shuffled": 0.24869791666666666
+        },
+        "new": {
+          "pair": 0.64599609375,
+          "surface": 0.6363932291666667,
+          "label_message": 0.25341796875,
+          "shuffled": 0.25260416666666663
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.20388079148620197,
+          "surface": 0.2059297661331536,
+          "label_message": 0.9343503047639836,
+          "shuffled": 1.808882511990834
+        },
+        "new": {
+          "pair": 0.23193072330818024,
+          "surface": 0.2501502497511727,
+          "label_message": 0.9101521659633214,
+          "shuffled": 1.7564327193100775
+        }
+      },
+      "three_hop": {
+        "pair": 0.49294704861111116,
+        "surface_reencode": 0.4913194444444445,
+        "surface_retained": 0.5924479166666666
+      },
+      "corruption": {
+        "auc": 0.9886414677124002,
+        "corrupt_source": 0.23300970873786409,
+        "consensus": 0.5436893203883495,
+        "clean_consensus": 0.5234375
+      },
+      "routing": {
+        "fixed": 0.4596354166666667,
+        "mean": 0.5520833333333334,
+        "agreement_routed": 0.5364583333333334,
+        "median": 0.5221354166666666,
+        "select_clean": 0.9934895833333334
+      }
+    },
+    {
+      "native": 0.9911458333333332,
+      "transfer": {
+        "existing": {
+          "pair": 0.5988498263888887,
+          "surface": 0.597439236111111,
+          "label_message": 0.24880642361111113,
+          "shuffled": 0.2435980902777778
+        },
+        "new": {
+          "pair": 0.6044921875,
+          "surface": 0.556640625,
+          "label_message": 0.24560546875,
+          "shuffled": 0.25537109375
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.2256259666072951,
+          "surface": 0.2270016914608631,
+          "label_message": 0.9450791473892481,
+          "shuffled": 1.8200630588899556
+        },
+        "new": {
+          "pair": 0.2226243317423866,
+          "surface": 0.23090301238493138,
+          "label_message": 0.9316480742697486,
+          "shuffled": 1.80237193198864
+        }
+      },
+      "three_hop": {
+        "pair": 0.5035807291666666,
+        "surface_reencode": 0.505642361111111,
+        "surface_retained": 0.597439236111111
+      },
+      "corruption": {
+        "auc": 0.9912611314340611,
+        "corrupt_source": 0.24731182795698925,
+        "consensus": 0.5376344086021505,
+        "clean_consensus": 0.5833333333333334
+      },
+      "routing": {
+        "fixed": 0.515625,
+        "mean": 0.5755208333333334,
+        "agreement_routed": 0.5546875,
+        "median": 0.5755208333333334,
+        "select_clean": 0.9934895833333334
+      }
+    },
+    {
+      "native": 0.9963541666666667,
+      "transfer": {
+        "existing": {
+          "pair": 0.587131076388889,
+          "surface": 0.5762803819444443,
+          "label_message": 0.2584635416666667,
+          "shuffled": 0.24913194444444445
+        },
+        "new": {
+          "pair": 0.69091796875,
+          "surface": 0.6399739583333333,
+          "label_message": 0.26708984375,
+          "shuffled": 0.24202473958333334
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.22991730111504735,
+          "surface": 0.23224467054876627,
+          "label_message": 0.9409540742618457,
+          "shuffled": 1.7894650923938755
+        },
+        "new": {
+          "pair": 0.23189546656624033,
+          "surface": 0.259463167304203,
+          "label_message": 0.9256850570510482,
+          "shuffled": 1.7649100104802349
+        }
+      },
+      "three_hop": {
+        "pair": 0.52490234375,
+        "surface_reencode": 0.5232204861111112,
+        "surface_retained": 0.5762803819444444
+      },
+      "corruption": {
+        "auc": 0.9811685046158267,
+        "corrupt_source": 0.24742268041237114,
+        "consensus": 0.5773195876288659,
+        "clean_consensus": 0.5768229166666666
+      },
+      "routing": {
+        "fixed": 0.4661458333333333,
+        "mean": 0.58984375,
+        "agreement_routed": 0.5885416666666666,
+        "median": 0.5950520833333334,
+        "select_clean": 0.99609375
+      }
+    },
+    {
+      "native": 0.9895833333333334,
+      "transfer": {
+        "existing": {
+          "pair": 0.6085069444444445,
+          "surface": 0.6028645833333334,
+          "label_message": 0.24294704861111113,
+          "shuffled": 0.24663628472222218
+        },
+        "new": {
+          "pair": 0.6261393229166666,
+          "surface": 0.5691731770833334,
+          "label_message": 0.24690755208333337,
+          "shuffled": 0.2548828125
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.21948335504912853,
+          "surface": 0.22123630307600642,
+          "label_message": 0.9477295663027268,
+          "shuffled": 1.7992360712656117
+        },
+        "new": {
+          "pair": 0.22844434934601904,
+          "surface": 0.2437635405311711,
+          "label_message": 0.9334091054879617,
+          "shuffled": 1.7569810760479945
+        }
+      },
+      "three_hop": {
+        "pair": 0.50830078125,
+        "surface_reencode": 0.5023871527777778,
+        "surface_retained": 0.6028645833333334
+      },
+      "corruption": {
+        "auc": 0.9954974332501649,
+        "corrupt_source": 0.23728813559322035,
+        "consensus": 0.5254237288135594,
+        "clean_consensus": 0.5989583333333334
+      },
+      "routing": {
+        "fixed": 0.5625,
+        "mean": 0.5755208333333334,
+        "agreement_routed": 0.57421875,
+        "median": 0.5677083333333334,
+        "select_clean": 0.9934895833333334
+      }
+    },
+    {
+      "native": 0.9877604166666668,
+      "transfer": {
+        "existing": {
+          "pair": 0.604275173611111,
+          "surface": 0.6013454861111112,
+          "label_message": 0.25043402777777773,
+          "shuffled": 0.2534722222222222
+        },
+        "new": {
+          "pair": 0.6793619791666667,
+          "surface": 0.6126302083333334,
+          "label_message": 0.25390625,
+          "shuffled": 0.255859375
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.25473994899801206,
+          "surface": 0.25673593766364033,
+          "label_message": 0.9542616399224527,
+          "shuffled": 1.7421622055662311
+        },
+        "new": {
+          "pair": 0.24515545527293287,
+          "surface": 0.271447126681725,
+          "label_message": 0.9282767030829289,
+          "shuffled": 1.7296990198915954
+        }
+      },
+      "three_hop": {
+        "pair": 0.5147026909722222,
+        "surface_reencode": 0.5098741319444445,
+        "surface_retained": 0.6013454861111112
+      },
+      "corruption": {
+        "auc": 0.9900815169856207,
+        "corrupt_source": 0.2524752475247525,
+        "consensus": 0.6039603960396039,
+        "clean_consensus": 0.6458333333333334
+      },
+      "routing": {
+        "fixed": 0.5208333333333334,
+        "mean": 0.5768229166666666,
+        "agreement_routed": 0.59375,
+        "median": 0.58984375,
+        "select_clean": 0.99609375
+      }
+    },
+    {
+      "native": 0.9880208333333332,
+      "transfer": {
+        "existing": {
+          "pair": 0.6048177083333333,
+          "surface": 0.6024305555555556,
+          "label_message": 0.26139322916666663,
+          "shuffled": 0.24544270833333334
+        },
+        "new": {
+          "pair": 0.6513671875,
+          "surface": 0.5945638020833333,
+          "label_message": 0.2517903645833333,
+          "shuffled": 0.24820963541666669
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.22225556061935958,
+          "surface": 0.22490887545099802,
+          "label_message": 0.9482574201925377,
+          "shuffled": 1.7893872352068076
+        },
+        "new": {
+          "pair": 0.22737115531753507,
+          "surface": 0.24846729999199393,
+          "label_message": 0.9280720708937431,
+          "shuffled": 1.7598015601571326
+        }
+      },
+      "three_hop": {
+        "pair": 0.48980034722222227,
+        "surface_reencode": 0.49435763888888884,
+        "surface_retained": 0.6024305555555555
+      },
+      "corruption": {
+        "auc": 0.9849491720248572,
+        "corrupt_source": 0.27835051546391754,
+        "consensus": 0.5618556701030928,
+        "clean_consensus": 0.5703125
+      },
+      "routing": {
+        "fixed": 0.44921875,
+        "mean": 0.51953125,
+        "agreement_routed": 0.5416666666666666,
+        "median": 0.54296875,
+        "select_clean": 0.99609375
+      }
+    },
+    {
+      "native": 0.99375,
+      "transfer": {
+        "existing": {
+          "pair": 0.6157769097222222,
+          "surface": 0.6106770833333334,
+          "label_message": 0.2542317708333333,
+          "shuffled": 0.2508680555555556
+        },
+        "new": {
+          "pair": 0.6822916666666666,
+          "surface": 0.6067708333333333,
+          "label_message": 0.23893229166666666,
+          "shuffled": 0.24983723958333331
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.22693012619000089,
+          "surface": 0.22945568728989865,
+          "label_message": 0.9447406589937324,
+          "shuffled": 1.7736142365628602
+        },
+        "new": {
+          "pair": 0.22051868659168075,
+          "surface": 0.24213254163942263,
+          "label_message": 0.9204224224092648,
+          "shuffled": 1.7396500292335433
+        }
+      },
+      "three_hop": {
+        "pair": 0.4724934895833333,
+        "surface_reencode": 0.4773220486111111,
+        "surface_retained": 0.6106770833333334
+      },
+      "corruption": {
+        "auc": 0.9949274275212843,
+        "corrupt_source": 0.23626373626373626,
+        "consensus": 0.6868131868131868,
+        "clean_consensus": 0.6614583333333334
+      },
+      "routing": {
+        "fixed": 0.4674479166666667,
+        "mean": 0.6184895833333334,
+        "agreement_routed": 0.5963541666666666,
+        "median": 0.62109375,
+        "select_clean": 0.99609375
+      }
+    },
+    {
+      "native": 0.9947916666666666,
+      "transfer": {
+        "existing": {
+          "pair": 0.6136067708333334,
+          "surface": 0.6106770833333334,
+          "label_message": 0.23969184027777776,
+          "shuffled": 0.2605251736111111
+        },
+        "new": {
+          "pair": 0.6671549479166667,
+          "surface": 0.5872395833333333,
+          "label_message": 0.2516276041666667,
+          "shuffled": 0.26057942708333337
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.20446723589991198,
+          "surface": 0.20689715933093836,
+          "label_message": 0.9424934665370487,
+          "shuffled": 1.8120564381012307
+        },
+        "new": {
+          "pair": 0.24385025086376108,
+          "surface": 0.2751818792573136,
+          "label_message": 0.9209298379424182,
+          "shuffled": 1.7316277158756732
+        }
+      },
+      "three_hop": {
+        "pair": 0.48529730902777785,
+        "surface_reencode": 0.4859483506944444,
+        "surface_retained": 0.6106770833333334
+      },
+      "corruption": {
+        "auc": 0.9879501190976601,
+        "corrupt_source": 0.29508196721311475,
+        "consensus": 0.4972677595628415,
+        "clean_consensus": 0.5794270833333334
+      },
+      "routing": {
+        "fixed": 0.48828125,
+        "mean": 0.5299479166666666,
+        "agreement_routed": 0.546875,
+        "median": 0.5260416666666666,
+        "select_clean": 0.9986979166666666
+      }
+    },
+    {
+      "native": 0.9924479166666668,
+      "transfer": {
+        "existing": {
+          "pair": 0.6276041666666666,
+          "surface": 0.6290147569444444,
+          "label_message": 0.25151909722222227,
+          "shuffled": 0.2550998263888889
+        },
+        "new": {
+          "pair": 0.6580403645833334,
+          "surface": 0.61181640625,
+          "label_message": 0.25439453125,
+          "shuffled": 0.251953125
+        }
+      },
+      "normalized_mse": {
+        "existing": {
+          "pair": 0.22664836875376013,
+          "surface": 0.22928352293430176,
+          "label_message": 0.9476932411882469,
+          "shuffled": 1.7953332124086359
+        },
+        "new": {
+          "pair": 0.27582568976121635,
+          "surface": 0.3046559228211351,
+          "label_message": 0.9298618839262961,
+          "shuffled": 1.705457096666862
+        }
+      },
+      "three_hop": {
+        "pair": 0.46945529513888884,
+        "surface_reencode": 0.46820746527777785,
+        "surface_retained": 0.6290147569444444
+      },
+      "corruption": {
+        "auc": 0.9847293490529351,
+        "corrupt_source": 0.2346368715083799,
+        "consensus": 0.5921787709497207,
+        "clean_consensus": 0.6692708333333334
+      },
+      "routing": {
+        "fixed": 0.4973958333333333,
+        "mean": 0.6276041666666666,
+        "agreement_routed": 0.61328125,
+        "median": 0.6028645833333334,
+        "select_clean": 0.9908854166666666
+      }
+    }
+  ],
+  "setup": {
+    "branches": 5,
+    "calibration": 512,
+    "test": 768,
+    "independent_train_per_branch": 2048,
+    "hub_dim": 12,
+    "widths": [
+      16,
+      20,
+      24,
+      18,
+      22
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+clean
+shared_distortion
+weak_links
+
+ clean
+passive acc curve [0.202, 0.202, 0.202, 0.202, 0.202] final {'accuracy': 0.20198, 'confidence': 0.2, 'logloss': 2.32193, 'tv': 0.13316, 'confident_wrong': 0.0}
+random acc curve [0.29, 0.331, 0.3625, 0.3991, 0.4269] final {'accuracy': 0.42688, 'confidence': 0.43138, 'logloss': 1.93373, 'tv': 0.10612, 'confident_wrong': 0.0}
+fixed_best_repeat acc curve [0.3071, 0.3436, 0.3627, 0.3897, 0.4081] final {'accuracy': 0.40813, 'confidence': 0.41153, 'logloss': 1.7798, 'tv': 0.0959, 'confident_wrong': 0.0001}
+fixed_balanced acc curve [0.3071, 0.3424, 0.372, 0.4033, 0.4316] final {'accuracy': 0.43156, 'confidence': 0.43812, 'logloss': 1.78149, 'tv': 0.0956, 'confident_wrong': 0.0001}
+adaptive_entropy acc curve [0.3071, 0.3791, 0.4351, 0.4754, 0.5152] final {'accuracy': 0.51521, 'confidence': 0.51756, 'logloss': 1.7111, 'tv': 0.08932, 'confident_wrong': 0.00156}
+adaptive_accuracy acc curve [0.3191, 0.4, 0.4477, 0.4857, 0.5168] final {'accuracy': 0.51677, 'confidence': 0.51973, 'logloss': 1.78685, 'tv': 0.09436, 'confident_wrong': 0.00042}
+adaptive_noise_aware acc curve [0.3071, 0.3791, 0.4351, 0.4754, 0.5152] final {'accuracy': 0.51521, 'confidence': 0.51756, 'logloss': 1.7111, 'tv': 0.08932, 'confident_wrong': 0.00156}
+
+ shared_distortion
+passive acc curve [0.202, 0.202, 0.202, 0.202, 0.202] final {'accuracy': 0.20198, 'confidence': 0.2, 'logloss': 2.32193, 'tv': 0.2567, 'confident_wrong': 0.0}
+random acc curve [0.249, 0.2618, 0.2694, 0.2872, 0.2968] final {'accuracy': 0.29677, 'confidence': 0.42513, 'logloss': 2.41527, 'tv': 0.25991, 'confident_wrong': 0.00125}
+fixed_best_repeat acc curve [0.2552, 0.2603, 0.2677, 0.2865, 0.286] final {'accuracy': 0.28604, 'confidence': 0.39003, 'logloss': 2.45324, 'tv': 0.25948, 'confident_wrong': 0.00437}
+fixed_balanced acc curve [0.2552, 0.2606, 0.2778, 0.2922, 0.3013] final {'accuracy': 0.30125, 'confidence': 0.4227, 'logloss': 2.4446, 'tv': 0.25985, 'confident_wrong': 0.00083}
+adaptive_entropy acc curve [0.2552, 0.2726, 0.2905, 0.3124, 0.3161] final {'accuracy': 0.31615, 'confidence': 0.48187, 'logloss': 2.44508, 'tv': 0.26087, 'confident_wrong': 0.00896}
+adaptive_accuracy acc curve [0.2673, 0.2861, 0.2944, 0.3127, 0.3138] final {'accuracy': 0.31375, 'confidence': 0.4857, 'logloss': 2.41923, 'tv': 0.26097, 'confident_wrong': 0.00208}
+adaptive_noise_aware acc curve [0.2928, 0.3443, 0.3945, 0.4317, 0.4614] final {'accuracy': 0.46135, 'confidence': 0.4659, 'logloss': 1.86359, 'tv': 0.08483, 'confident_wrong': 0.00094}
+
+ weak_links
+passive acc curve [0.202, 0.202, 0.202, 0.202, 0.202] final {'accuracy': 0.20198, 'confidence': 0.2, 'logloss': 2.32193, 'tv': 0.07442, 'confident_wrong': 0.0}
+random acc curve [0.2525, 0.2684, 0.2844, 0.3026, 0.3135] final {'accuracy': 0.31354, 'confidence': 0.31768, 'logloss': 2.19217, 'tv': 0.06859, 'confident_wrong': 0.0}
+fixed_best_repeat acc curve [0.2717, 0.2889, 0.3066, 0.3207, 0.3281] final {'accuracy': 0.32812, 'confidence': 0.32428, 'logloss': 2.11114, 'tv': 0.06452, 'confident_wrong': 0.00031}
+fixed_balanced acc curve [0.2717, 0.2889, 0.3066, 0.3208, 0.3294] final {'accuracy': 0.32937, 'confidence': 0.32562, 'logloss': 2.1108, 'tv': 0.06451, 'confident_wrong': 0.00031}
+adaptive_entropy acc curve [0.2717, 0.2939, 0.309, 0.3287, 0.3439] final {'accuracy': 0.34385, 'confidence': 0.34786, 'logloss': 2.1103, 'tv': 0.06403, 'confident_wrong': 0.00042}
+adaptive_accuracy acc curve [0.2703, 0.3058, 0.3171, 0.3334, 0.341] final {'accuracy': 0.34104, 'confidence': 0.35836, 'logloss': 2.15885, 'tv': 0.06612, 'confident_wrong': 0.0}
+adaptive_noise_aware acc curve [0.2717, 0.2939, 0.309, 0.3287, 0.3439] final {'accuracy': 0.34385, 'confidence': 0.34786, 'logloss': 2.1103, 'tv': 0.06403, 'confident_wrong': 0.00042}
+all runs 72 policy episodes 201600 observations 1008000

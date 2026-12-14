@@ -1,0 +1,35 @@
+Equal independent
+Best fixed (oracle) 0.865 0.4915 0.4915 0.0 2.0 4.0
+Greedy curiosity (oracle) 0.865 0.4915 0.4915 4.0068 1.2178 0.7755
+Optimal adaptive (oracle) 0.865 0.4915 0.4915 4.0398 1.6985 0.2617
+Reliability only (oracle) 0.865 0.4915 0.4915 6.0 0.0 0.0
+Learned curiosity 0.865 0.4915 0.4918 2.8012 0.8607 2.3381
+Learned reliability only 0.865 0.4915 0.4919 2.5 0.5 3.0
+Equal correlated
+Best fixed (oracle) 0.773 0.8217 0.8217 1.0 2.0 3.0
+Greedy curiosity (oracle) 0.7725 0.8128 0.8128 2.0 2.0 2.0
+Optimal adaptive (oracle) 0.774 0.8247 0.8247 3.0671 1.6338 1.2991
+Reliability only (oracle) 0.6621 1.2014 1.2014 6.0 0.0 0.0
+Learned curiosity 0.7725 0.8132 0.8165 2.0542 1.9458 2.0
+Learned reliability only 0.6621 1.2014 1.2046 2.0 1.5 2.5
+Reliable but redundant
+Best fixed (oracle) 0.9358 0.2584 0.2584 1.0 5.0 0.0
+Greedy curiosity (oracle) 0.9358 0.2584 0.2584 1.0 5.0 0.0
+Optimal adaptive (oracle) 0.9358 0.2807 0.2807 1.3952 4.1929 0.4119
+Reliability only (oracle) 0.8036 0.8579 0.8579 6.0 0.0 0.0
+Learned curiosity 0.9358 0.2584 0.26 1.0 5.0 0.0
+Learned reliability only 0.8036 0.8579 0.8635 6.0 0.0 0.0
+One strong independent group
+Best fixed (oracle) 0.9896 0.0372 0.0372 6.0 0.0 0.0
+Greedy curiosity (oracle) 0.9896 0.0372 0.0372 6.0 0.0 0.0
+Optimal adaptive (oracle) 0.9896 0.0467 0.0467 4.7222 1.1196 0.1582
+Reliability only (oracle) 0.9896 0.0372 0.0372 6.0 0.0 0.0
+Learned curiosity 0.9896 0.0372 0.038 6.0 0.0 0.0
+Learned reliability only 0.9896 0.0372 0.038 6.0 0.0 0.0
+One strong correlated group
+Best fixed (oracle) 0.8734 0.5112 0.5112 1.0 1.0 4.0
+Greedy curiosity (oracle) 0.8734 0.5112 0.5112 1.0 4.6466 0.3534
+Optimal adaptive (oracle) 0.8776 0.5397 0.5397 3.183 2.4531 0.3639
+Reliability only (oracle) 0.8607 0.635 0.635 6.0 0.0 0.0
+Learned curiosity 0.8728 0.5144 0.5165 1.3203 1.6537 3.026
+Learned reliability only 0.8607 0.635 0.6383 6.0 0.0 0.0

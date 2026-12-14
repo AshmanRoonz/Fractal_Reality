@@ -1,0 +1,555 @@
+{
+  "T": 80.0,
+  "radii": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15,
+    1.2,
+    1.25,
+    1.3
+  ],
+  "phases": [
+    0.0,
+    0.2617993877991494,
+    0.5235987755982988,
+    0.7853981633974483,
+    1.0471975511965976,
+    1.3089969389957472,
+    1.5707963267948966,
+    1.832595714594046,
+    2.0943951023931953,
+    2.356194490192345,
+    2.6179938779914944,
+    2.8797932657906435,
+    3.141592653589793,
+    3.4033920413889427,
+    3.665191429188092,
+    3.926990816987241,
+    4.1887902047863905,
+    4.4505895925855405,
+    4.71238898038469,
+    4.974188368183839,
+    5.235987755982989,
+    5.497787143782138,
+    5.759586531581287,
+    6.021385919380436
+  ],
+  "n": 1104,
+  "retention": [
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5833333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.25,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "coarse_retention": [
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5833333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.25,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "coarse_fine_agreement": 1.0,
+  "error_percentiles": [
+    1.9841001730469543e-08,
+    7.608548044935048e-08,
+    7.322979228190455e-06,
+    1.1653712080672562e-05
+  ],
+  "coarse_error_percentiles": [
+    3.8530101864608923e-07,
+    1.8986645434537762e-06,
+    0.00012260274297132208,
+    0.00019423573310017872
+  ],
+  "closed": {
+    "n": 182,
+    "retained": 182,
+    "escaped": 0,
+    "near_collision": 0
+  },
+  "open_or_outside": {
+    "n": 922,
+    "retained": 256,
+    "escaped": 646,
+    "near_collision": 20
+  },
+  "W_gt_1": {
+    "n": 576,
+    "retained": 412,
+    "escaped": 158,
+    "near_collision": 6
+  },
+  "W_le_1": {
+    "n": 528,
+    "retained": 26,
+    "escaped": 488,
+    "near_collision": 14
+  },
+  "prograde": {
+    "n": 552,
+    "retained": 134,
+    "escaped": 402,
+    "near_collision": 16
+  },
+  "retrograde": {
+    "n": 552,
+    "retained": 304,
+    "escaped": 244,
+    "near_collision": 4
+  },
+  "per_radius": [
+    {
+      "r": 0.2,
+      "prograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.25,
+      "prograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.3,
+      "prograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.35,
+      "prograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.4,
+      "prograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.45,
+      "prograde": {
+        "n": 24,
+        "retained": 14,
+        "escaped": 10,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.5,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.55,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.6,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.65,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.7,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 24,
+        "escaped": 0,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.75,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 14,
+        "escaped": 10,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.8,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 10,
+        "escaped": 14,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.85,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 6,
+        "escaped": 18,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.9,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 8,
+        "escaped": 16,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 0.95,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 2,
+        "escaped": 22,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.0,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      }
+    },
+    {
+      "r": 1.05,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.1,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.15,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.2,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.25,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      }
+    },
+    {
+      "r": 1.3,
+      "prograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 24,
+        "near_collision": 0
+      },
+      "retrograde": {
+        "n": 24,
+        "retained": 0,
+        "escaped": 22,
+        "near_collision": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "stationary": {
+    "n": 192,
+    "L": 48.0,
+    "g": 1.0,
+    "alpha": 1.0,
+    "ell": 4.0,
+    "Q": 8.0,
+    "odd": true,
+    "mu": -1.610173088131194,
+    "E": -4.685174325297643,
+    "residual": 3.481716805558499e-14,
+    "sep": 5.375921975972398,
+    "max_growth": 3.0006210704193656e-05,
+    "peak": 2.198800109379643,
+    "iterations": 8271,
+    "success": true
+  },
+  "dimensions": [
+    768,
+    192,
+    48
+  ],
+  "orthogonal_error": 2.6548064150994547e-17,
+  "linear": [
+    {
+      "tau": 1.0,
+      "response": [
+        {
+          "z": "0.02",
+          "transfer_error": 1.8616297081340687e-11,
+          "recursive_error": 1.753540349003832e-14,
+          "no_memory_error": 1.0000290681671913,
+          "frozen_kernel_error": 1.0269252685739847
+        },
+        {
+          "z": "0.1",
+          "transfer_error": 6.146773304106007e-13,
+          "recursive_error": 8.628440463225052e-14,
+          "no_memory_error": 1.0008597914902249,
+          "frozen_kernel_error": 6.146773304106007e-13
+        },
+        {
+          "z": "0.4",
+          "transfer_error": 8.375077550816949e-14,
+          "recursive_error": 2.2731597930794934e-13,
+          "no_memory_error": 1.027477713963738,
+          "frozen_kernel_error": 3.3410140153409755
+        },
+        {
+          "z": "1.6",
+          "transfer_error": 4.286253156718438e-14,
+          "recursive_error": 4.118970356491764e-15,
+          "no_memory_error": 0.6570526901354885,
+          "frozen_kernel_error": 7.757146373812459
+        },
+        {
+          "z": "6.4",
+          "transfer_error": 4.848635388901555e-15,
+          "recursive_error": 4.2893383982306724e-15,
+          "no_memory_error": 0.9297583176124848,
+          "frozen_kernel_error": 1.0344543295708915
+        },
+        {
+          "z": "(0.15+0.4j)",
+          "transfer_error": 1.0339108524996118e-13,
+          "recursive_error": 2.7804722781961077e-14,
+          "no_memory_error": 0.990652206796631,
+          "frozen_kernel_error": 1.6129541279515736
+        },
+        {
+          "z": "(0.15+1.6j)",
+          "transfer_error": 7.475667509095479e-14,
+          "recursive_error": 8.610266132096713e-15,
+          "no_memory_error": 0.9549583395034961,
+          "frozen_kernel_error": 5.178435948182412
+        }
+      ],
+      "sampled_time": {
+        "dt": 0.05,
+        "steps": 60,
+        "memory_error": 9.268984533744143e-15,
+        "omitted_initial_hidden_error": 0.4050998957329178,
+        "omitted_memory_and_hidden_error": 1.2680267099489335,
+        "energy_relative_drift": 1.4083703657027937e-14,
+        "energy_initial": 23.207649522399898
+      },
+      "hamiltonian_identity": 1.5499430181857608e-16
+    },
+    {
+      "tau": 4.0,
+      "response": [
+        {
+          "z": "0.02",
+          "transfer_error": 1.9522552538389027e-11,
+          "recursive_error": 1.2665484873879197e-13,
+          "no_memory_error": 1.000020650354566,
+          "frozen_kernel_error": 1.0293578108536223
+        },
+        {
+          "z": "0.1",
+          "transfer_error": 9.283784896628427e-13,
+          "recursive_error": 2.3120601048588344e-14,
+          "no_memory_error": 0.999846906846857,
+          "frozen_kernel_error": 9.283784896628427e-13
+        },
+        {
+          "z": "0.4",
+          "transfer_error": 6.757280232544175e-14,
+          "recursive_error": 1.401811330793384e-13,
+          "no_memory_error": 0.9879374893531275,
+          "frozen_kernel_error": 2.5533401692600495
+        },
+        {
+          "z": "1.6",
+          "transfer_error": 3.815251140561901e-15,
+          "recursive_error": 1.6196407212026742e-15,
+          "no_memory_error": 0.6258515333252935,
+          "frozen_kernel_error": 27.775405422780054
+        },
+        {
+          "z": "6.4",
+          "transfer_error": 3.828594108128452e-15,
+          "recursive_error": 1.914376358905294e-16,
+          "no_memory_error": 0.24139219699388298,
+          "frozen_kernel_error": 1.1984016296124327
+        },
+        {
+          "z": "(0.15+0.4j)",
+          "transfer_error": 4.5335800391222185e-14,
+          "recursive_error": 1.91936990834116e-14,
+          "no_memory_error": 0.9882889957353602,
+          "frozen_kernel_error": 1.6321873051709213
+        },
+        {
+          "z": "(0.15+1.6j)",
+          "transfer_error": 6.2251440379166295e-15,
+          "recursive_error": 4.330632593615068e-15,
+          "no_memory_error": 1.22810540545828,
+          "frozen_kernel_error": 1.2236226818518359
+        }
+      ],
+      "sampled_time": {
+        "dt": 0.05,
+        "steps": 60,
+        "memory_error": 4.844141448218318e-15,
+        "omitted_initial_hidden_error": 0.36315335558940776,
+        "omitted_memory_and_hidden_error": 1.2786114383709075,
+        "energy_relative_drift": 1.8551341366709504e-14,
+        "energy_initial": 26.427980488476685
+      },
+      "hamiltonian_identity": 1.5499430181857608e-16
+    }
+  ],
+  "nonlinear": [
+    {
+      "dt": 0.02,
+      "steps": 100,
+      "max_wave_difference": 7.93819402709693e-15,
+      "final_mediator_difference": 4.4300397420991776e-15,
+      "direct_energy_drift": 1.8430629258722371e-06,
+      "memory_energy_drift": 1.84306293042145e-06,
+      "memory_norm_drift": 2.0605739337042905e-13
+    },
+    {
+      "dt": 0.01,
+      "steps": 200,
+      "max_wave_difference": 7.040121788367363e-15,
+      "final_mediator_difference": 5.847631568563915e-15,
+      "direct_energy_drift": 6.142240003413309e-07,
+      "memory_energy_drift": 6.142239995831288e-07,
+      "memory_norm_drift": 4.671818487622659e-13
+    },
+    {
+      "dt": 0.005,
+      "steps": 400,
+      "max_wave_difference": 1.89311741042942e-14,
+      "final_mediator_difference": 1.151294141803414e-14,
+      "direct_energy_drift": 1.6317071992960954e-07,
+      "memory_energy_drift": 1.6317072864893403e-07,
+      "memory_norm_drift": 7.105427357601002e-13
+    },
+    {
+      "dt": 0.0025,
+      "steps": 800,
+      "max_wave_difference": 3.0479987442775455e-14,
+      "final_mediator_difference": 2.31233948133571e-14,
+      "direct_energy_drift": 4.1393267195977683e-08,
+      "memory_energy_drift": 4.139326795417981e-08,
+      "memory_norm_drift": 1.8269830093231576e-12
+    }
+  ]
+}

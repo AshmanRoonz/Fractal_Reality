@@ -1,0 +1,48 @@
+single 2 1 32 96
+single 2 2 288 288
+single 2 3 864 864
+single 2 4 2592 2592
+single 3 1 64 192
+single 3 2 576 576
+single 3 3 1728 1728
+single 3 4 5184 5184
+single 5 1 128 384
+single 5 2 1152 1152
+single 5 3 3456 3456
+single 5 4 10368 10368
+3 2 0.01 exact 0.9140625 continuous 0.9140625 wrong valid 0.046875 cell 0.9626736111111112
+3 2 0.03 exact 0.4609375 continuous 0.390625 wrong valid 0.40625 cell 0.7239583333333334
+3 2 0.08 exact 0.0390625 continuous 0.0078125 wrong valid 0.640625 cell 0.3454861111111111
+3 2 0.15 exact 0.0078125 continuous 0.0 wrong valid 0.5078125 cell 0.3342013888888889
+3 3 0.01 exact 0.890625 continuous 0.84375 wrong valid 0.078125 cell 0.9722222222222222
+3 3 0.03 exact 0.390625 continuous 0.296875 wrong valid 0.546875 cell 0.7824074074074074
+3 3 0.08 exact 0.0 continuous 0.0 wrong valid 0.7265625 cell 0.35734953703703703
+3 3 0.15 exact 0.0 continuous 0.0 wrong valid 0.5 cell 0.32841435185185186
+3 4 0.01 exact 1.0 continuous 1.0 wrong valid 0.0 cell 1.0
+3 4 0.03 exact 0.9609375 continuous 0.859375 wrong valid 0.0 cell 0.9969135802469136
+3 4 0.08 exact 0.359375 continuous 0.0546875 wrong valid 0.3984375 cell 0.8138503086419753
+3 4 0.15 exact 0.0 continuous 0.0 wrong valid 0.203125 cell 0.3387345679012346
+2 2 0.01 exact 0.90625 continuous 0.90625 wrong valid 0.078125 cell 0.9600694444444444
+2 2 0.03 exact 0.34375 continuous 0.265625 wrong valid 0.5546875 cell 0.6805555555555556
+2 2 0.08 exact 0.0390625 continuous 0.0 wrong valid 0.7890625 cell 0.4895833333333333
+2 2 0.15 exact 0.0546875 continuous 0.0 wrong valid 0.609375 cell 0.5034722222222222
+2 3 0.01 exact 0.8046875 continuous 0.7265625 wrong valid 0.140625 cell 0.9484953703703703
+2 3 0.03 exact 0.2265625 continuous 0.1171875 wrong valid 0.703125 cell 0.6967592592592593
+2 3 0.08 exact 0.0 continuous 0.0 wrong valid 0.8125 cell 0.5023148148148148
+2 3 0.15 exact 0.0 continuous 0.0 wrong valid 0.703125 cell 0.5
+2 4 0.01 exact 1.0 continuous 0.9921875 wrong valid 0.0 cell 1.0
+2 4 0.03 exact 0.9609375 continuous 0.78125 wrong valid 0.015625 cell 0.994116512345679
+2 4 0.08 exact 0.0546875 continuous 0.0 wrong valid 0.40625 cell 0.6502700617283951
+2 4 0.15 exact 0.0 continuous 0.0 wrong valid 0.0859375 cell 0.4954668209876543
+5 2 0.01 exact 0.9296875 continuous 0.9296875 wrong valid 0.0234375 cell 0.9713541666666666
+5 2 0.03 exact 0.4765625 continuous 0.4375 wrong valid 0.296875 cell 0.7039930555555556
+5 2 0.08 exact 0.0078125 continuous 0.0078125 wrong valid 0.4609375 cell 0.23177083333333334
+5 2 0.15 exact 0.0 continuous 0.0 wrong valid 0.296875 cell 0.19618055555555555
+5 3 0.01 exact 0.9375 continuous 0.921875 wrong valid 0.015625 cell 0.9884259259259259
+5 3 0.03 exact 0.6484375 continuous 0.5234375 wrong valid 0.28125 cell 0.8833912037037037
+5 3 0.08 exact 0.0078125 continuous 0.0078125 wrong valid 0.78125 cell 0.41782407407407407
+5 3 0.15 exact 0.0 continuous 0.0 wrong valid 0.6328125 cell 0.20891203703703703
+5 4 0.01 exact 1.0 continuous 1.0 wrong valid 0.0 cell 1.0
+5 4 0.03 exact 0.984375 continuous 0.953125 wrong valid 0.0 cell 0.9986496913580247
+5 4 0.08 exact 0.6875 continuous 0.1484375 wrong valid 0.1796875 cell 0.9338348765432098
+5 4 0.15 exact 0.0 continuous 0.0 wrong valid 0.40625 cell 0.3664158950617284

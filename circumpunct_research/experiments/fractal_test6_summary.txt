@@ -1,0 +1,17 @@
+FRACTAL REALITY TEST 6, NUMERICAL SUMMARY
+Seven private centers interact through one shared scalar field; NO scheduled wake/sleep, time-dependent stimulus, or imposed switch.
+Trials: 48. Simulated time: 620. Step: 0.1. Random seed: 20261123.
+Spontaneous cycling in full model (>=5 low-to-high events and significant high+low occupancy): 48/48.
+Median full-model low-to-high cycles: 9.
+Median full-model cycle period: 46.50 time units (across trials).
+Median full-model fraction of time low (<0.15): 0.446.
+Median full-model fraction of time high (>0.65): 0.506.
+Median mean pairwise correlation, full: 0.986; with shared-field input removed: -0.045.
+Median between-center standard deviation, full: 0.0170, without field input: 0.3832.
+Median late activity SD, no fatigue: 0.00000; no replenishment: 0.00377.
+Median late activity mean, no fatigue: 0.8784; no replenishment: 0.0177.
+Median low-to-high cycles with fixed resource: 5.
+Maximum energy accounting residual across finite-resource control arms: 3.41e-13.
+Time-step test full median periods: [(0.05, np.float64(46.0)), (0.1, np.float64(46.5)), (0.2, np.float64(46.4))].
+
+INTERPRETATION: This parameterized nonlinear dynamical system exhibits a relaxation oscillation in resource-supported feedback + slow fatigue. The replenishment is an ongoing ENERGY INPUT, not a time-varying sensory stimulus. The shared field promotes synchronization; cycles can arise with local nonlinear feedback even if field coupling is absent. Fatigue is necessary for this selected attractor. Energy accounting is for the reservoir only: the field does not have a separately conserved physical energy. Fixed resource control can continue to cycle, showing reservoir depletion is NOT necessary for oscillations (fatigue is sufficient here). A rule for activity-dependent fatigue and energetic input has been built into the equations; emergence of oscillations is not equivalent to emergence of consciousness or real sleep.

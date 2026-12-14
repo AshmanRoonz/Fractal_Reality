@@ -1,0 +1,222 @@
+{
+  "seeds": [
+    13101,
+    13102,
+    13103,
+    13104,
+    13105,
+    13106,
+    13107,
+    13108,
+    13109,
+    13110,
+    13111,
+    13112,
+    13113,
+    13114,
+    13115,
+    13116,
+    13117,
+    13118,
+    13119,
+    13120,
+    13121,
+    13122,
+    13123,
+    13124,
+    13125,
+    13126,
+    13127,
+    13128,
+    13129,
+    13130,
+    13131,
+    13132
+  ],
+  "worlds_with_extra_edges": 16,
+  "mean_extra_edges": 0.90625,
+  "max_identity_error": 4.440892098500626e-16,
+  "chain_response": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.6000000000000001,
+      1.0
+    ]
+  ],
+  "direct_response": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.6,
+      1.0
+    ]
+  ],
+  "max_chain_difference": 1.1102230246251565e-16,
+  "runs": [
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 3.3793485696208074e-17
+    },
+    {
+      "extra_edges": 3,
+      "has_extra": true,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 7.291602856494606e-17
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 3.3306690738754696e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 4.6117222318804584e-18
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 0.0
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.5939345525681538e-17
+    },
+    {
+      "extra_edges": 4,
+      "has_extra": true,
+      "max_identity_error": 5.41106063458198e-17
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 2.0044106388918086e-17
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 3.4843997397512434e-18
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 5.551115123125783e-17
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 1.3469697483942877e-16
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 4.440892098500626e-16
+    },
+    {
+      "extra_edges": 1,
+      "has_extra": true,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 1.0843924126814877e-17
+    },
+    {
+      "extra_edges": 3,
+      "has_extra": true,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 2,
+      "has_extra": true,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 2.220446049250313e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "extra_edges": 0,
+      "has_extra": false,
+      "max_identity_error": 2.6301795228572423e-17
+    }
+  ]
+}

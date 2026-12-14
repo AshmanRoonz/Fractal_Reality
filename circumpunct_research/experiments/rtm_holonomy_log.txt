@@ -1,0 +1,48 @@
+iid_p=0.020000 gauge + boundary checks passed
+iid_p=0.100000 gauge + boundary checks passed
+iid_p=0.300000 gauge + boundary checks passed
+iid_p=0.666667 gauge + boundary checks passed
+neutral_pairs_p~0.1 gauge + boundary checks passed
+12 SU2 analytic and gauge-covariance checks passed
+{'model': 'iid_p=0.020000', 'scale': 1, 'quantity': 'nonzero_flux_fraction', 'measured': 0.019779378143575676, 'expected': 0.020000000000000018}
+{'model': 'iid_p=0.020000', 'scale': 3, 'quantity': 'nonzero_flux_fraction', 'measured': 0.15853909465020577, 'expected': 0.1598459608969566}
+{'model': 'iid_p=0.020000', 'scale': 9, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6166666666666667, 'expected': 0.610118410525825}
+{'model': 'iid_p=0.020000', 'scale': 27, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6691666666666667, 'expected': 0.6666666665151351}
+{'model': 'iid_p=0.020000', 'scale': 3, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.15688802083333334, 'expected': ''}
+{'model': 'iid_p=0.020000', 'scale': 9, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.5920833333333333, 'expected': ''}
+{'model': 'iid_p=0.100000', 'scale': 1, 'quantity': 'nonzero_flux_fraction', 'measured': 0.10005258344764517, 'expected': 0.1}
+{'model': 'iid_p=0.100000', 'scale': 3, 'quantity': 'nonzero_flux_fraction', 'measured': 0.5126028806584362, 'expected': 0.5122553691445313}
+{'model': 'iid_p=0.100000', 'scale': 9, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6659259259259259, 'expected': 0.6666653877515409}
+{'model': 'iid_p=0.100000', 'scale': 27, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6716666666666666, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.100000', 'scale': 3, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.51234375, 'expected': ''}
+{'model': 'iid_p=0.100000', 'scale': 9, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.670625, 'expected': ''}
+{'model': 'iid_p=0.300000', 'scale': 1, 'quantity': 'nonzero_flux_fraction', 'measured': 0.29950388660265204, 'expected': 0.29999999999999993}
+{'model': 'iid_p=0.300000', 'scale': 3, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6662860082304527, 'expected': 0.6635964222773437}
+{'model': 'iid_p=0.300000', 'scale': 9, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6668518518518518, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.300000', 'scale': 27, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6566666666666666, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.300000', 'scale': 3, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.6635416666666667, 'expected': ''}
+{'model': 'iid_p=0.300000', 'scale': 9, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.67375, 'expected': ''}
+{'model': 'iid_p=0.666667', 'scale': 1, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6660825331504344, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.666667', 'scale': 3, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6648868312757201, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.666667', 'scale': 9, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6642592592592592, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.666667', 'scale': 27, 'quantity': 'nonzero_flux_fraction', 'measured': 0.6616666666666666, 'expected': 0.6666666666666666}
+{'model': 'iid_p=0.666667', 'scale': 3, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.666015625, 'expected': ''}
+{'model': 'iid_p=0.666667', 'scale': 9, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.6679166666666667, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 1, 'quantity': 'nonzero_flux_fraction', 'measured': 0.09970964791952447, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 3, 'quantity': 'nonzero_flux_fraction', 'measured': 0.0, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 9, 'quantity': 'nonzero_flux_fraction', 'measured': 0.0, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 27, 'quantity': 'nonzero_flux_fraction', 'measured': 0.0, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 3, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.4722265625, 'expected': ''}
+{'model': 'neutral_pairs_p~0.1', 'scale': 9, 'quantity': 'offset1_nonzero_fraction', 'measured': 0.6775, 'expected': ''}
+{'model': 'SU2_a=0.02', 'scale': 1, 'quantity': 'holonomy_angle_per_area', 'measured': 1.9997334010726462, 'expected': ''}
+{'model': 'SU2_a=0.02', 'scale': 3, 'quantity': 'holonomy_angle_per_area', 'measured': 1.9976054561971532, 'expected': ''}
+{'model': 'SU2_a=0.02', 'scale': 9, 'quantity': 'holonomy_angle_per_area', 'measured': 1.9788320054686799, 'expected': ''}
+{'model': 'SU2_a=0.02', 'scale': 27, 'quantity': 'holonomy_angle_per_area', 'measured': 1.834809186420933, 'expected': ''}
+{'model': 'SU2_a=0.1', 'scale': 1, 'quantity': 'holonomy_angle_per_area', 'measured': 1.993375218901108, 'expected': ''}
+{'model': 'SU2_a=0.1', 'scale': 3, 'quantity': 'holonomy_angle_per_area', 'measured': 1.9431908395580388, 'expected': ''}
+{'model': 'SU2_a=0.1', 'scale': 9, 'quantity': 'holonomy_angle_per_area', 'measured': 1.631143351719727, 'expected': ''}
+{'model': 'SU2_a=0.1', 'scale': 27, 'quantity': 'holonomy_angle_per_area', 'measured': 0.050393619762445614, 'expected': ''}
+{'model': 'SU2_a=0.3', 'scale': 1, 'quantity': 'holonomy_angle_per_area', 'measured': 1.9431908395580535, 'expected': ''}
+{'model': 'SU2_a=0.3', 'scale': 3, 'quantity': 'holonomy_angle_per_area', 'measured': 1.631143351719727, 'expected': ''}
+{'model': 'SU2_a=0.3', 'scale': 9, 'quantity': 'holonomy_angle_per_area', 'measured': 0.05039361976244581, 'expected': ''}
+{'model': 'SU2_a=0.3', 'scale': 27, 'quantity': 'holonomy_angle_per_area', 'measured': 0.037331118175080905, 'expected': ''}

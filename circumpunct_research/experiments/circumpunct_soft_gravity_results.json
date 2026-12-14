@@ -1,0 +1,67 @@
+{
+  "seed": 3917,
+  "events_per_pair": 512,
+  "scenarios": {
+    "common speed": {
+      "events": 1536,
+      "couplings": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "relative_rms_equal": 2.8820004878032474e-15,
+      "relative_rms_fitted": 2.8820004878032474e-15,
+      "energy_error": 4.474198789239381e-14,
+      "momentum_error": 6.661338147750939e-16
+    },
+    "different speeds": {
+      "events": 1536,
+      "couplings": [
+        1.3876898766704562,
+        0.671617547950417,
+        0.9406925753791268
+      ],
+      "relative_rms_equal": 0.35447905062875396,
+      "relative_rms_fitted": 0.10782909787328052,
+      "energy_error": 4.574118861455645e-14,
+      "momentum_error": 6.661338147750939e-16
+    },
+    "quartic deformation": {
+      "events": 1536,
+      "couplings": [
+        0.9305799775259784,
+        0.7113524723355097,
+        1.3580675501385118
+      ],
+      "relative_rms_equal": 0.35409747601648695,
+      "relative_rms_fitted": 0.2011622858808682,
+      "energy_error": 6.084022174945858e-14,
+      "momentum_error": 8.881784197001252e-16
+    },
+    "different speeds + quartic": {
+      "events": 1536,
+      "couplings": [
+        1.093468873800861,
+        0.6008088054409959,
+        1.305722320758143
+      ],
+      "relative_rms_equal": 0.4301856076605529,
+      "relative_rms_fitted": 0.18653683850520142,
+      "energy_error": 5.3290705182007514e-14,
+      "momentum_error": 1.1322097734007351e-15
+    }
+  },
+  "polynomial_solution": {
+    "a1": "1",
+    "a2": "0",
+    "a3": "0",
+    "a4": "0",
+    "a5": "0"
+  },
+  "newtonian": {
+    "events": 1024,
+    "max_residual": 1.489585139872352e-15,
+    "hard_massless_best_relative_rms": 0.15389344295854274
+  },
+  "assumptions": "isotropic dispersion, elastic scattering, neutral constant-coupling soft Ward test; no full scattering amplitudes; mean coupling fixed to one; Galilean branch uses conserved mass charge"
+}

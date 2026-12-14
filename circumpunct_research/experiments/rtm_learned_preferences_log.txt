@@ -1,0 +1,51 @@
+
+uncoupled
+random 0 parts=0.4918 self=0.4918 greater=0.4918 joint=0.0424 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+self_first 0 parts=0.3698 self=1.0000 greater=0.3693 joint=0.1389 action_parts=0.2765 action_self=0.4511 action_greater=0.2724
+uncoupled_policy 0 parts=0.2746 self=1.0000 greater=0.2804 joint=0.0419 action_parts=0.1833 action_self=0.6333 action_greater=0.1833
+self_oracle 0 parts=0.2746 self=1.0000 greater=0.2804 joint=0.0419 action_parts=0.1833 action_self=0.6333 action_greater=0.1833
+joint_oracle 0 parts=0.6968 self=0.6968 greater=0.6968 joint=0.2701 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+learned_self 32 parts=0.2746 self=1.0000 greater=0.2804 joint=0.0419 action_parts=0.1833 action_self=0.6333 action_greater=0.1833
+learned_self 256 parts=0.2746 self=1.0000 greater=0.2804 joint=0.0419 action_parts=0.1833 action_self=0.6333 action_greater=0.1833
+learned_self 2048 parts=0.2746 self=1.0000 greater=0.2804 joint=0.0419 action_parts=0.1833 action_self=0.6333 action_greater=0.1833
+
+weak
+random 0 parts=0.4918 self=0.3403 greater=0.4918 joint=0.0332 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+self_first 0 parts=0.2365 self=0.7796 greater=0.2428 joint=0.0761 action_parts=0.1826 action_self=0.6375 action_greater=0.1799
+uncoupled_policy 0 parts=0.1672 self=0.7602 greater=0.1779 joint=0.0205 action_parts=0.1157 action_self=0.7687 action_greater=0.1157
+self_oracle 0 parts=0.4583 self=0.8186 greater=0.3415 joint=0.1287 action_parts=0.2333 action_self=0.6013 action_greater=0.1655
+joint_oracle 0 parts=0.7391 self=0.5608 greater=0.6942 joint=0.2343 action_parts=0.3338 action_self=0.3525 action_greater=0.3136
+learned_self 32 parts=0.4016 self=0.7957 greater=0.3216 joint=0.0749 action_parts=0.2023 action_self=0.6202 action_greater=0.1775
+learned_self 256 parts=0.4862 self=0.8135 greater=0.3502 joint=0.1228 action_parts=0.2386 action_self=0.5896 action_greater=0.1719
+learned_self 2048 parts=0.4628 self=0.8183 greater=0.3451 joint=0.1268 action_parts=0.2328 action_self=0.5992 action_greater=0.1680
+
+strong
+random 0 parts=0.4918 self=0.0858 greater=0.4918 joint=0.0202 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+self_first 0 parts=0.0065 self=0.1073 greater=0.0069 joint=0.0008 action_parts=0.0050 action_self=0.9899 action_greater=0.0051
+uncoupled_policy 0 parts=0.0043 self=0.1053 greater=0.0046 joint=0.0002 action_parts=0.0031 action_self=0.9938 action_greater=0.0031
+self_oracle 0 parts=0.6326 self=0.3242 greater=0.6069 joint=0.1037 action_parts=0.2423 action_self=0.5257 action_greater=0.2321
+joint_oracle 0 parts=0.8420 self=0.2036 greater=0.7001 joint=0.1778 action_parts=0.4218 action_self=0.2129 action_greater=0.3653
+learned_self 32 parts=0.6297 self=0.3026 greater=0.5928 joint=0.1011 action_parts=0.2504 action_self=0.5197 action_greater=0.2299
+learned_self 256 parts=0.6339 self=0.3220 greater=0.6012 joint=0.1041 action_parts=0.2435 action_self=0.5254 action_greater=0.2311
+learned_self 2048 parts=0.6312 self=0.3241 greater=0.6070 joint=0.1036 action_parts=0.2424 action_self=0.5261 action_greater=0.2315
+
+parts_dependent
+random 0 parts=0.4918 self=0.1532 greater=0.4918 joint=0.0250 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+self_first 0 parts=0.0142 self=0.2008 greater=0.0188 joint=0.0034 action_parts=0.0101 action_self=0.9740 action_greater=0.0159
+uncoupled_policy 0 parts=0.0126 self=0.1992 greater=0.0105 joint=0.0010 action_parts=0.0083 action_self=0.9833 action_greater=0.0083
+self_oracle 0 parts=0.9823 self=0.6634 greater=0.1678 joint=0.1451 action_parts=0.4518 action_self=0.4017 action_greater=0.1464
+joint_oracle 0 parts=0.8661 self=0.4217 greater=0.6648 joint=0.2224 action_parts=0.4249 action_self=0.2601 action_greater=0.3149
+learned_self 32 parts=0.9112 self=0.6257 greater=0.0958 joint=0.0520 action_parts=0.4637 action_self=0.4704 action_greater=0.0659
+learned_self 256 parts=0.9799 self=0.6603 greater=0.1166 joint=0.0981 action_parts=0.4940 action_self=0.4296 action_greater=0.0764
+learned_self 2048 parts=0.9823 self=0.6630 greater=0.1578 joint=0.1357 action_parts=0.4678 action_self=0.4019 action_greater=0.1303
+
+greater_dependent
+random 0 parts=0.4918 self=0.1578 greater=0.4918 joint=0.0256 action_parts=0.3333 action_self=0.3333 action_greater=0.3333
+self_first 0 parts=0.0186 self=0.2022 greater=0.0146 joint=0.0034 action_parts=0.0155 action_self=0.9742 action_greater=0.0103
+uncoupled_policy 0 parts=0.0104 self=0.2004 greater=0.0127 joint=0.0010 action_parts=0.0082 action_self=0.9835 action_greater=0.0082
+self_oracle 0 parts=0.1622 self=0.6580 greater=0.9438 joint=0.1384 action_parts=0.1415 action_self=0.4078 action_greater=0.4508
+joint_oracle 0 parts=0.5129 self=0.4964 greater=0.9401 joint=0.2196 action_parts=0.2470 action_self=0.3100 action_greater=0.4430
+outdated_parts_policy 0 parts=0.9987 self=0.0734 greater=0.0031 joint=0.0027 action_parts=0.4500 action_self=0.5470 action_greater=0.0030
+learned_self 32 parts=0.1031 self=0.6290 greater=0.9206 joint=0.0558 action_parts=0.0729 action_self=0.4297 action_greater=0.4974
+learned_self 256 parts=0.1097 self=0.6522 greater=0.9435 joint=0.0899 action_parts=0.0602 action_self=0.4368 action_greater=0.5030
+learned_self 2048 parts=0.1573 self=0.6578 greater=0.9437 joint=0.1338 action_parts=0.1330 action_self=0.4154 action_greater=0.4516

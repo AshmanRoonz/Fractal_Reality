@@ -1,0 +1,3836 @@
+{
+  "primary_seeds": [
+    11400,
+    11401,
+    11402,
+    11403,
+    11404,
+    11405,
+    11406,
+    11407
+  ],
+  "replication_seeds": [
+    11408,
+    11409,
+    11410,
+    11411
+  ],
+  "steps": 1200,
+  "policies": [
+    "fixed_wave",
+    "persistent_gain",
+    "context_wave",
+    "context_frozen",
+    "context_direct",
+    "sequential"
+  ],
+  "scenarios": [
+    "stable",
+    "reversal",
+    "unreliable_cue",
+    "noise"
+  ],
+  "notes": "One branch every 5 cycles; two measurements per probe. Context scores use verified correction events, not ground truth. Shared random numbers; sequential deterministic. Audits use existing budget. Frozen context retains first-half statistics. Cue corruption replaces cue with uniform random category. True maps evaluation only.",
+  "results": {
+    "stable": {
+      "fixed_wave": {
+        "primary": {
+          "mae": 0.08354121229955198,
+          "early": 0.07447046279679007,
+          "late": 0.11784661811876221,
+          "noise_window": 0.06456172613675534,
+          "coherence": 0.9097710333344706,
+          "probes": 240.0,
+          "useful": 81.0,
+          "updates": 81.25,
+          "false_updates": 0.25
+        },
+        "replication": {
+          "mae": 0.08589670952967193,
+          "early": 0.08942571159391957,
+          "late": 0.1165835344778223,
+          "noise_window": 0.07243493531501188,
+          "coherence": 0.8952694359693211,
+          "probes": 240.0,
+          "useful": 85.75,
+          "updates": 85.75,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07429301870693351,
+            "early": 0.08928288241181376,
+            "late": 0.09580702578381016,
+            "noise_window": 0.06682558443986522,
+            "coherence": 0.9041973319658548,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08381603791420957,
+            "early": 0.08123799920214547,
+            "late": 0.10063459485790273,
+            "noise_window": 0.06763277379672542,
+            "coherence": 0.9141240356962054,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08991242150765683,
+            "early": 0.05917692872124024,
+            "late": 0.1421252888875816,
+            "noise_window": 0.059642770586556725,
+            "coherence": 0.9245060642634773,
+            "probes": 240,
+            "useful": 93,
+            "updates": 94,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.09363755905864893,
+            "early": 0.09313404244225963,
+            "late": 0.1265224091133122,
+            "noise_window": 0.08007130084137229,
+            "coherence": 0.9047565391134377,
+            "probes": 240,
+            "useful": 92,
+            "updates": 92,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07243260353513181,
+            "early": 0.039750788722596846,
+            "late": 0.11581898213444276,
+            "noise_window": 0.04170194058577697,
+            "coherence": 0.9233088783716377,
+            "probes": 240,
+            "useful": 74,
+            "updates": 75,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.07934601870472283,
+            "early": 0.06759624824664859,
+            "late": 0.11481685953536834,
+            "noise_window": 0.06337817260848454,
+            "coherence": 0.8925522143886638,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09885526437198523,
+            "early": 0.10537827888400507,
+            "late": 0.16063900894767008,
+            "noise_window": 0.07943520299900646,
+            "coherence": 0.891249627408053,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07603677459712715,
+            "early": 0.0602065337436109,
+            "late": 0.0864087756900098,
+            "noise_window": 0.05780606323625515,
+            "coherence": 0.9234735754684343,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0831526336067765,
+            "early": 0.09182492712826655,
+            "late": 0.0992427881873359,
+            "noise_window": 0.071599383459118,
+            "coherence": 0.8921669780810665,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0812057109757959,
+            "early": 0.09654612284682278,
+            "late": 0.11225746072226483,
+            "noise_window": 0.07345842803744837,
+            "coherence": 0.89205606735738,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08424530664855416,
+            "early": 0.08553304514890302,
+            "late": 0.1202994164052991,
+            "noise_window": 0.07478272316716927,
+            "coherence": 0.9040810760805931,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09498318688756119,
+            "early": 0.08379875125168598,
+            "late": 0.13453447259638932,
+            "noise_window": 0.06989920659631187,
+            "coherence": 0.8927736223582445,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          }
+        ]
+      },
+      "persistent_gain": {
+        "primary": {
+          "mae": 0.0860810243362107,
+          "early": 0.11365750947109124,
+          "late": 0.1162768061415103,
+          "noise_window": 0.08591868070388192,
+          "coherence": 0.8970072734849172,
+          "probes": 240.0,
+          "useful": 70.625,
+          "updates": 70.75,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.09149359058436424,
+          "early": 0.12214669274408785,
+          "late": 0.12020989604314407,
+          "noise_window": 0.09649609342730385,
+          "coherence": 0.8838972391256781,
+          "probes": 240.0,
+          "useful": 76.25,
+          "updates": 76.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.09550715030167627,
+            "early": 0.13537723250799502,
+            "late": 0.13280580448235504,
+            "noise_window": 0.10342406985720048,
+            "coherence": 0.8616584564271242,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09656945876747418,
+            "early": 0.16741430279796113,
+            "late": 0.10316479177255844,
+            "noise_window": 0.11677660745968209,
+            "coherence": 0.8935763697064283,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.06981655218113095,
+            "early": 0.058973709608493706,
+            "late": 0.08432194796821453,
+            "noise_window": 0.05589096373660747,
+            "coherence": 0.914611902742201,
+            "probes": 240,
+            "useful": 62,
+            "updates": 62,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08517584504268462,
+            "early": 0.053996770689317006,
+            "late": 0.16393718525628131,
+            "noise_window": 0.04880484310592106,
+            "coherence": 0.9326351896989774,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09565741813164332,
+            "early": 0.16765065574497573,
+            "late": 0.11499217924345181,
+            "noise_window": 0.11360374203826056,
+            "coherence": 0.8471332578148667,
+            "probes": 240,
+            "useful": 80,
+            "updates": 81,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.09592117927754096,
+            "early": 0.16360354493204915,
+            "late": 0.10852402514771564,
+            "noise_window": 0.12933392844317954,
+            "coherence": 0.8935128844219664,
+            "probes": 240,
+            "useful": 71,
+            "updates": 71,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08096080965935962,
+            "early": 0.10969419966199709,
+            "late": 0.1302748615126427,
+            "noise_window": 0.06989935378322795,
+            "coherence": 0.9040350438234536,
+            "probes": 240,
+            "useful": 64,
+            "updates": 64,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0690397813281757,
+            "early": 0.052549659825941036,
+            "late": 0.09219365374886294,
+            "noise_window": 0.04961593720697618,
+            "coherence": 0.9288950832443197,
+            "probes": 240,
+            "useful": 62,
+            "updates": 62,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.1025815747763919,
+            "early": 0.19368063476748168,
+            "late": 0.11348985678447344,
+            "noise_window": 0.12893558581886494,
+            "coherence": 0.9021211918405203,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07426439074603157,
+            "early": 0.05029689132609251,
+            "late": 0.12398665799724265,
+            "noise_window": 0.04691040782439614,
+            "coherence": 0.9175959919019768,
+            "probes": 240,
+            "useful": 66,
+            "updates": 66,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.1038688151331945,
+            "early": 0.17193209572233495,
+            "late": 0.12929166036856238,
+            "noise_window": 0.14814802824494794,
+            "coherence": 0.855821888705172,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08525958168183898,
+            "early": 0.07267714916044221,
+            "late": 0.1140714090222978,
+            "noise_window": 0.06199035182100638,
+            "coherence": 0.8600498840550433,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_wave": {
+        "primary": {
+          "mae": 0.08676034303281921,
+          "early": 0.10473833690975803,
+          "late": 0.11507023255282015,
+          "noise_window": 0.08286667437015405,
+          "coherence": 0.9085637051307156,
+          "probes": 240.0,
+          "useful": 84.0,
+          "updates": 84.125,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08220368065929215,
+          "early": 0.07046204665962227,
+          "late": 0.11915257889114393,
+          "noise_window": 0.0625756510403995,
+          "coherence": 0.9073408846863164,
+          "probes": 240.0,
+          "useful": 80.5,
+          "updates": 80.5,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07291803265311636,
+            "early": 0.0770229228675184,
+            "late": 0.08786532404774307,
+            "noise_window": 0.06718775836052436,
+            "coherence": 0.9169225531437756,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08190725553004877,
+            "early": 0.07797441984834282,
+            "late": 0.11738913620272957,
+            "noise_window": 0.0659584841327718,
+            "coherence": 0.9120958815854177,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.088532128533257,
+            "early": 0.09034186117241266,
+            "late": 0.1272319154467107,
+            "noise_window": 0.07629664986145838,
+            "coherence": 0.9034515238174947,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09389754741440598,
+            "early": 0.13378456900330235,
+            "late": 0.13825897908006668,
+            "noise_window": 0.09262273746162776,
+            "coherence": 0.9045630737968028,
+            "probes": 240,
+            "useful": 95,
+            "updates": 95,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09557416797210179,
+            "early": 0.1246912881084503,
+            "late": 0.12411740279169126,
+            "noise_window": 0.10473572197343405,
+            "coherence": 0.8908162562288324,
+            "probes": 240,
+            "useful": 87,
+            "updates": 88,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.08236119294847455,
+            "early": 0.10159792491659005,
+            "late": 0.10143251732173551,
+            "noise_window": 0.08016538333489166,
+            "coherence": 0.9142504819391517,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08862237966694772,
+            "early": 0.09370567632608379,
+            "late": 0.1257019913887025,
+            "noise_window": 0.07344068173782393,
+            "coherence": 0.9343892709752697,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09027003954420146,
+            "early": 0.13878803303536386,
+            "late": 0.09856459414318182,
+            "noise_window": 0.10252597809870041,
+            "coherence": 0.8920205995589807,
+            "probes": 240,
+            "useful": 83,
+            "updates": 83,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.078562709113314,
+            "early": 0.06185047772931654,
+            "late": 0.10421841038654173,
+            "noise_window": 0.05672124476099704,
+            "coherence": 0.9256241875964364,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07545290087694172,
+            "early": 0.05251316265198129,
+            "late": 0.11350527987323915,
+            "noise_window": 0.05345671211930024,
+            "coherence": 0.9304449155879494,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08597335413189998,
+            "early": 0.0964539936446067,
+            "late": 0.13100797027960426,
+            "noise_window": 0.07344666320917566,
+            "coherence": 0.8951017941612315,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08882575851501288,
+            "early": 0.07103055261258459,
+            "late": 0.12787865502519058,
+            "noise_window": 0.06667798407212508,
+            "coherence": 0.8781926413996485,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_frozen": {
+        "primary": {
+          "mae": 0.08844010840131569,
+          "early": 0.1031454186231041,
+          "late": 0.12165232504690017,
+          "noise_window": 0.08300364335005994,
+          "coherence": 0.8977642450088341,
+          "probes": 240.0,
+          "useful": 82.875,
+          "updates": 83.0,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08117897577301215,
+          "early": 0.06656050197047594,
+          "late": 0.11482098821893777,
+          "noise_window": 0.06280842216748568,
+          "coherence": 0.9125956442437984,
+          "probes": 240.0,
+          "useful": 82.0,
+          "updates": 82.0,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07982148705202279,
+            "early": 0.08175046429841906,
+            "late": 0.11311537092791847,
+            "noise_window": 0.06955152907597469,
+            "coherence": 0.8677689039962142,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08550953169246306,
+            "early": 0.07797441984834282,
+            "late": 0.1304195311052693,
+            "noise_window": 0.06733719387988928,
+            "coherence": 0.9097625283629011,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08135870083957131,
+            "early": 0.0863105008978569,
+            "late": 0.1046112557940808,
+            "noise_window": 0.07022359873934553,
+            "coherence": 0.922072773445422,
+            "probes": 240,
+            "useful": 83,
+            "updates": 83,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09078474847181747,
+            "early": 0.11587322014469857,
+            "late": 0.12932411653554857,
+            "noise_window": 0.08910640423579183,
+            "coherence": 0.9192569058141513,
+            "probes": 240,
+            "useful": 93,
+            "updates": 93,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0929226094350894,
+            "early": 0.12519781859548235,
+            "late": 0.1211354804987609,
+            "noise_window": 0.09711141011831481,
+            "coherence": 0.9000588194351893,
+            "probes": 240,
+            "useful": 85,
+            "updates": 86,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.08760860885093243,
+            "early": 0.13413753392728134,
+            "late": 0.09002257502520232,
+            "noise_window": 0.11256498924125637,
+            "coherence": 0.8751634152868898,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08982255368260224,
+            "early": 0.07423298597132733,
+            "late": 0.14382268024100386,
+            "noise_window": 0.06012068894814063,
+            "coherence": 0.9128372828172537,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09969262718602678,
+            "early": 0.12968640530142442,
+            "late": 0.14076759024741714,
+            "noise_window": 0.09801333256176643,
+            "coherence": 0.8751933309126512,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07847531238826592,
+            "early": 0.06185047772931654,
+            "late": 0.10590463868530314,
+            "noise_window": 0.05468542956204336,
+            "coherence": 0.9320163650960217,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07535158806686708,
+            "early": 0.049334983951474176,
+            "late": 0.11429920397597636,
+            "noise_window": 0.05225753677626444,
+            "coherence": 0.9413055253495228,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08333772035766908,
+            "early": 0.08402599358852848,
+            "late": 0.11890670745713999,
+            "noise_window": 0.07500539093471628,
+            "coherence": 0.8759877414021833,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08755128227924654,
+            "early": 0.07103055261258459,
+            "late": 0.12017340275733157,
+            "noise_window": 0.06928533139691866,
+            "coherence": 0.9010729451274654,
+            "probes": 240,
+            "useful": 92,
+            "updates": 92,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_direct": {
+        "primary": {
+          "mae": 0.08455304862576453,
+          "early": 0.08874694696449553,
+          "late": 0.11932856253480814,
+          "noise_window": 0.06884354463086395,
+          "coherence": 0.9091178155332618,
+          "probes": 240.0,
+          "useful": 84.625,
+          "updates": 84.75,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08622167461017612,
+          "early": 0.09161951175600153,
+          "late": 0.1211900937611359,
+          "noise_window": 0.0721387402064012,
+          "coherence": 0.9159422864010849,
+          "probes": 240.0,
+          "useful": 85.25,
+          "updates": 85.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.06825239161172968,
+            "early": 0.07150892015447728,
+            "late": 0.09565505351773305,
+            "noise_window": 0.05647748874569887,
+            "coherence": 0.9377946006751381,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08371954809216761,
+            "early": 0.06865025348713161,
+            "late": 0.12480905384249098,
+            "noise_window": 0.05527491078975037,
+            "coherence": 0.8983956255695719,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08826042718303492,
+            "early": 0.08155951059341844,
+            "late": 0.12618536772401015,
+            "noise_window": 0.07002509286087165,
+            "coherence": 0.9027516264580022,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0925285783605946,
+            "early": 0.07735921576687438,
+            "late": 0.13074697809156555,
+            "noise_window": 0.06777828178411686,
+            "coherence": 0.9164575981375243,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08747360450969616,
+            "early": 0.11908561396003663,
+            "late": 0.10681594145552306,
+            "noise_window": 0.08935303165493416,
+            "coherence": 0.8890261524010358,
+            "probes": 240,
+            "useful": 92,
+            "updates": 93,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.07663528633492636,
+            "early": 0.107062333243642,
+            "late": 0.09703349112879815,
+            "noise_window": 0.07021683798044584,
+            "coherence": 0.9023903272900526,
+            "probes": 240,
+            "useful": 77,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0885069402192912,
+            "early": 0.10347423416133157,
+            "late": 0.1287801633528331,
+            "noise_window": 0.08171841351889884,
+            "coherence": 0.9019395716202945,
+            "probes": 240,
+            "useful": 91,
+            "updates": 91,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0910476126946757,
+            "early": 0.08127549434905233,
+            "late": 0.14460245116551113,
+            "noise_window": 0.059904299712195005,
+            "coherence": 0.9241870221144749,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07844856391131888,
+            "early": 0.08224992926095011,
+            "late": 0.09872289674437756,
+            "noise_window": 0.0671345910194335,
+            "coherence": 0.9369424978175979,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07671933151607561,
+            "early": 0.050490470470239086,
+            "late": 0.11154386253939644,
+            "noise_window": 0.04873667456975872,
+            "coherence": 0.9239115771992726,
+            "probes": 240,
+            "useful": 83,
+            "updates": 83,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08981470599492712,
+            "early": 0.11660336590598677,
+            "late": 0.1375018104134578,
+            "noise_window": 0.08488947698946689,
+            "coherence": 0.8899795010273408,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09990409701838283,
+            "early": 0.11713428138683014,
+            "late": 0.13699180534731184,
+            "noise_window": 0.08779421824694568,
+            "coherence": 0.9129355695601282,
+            "probes": 240,
+            "useful": 93,
+            "updates": 93,
+            "false_updates": 0
+          }
+        ]
+      },
+      "sequential": {
+        "primary": {
+          "mae": 0.08662194850245247,
+          "early": 0.07247152791105706,
+          "late": 0.10718525463912901,
+          "noise_window": 0.0716889679632375,
+          "coherence": 0.9000790298580977,
+          "probes": 240.0,
+          "useful": 73.375,
+          "updates": 73.375,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.08838606984144386,
+          "early": 0.07221776391592712,
+          "late": 0.11098987547827312,
+          "noise_window": 0.07521619655585897,
+          "coherence": 0.9057035332302378,
+          "probes": 240.0,
+          "useful": 76.5,
+          "updates": 76.5,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08524953035066772,
+            "early": 0.08086857007101295,
+            "late": 0.10109682494019501,
+            "noise_window": 0.08303601313276865,
+            "coherence": 0.8954713298472434,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08781513749625063,
+            "early": 0.06945110275623384,
+            "late": 0.1141784787576415,
+            "noise_window": 0.06828245692430976,
+            "coherence": 0.9209349306022564,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08438855856577537,
+            "early": 0.0717676183269468,
+            "late": 0.10742216730759206,
+            "noise_window": 0.06763014277819232,
+            "coherence": 0.9214542051642385,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08866659616752161,
+            "early": 0.057781832173025904,
+            "late": 0.11309090808842662,
+            "noise_window": 0.06814291843909638,
+            "coherence": 0.8894926114024948,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0860397944197432,
+            "early": 0.05853266580077535,
+            "late": 0.11319919571178415,
+            "noise_window": 0.06850731103884328,
+            "coherence": 0.890436132619127,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08704547908117483,
+            "early": 0.08850528334700461,
+            "late": 0.09033597958178914,
+            "noise_window": 0.07774547917122732,
+            "coherence": 0.8942515313329388,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08542128455679472,
+            "early": 0.09460131789589535,
+            "late": 0.10953706997830452,
+            "noise_window": 0.0790884429681064,
+            "coherence": 0.9104218694493174,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08834920738169172,
+            "early": 0.05826383291756166,
+            "late": 0.10862141274729907,
+            "noise_window": 0.06107897925335583,
+            "coherence": 0.8781696284471657,
+            "probes": 240,
+            "useful": 70,
+            "updates": 70,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08847714345521954,
+            "early": 0.07842290894529749,
+            "late": 0.11244422913528912,
+            "noise_window": 0.0858214918252748,
+            "coherence": 0.8988838457373752,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09207351333455245,
+            "early": 0.07269112190912949,
+            "late": 0.11163041929367196,
+            "noise_window": 0.08253271833217769,
+            "coherence": 0.9061090168095787,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08500950724000461,
+            "early": 0.06975318928637791,
+            "late": 0.1167717142185659,
+            "noise_window": 0.060905794736676594,
+            "coherence": 0.9053663767250187,
+            "probes": 240,
+            "useful": 68,
+            "updates": 68,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08798411533599883,
+            "early": 0.06800383552290355,
+            "late": 0.10311313926556548,
+            "noise_window": 0.0716047813293068,
+            "coherence": 0.9124548936489788,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          }
+        ]
+      }
+    },
+    "reversal": {
+      "fixed_wave": {
+        "primary": {
+          "mae": 0.08410866351163891,
+          "early": 0.07601301376252423,
+          "late": 0.11849198526049684,
+          "noise_window": 0.06618616384336842,
+          "coherence": 0.9014513853038283,
+          "probes": 240.0,
+          "useful": 80.0,
+          "updates": 80.125,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08533470531941721,
+          "early": 0.0753803351605025,
+          "late": 0.12380711448949439,
+          "noise_window": 0.06296333846232086,
+          "coherence": 0.9047934265675414,
+          "probes": 240.0,
+          "useful": 84.25,
+          "updates": 84.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07983859693407475,
+            "early": 0.10444752644224731,
+            "late": 0.10335052500326561,
+            "noise_window": 0.08146439812897464,
+            "coherence": 0.9094156795672279,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08611470902368228,
+            "early": 0.09368855486338042,
+            "late": 0.1067352234618294,
+            "noise_window": 0.07072682963068962,
+            "coherence": 0.841428613757242,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08295456650462528,
+            "early": 0.07495003815271017,
+            "late": 0.10701952697147339,
+            "noise_window": 0.06691711249053882,
+            "coherence": 0.9240076858201235,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09184681915729832,
+            "early": 0.09333614838134331,
+            "late": 0.1226019808621641,
+            "noise_window": 0.07682876948711796,
+            "coherence": 0.8872189998120426,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07349993579932153,
+            "early": 0.02837344310795775,
+            "late": 0.12256043036153134,
+            "noise_window": 0.03922982141544732,
+            "coherence": 0.9259290457405649,
+            "probes": 240,
+            "useful": 70,
+            "updates": 71,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.07529791301139667,
+            "early": 0.06218958346062308,
+            "late": 0.0956337193432247,
+            "noise_window": 0.06636889002732355,
+            "coherence": 0.935023935005394,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08858784149317328,
+            "early": 0.09414209899908459,
+            "late": 0.12247060109639825,
+            "noise_window": 0.07653391933503043,
+            "coherence": 0.9125539832284285,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09472892616953918,
+            "early": 0.056976716692847186,
+            "late": 0.16756387498408798,
+            "noise_window": 0.05141957023182508,
+            "coherence": 0.8760331394996027,
+            "probes": 240,
+            "useful": 83,
+            "updates": 83,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08261254303354346,
+            "early": 0.09883075954549216,
+            "late": 0.09926147800443359,
+            "noise_window": 0.06942033134908818,
+            "coherence": 0.9128766135038927,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08376524170058984,
+            "early": 0.07135816030332819,
+            "late": 0.12725732498409606,
+            "noise_window": 0.06869668667479288,
+            "coherence": 0.8605182195833212,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08293026010905774,
+            "early": 0.07485618423865276,
+            "late": 0.13410835999718315,
+            "noise_window": 0.055713593417299485,
+            "coherence": 0.9277163800641608,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09203077643447781,
+            "early": 0.05647623655453695,
+            "late": 0.1346012949722647,
+            "noise_window": 0.058022742408102894,
+            "coherence": 0.9180624931187907,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          }
+        ]
+      },
+      "persistent_gain": {
+        "primary": {
+          "mae": 0.08774160366587914,
+          "early": 0.10335016490828741,
+          "late": 0.12344056531838321,
+          "noise_window": 0.08539723884568276,
+          "coherence": 0.8919619963034502,
+          "probes": 240.0,
+          "useful": 71.875,
+          "updates": 72.0,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.09428492115866186,
+          "early": 0.12607741886329907,
+          "late": 0.1285296125013936,
+          "noise_window": 0.09934169926624481,
+          "coherence": 0.8825943399542999,
+          "probes": 240.0,
+          "useful": 76.0,
+          "updates": 76.0,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08296759149912132,
+            "early": 0.10434908876897962,
+            "late": 0.10737119156060541,
+            "noise_window": 0.0787004475687303,
+            "coherence": 0.8891884860533694,
+            "probes": 240,
+            "useful": 62,
+            "updates": 62,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0896462699128063,
+            "early": 0.09557254549852158,
+            "late": 0.1196230876597087,
+            "noise_window": 0.07262555615386036,
+            "coherence": 0.880188762875776,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08172676724676158,
+            "early": 0.04527509234493067,
+            "late": 0.13356115370372873,
+            "noise_window": 0.05429261826361573,
+            "coherence": 0.8907518830444879,
+            "probes": 240,
+            "useful": 65,
+            "updates": 65,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0905061970132409,
+            "early": 0.05209187607791107,
+            "late": 0.170054059775683,
+            "noise_window": 0.06400937646874452,
+            "coherence": 0.9397443852402584,
+            "probes": 240,
+            "useful": 77,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.10456855892402706,
+            "early": 0.19761143946760987,
+            "late": 0.12607708883688323,
+            "noise_window": 0.13816339561436403,
+            "coherence": 0.8150344816237068,
+            "probes": 240,
+            "useful": 78,
+            "updates": 79,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.10015189385246989,
+            "early": 0.19670316117901687,
+            "late": 0.09702251770877737,
+            "noise_window": 0.15775829418183354,
+            "coherence": 0.916865018051086,
+            "probes": 240,
+            "useful": 69,
+            "updates": 69,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07853549608013326,
+            "early": 0.08088165956207229,
+            "late": 0.11735478421353049,
+            "noise_window": 0.07311817676543468,
+            "coherence": 0.9145486917721558,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07383005479847285,
+            "early": 0.054316456367257376,
+            "late": 0.11646063908814881,
+            "noise_window": 0.044510045748878846,
+            "coherence": 0.8893742617667615,
+            "probes": 240,
+            "useful": 64,
+            "updates": 64,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.10916453160091934,
+            "early": 0.19198341345237224,
+            "late": 0.14269677839877598,
+            "noise_window": 0.12606049150267223,
+            "coherence": 0.8776076695200424,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07263902514926875,
+            "early": 0.07037320113567253,
+            "late": 0.0815036935900709,
+            "noise_window": 0.08289190984451662,
+            "coherence": 0.9402929651726791,
+            "probes": 240,
+            "useful": 69,
+            "updates": 69,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09581495187400112,
+            "early": 0.15294593042091031,
+            "late": 0.12732882267602222,
+            "noise_window": 0.11789541290071452,
+            "coherence": 0.8568432754862653,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09952117601045823,
+            "early": 0.08900713044424115,
+            "late": 0.16258915534070534,
+            "noise_window": 0.07051898281707586,
+            "coherence": 0.8556334496382128,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_wave": {
+        "primary": {
+          "mae": 0.08517761053034535,
+          "early": 0.09337845860253333,
+          "late": 0.11484766680052098,
+          "noise_window": 0.07675831011255779,
+          "coherence": 0.899204158364886,
+          "probes": 240.0,
+          "useful": 82.125,
+          "updates": 82.25,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.07870118128704096,
+          "early": 0.06189041973828785,
+          "late": 0.11230518125240765,
+          "noise_window": 0.055413051190130985,
+          "coherence": 0.9267646106337065,
+          "probes": 240.0,
+          "useful": 81.0,
+          "updates": 81.0,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08000961781024728,
+            "early": 0.10442032987310358,
+            "late": 0.0955352777778325,
+            "noise_window": 0.08788414525895862,
+            "coherence": 0.903374158774113,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07829059261362889,
+            "early": 0.0832082073203234,
+            "late": 0.09849457965760787,
+            "noise_window": 0.07038638901221399,
+            "coherence": 0.8807951348763743,
+            "probes": 240,
+            "useful": 68,
+            "updates": 68,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0869926329442633,
+            "early": 0.06671224690597716,
+            "late": 0.13973429470703627,
+            "noise_window": 0.05763628824515808,
+            "coherence": 0.8842140206558156,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09031818778856807,
+            "early": 0.13050635321298376,
+            "late": 0.12108385378939303,
+            "noise_window": 0.09548042424894974,
+            "coherence": 0.8881682048722758,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08169690418686569,
+            "early": 0.08605387336234921,
+            "late": 0.10233018327970432,
+            "noise_window": 0.07101388634447652,
+            "coherence": 0.9170832732365048,
+            "probes": 240,
+            "useful": 82,
+            "updates": 83,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.08560704115581234,
+            "early": 0.08074366027426085,
+            "late": 0.11845401604695072,
+            "noise_window": 0.07612727743902765,
+            "coherence": 0.9211565900690173,
+            "probes": 240,
+            "useful": 98,
+            "updates": 98,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09296602234989526,
+            "early": 0.09846747837920361,
+            "late": 0.13823996092175633,
+            "noise_window": 0.07827728293656035,
+            "coherence": 0.9004471657778368,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08553988539348194,
+            "early": 0.09691551949206506,
+            "late": 0.1049091682238868,
+            "noise_window": 0.07726078741511742,
+            "coherence": 0.8983947186571504,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07572802532491542,
+            "early": 0.054204914990928,
+            "late": 0.09350729440151961,
+            "noise_window": 0.05609362559242484,
+            "coherence": 0.9408586011174914,
+            "probes": 240,
+            "useful": 69,
+            "updates": 69,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.06917581773185473,
+            "early": 0.062331271394537764,
+            "late": 0.08815482610383284,
+            "noise_window": 0.05369883330835854,
+            "coherence": 0.9433826070090668,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08205657121481165,
+            "early": 0.08322513380258995,
+            "late": 0.1291354433850728,
+            "noise_window": 0.05965205843535375,
+            "coherence": 0.915707885179373,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08784431087658204,
+            "early": 0.04780035876509571,
+            "late": 0.1384231611192054,
+            "noise_window": 0.05220768742438679,
+            "coherence": 0.907109349228895,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_frozen": {
+        "primary": {
+          "mae": 0.08733931810462872,
+          "early": 0.09294570637211688,
+          "late": 0.12359404446967062,
+          "noise_window": 0.07665876274054167,
+          "coherence": 0.8985813636771338,
+          "probes": 240.0,
+          "useful": 82.5,
+          "updates": 82.625,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08221878580657573,
+          "early": 0.06189041973828785,
+          "late": 0.12502569422410348,
+          "noise_window": 0.05676295629657423,
+          "coherence": 0.9175975123902067,
+          "probes": 240.0,
+          "useful": 84.25,
+          "updates": 84.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.0913933431484813,
+            "early": 0.09307918268205015,
+            "late": 0.14985257709277033,
+            "noise_window": 0.07910174729695688,
+            "coherence": 0.876844074439801,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08292198675596181,
+            "early": 0.0832082073203234,
+            "late": 0.11975643724230589,
+            "noise_window": 0.06765010799684772,
+            "coherence": 0.8728273320656964,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08617208272572743,
+            "early": 0.06671224690597716,
+            "late": 0.11913208971029252,
+            "noise_window": 0.07495629236775829,
+            "coherence": 0.9010516845496744,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08465761583624702,
+            "early": 0.13050635321298376,
+            "late": 0.09808774014689467,
+            "noise_window": 0.09583425008216392,
+            "coherence": 0.9156910709554676,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08932945668166058,
+            "early": 0.08122207891075024,
+            "late": 0.1347233474765285,
+            "noise_window": 0.06915093212683189,
+            "coherence": 0.9150901687499242,
+            "probes": 240,
+            "useful": 82,
+            "updates": 83,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.07988354325424697,
+            "early": 0.09558832461493996,
+            "late": 0.09343586255896658,
+            "noise_window": 0.0782514393207503,
+            "coherence": 0.9178989571488863,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0884627138593828,
+            "early": 0.09846747837920361,
+            "late": 0.12022672695970646,
+            "noise_window": 0.07827728293656035,
+            "coherence": 0.9166597145765771,
+            "probes": 240,
+            "useful": 77,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09589380257532189,
+            "early": 0.0947817789507067,
+            "late": 0.15353757456989994,
+            "noise_window": 0.07004804979646409,
+            "coherence": 0.8725879069310438,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08790140542565361,
+            "early": 0.054204914990928,
+            "late": 0.1367364904604895,
+            "noise_window": 0.06155794993640767,
+            "coherence": 0.9077513646801977,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07328577612411127,
+            "early": 0.062331271394537764,
+            "late": 0.10536819584988356,
+            "noise_window": 0.052925297131334016,
+            "coherence": 0.9372200012071736,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08189197084217478,
+            "early": 0.08322513380258995,
+            "late": 0.1276998558374963,
+            "noise_window": 0.0604292444923828,
+            "coherence": 0.9167235548646124,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08579599083436322,
+            "early": 0.04780035876509571,
+            "late": 0.13029823474854454,
+            "noise_window": 0.052139333626172416,
+            "coherence": 0.9086951288088435,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_direct": {
+        "primary": {
+          "mae": 0.08555527214231798,
+          "early": 0.1060387569076969,
+          "late": 0.11365127198991838,
+          "noise_window": 0.07852972924196748,
+          "coherence": 0.8977034444035332,
+          "probes": 240.0,
+          "useful": 85.75,
+          "updates": 85.875,
+          "false_updates": 0.125
+        },
+        "replication": {
+          "mae": 0.08542330336066031,
+          "early": 0.10071602988639437,
+          "late": 0.11677254979828491,
+          "noise_window": 0.07336279917118904,
+          "coherence": 0.8993929904604221,
+          "probes": 240.0,
+          "useful": 88.75,
+          "updates": 88.75,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07296568507729444,
+            "early": 0.08670171459608947,
+            "late": 0.10032888267954343,
+            "noise_window": 0.07065683344614754,
+            "coherence": 0.9307839132475821,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08669162760744524,
+            "early": 0.09537695888373808,
+            "late": 0.11423156431685134,
+            "noise_window": 0.07774071837650055,
+            "coherence": 0.8756724960745969,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08237541207583146,
+            "early": 0.10483558866610253,
+            "late": 0.09828269717812131,
+            "noise_window": 0.0743877029779467,
+            "coherence": 0.9206926221739805,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09473832874950891,
+            "early": 0.09348341461908174,
+            "late": 0.13822248475292626,
+            "noise_window": 0.06914177667841338,
+            "coherence": 0.9083573742719335,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09949606854153856,
+            "early": 0.1608514785593784,
+            "late": 0.12896581281807704,
+            "noise_window": 0.11529301641974977,
+            "coherence": 0.8128150986096387,
+            "probes": 240,
+            "useful": 88,
+            "updates": 89,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.07932137150661851,
+            "early": 0.08969828136944064,
+            "late": 0.1122151644151035,
+            "noise_window": 0.0657795053809091,
+            "coherence": 0.9075365061882625,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08216745894803078,
+            "early": 0.0903982367826963,
+            "late": 0.12061116165129981,
+            "noise_window": 0.06452949013539046,
+            "coherence": 0.9047915430537917,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08668622463227586,
+            "early": 0.1269643817850481,
+            "late": 0.09635240810742436,
+            "noise_window": 0.09070879052068236,
+            "coherence": 0.9209780016084798,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07400940180787935,
+            "early": 0.07847690109360342,
+            "late": 0.0928563805959658,
+            "noise_window": 0.055244458754087046,
+            "coherence": 0.9379755156851021,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07671574932217146,
+            "early": 0.07184064004979387,
+            "late": 0.09659017537982265,
+            "noise_window": 0.06367603295371595,
+            "coherence": 0.9094069981639203,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09250834037330198,
+            "early": 0.13482216737355196,
+            "late": 0.14499009630192888,
+            "noise_window": 0.0881757286144953,
+            "coherence": 0.8546847083091086,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0984597219392885,
+            "early": 0.11772441102862824,
+            "late": 0.13265354691542233,
+            "noise_window": 0.08635497636245784,
+            "coherence": 0.8955047396835575,
+            "probes": 240,
+            "useful": 97,
+            "updates": 97,
+            "false_updates": 0
+          }
+        ]
+      },
+      "sequential": {
+        "primary": {
+          "mae": 0.08848877736531728,
+          "early": 0.06936864861002615,
+          "late": 0.11018437390270966,
+          "noise_window": 0.07615716415111606,
+          "coherence": 0.8935871113157485,
+          "probes": 240.0,
+          "useful": 76.25,
+          "updates": 76.25,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.09000638964125424,
+          "early": 0.07582087676796108,
+          "late": 0.1170757433692931,
+          "noise_window": 0.07561160786408053,
+          "coherence": 0.9104130570763874,
+          "probes": 240.0,
+          "useful": 78.25,
+          "updates": 78.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08646724432006879,
+            "early": 0.05291135927603868,
+            "late": 0.12054315350099146,
+            "noise_window": 0.06846054044957653,
+            "coherence": 0.8883242503675949,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08823816737146734,
+            "early": 0.07855440042141884,
+            "late": 0.10409314244076641,
+            "noise_window": 0.08005991274205165,
+            "coherence": 0.8983242503991063,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.088536091060407,
+            "early": 0.07540995671800799,
+            "late": 0.11128691691976772,
+            "noise_window": 0.08035552314454321,
+            "coherence": 0.9171113950699358,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08958168561417267,
+            "early": 0.0757582637387406,
+            "late": 0.11037291079830804,
+            "noise_window": 0.07452127351581922,
+            "coherence": 0.8782048808854654,
+            "probes": 240,
+            "useful": 77,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08623915496415774,
+            "early": 0.06978126878890917,
+            "late": 0.11276216363634693,
+            "noise_window": 0.06974178529193861,
+            "coherence": 0.9036690360613712,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09129355209400819,
+            "early": 0.06802815491823035,
+            "late": 0.10344004052148688,
+            "noise_window": 0.08163371028286304,
+            "coherence": 0.8890179971719734,
+            "probes": 240,
+            "useful": 68,
+            "updates": 68,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08401422125137686,
+            "early": 0.07007691728541178,
+            "late": 0.11642925980012125,
+            "noise_window": 0.06656799992461827,
+            "coherence": 0.8986923651480496,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09354010224687964,
+            "early": 0.0644288677334518,
+            "late": 0.10254740360388859,
+            "noise_window": 0.08791656785751802,
+            "coherence": 0.8753527154224916,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08676774010086051,
+            "early": 0.08733330279713299,
+            "late": 0.10502708502638985,
+            "noise_window": 0.086401022516738,
+            "coherence": 0.913108986187911,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09532491594552144,
+            "early": 0.07279999208713846,
+            "late": 0.13501740701429024,
+            "noise_window": 0.07215134105543534,
+            "coherence": 0.909988336423443,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08816479859314072,
+            "early": 0.07682564255111243,
+            "late": 0.11471842157949012,
+            "noise_window": 0.07558025278829682,
+            "coherence": 0.914885711883013,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08976810392549431,
+            "early": 0.06632456963646045,
+            "late": 0.11354005985700223,
+            "noise_window": 0.06831381509585194,
+            "coherence": 0.9036691938111824,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          }
+        ]
+      }
+    },
+    "unreliable_cue": {
+      "fixed_wave": {
+        "primary": {
+          "mae": 0.08308339154095098,
+          "early": 0.07979853046156918,
+          "late": 0.11885294006367929,
+          "noise_window": 0.06898381864820885,
+          "coherence": 0.915554050280057,
+          "probes": 240.0,
+          "useful": 82.375,
+          "updates": 82.375,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.08430849848956819,
+          "early": 0.08743480326845379,
+          "late": 0.11789238702690152,
+          "noise_window": 0.07440292580426953,
+          "coherence": 0.8771971714660436,
+          "probes": 240.0,
+          "useful": 80.5,
+          "updates": 80.5,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.0826458685065,
+            "early": 0.09087707084497716,
+            "late": 0.12129736546296314,
+            "noise_window": 0.06852861344664947,
+            "coherence": 0.9007476658537071,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07283904845900115,
+            "early": 0.050017903532162775,
+            "late": 0.10389929193760854,
+            "noise_window": 0.04169399665740303,
+            "coherence": 0.9160750329328744,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08424449588448842,
+            "early": 0.07078708600872462,
+            "late": 0.11450735116183082,
+            "noise_window": 0.06722535201763379,
+            "coherence": 0.9254990652425488,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0737756737591926,
+            "early": 0.04605103803020483,
+            "late": 0.10311109582863393,
+            "noise_window": 0.05134248539078814,
+            "coherence": 0.9469404360054746,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09407126953270578,
+            "early": 0.09656745800777063,
+            "late": 0.12836606417383528,
+            "noise_window": 0.08988778038936954,
+            "coherence": 0.9247142045922383,
+            "probes": 240,
+            "useful": 91,
+            "updates": 91,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08239811714946782,
+            "early": 0.09141981758434677,
+            "late": 0.11137435110314907,
+            "noise_window": 0.07932957678320687,
+            "coherence": 0.9301343597936125,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09523261934316114,
+            "early": 0.15145850832900706,
+            "late": 0.12259310965454731,
+            "noise_window": 0.11602602299857288,
+            "coherence": 0.8496956757593798,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07946003969309098,
+            "early": 0.041209361355359526,
+            "late": 0.1456748911868662,
+            "noise_window": 0.037836721502047116,
+            "coherence": 0.93062596206062,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07622283564637441,
+            "early": 0.06530828272630364,
+            "late": 0.11249577521022791,
+            "noise_window": 0.062186403211334874,
+            "coherence": 0.9072526745521924,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09897068347425854,
+            "early": 0.1360433429377733,
+            "late": 0.1497370362733909,
+            "noise_window": 0.09567787838435779,
+            "coherence": 0.8066544179887507,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08667651625449281,
+            "early": 0.09896052693186838,
+            "late": 0.10726280533724773,
+            "noise_window": 0.08331900303735362,
+            "coherence": 0.8570883485429044,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07536395858314698,
+            "early": 0.04942706047786983,
+            "late": 0.10207393128673953,
+            "noise_window": 0.05642841858403184,
+            "coherence": 0.9377932447803267,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          }
+        ]
+      },
+      "persistent_gain": {
+        "primary": {
+          "mae": 0.08314741884865025,
+          "early": 0.0800790251982867,
+          "late": 0.12785987772620167,
+          "noise_window": 0.06772785148778146,
+          "coherence": 0.9114214649469057,
+          "probes": 240.0,
+          "useful": 68.0,
+          "updates": 68.0,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.07655974259657523,
+          "early": 0.07736607259108316,
+          "late": 0.10709350041704693,
+          "noise_window": 0.06818380662271183,
+          "coherence": 0.9142528020546541,
+          "probes": 240.0,
+          "useful": 64.5,
+          "updates": 64.5,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07693513551590442,
+            "early": 0.05473938208740822,
+            "late": 0.13978152250476467,
+            "noise_window": 0.04923402280755648,
+            "coherence": 0.8860102395426026,
+            "probes": 240,
+            "useful": 66,
+            "updates": 66,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08013884139936185,
+            "early": 0.05090235233689626,
+            "late": 0.12150647846762709,
+            "noise_window": 0.05175188420297422,
+            "coherence": 0.9273938579612959,
+            "probes": 240,
+            "useful": 64,
+            "updates": 64,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09133937397185862,
+            "early": 0.1393377570928855,
+            "late": 0.11719322304744627,
+            "noise_window": 0.10663847518707166,
+            "coherence": 0.9249667647284603,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0751188675122473,
+            "early": 0.07238922392037032,
+            "late": 0.10147432430812503,
+            "noise_window": 0.06576815669361229,
+            "coherence": 0.91960675151189,
+            "probes": 240,
+            "useful": 62,
+            "updates": 62,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08934886622995733,
+            "early": 0.08592944397317206,
+            "late": 0.13126684562719224,
+            "noise_window": 0.06981234120317449,
+            "coherence": 0.8870049079507449,
+            "probes": 240,
+            "useful": 68,
+            "updates": 68,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08523257567542622,
+            "early": 0.15442889292440345,
+            "late": 0.08902361780075468,
+            "noise_window": 0.11696091189819907,
+            "coherence": 0.9213823764649957,
+            "probes": 240,
+            "useful": 65,
+            "updates": 65,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08903450905965755,
+            "early": 0.0504482876880829,
+            "late": 0.1578506625251688,
+            "noise_window": 0.04504531578294985,
+            "coherence": 0.9138965817654683,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07803118142478868,
+            "early": 0.03245686156307494,
+            "late": 0.16478234752853446,
+            "noise_window": 0.03661170412671364,
+            "coherence": 0.9111102396497878,
+            "probes": 240,
+            "useful": 64,
+            "updates": 64,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0670929656609601,
+            "early": 0.05188867044374726,
+            "late": 0.09877995959436774,
+            "noise_window": 0.05236480388094334,
+            "coherence": 0.9527915510288477,
+            "probes": 240,
+            "useful": 61,
+            "updates": 61,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07230898710165283,
+            "early": 0.11191217980754231,
+            "late": 0.08383673042553627,
+            "noise_window": 0.08351892779778033,
+            "coherence": 0.9212276157174251,
+            "probes": 240,
+            "useful": 64,
+            "updates": 64,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07122791940942776,
+            "early": 0.01840863968675684,
+            "late": 0.11351380565802013,
+            "noise_window": 0.03227298662820289,
+            "coherence": 0.926321312010892,
+            "probes": 240,
+            "useful": 60,
+            "updates": 60,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09560909821426028,
+            "early": 0.12725480042628626,
+            "late": 0.13224350599026355,
+            "noise_window": 0.10457850818392077,
+            "coherence": 0.8566707294614517,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_wave": {
+        "primary": {
+          "mae": 0.08365458477904607,
+          "early": 0.07643786966526955,
+          "late": 0.12464604864519126,
+          "noise_window": 0.0687857941561494,
+          "coherence": 0.9099767714033564,
+          "probes": 240.0,
+          "useful": 78.0,
+          "updates": 78.0,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.08348779580232177,
+          "early": 0.09228698615115005,
+          "late": 0.1147456132852751,
+          "noise_window": 0.07468757919258905,
+          "coherence": 0.9026356051197524,
+          "probes": 240.0,
+          "useful": 83.25,
+          "updates": 83.25,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08128981584657981,
+            "early": 0.0946601262783832,
+            "late": 0.11293143336080637,
+            "noise_window": 0.0729354827778352,
+            "coherence": 0.9169940656197817,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07143562523207554,
+            "early": 0.07020800458757728,
+            "late": 0.104014950401914,
+            "noise_window": 0.04924546662417397,
+            "coherence": 0.9127175638203934,
+            "probes": 240,
+            "useful": 67,
+            "updates": 67,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0868066240277427,
+            "early": 0.08800704034337108,
+            "late": 0.11611814939702288,
+            "noise_window": 0.07533189339754615,
+            "coherence": 0.9263153633610295,
+            "probes": 240,
+            "useful": 90,
+            "updates": 90,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08025512722633718,
+            "early": 0.06069070271311823,
+            "late": 0.1124225764183673,
+            "noise_window": 0.06797343389880618,
+            "coherence": 0.9334788654976556,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09006815920858002,
+            "early": 0.04417753837046498,
+            "late": 0.15288658282694678,
+            "noise_window": 0.05100133999286424,
+            "coherence": 0.9147177373594694,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.1044814087952825,
+            "early": 0.13072517749094942,
+            "late": 0.1530067345340169,
+            "noise_window": 0.13154321331410765,
+            "coherence": 0.8328583613901279,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0841921647561852,
+            "early": 0.0792689658719612,
+            "late": 0.13201540606355114,
+            "noise_window": 0.061269279521103295,
+            "coherence": 0.9128995425306469,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07070775313958559,
+            "early": 0.04376540166633108,
+            "late": 0.11377255615890466,
+            "noise_window": 0.040986243722758546,
+            "coherence": 0.9298326716477474,
+            "probes": 240,
+            "useful": 71,
+            "updates": 71,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08340211199884906,
+            "early": 0.07421133648390166,
+            "late": 0.12639722664994446,
+            "noise_window": 0.0668402482037599,
+            "coherence": 0.8963604311452961,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08022574066104061,
+            "early": 0.09594908463765438,
+            "late": 0.11072651390326241,
+            "noise_window": 0.07035917285661114,
+            "coherence": 0.9111569957756958,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08525965600038234,
+            "early": 0.10537545398071581,
+            "late": 0.10970976211505293,
+            "noise_window": 0.08554949751259641,
+            "coherence": 0.8658795197527567,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08506367454901508,
+            "early": 0.0936120695023284,
+            "late": 0.11214895047284064,
+            "noise_window": 0.07600139819738873,
+            "coherence": 0.9371454738052607,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_frozen": {
+        "primary": {
+          "mae": 0.08095908109659936,
+          "early": 0.06906072503507114,
+          "late": 0.11903520351053991,
+          "noise_window": 0.06361462456101391,
+          "coherence": 0.911429645981338,
+          "probes": 240.0,
+          "useful": 79.25,
+          "updates": 79.25,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.08728069992873608,
+          "early": 0.09145858870231366,
+          "late": 0.1283154561765514,
+          "noise_window": 0.07628935280697004,
+          "coherence": 0.8972688956916075,
+          "probes": 240.0,
+          "useful": 80.0,
+          "updates": 80.0,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07685431107895963,
+            "early": 0.07845373044126089,
+            "late": 0.10840879689266093,
+            "noise_window": 0.059716100175499914,
+            "coherence": 0.909903360779183,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07196122947543553,
+            "early": 0.06077903276560112,
+            "late": 0.10846652329649904,
+            "noise_window": 0.04689631070302884,
+            "coherence": 0.9154665535711581,
+            "probes": 240,
+            "useful": 71,
+            "updates": 71,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08631364644272332,
+            "early": 0.09049216803152449,
+            "late": 0.11177715235025228,
+            "noise_window": 0.07770098010423925,
+            "coherence": 0.9274226246829473,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0803532312954652,
+            "early": 0.06069070271311823,
+            "late": 0.11523668327343022,
+            "noise_window": 0.06555174332025542,
+            "coherence": 0.9288913157921082,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07886932791260345,
+            "early": 0.04417753837046498,
+            "late": 0.10887071269592048,
+            "noise_window": 0.050221884939984245,
+            "coherence": 0.936324223828492,
+            "probes": 240,
+            "useful": 63,
+            "updates": 63,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08724762019328175,
+            "early": 0.07233615596007613,
+            "late": 0.14858285680013236,
+            "noise_window": 0.06703193663998924,
+            "coherence": 0.8705168154084616,
+            "probes": 240,
+            "useful": 89,
+            "updates": 89,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09365296311917694,
+            "early": 0.10179107033219224,
+            "late": 0.13112213296389602,
+            "noise_window": 0.10000574607272544,
+            "coherence": 0.8758719705746447,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07242031925514895,
+            "early": 0.04376540166633108,
+            "late": 0.11981676981152788,
+            "noise_window": 0.04179229453238883,
+            "coherence": 0.9270403032137092,
+            "probes": 240,
+            "useful": 70,
+            "updates": 70,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09414430227265035,
+            "early": 0.07005108563886119,
+            "late": 0.17086217232802545,
+            "noise_window": 0.06534406362088409,
+            "coherence": 0.8877190686230552,
+            "probes": 240,
+            "useful": 77,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08526708304053572,
+            "early": 0.09594908463765438,
+            "late": 0.12342812929329189,
+            "noise_window": 0.0778229269845621,
+            "coherence": 0.9060360005959944,
+            "probes": 240,
+            "useful": 80,
+            "updates": 80,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08544406653279232,
+            "early": 0.10620558876469578,
+            "late": 0.11001353993095293,
+            "noise_window": 0.08598336182633638,
+            "coherence": 0.8652572516764663,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08426734786896597,
+            "early": 0.09362859576804325,
+            "late": 0.10895798315393539,
+            "noise_window": 0.0760070587960976,
+            "coherence": 0.9300632618709141,
+            "probes": 240,
+            "useful": 85,
+            "updates": 85,
+            "false_updates": 0
+          }
+        ]
+      },
+      "context_direct": {
+        "primary": {
+          "mae": 0.0829783625192737,
+          "early": 0.07493409964177178,
+          "late": 0.1253422593431272,
+          "noise_window": 0.06380889708763557,
+          "coherence": 0.9120639203137418,
+          "probes": 240.0,
+          "useful": 81.25,
+          "updates": 81.25,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.07733787970184255,
+          "early": 0.07741211098226994,
+          "late": 0.10473264216388503,
+          "noise_window": 0.06471010740665281,
+          "coherence": 0.9060647824027048,
+          "probes": 240.0,
+          "useful": 80.0,
+          "updates": 80.0,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.07836070872776797,
+            "early": 0.07520351375320052,
+            "late": 0.11205466509439171,
+            "noise_window": 0.06336909989904194,
+            "coherence": 0.9408707484043112,
+            "probes": 240,
+            "useful": 87,
+            "updates": 87,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07218319570062363,
+            "early": 0.06303947373208504,
+            "late": 0.10369533645970594,
+            "noise_window": 0.0516641602430638,
+            "coherence": 0.9170790256912524,
+            "probes": 240,
+            "useful": 71,
+            "updates": 71,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.092868484905894,
+            "early": 0.11587511493961974,
+            "late": 0.13986660685331734,
+            "noise_window": 0.08714581875992354,
+            "coherence": 0.8813831038883023,
+            "probes": 240,
+            "useful": 92,
+            "updates": 92,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08246997359891056,
+            "early": 0.08074228725651998,
+            "late": 0.12787341172857905,
+            "noise_window": 0.06093680568345178,
+            "coherence": 0.9450175886545295,
+            "probes": 240,
+            "useful": 95,
+            "updates": 95,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08583174724488986,
+            "early": 0.06222834840681351,
+            "late": 0.12416882613348636,
+            "noise_window": 0.05744804239738353,
+            "coherence": 0.8962953408577573,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07876857052800111,
+            "early": 0.06982719695157298,
+            "late": 0.1146341552705519,
+            "noise_window": 0.06596358714467632,
+            "coherence": 0.9145857116061329,
+            "probes": 240,
+            "useful": 67,
+            "updates": 67,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08703453103786592,
+            "early": 0.08039203252833867,
+            "late": 0.12560029644884488,
+            "noise_window": 0.07009364472967118,
+            "coherence": 0.9090853486043645,
+            "probes": 240,
+            "useful": 84,
+            "updates": 84,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0863096884102365,
+            "early": 0.05216482956602378,
+            "late": 0.15484477675614022,
+            "noise_window": 0.05385001784387244,
+            "coherence": 0.8921944948032844,
+            "probes": 240,
+            "useful": 76,
+            "updates": 76,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08144408199748647,
+            "early": 0.12089885877242976,
+            "late": 0.09339681840610288,
+            "noise_window": 0.08686580338287044,
+            "coherence": 0.8977064332804737,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07941027235013516,
+            "early": 0.09624069987756659,
+            "late": 0.09983773370481967,
+            "noise_window": 0.0716579980414817,
+            "coherence": 0.9114218100391062,
+            "probes": 240,
+            "useful": 86,
+            "updates": 86,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07296655403063002,
+            "early": 0.039472243215867814,
+            "late": 0.11585973210756322,
+            "noise_window": 0.04482946054707879,
+            "coherence": 0.9076345091720636,
+            "probes": 240,
+            "useful": 67,
+            "updates": 67,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.07553061042911854,
+            "early": 0.05303664206321559,
+            "late": 0.10983628443705434,
+            "noise_window": 0.055487167655180324,
+            "coherence": 0.907496377119176,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          }
+        ]
+      },
+      "sequential": {
+        "primary": {
+          "mae": 0.09127360243883137,
+          "early": 0.07754032246237673,
+          "late": 0.12092955895760604,
+          "noise_window": 0.07496061848926311,
+          "coherence": 0.8997469184192228,
+          "probes": 240.0,
+          "useful": 78.875,
+          "updates": 78.875,
+          "false_updates": 0.0
+        },
+        "replication": {
+          "mae": 0.08850474776683939,
+          "early": 0.07607009010494895,
+          "late": 0.11205399662564505,
+          "noise_window": 0.07213727913349663,
+          "coherence": 0.9052119337348119,
+          "probes": 240.0,
+          "useful": 76.5,
+          "updates": 76.5,
+          "false_updates": 0.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08997968226836334,
+            "early": 0.08750086298787792,
+            "late": 0.12371453519042745,
+            "noise_window": 0.07752864492535337,
+            "coherence": 0.9063742004470912,
+            "probes": 240,
+            "useful": 73,
+            "updates": 73,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08606783300883793,
+            "early": 0.08216440234087896,
+            "late": 0.10843659093893819,
+            "noise_window": 0.07019661649518134,
+            "coherence": 0.9059626548773758,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09479953984600424,
+            "early": 0.10730382362948934,
+            "late": 0.12335400917207555,
+            "noise_window": 0.08678487285080005,
+            "coherence": 0.8979823979743033,
+            "probes": 240,
+            "useful": 88,
+            "updates": 88,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0965974891236413,
+            "early": 0.09553197525024287,
+            "late": 0.1231499827369087,
+            "noise_window": 0.08125685895321821,
+            "coherence": 0.892924995124397,
+            "probes": 240,
+            "useful": 82,
+            "updates": 82,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08934922024774627,
+            "early": 0.0885294952203406,
+            "late": 0.11231484688900945,
+            "noise_window": 0.08895913912970516,
+            "coherence": 0.9059270826510202,
+            "probes": 240,
+            "useful": 74,
+            "updates": 74,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08854654940345137,
+            "early": 0.0614615767322044,
+            "late": 0.11543054174303667,
+            "noise_window": 0.06582152323836801,
+            "coherence": 0.9076134548468431,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0916344870232954,
+            "early": 0.0560232076869035,
+            "late": 0.1328164859925295,
+            "noise_window": 0.06338230704295657,
+            "coherence": 0.8900568172399401,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.09321401858931108,
+            "early": 0.04180723585107627,
+            "late": 0.12821947899792274,
+            "noise_window": 0.06575498527852217,
+            "coherence": 0.8911337441928113,
+            "probes": 240,
+            "useful": 79,
+            "updates": 79,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08700987855803466,
+            "early": 0.08899407871461275,
+            "late": 0.11266923324859668,
+            "noise_window": 0.08628909432915423,
+            "coherence": 0.9022238577110658,
+            "probes": 240,
+            "useful": 78,
+            "updates": 78,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08911267046618619,
+            "early": 0.0865992408331119,
+            "late": 0.1100961975042046,
+            "noise_window": 0.07282558082046432,
+            "coherence": 0.894141226209276,
+            "probes": 240,
+            "useful": 72,
+            "updates": 72,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.08607806754297244,
+            "early": 0.045984116091467436,
+            "late": 0.11010726010930161,
+            "noise_window": 0.05868093198855075,
+            "coherence": 0.9132987190130916,
+            "probes": 240,
+            "useful": 75,
+            "updates": 75,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.0918183745001643,
+            "early": 0.08270292478060368,
+            "late": 0.11534329564047728,
+            "noise_window": 0.07075350939581723,
+            "coherence": 0.911183932005814,
+            "probes": 240,
+            "useful": 81,
+            "updates": 81,
+            "false_updates": 0
+          }
+        ]
+      }
+    },
+    "noise": {
+      "fixed_wave": {
+        "primary": {
+          "mae": 0.08716604202319961,
+          "early": 0.08416085365304105,
+          "late": 0.11878509341214948,
+          "noise_window": 0.0781225697379586,
+          "coherence": 0.8884335717552312,
+          "probes": 240.0,
+          "useful": 86.625,
+          "updates": 76.625,
+          "false_updates": 6.25
+        },
+        "replication": {
+          "mae": 0.08260140386955499,
+          "early": 0.06964813647197826,
+          "late": 0.11906830055970638,
+          "noise_window": 0.05676894659265998,
+          "coherence": 0.8907509963244082,
+          "probes": 240.0,
+          "useful": 81.0,
+          "updates": 74.25,
+          "false_updates": 3.75
+        },
+        "per_seed": [
+          {
+            "mae": 0.07896971586572864,
+            "early": 0.09213920033753653,
+            "late": 0.10462088548510734,
+            "noise_window": 0.07671851337374853,
+            "coherence": 0.9007104136256491,
+            "probes": 240,
+            "useful": 84,
+            "updates": 70,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.09082957394857177,
+            "early": 0.11579579870389153,
+            "late": 0.09603415223520564,
+            "noise_window": 0.10028736055687135,
+            "coherence": 0.8376820941990549,
+            "probes": 240,
+            "useful": 80,
+            "updates": 65,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.08445896822383363,
+            "early": 0.05997292499714,
+            "late": 0.12074225883534936,
+            "noise_window": 0.05921198750349614,
+            "coherence": 0.8847101249373442,
+            "probes": 240,
+            "useful": 89,
+            "updates": 87,
+            "false_updates": 10
+          },
+          {
+            "mae": 0.10091135890961221,
+            "early": 0.11579257096128993,
+            "late": 0.12555312355811646,
+            "noise_window": 0.11013578580042117,
+            "coherence": 0.8843092253272369,
+            "probes": 240,
+            "useful": 92,
+            "updates": 82,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08007686164146653,
+            "early": 0.03425059189936662,
+            "late": 0.146941278856487,
+            "noise_window": 0.041156676289071686,
+            "coherence": 0.8925948621464986,
+            "probes": 240,
+            "useful": 71,
+            "updates": 70,
+            "false_updates": 11
+          },
+          {
+            "mae": 0.07712802877365535,
+            "early": 0.09235843161030158,
+            "late": 0.09699449597652823,
+            "noise_window": 0.07232857644305474,
+            "coherence": 0.9259333558639627,
+            "probes": 240,
+            "useful": 86,
+            "updates": 75,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.08921142078560353,
+            "early": 0.07644616773655555,
+            "late": 0.1289575345734201,
+            "noise_window": 0.07254130302772954,
+            "coherence": 0.9009140390887167,
+            "probes": 240,
+            "useful": 89,
+            "updates": 74,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.09574240803712523,
+            "early": 0.08653114297824667,
+            "late": 0.1304370177769817,
+            "noise_window": 0.0926003549092756,
+            "coherence": 0.8806144588533863,
+            "probes": 240,
+            "useful": 102,
+            "updates": 90,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.0871520174122238,
+            "early": 0.0716623707352451,
+            "late": 0.12416837941705902,
+            "noise_window": 0.06267132745118412,
+            "coherence": 0.8842709965386185,
+            "probes": 240,
+            "useful": 79,
+            "updates": 70,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.08145812909946332,
+            "early": 0.06511322035861138,
+            "late": 0.13544509521749154,
+            "noise_window": 0.05128046603689134,
+            "coherence": 0.8865815527088566,
+            "probes": 240,
+            "useful": 88,
+            "updates": 75,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.07452524432629612,
+            "early": 0.05690970240719075,
+            "late": 0.10583071406050627,
+            "noise_window": 0.050371176222929914,
+            "coherence": 0.9125091153421857,
+            "probes": 240,
+            "useful": 75,
+            "updates": 72,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.08727022464023672,
+            "early": 0.08490725238686583,
+            "late": 0.11082901354376873,
+            "noise_window": 0.06275281665963454,
+            "coherence": 0.8796423207079721,
+            "probes": 240,
+            "useful": 82,
+            "updates": 80,
+            "false_updates": 6
+          }
+        ]
+      },
+      "persistent_gain": {
+        "primary": {
+          "mae": 0.09124150890433576,
+          "early": 0.11331637193776269,
+          "late": 0.12330565222512209,
+          "noise_window": 0.09953177289277036,
+          "coherence": 0.882148014237047,
+          "probes": 240.0,
+          "useful": 82.875,
+          "updates": 70.0,
+          "false_updates": 5.625
+        },
+        "replication": {
+          "mae": 0.09880732912601668,
+          "early": 0.1209989488568017,
+          "late": 0.1323161848468472,
+          "noise_window": 0.11364475879021049,
+          "coherence": 0.8655734632102152,
+          "probes": 240.0,
+          "useful": 83.5,
+          "updates": 74.25,
+          "false_updates": 5.0
+        },
+        "per_seed": [
+          {
+            "mae": 0.08192839869340701,
+            "early": 0.11113405326178218,
+            "late": 0.09285956126029925,
+            "noise_window": 0.08905530664617922,
+            "coherence": 0.8852859027598449,
+            "probes": 240,
+            "useful": 76,
+            "updates": 61,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.10844575337051979,
+            "early": 0.13657518684702877,
+            "late": 0.13902212175626882,
+            "noise_window": 0.12842445588815418,
+            "coherence": 0.8588956004082545,
+            "probes": 240,
+            "useful": 92,
+            "updates": 74,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.0836077151956099,
+            "early": 0.0417310435449921,
+            "late": 0.15206105239072074,
+            "noise_window": 0.04331651137201706,
+            "coherence": 0.8710382236704876,
+            "probes": 240,
+            "useful": 76,
+            "updates": 60,
+            "false_updates": 2
+          },
+          {
+            "mae": 0.07176610322436071,
+            "early": 0.04715143293724163,
+            "late": 0.11409677343645164,
+            "noise_window": 0.045006287652455096,
+            "coherence": 0.9355902502997689,
+            "probes": 240,
+            "useful": 74,
+            "updates": 68,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.11018249933110091,
+            "early": 0.20734213790440048,
+            "late": 0.11911532934156514,
+            "noise_window": 0.16758091673797756,
+            "coherence": 0.8458045579242779,
+            "probes": 240,
+            "useful": 83,
+            "updates": 75,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.10925686742346465,
+            "early": 0.2072995275229306,
+            "late": 0.10757051735542243,
+            "noise_window": 0.18363018881916754,
+            "coherence": 0.9181701876098911,
+            "probes": 240,
+            "useful": 94,
+            "updates": 75,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.07627238894061462,
+            "early": 0.06826676695060803,
+            "late": 0.11547360636427456,
+            "noise_window": 0.06594692605661609,
+            "coherence": 0.9291442936870585,
+            "probes": 240,
+            "useful": 88,
+            "updates": 77,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.08847234505560851,
+            "early": 0.08703082653311772,
+            "late": 0.1462462558959741,
+            "noise_window": 0.07329358996959613,
+            "coherence": 0.8132550975367927,
+            "probes": 240,
+            "useful": 80,
+            "updates": 70,
+            "false_updates": 9
+          },
+          {
+            "mae": 0.12856144834082334,
+            "early": 0.227003826232769,
+            "late": 0.14279934100012245,
+            "noise_window": 0.20354559586094167,
+            "coherence": 0.8646495755862935,
+            "probes": 240,
+            "useful": 104,
+            "updates": 83,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.0731200710821188,
+            "early": 0.02922757141204302,
+            "late": 0.13570853743076294,
+            "noise_window": 0.030611249735224836,
+            "coherence": 0.9142839315335376,
+            "probes": 240,
+            "useful": 70,
+            "updates": 69,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.10838328821756965,
+            "early": 0.16626498093434486,
+            "late": 0.13161031550313737,
+            "noise_window": 0.16388726544787355,
+            "coherence": 0.8300748673931967,
+            "probes": 240,
+            "useful": 89,
+            "updates": 74,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08516450886355492,
+            "early": 0.06149941684804989,
+            "late": 0.11914654545336606,
+            "noise_window": 0.056534924116801916,
+            "coherence": 0.8532854783278329,
+            "probes": 240,
+            "useful": 71,
+            "updates": 71,
+            "false_updates": 7
+          }
+        ]
+      },
+      "context_wave": {
+        "primary": {
+          "mae": 0.09320708417649452,
+          "early": 0.12209114517057218,
+          "late": 0.13264378940826438,
+          "noise_window": 0.0910800820894111,
+          "coherence": 0.8824886257412261,
+          "probes": 240.0,
+          "useful": 91.75,
+          "updates": 80.0,
+          "false_updates": 4.25
+        },
+        "replication": {
+          "mae": 0.07935320690558345,
+          "early": 0.05400084040888999,
+          "late": 0.1203223793933706,
+          "noise_window": 0.050003955523338056,
+          "coherence": 0.8994064476539702,
+          "probes": 240.0,
+          "useful": 83.0,
+          "updates": 76.0,
+          "false_updates": 5.25
+        },
+        "per_seed": [
+          {
+            "mae": 0.08980300985581983,
+            "early": 0.1177151968492601,
+            "late": 0.12347492436432186,
+            "noise_window": 0.09911806685475953,
+            "coherence": 0.8675338596098904,
+            "probes": 240,
+            "useful": 97,
+            "updates": 78,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.0825601013048914,
+            "early": 0.0999965019402467,
+            "late": 0.12189549949860705,
+            "noise_window": 0.06406350393626492,
+            "coherence": 0.8723180288202532,
+            "probes": 240,
+            "useful": 74,
+            "updates": 64,
+            "false_updates": 2
+          },
+          {
+            "mae": 0.09024227866594932,
+            "early": 0.10952446136924915,
+            "late": 0.13482461219902556,
+            "noise_window": 0.07554455363991283,
+            "coherence": 0.8987963137876959,
+            "probes": 240,
+            "useful": 92,
+            "updates": 77,
+            "false_updates": 0
+          },
+          {
+            "mae": 0.10320733089026911,
+            "early": 0.1506385789621208,
+            "late": 0.1575238401273272,
+            "noise_window": 0.11059701031781974,
+            "coherence": 0.871393175858697,
+            "probes": 240,
+            "useful": 102,
+            "updates": 100,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.09021096639544814,
+            "early": 0.10490270373756198,
+            "late": 0.12712110268657678,
+            "noise_window": 0.08027921577193385,
+            "coherence": 0.887035732930674,
+            "probes": 240,
+            "useful": 85,
+            "updates": 83,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.09716190534096611,
+            "early": 0.1755706705063887,
+            "late": 0.1047386241238059,
+            "noise_window": 0.1360621261027875,
+            "coherence": 0.8982620131340184,
+            "probes": 240,
+            "useful": 109,
+            "updates": 86,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.0847562158635111,
+            "early": 0.07179139089521994,
+            "late": 0.1229652912848041,
+            "noise_window": 0.060712726627975874,
+            "coherence": 0.9216577790273145,
+            "probes": 240,
+            "useful": 85,
+            "updates": 72,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.10771486509510114,
+            "early": 0.1465896571045301,
+            "late": 0.16860642098164647,
+            "noise_window": 0.10226345346383453,
+            "coherence": 0.8429121027612657,
+            "probes": 240,
+            "useful": 90,
+            "updates": 80,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.08072706427378183,
+            "early": 0.03052612852071595,
+            "late": 0.1202162533291672,
+            "noise_window": 0.04938082246024291,
+            "coherence": 0.902073497503272,
+            "probes": 240,
+            "useful": 75,
+            "updates": 72,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.07327474643886488,
+            "early": 0.06590416496764417,
+            "late": 0.10572334673378268,
+            "noise_window": 0.052526027506449274,
+            "coherence": 0.9236724307172766,
+            "probes": 240,
+            "useful": 82,
+            "updates": 75,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.08059378528401548,
+            "early": 0.05228660555899394,
+            "late": 0.1352922227096223,
+            "noise_window": 0.04764413538761959,
+            "coherence": 0.9070220924301975,
+            "probes": 240,
+            "useful": 88,
+            "updates": 75,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08281723162567163,
+            "early": 0.06728646258820589,
+            "late": 0.1200576948009102,
+            "noise_window": 0.05046483673904044,
+            "coherence": 0.8648577699651344,
+            "probes": 240,
+            "useful": 87,
+            "updates": 82,
+            "false_updates": 6
+          }
+        ]
+      },
+      "context_frozen": {
+        "primary": {
+          "mae": 0.09236469044865966,
+          "early": 0.1244018165114058,
+          "late": 0.12365884315581581,
+          "noise_window": 0.09669545343052027,
+          "coherence": 0.880807159957492,
+          "probes": 240.0,
+          "useful": 92.375,
+          "updates": 80.375,
+          "false_updates": 4.625
+        },
+        "replication": {
+          "mae": 0.07777679817155206,
+          "early": 0.05485409969050155,
+          "late": 0.11626268033223636,
+          "noise_window": 0.04775801964834672,
+          "coherence": 0.9082716062439742,
+          "probes": 240.0,
+          "useful": 77.0,
+          "updates": 74.25,
+          "false_updates": 4.5
+        },
+        "per_seed": [
+          {
+            "mae": 0.08970955115492617,
+            "early": 0.1177151968492601,
+            "late": 0.12310108956074717,
+            "noise_window": 0.09911806685475953,
+            "coherence": 0.836032271812182,
+            "probes": 240,
+            "useful": 93,
+            "updates": 77,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.07792518059509627,
+            "early": 0.0999965019402467,
+            "late": 0.10213743295977959,
+            "noise_window": 0.06528188763591186,
+            "coherence": 0.8866039034707003,
+            "probes": 240,
+            "useful": 73,
+            "updates": 63,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.09370344505342798,
+            "early": 0.10478990603779262,
+            "late": 0.13851809991417038,
+            "noise_window": 0.0856957314746827,
+            "coherence": 0.9201732905255103,
+            "probes": 240,
+            "useful": 103,
+            "updates": 86,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.09768109109032092,
+            "early": 0.1507538063493077,
+            "late": 0.13526981846796574,
+            "noise_window": 0.11074607277738845,
+            "coherence": 0.8875888275276681,
+            "probes": 240,
+            "useful": 105,
+            "updates": 102,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.09090912418747883,
+            "early": 0.10887969849092262,
+            "late": 0.11820727807600769,
+            "noise_window": 0.09198567155062577,
+            "coherence": 0.9023778982466499,
+            "probes": 240,
+            "useful": 95,
+            "updates": 91,
+            "false_updates": 9
+          },
+          {
+            "mae": 0.10142432674807127,
+            "early": 0.17749590616790242,
+            "late": 0.12218196452957641,
+            "noise_window": 0.1356684713254376,
+            "coherence": 0.8788211972564468,
+            "probes": 240,
+            "useful": 110,
+            "updates": 91,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08280523651979822,
+            "early": 0.07179139089521994,
+            "late": 0.1151613739099526,
+            "noise_window": 0.060712726627975874,
+            "coherence": 0.9228927345396748,
+            "probes": 240,
+            "useful": 76,
+            "updates": 65,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.1047595682401577,
+            "early": 0.16379212536059426,
+            "late": 0.13469368782832689,
+            "noise_window": 0.12435499919738033,
+            "coherence": 0.8119671562811044,
+            "probes": 240,
+            "useful": 84,
+            "updates": 68,
+            "false_updates": 1
+          },
+          {
+            "mae": 0.0730250261670942,
+            "early": 0.037105512306616524,
+            "late": 0.09371265858182518,
+            "noise_window": 0.04507626478083446,
+            "coherence": 0.9490110708682865,
+            "probes": 240,
+            "useful": 63,
+            "updates": 67,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.07318525012376682,
+            "early": 0.04141421966891431,
+            "late": 0.1224545433072635,
+            "noise_window": 0.03543684567257626,
+            "coherence": 0.9301579528941634,
+            "probes": 240,
+            "useful": 77,
+            "updates": 73,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.08129824074231995,
+            "early": 0.07457996537731844,
+            "late": 0.13295362598315777,
+            "noise_window": 0.05280055394730203,
+            "coherence": 0.867778537068675,
+            "probes": 240,
+            "useful": 83,
+            "updates": 79,
+            "false_updates": 2
+          },
+          {
+            "mae": 0.08359867565302728,
+            "early": 0.06631670140915691,
+            "late": 0.11592989345669903,
+            "noise_window": 0.057718414192674164,
+            "coherence": 0.8861388641447718,
+            "probes": 240,
+            "useful": 85,
+            "updates": 78,
+            "false_updates": 7
+          }
+        ]
+      },
+      "context_direct": {
+        "primary": {
+          "mae": 0.0908475057540969,
+          "early": 0.10233007885562112,
+          "late": 0.13055558846141746,
+          "noise_window": 0.08279434721758414,
+          "coherence": 0.8863292817486395,
+          "probes": 240.0,
+          "useful": 91.875,
+          "updates": 83.75,
+          "false_updates": 5.25
+        },
+        "replication": {
+          "mae": 0.08879459456847955,
+          "early": 0.0984247738789546,
+          "late": 0.13086383592113418,
+          "noise_window": 0.07275667787961668,
+          "coherence": 0.9111073128700728,
+          "probes": 240.0,
+          "useful": 94.5,
+          "updates": 85.5,
+          "false_updates": 4.25
+        },
+        "per_seed": [
+          {
+            "mae": 0.08652587986850911,
+            "early": 0.052949581598119334,
+            "late": 0.16475396285702254,
+            "noise_window": 0.06047253243352711,
+            "coherence": 0.8748591533295109,
+            "probes": 240,
+            "useful": 87,
+            "updates": 77,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.08473314924077037,
+            "early": 0.0895013496389695,
+            "late": 0.11685798915947136,
+            "noise_window": 0.06728038006718103,
+            "coherence": 0.8787304155368417,
+            "probes": 240,
+            "useful": 86,
+            "updates": 79,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.09351184357507004,
+            "early": 0.11743989999078797,
+            "late": 0.11045113172852562,
+            "noise_window": 0.10676499442449668,
+            "coherence": 0.8871971003584145,
+            "probes": 240,
+            "useful": 100,
+            "updates": 87,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.0920156496169649,
+            "early": 0.08250377788400808,
+            "late": 0.12470083416010036,
+            "noise_window": 0.07177271074106321,
+            "coherence": 0.9030860151518546,
+            "probes": 240,
+            "useful": 83,
+            "updates": 86,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.09065566695871122,
+            "early": 0.14174373012691277,
+            "late": 0.11564365963613452,
+            "noise_window": 0.09325356327038298,
+            "coherence": 0.8678041666631395,
+            "probes": 240,
+            "useful": 89,
+            "updates": 88,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08986934955552321,
+            "early": 0.11655525491279602,
+            "late": 0.12963861157602893,
+            "noise_window": 0.09054797041560249,
+            "coherence": 0.9011314226553961,
+            "probes": 240,
+            "useful": 96,
+            "updates": 84,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.09193117923702136,
+            "early": 0.09197247497477576,
+            "late": 0.14514204422604524,
+            "noise_window": 0.07905348871660732,
+            "coherence": 0.8718206541864475,
+            "probes": 240,
+            "useful": 96,
+            "updates": 80,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.09753732798020504,
+            "early": 0.12597456171859955,
+            "late": 0.13725647434801108,
+            "noise_window": 0.09320913767181228,
+            "coherence": 0.9060053261075108,
+            "probes": 240,
+            "useful": 98,
+            "updates": 89,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.07904835087617267,
+            "early": 0.08416739558098776,
+            "late": 0.10767979754067049,
+            "noise_window": 0.060576838082555706,
+            "coherence": 0.9245062492719266,
+            "probes": 240,
+            "useful": 84,
+            "updates": 83,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.07702523267273986,
+            "early": 0.04160209019022679,
+            "late": 0.12392932861388806,
+            "noise_window": 0.03757481312192418,
+            "coherence": 0.9226442695376951,
+            "probes": 240,
+            "useful": 98,
+            "updates": 88,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.09692152734605981,
+            "early": 0.1350162354253058,
+            "late": 0.15870210244382357,
+            "noise_window": 0.09211647036363187,
+            "coherence": 0.8879949150861012,
+            "probes": 240,
+            "useful": 90,
+            "updates": 80,
+            "false_updates": 3
+          },
+          {
+            "mae": 0.10218326737894586,
+            "early": 0.1329133743192981,
+            "late": 0.13314411508615465,
+            "noise_window": 0.10075858995035496,
+            "coherence": 0.9092838175845689,
+            "probes": 240,
+            "useful": 106,
+            "updates": 91,
+            "false_updates": 5
+          }
+        ]
+      },
+      "sequential": {
+        "primary": {
+          "mae": 0.08144023017132405,
+          "early": 0.045757615201482874,
+          "late": 0.10964393101923978,
+          "noise_window": 0.048503418258613006,
+          "coherence": 0.9016911770504006,
+          "probes": 240.0,
+          "useful": 80.625,
+          "updates": 78.0,
+          "false_updates": 6.0
+        },
+        "replication": {
+          "mae": 0.08284069217895984,
+          "early": 0.05963101283965486,
+          "late": 0.11168676127337121,
+          "noise_window": 0.052337800110824784,
+          "coherence": 0.8867729725430367,
+          "probes": 240.0,
+          "useful": 81.5,
+          "updates": 79.0,
+          "false_updates": 5.5
+        },
+        "per_seed": [
+          {
+            "mae": 0.07681288757038039,
+            "early": 0.04994482121656591,
+            "late": 0.10470129624671784,
+            "noise_window": 0.045684970705096466,
+            "coherence": 0.9014018076695208,
+            "probes": 240,
+            "useful": 81,
+            "updates": 82,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.08716558861081512,
+            "early": 0.049203938630849535,
+            "late": 0.11461240107520013,
+            "noise_window": 0.06525033906500911,
+            "coherence": 0.915109548150164,
+            "probes": 240,
+            "useful": 89,
+            "updates": 80,
+            "false_updates": 8
+          },
+          {
+            "mae": 0.08431313815107665,
+            "early": 0.08083025952144389,
+            "late": 0.10590631669992848,
+            "noise_window": 0.068844311727061,
+            "coherence": 0.8954309842173266,
+            "probes": 240,
+            "useful": 84,
+            "updates": 76,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.08417973095649812,
+            "early": 0.04673442686086841,
+            "late": 0.11981581457879147,
+            "noise_window": 0.043470551104637566,
+            "coherence": 0.890803350427293,
+            "probes": 240,
+            "useful": 81,
+            "updates": 80,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.0776120424056736,
+            "early": 0.02397590292754159,
+            "late": 0.11238079140707503,
+            "noise_window": 0.035614707287273895,
+            "coherence": 0.9006269711207305,
+            "probes": 240,
+            "useful": 77,
+            "updates": 78,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.08093898996988584,
+            "early": 0.03997095263514244,
+            "late": 0.09406852189163427,
+            "noise_window": 0.049586980416226244,
+            "coherence": 0.9151140029435589,
+            "probes": 240,
+            "useful": 80,
+            "updates": 78,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.07949760070601787,
+            "early": 0.061437137707710955,
+            "late": 0.11355255906895981,
+            "noise_window": 0.05137821847434374,
+            "coherence": 0.9068516507344119,
+            "probes": 240,
+            "useful": 80,
+            "updates": 78,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08100186300024481,
+            "early": 0.013963482111740243,
+            "late": 0.11211374718561128,
+            "noise_window": 0.02819726728925602,
+            "coherence": 0.8881911011401996,
+            "probes": 240,
+            "useful": 73,
+            "updates": 72,
+            "false_updates": 5
+          },
+          {
+            "mae": 0.08050406596855478,
+            "early": 0.05294102913419613,
+            "late": 0.11613465282388345,
+            "noise_window": 0.05023875819002143,
+            "coherence": 0.9105320441085962,
+            "probes": 240,
+            "useful": 84,
+            "updates": 81,
+            "false_updates": 7
+          },
+          {
+            "mae": 0.08669820414549753,
+            "early": 0.07645961994529595,
+            "late": 0.10820500932463538,
+            "noise_window": 0.06445689154499461,
+            "coherence": 0.8189591244466314,
+            "probes": 240,
+            "useful": 83,
+            "updates": 81,
+            "false_updates": 6
+          },
+          {
+            "mae": 0.07794725179167365,
+            "early": 0.04649573423397503,
+            "late": 0.11333715326526658,
+            "noise_window": 0.036091333896652054,
+            "coherence": 0.9161004586262853,
+            "probes": 240,
+            "useful": 73,
+            "updates": 71,
+            "false_updates": 4
+          },
+          {
+            "mae": 0.08621324681011339,
+            "early": 0.06262766804515235,
+            "late": 0.10907022967969944,
+            "noise_window": 0.058564216811631056,
+            "coherence": 0.9015002629906337,
+            "probes": 240,
+            "useful": 86,
+            "updates": 83,
+            "false_updates": 5
+          }
+        ]
+      }
+    }
+  }
+}

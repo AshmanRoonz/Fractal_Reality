@@ -1,0 +1,188 @@
+completed 12801
+completed 12802
+completed 12803
+completed 12804
+completed 12805
+completed 12806
+completed 12807
+completed 12808
+completed 12809
+completed 12810
+completed 12811
+completed 12812
+completed 12813
+completed 12814
+completed 12815
+completed 12816
+alignment 64
+{
+ "independent": {
+  "single": {
+   "accuracy": 0.8052678571428571,
+   "confidence": 0.7999999999999998,
+   "brier": 0.15683928571428574,
+   "high_fraction": 0.0,
+   "high_wrong": 0.0,
+   "high_accuracy": null
+  },
+  "naive": {
+   "accuracy": 0.9260714285714287,
+   "confidence": 0.9255328924912183,
+   "brier": 0.03370147089224626,
+   "high_fraction": 0.9157142857142857,
+   "high_wrong": 0.016160714285714285,
+   "high_accuracy": 0.9823439227648437
+  },
+  "deduplicate": {
+   "accuracy": 0.9260714285714287,
+   "confidence": 0.9255328924912183,
+   "brier": 0.03370147089224626,
+   "high_fraction": 0.9157142857142857,
+   "high_wrong": 0.016160714285714285,
+   "high_accuracy": 0.9823439227648437
+  },
+  "adaptive": {
+   "accuracy": 0.926875,
+   "confidence": 0.9326150147554787,
+   "brier": 0.03510659066445876,
+   "high_fraction": 0.9059821428571428,
+   "high_wrong": 0.015714285714285715,
+   "high_accuracy": 0.9826491675950026
+  },
+  "calibrated": {
+   "accuracy": 0.926875,
+   "confidence": 0.9302771636966549,
+   "brier": 0.03544723403426133,
+   "high_fraction": 0.9034821428571429,
+   "high_wrong": 0.015892857142857143,
+   "high_accuracy": 0.9824211084440044
+  }
+ },
+ "duplicate": {
+  "single": {
+   "accuracy": 0.8052678571428571,
+   "confidence": 0.7999999999999998,
+   "brier": 0.15683928571428574,
+   "high_fraction": 0.0,
+   "high_wrong": 0.0,
+   "high_accuracy": null
+  },
+  "naive": {
+   "accuracy": 0.8064285714285715,
+   "confidence": 0.9854587138444607,
+   "brier": 0.17850289814926087,
+   "high_fraction": 1.0,
+   "high_wrong": 0.19357142857142856,
+   "high_accuracy": 0.8064285714285715
+  },
+  "deduplicate": {
+   "accuracy": 0.8025,
+   "confidence": 0.8051063374250642,
+   "brier": 0.09022407346453742,
+   "high_fraction": 0.6551785714285714,
+   "high_wrong": 0.005178571428571428,
+   "high_accuracy": 0.9920485628252649
+  },
+  "adaptive": {
+   "accuracy": 0.8034821428571428,
+   "confidence": 0.833804450038074,
+   "brier": 0.09397993847491512,
+   "high_fraction": 0.6551785714285714,
+   "high_wrong": 0.005178571428571428,
+   "high_accuracy": 0.9920485628252649
+  },
+  "calibrated": {
+   "accuracy": 0.8034821428571428,
+   "confidence": 0.8140301999729758,
+   "brier": 0.0935256078620666,
+   "high_fraction": 0.6551785714285714,
+   "high_wrong": 0.005178571428571428,
+   "high_accuracy": 0.9920485628252649
+  }
+ },
+ "failed": {
+  "single": {
+   "accuracy": 0.8052678571428571,
+   "confidence": 0.7999999999999998,
+   "brier": 0.15683928571428574,
+   "high_fraction": 0.0,
+   "high_wrong": 0.0,
+   "high_accuracy": null
+  },
+  "naive": {
+   "accuracy": 0.73125,
+   "confidence": 0.7704285836281702,
+   "brier": 0.11343602292481969,
+   "high_fraction": 0.7079464285714285,
+   "high_wrong": 0.05794642857142858,
+   "high_accuracy": 0.9181544075633917
+  },
+  "deduplicate": {
+   "accuracy": 0.73125,
+   "confidence": 0.7704285836281702,
+   "brier": 0.11343602292481969,
+   "high_fraction": 0.7079464285714285,
+   "high_wrong": 0.05794642857142858,
+   "high_accuracy": 0.9181544075633917
+  },
+  "adaptive": {
+   "accuracy": 0.8026785714285714,
+   "confidence": 0.8336922869546676,
+   "brier": 0.09413915681307113,
+   "high_fraction": 0.6551785714285714,
+   "high_wrong": 0.005178571428571428,
+   "high_accuracy": 0.9920485628252649
+  },
+  "calibrated": {
+   "accuracy": 0.8026785714285714,
+   "confidence": 0.8131922107473785,
+   "brier": 0.09323871528648203,
+   "high_fraction": 0.6551785714285714,
+   "high_wrong": 0.005178571428571428,
+   "high_accuracy": 0.9920485628252649
+  }
+ },
+ "shared": {
+  "single": {
+   "accuracy": 0.5297321428571429,
+   "confidence": 0.7999999999999998,
+   "brier": 0.32216071428571436,
+   "high_fraction": 0.0,
+   "high_wrong": 0.0,
+   "high_accuracy": null
+  },
+  "naive": {
+   "accuracy": 0.5967857142857143,
+   "confidence": 0.9236905061958305,
+   "brier": 0.3405481098464812,
+   "high_fraction": 0.9130357142857143,
+   "high_wrong": 0.3365178571428571,
+   "high_accuracy": 0.6313817357602198
+  },
+  "deduplicate": {
+   "accuracy": 0.5967857142857143,
+   "confidence": 0.9236905061958305,
+   "brier": 0.3405481098464812,
+   "high_fraction": 0.9130357142857143,
+   "high_wrong": 0.3365178571428571,
+   "high_accuracy": 0.6313817357602198
+  },
+  "adaptive": {
+   "accuracy": 0.5976785714285715,
+   "confidence": 0.8647641850650827,
+   "brier": 0.3085622840826793,
+   "high_fraction": 0.5486607142857143,
+   "high_wrong": 0.19625,
+   "high_accuracy": 0.641734735477486
+  },
+  "calibrated": {
+   "accuracy": 0.5976785714285715,
+   "confidence": 0.7004598356074154,
+   "brier": 0.24516772680899654,
+   "high_fraction": 0.009017857142857143,
+   "high_wrong": 0.0026785714285714286,
+   "high_accuracy": 0.6854822954822956
+  }
+ }
+}
+complementary {'one': {'accuracy': 0.36065, 'confidence': 0.36125, 'brier': 0.23058193749999997, 'high_fraction': 0.0, 'high_wrong': 0.0, 'high_accuracy': None, 'bit_accuracy': 0.7333375}, 'two': {'accuracy': 0.6149375, 'confidence': 0.613098225671141, 'brier': 0.21477044443711713, 'high_fraction': 0.0, 'high_wrong': 0.0, 'high_accuracy': None, 'bit_accuracy': 0.8502458333333334}, 'three': {'accuracy': 0.6149625, 'confidence': 0.613363448950921, 'brier': 0.1677846149931989, 'high_fraction': 0.4124625, 'high_wrong': 0.0357125, 'high_accuracy': 0.9134067728932619, 'bit_accuracy': 0.8501083333333334}, 'duplicate': {'accuracy': 0.36065, 'confidence': 0.4945493492763364, 'brier': 0.2485106132366263, 'high_fraction': 0.0, 'high_wrong': 0.0, 'high_accuracy': None, 'bit_accuracy': 0.7333375}}

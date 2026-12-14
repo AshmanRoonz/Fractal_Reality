@@ -1,0 +1,301 @@
+{
+  "model": {
+    "T": 120.0,
+    "dt": 0.05,
+    "training_trials": 48,
+    "test_trials_per_regime": 64,
+    "training_seed": 1234,
+    "scoring_start": 20,
+    "policies": {
+      "sealed": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "open": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "static nonselective": [
+        0.2,
+        1.0,
+        0.0
+      ],
+      "static selective": [
+        0.2,
+        0.05,
+        0.0
+      ],
+      "adaptive selective": [
+        0.4,
+        0.05,
+        1.0
+      ]
+    }
+  },
+  "results": {
+    "independent": {
+      "sealed": {
+        "mean_integrity": 0.20584890847912932,
+        "min_integrity": 0.04599951785832462,
+        "fraction_below_half": 0.9539999999999671,
+        "nutrient_influx": 0.0,
+        "nutrient_efflux": 0.0,
+        "toxin_influx": 0.0,
+        "gate_cost": 0.0,
+        "final_integrity": 0.04599951785832462
+      },
+      "open": {
+        "mean_integrity": 0.44380306890126586,
+        "min_integrity": 0.10304955572133875,
+        "fraction_below_half": 0.6176640624999863,
+        "nutrient_influx": 0.2062181034445093,
+        "nutrient_efflux": 0.03927784368670831,
+        "toxin_influx": 0.18866092354717262,
+        "gate_cost": 0.0,
+        "final_integrity": 0.4622706272794701
+      },
+      "static nonselective": {
+        "mean_integrity": 0.47715459783878134,
+        "min_integrity": 0.13853554815835462,
+        "fraction_below_half": 0.5640781249999893,
+        "nutrient_influx": 0.14056315916860895,
+        "nutrient_efflux": 0.0031954589017876805,
+        "toxin_influx": 0.0908072928533101,
+        "gate_cost": 0.0,
+        "final_integrity": 0.4624947579836294
+      },
+      "static selective": {
+        "mean_integrity": 0.7679702570938172,
+        "min_integrity": 0.5860301757820015,
+        "fraction_below_half": 0.0025390624999999966,
+        "nutrient_influx": 0.15171996723634806,
+        "nutrient_efflux": 0.0016205917805681837,
+        "toxin_influx": 0.007020738619134967,
+        "gate_cost": 0.003439251043781975,
+        "final_integrity": 0.7461462964140684
+      },
+      "adaptive selective": {
+        "mean_integrity": 0.7450133235065549,
+        "min_integrity": 0.5687090738706643,
+        "fraction_below_half": 0.005382812499999992,
+        "nutrient_influx": 0.15531521842584065,
+        "nutrient_efflux": 9.55106971670543e-05,
+        "toxin_influx": 0.01205624577397954,
+        "gate_cost": 0.0039864896367992056,
+        "final_integrity": 0.7253428511062969
+      },
+      "balance_residual": 1.0658141036401503e-14,
+      "adaptive_minus_static": {
+        "mean": -0.02295693358726223,
+        "paired_bootstrap_95": [
+          -0.024707613540696283,
+          -0.02127308528782818
+        ],
+        "wins": 0
+      }
+    },
+    "correlated": {
+      "sealed": {
+        "mean_integrity": 0.20584890847912932,
+        "min_integrity": 0.04599951785832462,
+        "fraction_below_half": 0.9539999999999671,
+        "nutrient_influx": 0.0,
+        "nutrient_efflux": 0.0,
+        "toxin_influx": 0.0,
+        "gate_cost": 0.0,
+        "final_integrity": 0.04599951785832462
+      },
+      "open": {
+        "mean_integrity": 0.3603924550522189,
+        "min_integrity": 0.11811964140513684,
+        "fraction_below_half": 0.7716874999999777,
+        "nutrient_influx": 0.2026104212392754,
+        "nutrient_efflux": 0.0418480317966969,
+        "toxin_influx": 0.2716571536456843,
+        "gate_cost": 0.0,
+        "final_integrity": 0.38491617612267687
+      },
+      "static nonselective": {
+        "mean_integrity": 0.4040851004046872,
+        "min_integrity": 0.1866158300820856,
+        "fraction_below_half": 0.7775781249999771,
+        "nutrient_influx": 0.13880371855608747,
+        "nutrient_efflux": 0.004391576537528485,
+        "toxin_influx": 0.13293934417515813,
+        "gate_cost": 0.0,
+        "final_integrity": 0.4029802403249307
+      },
+      "static selective": {
+        "mean_integrity": 0.749927759991796,
+        "min_integrity": 0.6262450878029096,
+        "fraction_below_half": 0.0,
+        "nutrient_influx": 0.15398819433282396,
+        "nutrient_efflux": 0.0018380942759110587,
+        "toxin_influx": 0.010337063102272111,
+        "gate_cost": 0.0035010640592736206,
+        "final_integrity": 0.7405995122241423
+      },
+      "adaptive selective": {
+        "mean_integrity": 0.7194522995187973,
+        "min_integrity": 0.6135760406474473,
+        "fraction_below_half": 0.0003359375000000001,
+        "nutrient_influx": 0.15612080285891253,
+        "nutrient_efflux": 0.0001188508944128248,
+        "toxin_influx": 0.016813672014645807,
+        "gate_cost": 0.003995482609893556,
+        "final_integrity": 0.7132006441432344
+      },
+      "balance_residual": 7.452372052796363e-15,
+      "adaptive_minus_static": {
+        "mean": -0.030475460472998518,
+        "paired_bootstrap_95": [
+          -0.03263835619140098,
+          -0.028224245935080706
+        ],
+        "wins": 0
+      }
+    },
+    "harsh": {
+      "sealed": {
+        "mean_integrity": 0.20584890847912932,
+        "min_integrity": 0.04599951785832462,
+        "fraction_below_half": 0.9539999999999671,
+        "nutrient_influx": 0.0,
+        "nutrient_efflux": 0.0,
+        "toxin_influx": 0.0,
+        "gate_cost": 0.0,
+        "final_integrity": 0.04599951785832462
+      },
+      "open": {
+        "mean_integrity": 0.3016280448432679,
+        "min_integrity": 0.07494661866105298,
+        "fraction_below_half": 0.8408437499999737,
+        "nutrient_influx": 0.19460519032815538,
+        "nutrient_efflux": 0.04044917983739897,
+        "toxin_influx": 0.335719937836632,
+        "gate_cost": 0.0,
+        "final_integrity": 0.32123855332463414
+      },
+      "static nonselective": {
+        "mean_integrity": 0.3461062602709405,
+        "min_integrity": 0.09581823651731766,
+        "fraction_below_half": 0.799054687499976,
+        "nutrient_influx": 0.1327512745909255,
+        "nutrient_efflux": 0.003464174379547107,
+        "toxin_influx": 0.16534673128799815,
+        "gate_cost": 0.0,
+        "final_integrity": 0.3505197864253188
+      },
+      "static selective": {
+        "mean_integrity": 0.7143424863203179,
+        "min_integrity": 0.509782496016074,
+        "fraction_below_half": 0.048937500000000106,
+        "nutrient_influx": 0.14741007474371015,
+        "nutrient_efflux": 0.00175362619065362,
+        "toxin_influx": 0.012919471949582187,
+        "gate_cost": 0.0034125900768759276,
+        "final_integrity": 0.7146149879185053
+      },
+      "adaptive selective": {
+        "mean_integrity": 0.683714941660904,
+        "min_integrity": 0.4983979655775246,
+        "fraction_below_half": 0.05205468750000011,
+        "nutrient_influx": 0.15113936390699417,
+        "nutrient_efflux": 6.605511917673154e-05,
+        "toxin_influx": 0.02046994335702474,
+        "gate_cost": 0.004003334519447247,
+        "final_integrity": 0.6777960142699893
+      },
+      "balance_residual": 7.16093850883226e-15,
+      "adaptive_minus_static": {
+        "mean": -0.030627544659413922,
+        "paired_bootstrap_95": [
+          -0.032790154870061136,
+          -0.028366513772555568
+        ],
+        "wins": 0
+      }
+    },
+    "clean": {
+      "sealed": {
+        "mean_integrity": 0.20584890847912932,
+        "min_integrity": 0.04599951785832462,
+        "fraction_below_half": 0.9539999999999671,
+        "nutrient_influx": 0.0,
+        "nutrient_efflux": 0.0,
+        "toxin_influx": 0.0,
+        "gate_cost": 0.0,
+        "final_integrity": 0.04599951785832462
+      },
+      "open": {
+        "mean_integrity": 0.7418280514601667,
+        "min_integrity": 0.25680328192892543,
+        "fraction_below_half": 0.11863281250000053,
+        "nutrient_influx": 0.21956881649110166,
+        "nutrient_efflux": 0.032523726524499266,
+        "toxin_influx": 0.03538230549685236,
+        "gate_cost": 0.0,
+        "final_integrity": 0.7509745324409078
+      },
+      "static nonselective": {
+        "mean_integrity": 0.7277059421663159,
+        "min_integrity": 0.3609948313022362,
+        "fraction_below_half": 0.11445312500000066,
+        "nutrient_influx": 0.1469741115212883,
+        "nutrient_efflux": 0.0018191780944193127,
+        "toxin_influx": 0.01654476879088276,
+        "gate_cost": 0.0,
+        "final_integrity": 0.7227388411341029
+      },
+      "static selective": {
+        "mean_integrity": 0.8181948373223109,
+        "min_integrity": 0.6724104845158158,
+        "fraction_below_half": 0.0,
+        "nutrient_influx": 0.1511406154556348,
+        "nutrient_efflux": 0.0014039017887030074,
+        "toxin_influx": 0.001252028922142416,
+        "gate_cost": 0.0033763667728810673,
+        "final_integrity": 0.806278109618543
+      },
+      "adaptive selective": {
+        "mean_integrity": 0.8228847047116108,
+        "min_integrity": 0.6956194748668734,
+        "fraction_below_half": 0.0,
+        "nutrient_influx": 0.15688950184463238,
+        "nutrient_efflux": 5.912976467332955e-05,
+        "toxin_influx": 0.0023250032865127198,
+        "gate_cost": 0.003920180830549097,
+        "final_integrity": 0.8108003371704704
+      },
+      "balance_residual": 1.326716514427062e-14,
+      "adaptive_minus_static": {
+        "mean": 0.004689867389299858,
+        "paired_bootstrap_95": [
+          0.003142970446767283,
+          0.006324937856297453
+        ],
+        "wins": 46
+      }
+    }
+  },
+  "resolution": {
+    "independent": {
+      "max_mean_integrity_change": 0.00016468873297040276,
+      "max_trial_integrity_change": 0.00024988565629485704
+    },
+    "correlated": {
+      "max_mean_integrity_change": 0.00016468873297040276,
+      "max_trial_integrity_change": 0.00018808071005538274
+    },
+    "harsh": {
+      "max_mean_integrity_change": 0.00016468873297040276,
+      "max_trial_integrity_change": 0.00024426695032203627
+    },
+    "clean": {
+      "max_mean_integrity_change": 0.00016468873297040276,
+      "max_trial_integrity_change": 0.0001646887329703195
+    }
+  }
+}

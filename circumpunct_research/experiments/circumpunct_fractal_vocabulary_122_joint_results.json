@@ -1,0 +1,1166 @@
+[
+  {
+    "seed": 12225,
+    "mode": "fixed",
+    "raw": false,
+    "events": 15600,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 6,
+        "offset": 0,
+        "val_gain": 0.11872692426154685,
+        "test_gain": 0.3392376655487336,
+        "input_tokens": 15600,
+        "flat_test": 0.8094268741382468,
+        "model_test": 0.4701892085895132,
+        "accepted": true,
+        "vocab": 8,
+        "boundary_precision": 0.0,
+        "boundary_recall": 0.0,
+        "vocab_precision": 0.0,
+        "vocab_recall": 0.0,
+        "test_coverage": 1.0,
+        "output_tokens": 2600
+      },
+      {
+        "level": 2,
+        "kind": "fixed",
+        "scale": 4,
+        "offset": 0,
+        "val_gain": -0.04399958693295525,
+        "test_gain": 0.17738292168343828,
+        "input_tokens": 2600,
+        "flat_test": 0.8212017113762768,
+        "model_test": 0.6438187896928386,
+        "accepted": false
+      }
+    ],
+    "example": [
+      {
+        "level": 1,
+        "examples": [
+          [
+            3,
+            0,
+            1,
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            5,
+            1,
+            1,
+            5,
+            1
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            2,
+            4,
+            5,
+            1,
+            5,
+            1
+          ],
+          [
+            2,
+            4,
+            5,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            3,
+            3,
+            0,
+            2
+          ],
+          [
+            6,
+            1,
+            2,
+            6,
+            1,
+            2
+          ]
+        ],
+        "candidate_scores": [
+          [
+            "fixed",
+            2,
+            0,
+            1.9735234112522468
+          ],
+          [
+            "fixed",
+            2,
+            1,
+            2.0085525853919344
+          ],
+          [
+            "fixed",
+            3,
+            0,
+            0.9671423554408943
+          ],
+          [
+            "fixed",
+            3,
+            1,
+            1.4821904632560319
+          ],
+          [
+            "fixed",
+            3,
+            2,
+            1.3538471378172479
+          ],
+          [
+            "fixed",
+            4,
+            0,
+            1.0573979906864834
+          ],
+          [
+            "fixed",
+            4,
+            1,
+            1.1068314858614587
+          ],
+          [
+            "fixed",
+            4,
+            2,
+            1.1068225115024846
+          ],
+          [
+            "fixed",
+            4,
+            3,
+            1.087933038628925
+          ],
+          [
+            "fixed",
+            5,
+            0,
+            1.498274984882621
+          ],
+          [
+            "fixed",
+            5,
+            1,
+            1.4917051382709674
+          ],
+          [
+            "fixed",
+            5,
+            2,
+            1.4955778466894927
+          ],
+          [
+            "fixed",
+            5,
+            3,
+            1.5164435688725935
+          ],
+          [
+            "fixed",
+            5,
+            4,
+            1.5014140981410855
+          ],
+          [
+            "fixed",
+            6,
+            0,
+            0.706530830139027
+          ],
+          [
+            "fixed",
+            6,
+            1,
+            0.8676369480492455
+          ],
+          [
+            "fixed",
+            6,
+            2,
+            0.8676234865107839
+          ],
+          [
+            "fixed",
+            6,
+            3,
+            0.8244991396406887
+          ],
+          [
+            "fixed",
+            6,
+            4,
+            0.8477718597030769
+          ],
+          [
+            "fixed",
+            6,
+            5,
+            0.7702367800022685
+          ],
+          [
+            "fixed",
+            7,
+            0,
+            1.418970566688007
+          ],
+          [
+            "fixed",
+            7,
+            1,
+            1.4216471871653487
+          ],
+          [
+            "fixed",
+            7,
+            2,
+            1.4224234544161787
+          ],
+          [
+            "fixed",
+            7,
+            3,
+            1.4201255334001082
+          ],
+          [
+            "fixed",
+            7,
+            4,
+            1.4197866473450325
+          ],
+          [
+            "fixed",
+            7,
+            5,
+            1.3940805321041578
+          ],
+          [
+            "fixed",
+            7,
+            6,
+            1.3932468529966515
+          ],
+          [
+            "fixed",
+            8,
+            0,
+            0.753826946910678
+          ],
+          [
+            "fixed",
+            8,
+            1,
+            0.808572250789072
+          ],
+          [
+            "fixed",
+            8,
+            2,
+            0.8085543020711233
+          ],
+          [
+            "fixed",
+            8,
+            3,
+            0.7923260136723466
+          ],
+          [
+            "fixed",
+            8,
+            4,
+            0.7923080649543979
+          ],
+          [
+            "fixed",
+            8,
+            5,
+            0.8061977903180058
+          ],
+          [
+            "fixed",
+            8,
+            6,
+            0.8061798416000571
+          ],
+          [
+            "fixed",
+            8,
+            7,
+            0.8056213283016551
+          ],
+          [
+            "variable",
+            1,
+            [
+              1
+            ],
+            0.9311738460404547
+          ],
+          [
+            "variable",
+            1,
+            [
+              2
+            ],
+            0.9913489958754312
+          ],
+          [
+            "variable",
+            2,
+            [
+              1,
+              5
+            ],
+            1.2972434886896953
+          ],
+          [
+            "variable",
+            2,
+            [
+              1,
+              2
+            ],
+            1.6529246743698227
+          ],
+          [
+            "variable",
+            2,
+            [
+              1,
+              3
+            ],
+            1.3704042971145203
+          ],
+          [
+            "variable",
+            2,
+            [
+              5,
+              2
+            ],
+            1.3829249698686694
+          ],
+          [
+            "variable",
+            2,
+            [
+              5,
+              3
+            ],
+            1.1760176774882953
+          ],
+          [
+            "variable",
+            2,
+            [
+              2,
+              3
+            ],
+            1.284196319420336
+          ]
+        ],
+        "segments": [
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            30,
+            36
+          ],
+          [
+            36,
+            42
+          ],
+          [
+            42,
+            48
+          ],
+          [
+            48,
+            54
+          ],
+          [
+            54,
+            60
+          ],
+          [
+            60,
+            66
+          ],
+          [
+            66,
+            72
+          ],
+          [
+            72,
+            78
+          ],
+          [
+            78,
+            84
+          ],
+          [
+            84,
+            90
+          ],
+          [
+            90,
+            96
+          ],
+          [
+            96,
+            102
+          ],
+          [
+            102,
+            108
+          ],
+          [
+            108,
+            114
+          ],
+          [
+            114,
+            120
+          ],
+          [
+            120,
+            126
+          ],
+          [
+            126,
+            132
+          ],
+          [
+            132,
+            138
+          ],
+          [
+            138,
+            144
+          ],
+          [
+            144,
+            150
+          ],
+          [
+            150,
+            156
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            162,
+            168
+          ],
+          [
+            168,
+            174
+          ],
+          [
+            174,
+            180
+          ]
+        ]
+      }
+    ],
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12225,
+    "mode": "variable",
+    "raw": false,
+    "events": 19783,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 2,
+        "offset": [
+          6,
+          7
+        ],
+        "val_gain": -0.1398268774885435,
+        "test_gain": 0.06433301197097785,
+        "input_tokens": 19783,
+        "flat_test": 0.5430420622244901,
+        "model_test": 0.4787090502535123,
+        "accepted": false
+      }
+    ],
+    "example": [],
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12225,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.13159200922901704,
+        "test_gain": 0.014945226071457096,
+        "input_tokens": 24000,
+        "flat_test": 3.021477886392803,
+        "model_test": 3.006532660321346,
+        "accepted": false
+      }
+    ],
+    "example": [],
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12225,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": [],
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12225,
+    "mode": "fixed",
+    "raw": true,
+    "events": 3600,
+    "bits": 1382400,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 6,
+        "offset": 0,
+        "val_gain": 0.03756522114932492,
+        "test_gain": 0.3546830464526469,
+        "input_tokens": 3600,
+        "flat_test": 0.8265216589288228,
+        "model_test": 0.47183861247617587,
+        "accepted": false
+      }
+    ],
+    "example": [],
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12226,
+    "mode": "fixed",
+    "raw": false,
+    "events": 20800,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 8,
+        "offset": 0,
+        "val_gain": -0.14760038966572597,
+        "test_gain": 0.16238307507201716,
+        "input_tokens": 20800,
+        "flat_test": 0.5417822522684592,
+        "model_test": 0.37939917719644206,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12226,
+    "mode": "variable",
+    "raw": false,
+    "events": 34871,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          7
+        ],
+        "val_gain": -0.08536693731103218,
+        "test_gain": 0.11281172172402532,
+        "input_tokens": 34871,
+        "flat_test": 0.5912443876643985,
+        "model_test": 0.47843266594037315,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12226,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.13363046326910188,
+        "test_gain": 0.012835318736469148,
+        "input_tokens": 24000,
+        "flat_test": 3.020932764432871,
+        "model_test": 3.008097445696402,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12226,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12226,
+    "mode": "fixed",
+    "raw": true,
+    "events": 4800,
+    "bits": 1843200,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 4,
+        "offset": 0,
+        "val_gain": -0.23199421553437294,
+        "test_gain": -0.03710068970232894,
+        "input_tokens": 4800,
+        "flat_test": 0.5487065167246601,
+        "model_test": 0.585807206426989,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12227,
+    "mode": "fixed",
+    "raw": false,
+    "events": 23400,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 3,
+        "offset": 0,
+        "val_gain": -0.08706617860563093,
+        "test_gain": 0.01751804097209364,
+        "input_tokens": 23400,
+        "flat_test": 0.7920373049927443,
+        "model_test": 0.7745192640206506,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12227,
+    "mode": "variable",
+    "raw": false,
+    "events": 8241,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 2,
+        "offset": [
+          6,
+          7
+        ],
+        "val_gain": -0.306427220665026,
+        "test_gain": -0.1592230977266284,
+        "input_tokens": 8241,
+        "flat_test": 0.4854549381254922,
+        "model_test": 0.6446780358521206,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12227,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.13919907973675105,
+        "test_gain": 0.018495626280901956,
+        "input_tokens": 24000,
+        "flat_test": 3.0257283102296766,
+        "model_test": 3.0072326839487746,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12227,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12227,
+    "mode": "fixed",
+    "raw": true,
+    "events": 5400,
+    "bits": 2073600,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 3,
+        "offset": 0,
+        "val_gain": -0.11286026852625575,
+        "test_gain": 0.02366113257466773,
+        "input_tokens": 5400,
+        "flat_test": 0.7941489450265828,
+        "model_test": 0.7704878124519151,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12228,
+    "mode": "fixed",
+    "raw": false,
+    "events": 23400,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 6,
+        "offset": 0,
+        "val_gain": 0.01662114448198515,
+        "test_gain": 0.24468223317686633,
+        "input_tokens": 23400,
+        "flat_test": 0.7906711807168404,
+        "model_test": 0.5459889475399741,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12228,
+    "mode": "variable",
+    "raw": false,
+    "events": 20966,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          1
+        ],
+        "val_gain": -0.3516260491842484,
+        "test_gain": -0.05529432713311211,
+        "input_tokens": 20966,
+        "flat_test": 0.4794209027102617,
+        "model_test": 0.5347152298433738,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12228,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.13539946147453197,
+        "test_gain": 0.01919979138664063,
+        "input_tokens": 24000,
+        "flat_test": 3.0233416186377657,
+        "model_test": 3.004141827251125,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12228,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12228,
+    "mode": "fixed",
+    "raw": true,
+    "events": 5400,
+    "bits": 2073600,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 6,
+        "offset": 0,
+        "val_gain": -0.0499464618785157,
+        "test_gain": 0.2532280545819573,
+        "input_tokens": 5400,
+        "flat_test": 0.8037072375071813,
+        "model_test": 0.550479182925224,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12229,
+    "mode": "fixed",
+    "raw": false,
+    "events": 23400,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 3,
+        "offset": 0,
+        "val_gain": -0.056969611884156945,
+        "test_gain": 0.055303760851636685,
+        "input_tokens": 23400,
+        "flat_test": 0.7966687794578441,
+        "model_test": 0.7413650186062074,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12229,
+    "mode": "variable",
+    "raw": false,
+    "events": 25516,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 2,
+        "offset": [
+          6,
+          5
+        ],
+        "val_gain": -0.4362358706719459,
+        "test_gain": -0.2753887098601038,
+        "input_tokens": 25516,
+        "flat_test": 0.577936431430499,
+        "model_test": 0.8533251412906028,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12229,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.13887767827987885,
+        "test_gain": 0.01008752287325887,
+        "input_tokens": 24000,
+        "flat_test": 3.0180233499924394,
+        "model_test": 3.0079358271191805,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12229,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12230,
+    "mode": "fixed",
+    "raw": false,
+    "events": 39000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 5,
+        "offset": 0,
+        "val_gain": -0.10387597530154091,
+        "test_gain": 0.07725519795770497,
+        "input_tokens": 39000,
+        "flat_test": 0.5419200779781826,
+        "model_test": 0.4646648800204777,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12230,
+    "mode": "variable",
+    "raw": false,
+    "events": 30565,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          7
+        ],
+        "val_gain": -0.1839843183379215,
+        "test_gain": 0.08539656721920558,
+        "input_tokens": 30565,
+        "flat_test": 0.5254089827037719,
+        "model_test": 0.4400124154845663,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12230,
+    "mode": "iid",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "fixed",
+        "scale": 2,
+        "offset": 1,
+        "val_gain": -0.14223223645498706,
+        "test_gain": 0.020686382899718136,
+        "input_tokens": 24000,
+        "flat_test": 3.02665527074559,
+        "model_test": 3.0059688878458717,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  },
+  {
+    "seed": 12230,
+    "mode": "periodic",
+    "raw": false,
+    "events": 24000,
+    "bits": 0,
+    "levels": [
+      {
+        "level": 1,
+        "kind": "variable",
+        "scale": 1,
+        "offset": [
+          2
+        ],
+        "val_gain": -0.14145210611966857,
+        "test_gain": -0.0033960279454099927,
+        "input_tokens": 24000,
+        "flat_test": 7.503613851379276e-07,
+        "model_test": 0.0033967783067951306,
+        "accepted": false
+      }
+    ],
+    "example": null,
+    "raw_event_accuracy": null
+  }
+]

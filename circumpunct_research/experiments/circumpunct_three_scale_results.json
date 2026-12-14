@@ -1,0 +1,161 @@
+{
+  "J": 1.0,
+  "g": 0.4,
+  "seed": 49,
+  "networks": [
+    {
+      "branches": 2,
+      "depth": 2,
+      "wholes": 7,
+      "conservation_error": 2.914335439641036e-15,
+      "max_energy_increase": 0.0,
+      "energy_balance_identity_error": 1.7763568394002505e-15,
+      "operator_error": 4.440892098500626e-16,
+      "initial_energy": 9.254418520641403,
+      "final_energy": 0.05187084330441261
+    },
+    {
+      "branches": 2,
+      "depth": 4,
+      "wholes": 31,
+      "conservation_error": 3.197442310920451e-14,
+      "max_energy_increase": 0.0,
+      "energy_balance_identity_error": 3.552713678800501e-15,
+      "operator_error": 8.881784197001252e-16,
+      "initial_energy": 25.358827513791596,
+      "final_energy": 4.533151497975474
+    },
+    {
+      "branches": 2,
+      "depth": 6,
+      "wholes": 127,
+      "conservation_error": 1.4210854715202004e-14,
+      "max_energy_increase": 0.0,
+      "energy_balance_identity_error": 5.684341886080802e-14,
+      "operator_error": 1.7763568394002505e-15,
+      "initial_energy": 138.48715626272264,
+      "final_energy": 5.291838332955711
+    },
+    {
+      "branches": 3,
+      "depth": 4,
+      "wholes": 121,
+      "conservation_error": 6.750155989720952e-14,
+      "max_energy_increase": 0.0,
+      "energy_balance_identity_error": 1.7053025658242404e-13,
+      "operator_error": 1.7763568394002505e-15,
+      "initial_energy": 98.99648504756502,
+      "final_energy": 4.90853508456467
+    }
+  ],
+  "input_tests": {
+    "parent_field": {
+      "initial_target_rate": 1.0,
+      "initial_target_external_flux": 1.0,
+      "initial_target_self_flux": 0.0,
+      "target_values": {
+        "0.01": 0.009714905694507081,
+        "0.1": 0.07540666562878835,
+        "1.0": 0.12046418531778216,
+        "5.0": 0.07391006046385412
+      }
+    },
+    "self_storage": {
+      "initial_target_rate": 0.4,
+      "initial_target_external_flux": 0.0,
+      "initial_target_self_flux": 0.4,
+      "target_values": {
+        "0.01": 0.0039250706835720255,
+        "0.1": 0.03337193565835392,
+        "1.0": 0.11707112714446928,
+        "5.0": 0.11130304937051337
+      }
+    },
+    "sibling_field": {
+      "initial_target_rate": 0.0,
+      "initial_target_external_flux": 0.0,
+      "initial_target_self_flux": 0.0,
+      "target_values": {
+        "0.01": 4.8492698433466744e-05,
+        "0.1": 0.003700872934244682,
+        "1.0": 0.04413350826270232,
+        "5.0": 0.05158470530974753
+      }
+    },
+    "own_child_field": {
+      "initial_target_rate": 1.0,
+      "initial_target_external_flux": 0.0,
+      "initial_target_self_flux": 0.0,
+      "target_values": {
+        "0.01": 0.009763559893860971,
+        "0.1": 0.07922934801150142,
+        "1.0": 0.17222494984907397,
+        "5.0": 0.100714122900162
+      }
+    }
+  },
+  "frequency_reduction": [
+    {
+      "z": 0.001,
+      "effective_capacity": 1.9975062344139651,
+      "relative_error": 1.2655935618901309e-14,
+      "naive_relative_error": 1.9482841860292228
+    },
+    {
+      "z": 0.01,
+      "effective_capacity": 1.975609756097561,
+      "relative_error": 1.7812168625768926e-15,
+      "naive_relative_error": 1.6779119139159313
+    },
+    {
+      "z": 0.1,
+      "effective_capacity": 1.8,
+      "relative_error": 6.462987374224584e-16,
+      "naive_relative_error": 0.7557449200683624
+    },
+    {
+      "z": 1.0,
+      "effective_capacity": 1.2857142857142858,
+      "relative_error": 4.2841075189698896e-16,
+      "naive_relative_error": 0.2971631318848824
+    },
+    {
+      "z": 10.0,
+      "effective_capacity": 1.0384615384615385,
+      "relative_error": 3.016813261100103e-16,
+      "naive_relative_error": 0.050673638459477394
+    }
+  ],
+  "locality_taylor": [
+    {
+      "order": 0,
+      "sibling": 0.0,
+      "sibling_child": 0.0,
+      "own_child": 0.0
+    },
+    {
+      "order": 1,
+      "sibling": 0.0,
+      "sibling_child": 0.0,
+      "own_child": 1.0
+    },
+    {
+      "order": 2,
+      "sibling": 1.0,
+      "sibling_child": 0.0,
+      "own_child": -6.8
+    },
+    {
+      "order": 3,
+      "sibling": -9.2,
+      "sibling_child": 1.0,
+      "own_child": 40.0
+    },
+    {
+      "order": 4,
+      "sibling": 63.239999999999995,
+      "sibling_child": -12.6,
+      "own_child": -227.60799999999998
+    }
+  ]
+}

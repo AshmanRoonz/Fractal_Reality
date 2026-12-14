@@ -1,0 +1,110 @@
+{
+  "model": {
+    "N": 16,
+    "kr": 0.35,
+    "kb": 0.25,
+    "kx": 0.6,
+    "wb": 1.4,
+    "wx": 1.0,
+    "db": 0.25,
+    "dx": 0.06
+  },
+  "resonance": 1.1159110125509184,
+  "conditions": {
+    "resonant_uniform": {
+      "inner_power": 0.416720792506253,
+      "boundary_power": 0.2190468945212871,
+      "target_power": 0.41672079250625294,
+      "inner_rms": 0.5904150306807243,
+      "target_fraction": 0.9999999999999999
+    },
+    "off_frequency_low": {
+      "inner_power": 0.0004012499770828031,
+      "boundary_power": 0.013394051786025672,
+      "target_power": 0.00040124997708280313,
+      "inner_rms": 0.034073805764020866,
+      "target_fraction": 1.0000000000000002
+    },
+    "off_frequency_high": {
+      "inner_power": 4.235219881968552e-05,
+      "boundary_power": 0.0421972473940447,
+      "target_power": 4.235219881968551e-05,
+      "inner_rms": 0.002554635934717617,
+      "target_fraction": 0.9999999999999999
+    },
+    "same_frequency_alternating": {
+      "inner_power": 0.0001759702700487115,
+      "boundary_power": 0.0375775442594518,
+      "target_power": 3.057805077157803e-34,
+      "inner_rms": 0.012132616500906732,
+      "target_fraction": 1.7376827780689038e-30
+    },
+    "same_frequency_mode2": {
+      "inner_power": 0.021520078226165702,
+      "boundary_power": 0.1556286480652706,
+      "target_power": 1.676396665830042e-33,
+      "inner_rms": 0.13417040873509817,
+      "target_fraction": 7.789919015218797e-32
+    },
+    "same_frequency_opposite_phase": {
+      "inner_power": 0.416720792506253,
+      "boundary_power": 0.2190468945212871,
+      "target_power": 0.41672079250625294,
+      "inner_rms": 0.5904150306807243,
+      "target_fraction": 0.9999999999999999
+    }
+  },
+  "random_phase": {
+    "inner_power": {
+      "mean": 0.06139212143119765,
+      "median": 0.05617389822135982,
+      "min": 0.0118911986019107,
+      "max": 0.18195585460165253
+    },
+    "target_power": {
+      "mean": 0.029882013703889262,
+      "median": 0.022841350377107418,
+      "min": 9.381065746683736e-05,
+      "max": 0.17061223329922842
+    },
+    "target_fraction": {
+      "mean": 0.4454500909052294,
+      "median": 0.4333485928999008,
+      "min": 0.0026076075298376166,
+      "max": 0.9376572887568901
+    }
+  },
+  "phase_cases": {
+    "0": 4.0,
+    "90": 2.0,
+    "180": 0.0,
+    "270": 2.0
+  },
+  "time_domain_checks": [
+    {
+      "tolerance": 1e-07,
+      "measured_powers": [
+        0.4167205604884951,
+        4.235225210431387e-05
+      ],
+      "expected_powers": [
+        0.416720792506253,
+        4.235219881968552e-05
+      ],
+      "max_relative_error": 1.2581313328656861e-06
+    },
+    {
+      "tolerance": 1e-09,
+      "measured_powers": [
+        0.4167205594926464,
+        4.235226371767584e-05
+      ],
+      "expected_powers": [
+        0.416720792506253,
+        4.235219881968552e-05
+      ],
+      "max_relative_error": 1.5323405190526692e-06
+    }
+  ],
+  "max_power_balance_residual": 6.661338147750939e-16
+}

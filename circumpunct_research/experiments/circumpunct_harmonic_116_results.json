@@ -1,0 +1,4097 @@
+{
+  "primary_seeds": [
+    11600,
+    11601,
+    11602,
+    11603,
+    11604,
+    11605,
+    11606,
+    11607,
+    11608,
+    11609,
+    11610,
+    11611,
+    11612,
+    11613,
+    11614,
+    11615
+  ],
+  "replication_seeds": [
+    11616,
+    11617,
+    11618,
+    11619,
+    11620,
+    11621,
+    11622,
+    11623
+  ],
+  "conditions": {
+    "near": {
+      "primary": {
+        "isolated": {
+          "exact": {
+            "single": 1.0,
+            "pair": 0.9249999999999999,
+            "joint_association": 0.5572916666666667,
+            "partner_share_offtarget": 0.3828218913931862,
+            "partner_share_total": 0.02502619063867832,
+            "target_share": 0.9339475346767585
+          },
+          "jitter": {
+            "single": 0.8885416666666668,
+            "pair": 0.6947916666666667,
+            "joint_association": 0.47291666666666665,
+            "partner_share_offtarget": 0.3898915029511978,
+            "partner_share_total": 0.0826362199455149,
+            "target_share": 0.7936133524376846
+          }
+        },
+        "uniform": {
+          "exact": {
+            "single": 0.90625,
+            "pair": 0.5614583333333334,
+            "joint_association": 0.47395833333333337,
+            "partner_share_offtarget": 0.3951208720255669,
+            "partner_share_total": 0.10426800324200024,
+            "target_share": 0.7461857722665393
+          },
+          "jitter": {
+            "single": 0.7947916666666667,
+            "pair": 0.48333333333333334,
+            "joint_association": 0.42812500000000003,
+            "partner_share_offtarget": 0.40175178617103696,
+            "partner_share_total": 0.13328615317889397,
+            "target_share": 0.6858631524029417
+          }
+        },
+        "shuffled": {
+          "exact": {
+            "single": 0.8958333333333333,
+            "pair": 0.5562499999999999,
+            "joint_association": 0.453125,
+            "partner_share_offtarget": 0.3910813761407906,
+            "partner_share_total": 0.10330382955919687,
+            "target_share": 0.744606010226889
+          },
+          "jitter": {
+            "single": 0.7875,
+            "pair": 0.4822916666666667,
+            "joint_association": 0.41250000000000003,
+            "partner_share_offtarget": 0.40326803195776545,
+            "partner_share_total": 0.13178213612886652,
+            "target_share": 0.6855913439119949
+          }
+        },
+        "learned": {
+          "exact": {
+            "single": 0.8385416666666666,
+            "pair": 0.4979166666666667,
+            "joint_association": 0.515625,
+            "partner_share_offtarget": 0.4478627155337789,
+            "partner_share_total": 0.12512975598909953,
+            "target_share": 0.714535994469662
+          },
+          "jitter": {
+            "single": 0.7614583333333332,
+            "pair": 0.44895833333333335,
+            "joint_association": 0.4760416666666667,
+            "partner_share_offtarget": 0.46144730096788833,
+            "partner_share_total": 0.14763802209615426,
+            "target_share": 0.6646078970214946
+          }
+        }
+      },
+      "replication": {
+        "isolated": {
+          "exact": {
+            "single": 1.0,
+            "pair": 0.90625,
+            "joint_association": 0.5520833333333334,
+            "partner_share_offtarget": 0.3952852589702595,
+            "partner_share_total": 0.024996577587702157,
+            "target_share": 0.9401242224661779
+          },
+          "jitter": {
+            "single": 0.90625,
+            "pair": 0.7312500000000001,
+            "joint_association": 0.5083333333333333,
+            "partner_share_offtarget": 0.4090426020204866,
+            "partner_share_total": 0.08367700865823469,
+            "target_share": 0.8060456096106645
+          }
+        },
+        "uniform": {
+          "exact": {
+            "single": 0.90625,
+            "pair": 0.5666666666666667,
+            "joint_association": 0.46875,
+            "partner_share_offtarget": 0.411431214917493,
+            "partner_share_total": 0.10784880311211228,
+            "target_share": 0.7576315784544744
+          },
+          "jitter": {
+            "single": 0.8104166666666667,
+            "pair": 0.5145833333333334,
+            "joint_association": 0.4354166666666667,
+            "partner_share_offtarget": 0.4230671107149889,
+            "partner_share_total": 0.14084752178025145,
+            "target_share": 0.6992965146115793
+          }
+        },
+        "shuffled": {
+          "exact": {
+            "single": 0.9166666666666666,
+            "pair": 0.5520833333333333,
+            "joint_association": 0.46875,
+            "partner_share_offtarget": 0.40952638751895504,
+            "partner_share_total": 0.10703717176687827,
+            "target_share": 0.7616384663957498
+          },
+          "jitter": {
+            "single": 0.825,
+            "pair": 0.5,
+            "joint_association": 0.43124999999999997,
+            "partner_share_offtarget": 0.42191278982096625,
+            "partner_share_total": 0.14121412502941896,
+            "target_share": 0.7014736063733273
+          }
+        },
+        "learned": {
+          "exact": {
+            "single": 0.8645833333333334,
+            "pair": 0.525,
+            "joint_association": 0.53125,
+            "partner_share_offtarget": 0.4825546945924614,
+            "partner_share_total": 0.13927438549463833,
+            "target_share": 0.7225559674273794
+          },
+          "jitter": {
+            "single": 0.78125,
+            "pair": 0.43333333333333335,
+            "joint_association": 0.53125,
+            "partner_share_offtarget": 0.5069833381195059,
+            "partner_share_total": 0.16585792216852996,
+            "target_share": 0.6727451367085793
+          }
+        }
+      },
+      "learned_edge_accuracy": 1.0,
+      "per_seed": [
+        {
+          "seed": 11600,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.47857148332337957,
+                "partner_share_total": 0.026086549919667638,
+                "target_share": 0.9450967749377486
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.463549705798823,
+                "partner_share_total": 0.11299175875094052,
+                "target_share": 0.7830510990537296
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4879441818198914,
+                "partner_share_total": 0.12588242973614158,
+                "target_share": 0.7732281659873629
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.4643245653415547,
+                "partner_share_total": 0.17865001640548409,
+                "target_share": 0.6885774395945367
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.48218037194213736,
+                "partner_share_total": 0.12604788283899873,
+                "target_share": 0.7725964201247827
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.46350267755623326,
+                "partner_share_total": 0.17890941524023832,
+                "target_share": 0.6885897083614142
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.5331951422613058,
+                "partner_share_total": 0.19111653818712587,
+                "target_share": 0.7042644773633197
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.45,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.5247684072073576,
+                "partner_share_total": 0.2153754002724114,
+                "target_share": 0.6470866731797061
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11601,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.2846286265997817,
+                "partner_share_total": 0.02255228325102779,
+                "target_share": 0.9326730558744404
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.31666666666666665,
+                "partner_share_offtarget": 0.29134839839611143,
+                "partner_share_total": 0.07312354158422772,
+                "target_share": 0.7870676230297177
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3037821401185557,
+                "partner_share_total": 0.09965340373893236,
+                "target_share": 0.7301068194884117
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.45,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.3045806238091845,
+                "partner_share_total": 0.12879556216727714,
+                "target_share": 0.6692641883543461
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.30056559539955097,
+                "partner_share_total": 0.09667892333580004,
+                "target_share": 0.7347159071258254
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.26666666666666666,
+                "partner_share_offtarget": 0.30278485584548887,
+                "partner_share_total": 0.12647807292405389,
+                "target_share": 0.6723393088692963
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3677505068997415,
+                "partner_share_total": 0.09882057182887659,
+                "target_share": 0.722838926684139
+              },
+              "jitter": {
+                "single": 0.7333333333333333,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.41906820282587554,
+                "partner_share_total": 0.13402997509903078,
+                "target_share": 0.6539103832385197
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11602,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.3354595810196129,
+                "partner_share_total": 0.012241605908412998,
+                "target_share": 0.9732523887108901
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.85,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.3754846599624147,
+                "partner_share_total": 0.07788327919516935,
+                "target_share": 0.8271050669001264
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.34664527994239347,
+                "partner_share_total": 0.06714493181369288,
+                "target_share": 0.8443822720299716
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.55,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.39009518792514286,
+                "partner_share_total": 0.11292511411009297,
+                "target_share": 0.7238787608913014
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3399364121850009,
+                "partner_share_total": 0.06573149662508679,
+                "target_share": 0.8266115961662304
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.5,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.38135431784482926,
+                "partner_share_total": 0.11070219856461823,
+                "target_share": 0.7089340787404994
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.55,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.38895556790246744,
+                "partner_share_total": 0.10693425104725743,
+                "target_share": 0.7825178227579758
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.4078785708764736,
+                "partner_share_total": 0.14661142977480274,
+                "target_share": 0.6677686399290361
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11603,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8166666666666667,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.46332021573362236,
+                "partner_share_total": 0.02072871140876883,
+                "target_share": 0.9372451879607191
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.65,
+                "joint_association": 0.6,
+                "partner_share_offtarget": 0.4427151006834004,
+                "partner_share_total": 0.05972486868483933,
+                "target_share": 0.8355334488991477
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.48330850941881337,
+                "partner_share_total": 0.10590930563329412,
+                "target_share": 0.7506716866753516
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.45613741273149966,
+                "partner_share_total": 0.11422534830588868,
+                "target_share": 0.7148347076263389
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.46824579787480963,
+                "partner_share_total": 0.10145871695350869,
+                "target_share": 0.7623130247223334
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5666666666666667,
+                "partner_share_offtarget": 0.4443612781826918,
+                "partner_share_total": 0.11218263019849244,
+                "target_share": 0.7225230690664666
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.2833333333333333,
+                "joint_association": 0.75,
+                "partner_share_offtarget": 0.555138850926915,
+                "partner_share_total": 0.13835016682206144,
+                "target_share": 0.7168206116746231
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.4904482493373953,
+                "partner_share_total": 0.12949293484450497,
+                "target_share": 0.7094826789930548
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11604,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.85,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.2891905461181207,
+                "partner_share_total": 0.022990870398054895,
+                "target_share": 0.9353799459414406
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.3115269276827925,
+                "partner_share_total": 0.07433043613731759,
+                "target_share": 0.7496401318041603
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.45,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.32440788282457267,
+                "partner_share_total": 0.10686183007959135,
+                "target_share": 0.7184987402641385
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.35,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.34194419033597373,
+                "partner_share_total": 0.10784421970055583,
+                "target_share": 0.6609049612295277
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3577168268099076,
+                "partner_share_total": 0.1343419097550526,
+                "target_share": 0.7041420498554907
+              },
+              "jitter": {
+                "single": 0.7333333333333333,
+                "pair": 0.4,
+                "joint_association": 0.4,
+                "partner_share_offtarget": 0.3785651713333459,
+                "partner_share_total": 0.1348569125348863,
+                "target_share": 0.6440396371407378
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.35,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.43221713546297275,
+                "partner_share_total": 0.15533176344277125,
+                "target_share": 0.6761255909307889
+              },
+              "jitter": {
+                "single": 0.6666666666666666,
+                "pair": 0.3333333333333333,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.41442220418729053,
+                "partner_share_total": 0.150056673660744,
+                "target_share": 0.6149011281991154
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11605,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.95,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.31365605629051235,
+                "partner_share_total": 0.011955001844908225,
+                "target_share": 0.9661560289866613
+              },
+              "jitter": {
+                "single": 0.95,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.34203253079944107,
+                "partner_share_total": 0.05887289417952525,
+                "target_share": 0.8433833918493399
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.8,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3358043669724922,
+                "partner_share_total": 0.059667202942750866,
+                "target_share": 0.8217415736496158
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.5166666666666667,
+                "partner_share_offtarget": 0.36650651899045233,
+                "partner_share_total": 0.08837327087271116,
+                "target_share": 0.7584384943129915
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3041836789146269,
+                "partner_share_total": 0.056726342357240576,
+                "target_share": 0.8092500424632619
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.3395550594776007,
+                "partner_share_total": 0.08377973302324629,
+                "target_share": 0.7575610520852736
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.44723134750122556,
+                "partner_share_total": 0.10061554045423675,
+                "target_share": 0.7870014118567156
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.46818386057144107,
+                "partner_share_total": 0.11516929610265837,
+                "target_share": 0.734639098084041
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11606,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.39708141740563535,
+                "partner_share_total": 0.027842387027918192,
+                "target_share": 0.9327986829048659
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.4473018928127787,
+                "partner_share_total": 0.16447503797237575,
+                "target_share": 0.7017287111417562
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.39784507334037617,
+                "partner_share_total": 0.11813752545309096,
+                "target_share": 0.72626893152659
+              },
+              "jitter": {
+                "single": 0.6333333333333333,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.45211055772222014,
+                "partner_share_total": 0.2194207172067021,
+                "target_share": 0.583179788580561
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7833333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4041339000329216,
+                "partner_share_total": 0.08685848890603469,
+                "target_share": 0.7565291073005495
+              },
+              "jitter": {
+                "single": 0.65,
+                "pair": 0.5,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.4699711535376706,
+                "partner_share_total": 0.19892828210602406,
+                "target_share": 0.6025119061797982
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.43835185805809923,
+                "partner_share_total": 0.10810932203316766,
+                "target_share": 0.7180377070385557
+              },
+              "jitter": {
+                "single": 0.6333333333333333,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.4805861393689618,
+                "partner_share_total": 0.19992502385698935,
+                "target_share": 0.5867952861414982
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11607,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9333333333333333,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.34821296889843284,
+                "partner_share_total": 0.02821386909727642,
+                "target_share": 0.9172899578425994
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.35,
+                "partner_share_offtarget": 0.33266459289162725,
+                "partner_share_total": 0.06436158241845776,
+                "target_share": 0.7869040307731177
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.36388244545922777,
+                "partner_share_total": 0.11081003265768441,
+                "target_share": 0.6883126997341122
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.34996578410692725,
+                "partner_share_total": 0.1186725490316606,
+                "target_share": 0.6633708822596008
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4252313876678604,
+                "partner_share_total": 0.12141732770014453,
+                "target_share": 0.6873276687757255
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.4164538545000584,
+                "partner_share_total": 0.13161517687118826,
+                "target_share": 0.6624242289975608
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.38413994071323915,
+                "partner_share_total": 0.1312380271313015,
+                "target_share": 0.640795118132117
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.3333333333333333,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.3988053237480774,
+                "partner_share_total": 0.14085997188675517,
+                "target_share": 0.6296516942723355
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11608,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8833333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.3920201405784867,
+                "partner_share_total": 0.03163379552701304,
+                "target_share": 0.9236655721380956
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.5166666666666667,
+                "partner_share_offtarget": 0.4146010874324729,
+                "partner_share_total": 0.08401463013516652,
+                "target_share": 0.778400061685134
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.40070103079101277,
+                "partner_share_total": 0.09250246485037049,
+                "target_share": 0.7369852562765773
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.45,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.41535929202189253,
+                "partner_share_total": 0.10888234990601432,
+                "target_share": 0.6977349954751723
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.38613226126170613,
+                "partner_share_total": 0.10033770264402303,
+                "target_share": 0.7184887248028057
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.3994033399046572,
+                "partner_share_total": 0.11700788992427665,
+                "target_share": 0.6834131051663944
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.43683098033117923,
+                "partner_share_total": 0.1254284343164608,
+                "target_share": 0.7081031649028081
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.45519414225304705,
+                "partner_share_total": 0.12422010930658749,
+                "target_share": 0.6862428564566465
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11609,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9666666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.31196282698485633,
+                "partner_share_total": 0.027372183270007896,
+                "target_share": 0.9178286850235955
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.65,
+                "joint_association": 0.31666666666666665,
+                "partner_share_offtarget": 0.32710712354526866,
+                "partner_share_total": 0.08407169536499491,
+                "target_share": 0.7754894718445591
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.33425003472256115,
+                "partner_share_total": 0.11917241245110438,
+                "target_share": 0.6946875404065292
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.3540946132120624,
+                "partner_share_total": 0.13919600566632687,
+                "target_share": 0.6631984347111527
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.3417555570514697,
+                "partner_share_total": 0.10240056821560975,
+                "target_share": 0.7071429054856053
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.45,
+                "joint_association": 0.35,
+                "partner_share_offtarget": 0.36430593213203655,
+                "partner_share_total": 0.11896136433464283,
+                "target_share": 0.6649220912471429
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3760998397098771,
+                "partner_share_total": 0.12898932015713868,
+                "target_share": 0.6728403131195788
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.41821681998194354,
+                "partner_share_total": 0.14427357475411723,
+                "target_share": 0.6479207537979914
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11610,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9,
+                "joint_association": 0.75,
+                "partner_share_offtarget": 0.5001446969165649,
+                "partner_share_total": 0.03713287614964764,
+                "target_share": 0.9077686094985642
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.6166666666666667,
+                "partner_share_offtarget": 0.49687047907865595,
+                "partner_share_total": 0.0808092118716257,
+                "target_share": 0.7972620527976175
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.4966454418450869,
+                "partner_share_total": 0.13709508496903006,
+                "target_share": 0.6967161375894614
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.49786331949623447,
+                "partner_share_total": 0.16327580977795147,
+                "target_share": 0.653056570955563
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.5,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.43119754348250827,
+                "partner_share_total": 0.12396286518768826,
+                "target_share": 0.6947290893141468
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.4,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.44584973707482844,
+                "partner_share_total": 0.14399919123921942,
+                "target_share": 0.6557728943069865
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4890065741155432,
+                "partner_share_total": 0.11416458104532738,
+                "target_share": 0.7071534042469113
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.45,
+                "joint_association": 0.5666666666666667,
+                "partner_share_offtarget": 0.5007688166602549,
+                "partner_share_total": 0.1436535059952843,
+                "target_share": 0.6540573630603768
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11611,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.37727496236033636,
+                "partner_share_total": 0.025417560960684003,
+                "target_share": 0.9523099186296758
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.4,
+                "partner_share_offtarget": 0.3795789903153523,
+                "partner_share_total": 0.0929099027050519,
+                "target_share": 0.8332730066535714
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.3840599264598709,
+                "partner_share_total": 0.10504315328388829,
+                "target_share": 0.7879498252823891
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.38333634384483906,
+                "partner_share_total": 0.1457198780257715,
+                "target_share": 0.7184755564263965
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.32750743220671885,
+                "partner_share_total": 0.09239219720136752,
+                "target_share": 0.7953620464438477
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.31666666666666665,
+                "partner_share_offtarget": 0.3587015956144205,
+                "partner_share_total": 0.13318296961904105,
+                "target_share": 0.7293176903451444
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4652243296161147,
+                "partner_share_total": 0.08801623441370245,
+                "target_share": 0.7858673156121273
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.47350103326307574,
+                "partner_share_total": 0.14322211877688393,
+                "target_share": 0.7085401862808143
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11612,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9833333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.39234912938588284,
+                "partner_share_total": 0.0261387762162802,
+                "target_share": 0.9551230740494538
+              },
+              "jitter": {
+                "single": 0.95,
+                "pair": 0.8,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.396238627405169,
+                "partner_share_total": 0.04955495234748027,
+                "target_share": 0.8607984155397183
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.38993320566531736,
+                "partner_share_total": 0.10758879562064212,
+                "target_share": 0.7939518739753699
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.4038673613703266,
+                "partner_share_total": 0.09552752076569981,
+                "target_share": 0.7774891759733117
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.65,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.38369245937373303,
+                "partner_share_total": 0.11176940783347962,
+                "target_share": 0.7938293491225864
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.38333333333333336,
+                "partner_share_offtarget": 0.38921910141425087,
+                "partner_share_total": 0.09756479540976011,
+                "target_share": 0.7762785994296346
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.65,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4448183165257381,
+                "partner_share_total": 0.0916669916107691,
+                "target_share": 0.7903829322730473
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.510169483529553,
+                "partner_share_total": 0.09508386322353621,
+                "target_share": 0.7780661653594547
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11613,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.85,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.42165822457941915,
+                "partner_share_total": 0.019523862711739524,
+                "target_share": 0.9105987568689798
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.7,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.42494763154788884,
+                "partner_share_total": 0.09004977778478698,
+                "target_share": 0.7590433609607137
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.43097675453556084,
+                "partner_share_total": 0.078051578426718,
+                "target_share": 0.7311738723183405
+              },
+              "jitter": {
+                "single": 0.6833333333333333,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.433881567994903,
+                "partner_share_total": 0.15314788304463503,
+                "target_share": 0.6261588635944141
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4296793586483255,
+                "partner_share_total": 0.09044886798592951,
+                "target_share": 0.7163278284580464
+              },
+              "jitter": {
+                "single": 0.6666666666666666,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.47736911312319713,
+                "partner_share_total": 0.16178097766512822,
+                "target_share": 0.6214283793505786
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4488124538453377,
+                "partner_share_total": 0.10993509005971189,
+                "target_share": 0.6797613763806244
+              },
+              "jitter": {
+                "single": 0.65,
+                "pair": 0.4,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.4798380247606499,
+                "partner_share_total": 0.1831518614767048,
+                "target_share": 0.5891066243560247
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11614,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.75,
+                "partner_share_offtarget": 0.4899583099362622,
+                "partner_share_total": 0.02873303407206374,
+                "target_share": 0.9154088545801486
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.65,
+                "partner_share_offtarget": 0.4909992726513945,
+                "partner_share_total": 0.07614244607227127,
+                "target_share": 0.8096641898356186
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4903895716033532,
+                "partner_share_total": 0.10900685787835303,
+                "target_share": 0.7216067569279148
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.45,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.49226620581833364,
+                "partner_share_total": 0.13288857720362188,
+                "target_share": 0.6924075077550829
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4715626909561949,
+                "partner_share_total": 0.10297048375198102,
+                "target_share": 0.7184173974224135
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.46602599919733023,
+                "partner_share_total": 0.12528771730558894,
+                "target_share": 0.6961964118216307
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.35,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.512292006661944,
+                "partner_share_total": 0.16888124397542578,
+                "target_share": 0.6585280216686404
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.5166666666666667,
+                "partner_share_offtarget": 0.5176447405368519,
+                "partner_share_total": 0.17338486156948826,
+                "target_share": 0.6533303870027071
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11615,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.32966107616007306,
+                "partner_share_total": 0.03185568245538209,
+                "target_share": 0.9205650608802581
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.65,
+                "joint_association": 0.2833333333333333,
+                "partner_share_offtarget": 0.3012970262155739,
+                "partner_share_total": 0.07886350392400748,
+                "target_share": 0.7694695762349261
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.75,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3513581068899839,
+                "partner_share_total": 0.12576104233671884,
+                "target_share": 0.7226902041324917
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.5,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.3216950340150444,
+                "partner_share_total": 0.12503362867190984,
+                "target_share": 0.6828401107067691
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.6,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.40358074444517755,
+                "partner_share_total": 0.1393180916552045,
+                "target_share": 0.7159130060465735
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.31666666666666665,
+                "partner_share_offtarget": 0.3548653245856076,
+                "partner_share_total": 0.13327685110145907,
+                "target_share": 0.6832093414833603
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.4457385980087615,
+                "partner_share_total": 0.14447801930025833,
+                "target_share": 0.6815377168726187
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.4236627963779643,
+                "partner_share_total": 0.12369775293796896,
+                "target_share": 0.6722264339925925
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11616,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.42938276916389756,
+                "partner_share_total": 0.02039327517802318,
+                "target_share": 0.9542044317532685
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.85,
+                "joint_association": 0.5666666666666667,
+                "partner_share_offtarget": 0.46126395503508155,
+                "partner_share_total": 0.1095385919082596,
+                "target_share": 0.8014505577205175
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.435313777126687,
+                "partner_share_total": 0.11688509504116802,
+                "target_share": 0.7696417005339466
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.46463244827017997,
+                "partner_share_total": 0.1715535710361077,
+                "target_share": 0.7101058069406625
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.4219397757728223,
+                "partner_share_total": 0.11589900275323087,
+                "target_share": 0.7702544036930423
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.65,
+                "joint_association": 0.43333333333333335,
+                "partner_share_offtarget": 0.4690857404822637,
+                "partner_share_total": 0.17155226389626124,
+                "target_share": 0.7104599545894609
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.47745311118672146,
+                "partner_share_total": 0.12905625597210238,
+                "target_share": 0.7574250285635151
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.47729447083664045,
+                "partner_share_total": 0.16653881038606297,
+                "target_share": 0.7172721259455389
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11617,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.85,
+                "joint_association": 0.75,
+                "partner_share_offtarget": 0.5005466047691416,
+                "partner_share_total": 0.02928825624644157,
+                "target_share": 0.924055061303643
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.6833333333333333,
+                "partner_share_offtarget": 0.5081128871729736,
+                "partner_share_total": 0.08993608810404256,
+                "target_share": 0.8005271930329608
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.5153769029678231,
+                "partner_share_total": 0.1384729240107573,
+                "target_share": 0.7131297869230541
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.5141717864667732,
+                "partner_share_total": 0.16116811100279302,
+                "target_share": 0.7057443675440305
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.5088630899152559,
+                "partner_share_total": 0.14332459496283204,
+                "target_share": 0.7270486325736292
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.5035549652822755,
+                "partner_share_total": 0.1682792725577742,
+                "target_share": 0.7076586696140948
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.6666666666666666,
+                "partner_share_offtarget": 0.5885020761944268,
+                "partner_share_total": 0.17641622671325363,
+                "target_share": 0.6840458121271186
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.35,
+                "joint_association": 0.65,
+                "partner_share_offtarget": 0.5935640684528761,
+                "partner_share_total": 0.18017480190582422,
+                "target_share": 0.6907578899745513
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11618,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4003373106065163,
+                "partner_share_total": 0.024383344992424075,
+                "target_share": 0.946324965327297
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.4008067980557507,
+                "partner_share_total": 0.08136522487978795,
+                "target_share": 0.7983579073692153
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.400776588557485,
+                "partner_share_total": 0.08893694115096676,
+                "target_share": 0.7733930793772565
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.55,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.40356479086977093,
+                "partner_share_total": 0.12673025674113708,
+                "target_share": 0.6890345685044148
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.403353346124663,
+                "partner_share_total": 0.09021883707782787,
+                "target_share": 0.7692916526015389
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.43138337700433227,
+                "partner_share_total": 0.13180027414084014,
+                "target_share": 0.6847769094846209
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.39072954431930285,
+                "partner_share_total": 0.07793093801916774,
+                "target_share": 0.7820686617408236
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.55,
+                "joint_association": 0.5166666666666667,
+                "partner_share_offtarget": 0.45024637543994184,
+                "partner_share_total": 0.11237203530800585,
+                "target_share": 0.7030782400751469
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11619,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9333333333333333,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.34465489150450124,
+                "partner_share_total": 0.010657924627169683,
+                "target_share": 0.9677841542232991
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.35869970892838765,
+                "partner_share_total": 0.046301799819095144,
+                "target_share": 0.863561240702202
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.37370283571630325,
+                "partner_share_total": 0.05542058358110791,
+                "target_share": 0.8256380579280137
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.5,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.3878583497380313,
+                "partner_share_total": 0.07374878306623293,
+                "target_share": 0.7854533653647774
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3595379075901993,
+                "partner_share_total": 0.0533801088080895,
+                "target_share": 0.8174873872058356
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.36409909043581473,
+                "partner_share_total": 0.07128782360480802,
+                "target_share": 0.7776279763761109
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.75,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.419048339326001,
+                "partner_share_total": 0.07342588660482567,
+                "target_share": 0.8076209396964489
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.5,
+                "joint_association": 0.6833333333333333,
+                "partner_share_offtarget": 0.49280289150249945,
+                "partner_share_total": 0.09372762328139467,
+                "target_share": 0.7673613900742121
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11620,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7833333333333333,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.34806904403346917,
+                "partner_share_total": 0.03313713520539977,
+                "target_share": 0.915858232510125
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.37280049380978775,
+                "partner_share_total": 0.09046328856675069,
+                "target_share": 0.7881490710826746
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.39032032587670346,
+                "partner_share_total": 0.12846105430890317,
+                "target_share": 0.6960108257414395
+              },
+              "jitter": {
+                "single": 0.7,
+                "pair": 0.36666666666666664,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.4074389214160197,
+                "partner_share_total": 0.1830425467370178,
+                "target_share": 0.6225609082238719
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.36666666666666664,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.3916363571473827,
+                "partner_share_total": 0.1265295533952258,
+                "target_share": 0.704065101155051
+              },
+              "jitter": {
+                "single": 0.8166666666666667,
+                "pair": 0.3,
+                "joint_association": 0.4,
+                "partner_share_offtarget": 0.41174788862097583,
+                "partner_share_total": 0.17484937692253558,
+                "target_share": 0.6358991335181243
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.21666666666666667,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.539003232797263,
+                "partner_share_total": 0.22514881221397604,
+                "target_share": 0.5937860804482327
+              },
+              "jitter": {
+                "single": 0.65,
+                "pair": 0.26666666666666666,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.567182094905975,
+                "partner_share_total": 0.2699679803459782,
+                "target_share": 0.5363254700730612
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11621,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4060057938993182,
+                "partner_share_total": 0.015462863925612675,
+                "target_share": 0.9687079300218001
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.7833333333333333,
+                "joint_association": 0.55,
+                "partner_share_offtarget": 0.42542918423043286,
+                "partner_share_total": 0.08995724343378497,
+                "target_share": 0.8184695004420792
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.4140168514786613,
+                "partner_share_total": 0.09359041594280836,
+                "target_share": 0.8255987698136399
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.42817925149621705,
+                "partner_share_total": 0.15555731966332598,
+                "target_share": 0.6977303477334623
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.5833333333333334,
+                "partner_share_offtarget": 0.44891956175346553,
+                "partner_share_total": 0.10895251011141373,
+                "target_share": 0.8097050975720018
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.4639029558180828,
+                "partner_share_total": 0.17063368040482546,
+                "target_share": 0.6845249040281118
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.46934256983372824,
+                "partner_share_total": 0.11929624554563398,
+                "target_share": 0.786919824731
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.5,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.46759091322224733,
+                "partner_share_total": 0.17019081546397125,
+                "target_share": 0.6767740013574685
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11622,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.4519529376435879,
+                "partner_share_total": 0.05413382458183134,
+                "target_share": 0.8751694474044055
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.6,
+                "joint_association": 0.4666666666666667,
+                "partner_share_offtarget": 0.4381235457685867,
+                "partner_share_total": 0.10146031724910452,
+                "target_share": 0.7660155051644255
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.6666666666666666,
+                "pair": 0.35,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.46061135117375884,
+                "partner_share_total": 0.17269143834410147,
+                "target_share": 0.6250125908380365
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4,
+                "joint_association": 0.48333333333333334,
+                "partner_share_offtarget": 0.4522282983581633,
+                "partner_share_total": 0.14230827028670262,
+                "target_share": 0.6727594097046204
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.3333333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.44826179200040744,
+                "partner_share_total": 0.1590370709246489,
+                "target_share": 0.6432595401224297
+              },
+              "jitter": {
+                "single": 0.8166666666666667,
+                "pair": 0.4,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.42259606436156594,
+                "partner_share_total": 0.13535127695003313,
+                "target_share": 0.6842137240072297
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.3333333333333333,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.5117532636152773,
+                "partner_share_total": 0.16902792278902604,
+                "target_share": 0.6197842342888235
+              },
+              "jitter": {
+                "single": 0.6833333333333333,
+                "pair": 0.35,
+                "joint_association": 0.5,
+                "partner_share_offtarget": 0.5307364561797541,
+                "partner_share_total": 0.15867342467861104,
+                "target_share": 0.6455256555386526
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11623,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9666666666666667,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.2813327201416442,
+                "partner_share_total": 0.012515995944714982,
+                "target_share": 0.9688895571855843
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.3071042431628919,
+                "partner_share_total": 0.06039351530505198,
+                "target_share": 0.8118339013712418
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.75,
+                "joint_association": 0.3333333333333333,
+                "partner_share_offtarget": 0.30133108644252204,
+                "partner_share_total": 0.06833197251708528,
+                "target_share": 0.8326278164804081
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.36666666666666664,
+                "partner_share_offtarget": 0.32646303910475577,
+                "partner_share_total": 0.11267131570869426,
+                "target_share": 0.7109833428767944
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7833333333333333,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.293699269847444,
+                "partner_share_total": 0.05895569610175742,
+                "target_share": 0.8519959162424703
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.7,
+                "joint_association": 0.31666666666666665,
+                "partner_share_offtarget": 0.3089322365624192,
+                "partner_share_total": 0.10595903175827394,
+                "target_share": 0.7266275793688654
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.4166666666666667,
+                "partner_share_offtarget": 0.46460541946697054,
+                "partner_share_total": 0.14389279609912126,
+                "target_share": 0.748797157823072
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.4,
+                "joint_association": 0.45,
+                "partner_share_offtarget": 0.4764494344161134,
+                "partner_share_total": 0.1752178859783914,
+                "target_share": 0.6448663206300027
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        }
+      ]
+    },
+    "random": {
+      "primary": {
+        "isolated": {
+          "exact": {
+            "single": 1.0,
+            "pair": 0.9281250000000001,
+            "joint_association": 0.09374999999999999,
+            "partner_share_offtarget": 0.0998212102917267,
+            "partner_share_total": 0.00629825527685171,
+            "target_share": 0.9339475346767585
+          },
+          "jitter": {
+            "single": 0.903125,
+            "pair": 0.6885416666666667,
+            "joint_association": 0.09895833333333333,
+            "partner_share_offtarget": 0.10291687427177759,
+            "partner_share_total": 0.01943226729256923,
+            "target_share": 0.8014861224078116
+          }
+        },
+        "uniform": {
+          "exact": {
+            "single": 0.90625,
+            "pair": 0.5864583333333333,
+            "joint_association": 0.07291666666666666,
+            "partner_share_offtarget": 0.10042239518220507,
+            "partner_share_total": 0.025841580624673843,
+            "target_share": 0.7461857722665393
+          },
+          "jitter": {
+            "single": 0.8041666666666667,
+            "pair": 0.48333333333333334,
+            "joint_association": 0.08333333333333333,
+            "partner_share_offtarget": 0.10286837189910139,
+            "partner_share_total": 0.027780352588441637,
+            "target_share": 0.7008374429548418
+          }
+        },
+        "shuffled": {
+          "exact": {
+            "single": 0.9010416666666666,
+            "pair": 0.5822916666666667,
+            "joint_association": 0.078125,
+            "partner_share_offtarget": 0.0988848361555412,
+            "partner_share_total": 0.024895597157672224,
+            "target_share": 0.7457885963229732
+          },
+          "jitter": {
+            "single": 0.8010416666666667,
+            "pair": 0.484375,
+            "joint_association": 0.08229166666666667,
+            "partner_share_offtarget": 0.1005547982179372,
+            "partner_share_total": 0.027270630970570146,
+            "target_share": 0.6997521783194253
+          }
+        },
+        "learned": {
+          "exact": {
+            "single": 0.8802083333333333,
+            "pair": 0.5625,
+            "joint_association": 0.09895833333333331,
+            "partner_share_offtarget": 0.13628705660397505,
+            "partner_share_total": 0.035791477249643405,
+            "target_share": 0.7402980654694425
+          },
+          "jitter": {
+            "single": 0.7895833333333333,
+            "pair": 0.4770833333333333,
+            "joint_association": 0.11562499999999999,
+            "partner_share_offtarget": 0.1423967456384731,
+            "partner_share_total": 0.0362057944076746,
+            "target_share": 0.6947905576878319
+          }
+        }
+      },
+      "replication": {
+        "isolated": {
+          "exact": {
+            "single": 1.0,
+            "pair": 0.9145833333333333,
+            "joint_association": 0.08333333333333333,
+            "partner_share_offtarget": 0.07981612820330274,
+            "partner_share_total": 0.0027161765049369966,
+            "target_share": 0.9401242224661779
+          },
+          "jitter": {
+            "single": 0.925,
+            "pair": 0.7437499999999999,
+            "joint_association": 0.07916666666666666,
+            "partner_share_offtarget": 0.08966152898152208,
+            "partner_share_total": 0.020840806581138453,
+            "target_share": 0.8143118162393359
+          }
+        },
+        "uniform": {
+          "exact": {
+            "single": 0.90625,
+            "pair": 0.5562499999999999,
+            "joint_association": 0.07291666666666666,
+            "partner_share_offtarget": 0.08244637448554189,
+            "partner_share_total": 0.015299125901202809,
+            "target_share": 0.7576315784544744
+          },
+          "jitter": {
+            "single": 0.83125,
+            "pair": 0.5375000000000001,
+            "joint_association": 0.07291666666666667,
+            "partner_share_offtarget": 0.09029386154942604,
+            "partner_share_total": 0.030714757093806336,
+            "target_share": 0.7063923325149076
+          }
+        },
+        "shuffled": {
+          "exact": {
+            "single": 0.875,
+            "pair": 0.5125,
+            "joint_association": 0.07291666666666666,
+            "partner_share_offtarget": 0.08279697319881182,
+            "partner_share_total": 0.017075054934291668,
+            "target_share": 0.7484679640763083
+          },
+          "jitter": {
+            "single": 0.8125,
+            "pair": 0.5249999999999999,
+            "joint_association": 0.06874999999999999,
+            "partner_share_offtarget": 0.09124267472069421,
+            "partner_share_total": 0.03139780931285524,
+            "target_share": 0.6981442906818284
+          }
+        },
+        "learned": {
+          "exact": {
+            "single": 0.8854166666666666,
+            "pair": 0.5541666666666667,
+            "joint_association": 0.125,
+            "partner_share_offtarget": 0.11637564433705894,
+            "partner_share_total": 0.02714029000583882,
+            "target_share": 0.7502820296227722
+          },
+          "jitter": {
+            "single": 0.8208333333333333,
+            "pair": 0.5395833333333333,
+            "joint_association": 0.11041666666666666,
+            "partner_share_offtarget": 0.1339035687529886,
+            "partner_share_total": 0.041329411678251875,
+            "target_share": 0.701329005161144
+          }
+        }
+      },
+      "learned_edge_accuracy": 1.0,
+      "per_seed": [
+        {
+          "seed": 11600,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.2267381127907945,
+                "partner_share_total": 0.006520369847975279,
+                "target_share": 0.9450967749377486
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.23333333333333334,
+                "partner_share_offtarget": 0.19684511078254815,
+                "partner_share_total": 0.02443873856132969,
+                "target_share": 0.7892790864275255
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.24010332581595079,
+                "partner_share_total": 0.05347306509519132,
+                "target_share": 0.7732281659873629
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.23333333333333334,
+                "partner_share_offtarget": 0.2119229556653764,
+                "partner_share_total": 0.0543158004196127,
+                "target_share": 0.6908016538064375
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.23663992517723706,
+                "partner_share_total": 0.048868820232263195,
+                "target_share": 0.779578467612484
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.6,
+                "joint_association": 0.23333333333333334,
+                "partner_share_offtarget": 0.2057167689170812,
+                "partner_share_total": 0.05166625277141963,
+                "target_share": 0.694285700549348
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.3052185345108313,
+                "partner_share_total": 0.1048486523826067,
+                "target_share": 0.7427339312145342
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.2,
+                "partner_share_offtarget": 0.2659117444443095,
+                "partner_share_total": 0.08618542754847111,
+                "target_share": 0.6713104691135686
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11601,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.03601169639809728,
+                "partner_share_total": 0.003369419631759913,
+                "target_share": 0.9326730558744404
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.03388227240876945,
+                "partner_share_total": 0.008290948730265498,
+                "target_share": 0.7856545996289896
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.0324572620782626,
+                "partner_share_total": 0.010470559963889316,
+                "target_share": 0.7301068194884117
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.45,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.029635468032656865,
+                "partner_share_total": 0.01192116244750695,
+                "target_share": 0.6697635850411161
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.040923000004633316,
+                "partner_share_total": 0.01319403161400519,
+                "target_share": 0.7195330932482418
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.03975962543847377,
+                "partner_share_total": 0.014557521468016676,
+                "target_share": 0.6640035347496792
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.051173931504585116,
+                "partner_share_total": 0.011847934401009967,
+                "target_share": 0.7367536171010509
+              },
+              "jitter": {
+                "single": 0.7333333333333333,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.04733247194256099,
+                "partner_share_total": 0.011683433306104819,
+                "target_share": 0.6765399136034707
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11602,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.08930764532135353,
+                "partner_share_total": 0.001445844052455247,
+                "target_share": 0.9732523887108901
+              },
+              "jitter": {
+                "single": 0.95,
+                "pair": 0.85,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.08910244813099363,
+                "partner_share_total": 0.00874691594366426,
+                "target_share": 0.8661857205466416
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.087095775953293,
+                "partner_share_total": 0.006581335541319444,
+                "target_share": 0.8443822720299716
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.55,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.08697483172870304,
+                "partner_share_total": 0.011083934407589388,
+                "target_share": 0.7551349289293671
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.75,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.07455221315839801,
+                "partner_share_total": 0.004995951726682595,
+                "target_share": 0.8404466808211235
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.08108109435509708,
+                "partner_share_total": 0.00963798975849428,
+                "target_share": 0.749593521574173
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.75,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.11901264340708145,
+                "partner_share_total": 0.011174508350601768,
+                "target_share": 0.8521341783596793
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.10295018289572556,
+                "partner_share_total": 0.013508038452327172,
+                "target_share": 0.7618085243682752
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11603,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.85,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.08060106281590752,
+                "partner_share_total": 0.009941428793780776,
+                "target_share": 0.9372451879607191
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.0733826388481411,
+                "partner_share_total": 0.017218106534543434,
+                "target_share": 0.8073162418991902
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.31666666666666665,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.0803200474941876,
+                "partner_share_total": 0.035617756094756585,
+                "target_share": 0.7506716866753516
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.07371375377012418,
+                "partner_share_total": 0.02738061259909093,
+                "target_share": 0.6889290938365014
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.07663490076062986,
+                "partner_share_total": 0.03205639435558744,
+                "target_share": 0.7617800539125106
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.07500399385195743,
+                "partner_share_total": 0.025250473424288482,
+                "target_share": 0.6929744520954731
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.10138256363232623,
+                "partner_share_total": 0.03570850419799993,
+                "target_share": 0.7583474671520238
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.09967480747669924,
+                "partner_share_total": 0.03221693739885902,
+                "target_share": 0.6841730160394034
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11604,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.95,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11796310239874871,
+                "partner_share_total": 0.0062340154832411215,
+                "target_share": 0.9353799459414406
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.12421650709273471,
+                "partner_share_total": 0.018324255403244113,
+                "target_share": 0.7745616757365756
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.55,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.1280337401440183,
+                "partner_share_total": 0.03261812825699347,
+                "target_share": 0.7184987402641385
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.45,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.12584367527458326,
+                "partner_share_total": 0.030683950206383943,
+                "target_share": 0.7051300013581187
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.12357675427821485,
+                "partner_share_total": 0.02952164272477862,
+                "target_share": 0.7313146647402023
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.11756458256192923,
+                "partner_share_total": 0.02976145934586195,
+                "target_share": 0.7122709013322116
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.18275526827026906,
+                "partner_share_total": 0.060339602160067174,
+                "target_share": 0.7004124389744656
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.17522970870925292,
+                "partner_share_total": 0.04883877142912781,
+                "target_share": 0.6950727075664482
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11605,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.95,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.06311095341551351,
+                "partner_share_total": 0.0010841487272582892,
+                "target_share": 0.9661560289866613
+              },
+              "jitter": {
+                "single": 0.9666666666666667,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.03333333333333333,
+                "partner_share_offtarget": 0.05739561858113328,
+                "partner_share_total": 0.0031580150683210937,
+                "target_share": 0.8369383580554357
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.75,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.06253150819361,
+                "partner_share_total": 0.006082795919302858,
+                "target_share": 0.8217415736496158
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.55,
+                "joint_association": 0.016666666666666666,
+                "partner_share_offtarget": 0.06000092037121432,
+                "partner_share_total": 0.005217133654851282,
+                "target_share": 0.7461172937525826
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05277970342100288,
+                "partner_share_total": 0.006327279716494063,
+                "target_share": 0.8090026955503755
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.04586737606680444,
+                "partner_share_total": 0.005423140460015043,
+                "target_share": 0.7343693403612529
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11928123773558413,
+                "partner_share_total": 0.014566674752315613,
+                "target_share": 0.8137135599932154
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.55,
+                "joint_association": 0.13333333333333333,
+                "partner_share_offtarget": 0.12680648231212877,
+                "partner_share_total": 0.011054330598651749,
+                "target_share": 0.7435030502492707
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11606,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.04603496292737585,
+                "partner_share_total": 0.006409575822022852,
+                "target_share": 0.9327986829048659
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.75,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.04975518423512275,
+                "partner_share_total": 0.01992900632200438,
+                "target_share": 0.7590265639636367
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.0488685860114091,
+                "partner_share_total": 0.02183926437834858,
+                "target_share": 0.72626893152659
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.55,
+                "joint_association": 0.016666666666666666,
+                "partner_share_offtarget": 0.05130883418036329,
+                "partner_share_total": 0.027576109105362196,
+                "target_share": 0.6698500068268559
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.04703332710617104,
+                "partner_share_total": 0.021809446467150738,
+                "target_share": 0.7276316349853185
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.016666666666666666,
+                "partner_share_offtarget": 0.049687304626399184,
+                "partner_share_total": 0.027528878874539222,
+                "target_share": 0.6717153342701092
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.06538017680659289,
+                "partner_share_total": 0.033609969186785355,
+                "target_share": 0.7132003213994602
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.5,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.06843886792564038,
+                "partner_share_total": 0.03681065000222443,
+                "target_share": 0.656065244557814
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11607,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9666666666666667,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1287653040425586,
+                "partner_share_total": 0.008845965153064583,
+                "target_share": 0.9172899578425994
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.14261481713028376,
+                "partner_share_total": 0.023932493631758422,
+                "target_share": 0.8100773753793521
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.55,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.125721636478974,
+                "partner_share_total": 0.03576826696521545,
+                "target_share": 0.6883126997341122
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.13591082508440186,
+                "partner_share_total": 0.0456993452993774,
+                "target_share": 0.7064247288863172
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11808217127158314,
+                "partner_share_total": 0.028521448248004,
+                "target_share": 0.7126397738156036
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.45,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.12894157292751812,
+                "partner_share_total": 0.03905343672780279,
+                "target_share": 0.7292413881795489
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11694939507144024,
+                "partner_share_total": 0.033235264809491766,
+                "target_share": 0.681799206627591
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.13333333333333333,
+                "partner_share_offtarget": 0.15079213333176128,
+                "partner_share_total": 0.0386376873363152,
+                "target_share": 0.7053925831912031
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11608,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8833333333333333,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.2151523986856006,
+                "partner_share_total": 0.019893432116593283,
+                "target_share": 0.9236655721380956
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.21666666666666667,
+                "partner_share_offtarget": 0.23535036490637695,
+                "partner_share_total": 0.060467537190313864,
+                "target_share": 0.7961422087446007
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.21654774536006485,
+                "partner_share_total": 0.08132208597202126,
+                "target_share": 0.7369852562765773
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.23412909548624247,
+                "partner_share_total": 0.08772607541214486,
+                "target_share": 0.727482031650175
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.21920947225323875,
+                "partner_share_total": 0.08064764479731004,
+                "target_share": 0.7040843491579974
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.23140658901072525,
+                "partner_share_total": 0.0889419760326841,
+                "target_share": 0.6961332866222825
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.2566560793249328,
+                "partner_share_total": 0.09939128679265309,
+                "target_share": 0.7291084880868606
+              },
+              "jitter": {
+                "single": 0.8166666666666667,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.26666666666666666,
+                "partner_share_offtarget": 0.3126039502166503,
+                "partner_share_total": 0.11246532144090164,
+                "target_share": 0.7077765786457489
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11609,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09007153036454128,
+                "partner_share_total": 0.01474172969249367,
+                "target_share": 0.9178286850235955
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.03333333333333333,
+                "partner_share_offtarget": 0.0864737343016766,
+                "partner_share_total": 0.023391737176456852,
+                "target_share": 0.8166630551727561
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.09143753274176665,
+                "partner_share_total": 0.046868883889763735,
+                "target_share": 0.6946875404065292
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.45,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.08825756909907106,
+                "partner_share_total": 0.030253006033711803,
+                "target_share": 0.7145522836042079
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.08638285183873261,
+                "partner_share_total": 0.044473613719131014,
+                "target_share": 0.696738530331672
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.08295128645088189,
+                "partner_share_total": 0.029294829833117885,
+                "target_share": 0.7150041303792679
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09640635767576097,
+                "partner_share_total": 0.027970547323921027,
+                "target_share": 0.7152497794046433
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.10544701533923453,
+                "partner_share_total": 0.02197183852957908,
+                "target_share": 0.7232199743313815
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11610,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9333333333333333,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.11189901439138811,
+                "partner_share_total": 0.002539303290724783,
+                "target_share": 0.9077686094985642
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.12214151782335807,
+                "partner_share_total": 0.01480166375849199,
+                "target_share": 0.7661923572436127
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1060257143213002,
+                "partner_share_total": 0.01043794151339736,
+                "target_share": 0.6967161375894614
+              },
+              "jitter": {
+                "single": 0.6666666666666666,
+                "pair": 0.3,
+                "joint_association": 0.15,
+                "partner_share_offtarget": 0.11705630219490913,
+                "partner_share_total": 0.019434910868258812,
+                "target_share": 0.6476523759573026
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1136448772844905,
+                "partner_share_total": 0.010919183971646713,
+                "target_share": 0.6966486601091612
+              },
+              "jitter": {
+                "single": 0.6666666666666666,
+                "pair": 0.2833333333333333,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1261987421599767,
+                "partner_share_total": 0.019751459820476616,
+                "target_share": 0.6459067058773625
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1494003617598337,
+                "partner_share_total": 0.02078620551179878,
+                "target_share": 0.6767732657207061
+              },
+              "jitter": {
+                "single": 0.65,
+                "pair": 0.31666666666666665,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.16566556426878198,
+                "partner_share_total": 0.02841043215599416,
+                "target_share": 0.6347557567722267
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11611,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09453956953766533,
+                "partner_share_total": 0.002712671099929867,
+                "target_share": 0.9523099186296758
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.85,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.09312019205252545,
+                "partner_share_total": 0.009232095399670416,
+                "target_share": 0.8308429938093689
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.08777691424017084,
+                "partner_share_total": 0.015351292605667555,
+                "target_share": 0.7879498252823891
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.09135769136786005,
+                "partner_share_total": 0.014559853463980716,
+                "target_share": 0.7153951141996139
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09092990812307455,
+                "partner_share_total": 0.013859096913686787,
+                "target_share": 0.7863435970276359
+              },
+              "jitter": {
+                "single": 0.8166666666666667,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.08612597491804849,
+                "partner_share_total": 0.013015756193736315,
+                "target_share": 0.7181956183706841
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.11029443913786793,
+                "partner_share_total": 0.02416206271639043,
+                "target_share": 0.7677758154817732
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.55,
+                "joint_association": 0.13333333333333333,
+                "partner_share_offtarget": 0.12615048728556327,
+                "partner_share_total": 0.024268557888691967,
+                "target_share": 0.6967486964905183
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11612,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.07270208611825259,
+                "partner_share_total": 0.002007733562465406,
+                "target_share": 0.9551230740494538
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.7666666666666667,
+                "joint_association": 0.03333333333333333,
+                "partner_share_offtarget": 0.07866851620972118,
+                "partner_share_total": 0.0210465865785694,
+                "target_share": 0.8424626367770647
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.06993259656565831,
+                "partner_share_total": 0.009129618874404603,
+                "target_share": 0.7939518739753699
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.08180645238676285,
+                "partner_share_total": 0.011389064909720593,
+                "target_share": 0.7499304998819886
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.07161734325104586,
+                "partner_share_total": 0.009694290418764236,
+                "target_share": 0.7909792321321395
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.07998918493635432,
+                "partner_share_total": 0.011466219659208651,
+                "target_share": 0.7500260624686828
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.12585436071838144,
+                "partner_share_total": 0.015474339742947964,
+                "target_share": 0.7861239247179576
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.2,
+                "partner_share_offtarget": 0.14997990780571463,
+                "partner_share_total": 0.026243291752519837,
+                "target_share": 0.7348016651980287
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11613,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8833333333333333,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.0699404511747441,
+                "partner_share_total": 0.0017915219250094208,
+                "target_share": 0.9105987568689798
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.06338323042464179,
+                "partner_share_total": 0.008839723890368042,
+                "target_share": 0.7505743326153521
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.07773874634014645,
+                "partner_share_total": 0.010073426674107195,
+                "target_share": 0.7311738723183405
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.0648687887265741,
+                "partner_share_total": 0.008961944150459058,
+                "target_share": 0.656884196576455
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.55,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.07726238889242013,
+                "partner_share_total": 0.009417994390462415,
+                "target_share": 0.7201018554221873
+              },
+              "jitter": {
+                "single": 0.7166666666666667,
+                "pair": 0.45,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.06497040177427124,
+                "partner_share_total": 0.00917379025713554,
+                "target_share": 0.647960132442616
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09921180218685981,
+                "partner_share_total": 0.027429953389155503,
+                "target_share": 0.719096372094887
+              },
+              "jitter": {
+                "single": 0.7,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.03333333333333333,
+                "partner_share_offtarget": 0.07466628108682698,
+                "partner_share_total": 0.015091206501909643,
+                "target_share": 0.6562425959690349
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11614,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8333333333333334,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.10116449756645934,
+                "partner_share_total": 0.011448999438466686,
+                "target_share": 0.9154088545801486
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.10392027989986241,
+                "partner_share_total": 0.02313802553941645,
+                "target_share": 0.8223911762899568
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.10481464229032073,
+                "partner_share_total": 0.03118337950553614,
+                "target_share": 0.7216067569279148
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.10276893132761035,
+                "partner_share_total": 0.03269969827234712,
+                "target_share": 0.6865111822636595
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.10944031368312497,
+                "partner_share_total": 0.03727307627679233,
+                "target_share": 0.7097998379168994
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.4,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.10817503220229517,
+                "partner_share_total": 0.037054078874467024,
+                "target_share": 0.6785782364212716
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.15385558261244647,
+                "partner_share_total": 0.03648632690811628,
+                "target_share": 0.7304871324032505
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.45,
+                "joint_association": 0.1,
+                "partner_share_offtarget": 0.15047555905676216,
+                "partner_share_total": 0.03895700736616494,
+                "target_share": 0.6901321406957498
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11615,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05313697671862642,
+                "partner_share_total": 0.0017859257923861925,
+                "target_share": 0.9205650608802581
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.65,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09641755552055227,
+                "partner_share_total": 0.02596042695268976,
+                "target_share": 0.7694695762349261
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7666666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.04735254888614759,
+                "partner_share_total": 0.006647488744866607,
+                "target_share": 0.7226902041324917
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.5,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09033785568916898,
+                "partner_share_total": 0.02558304016466837,
+                "target_share": 0.6828401107067691
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.6,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.043448227984661705,
+                "partner_share_total": 0.006749638949996219,
+                "target_share": 0.745994414384018
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.55,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.08543724128918166,
+                "partner_share_total": 0.02475283202785811,
+                "target_share": 0.6957765074168419
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.12776017130880726,
+                "partner_share_total": 0.015631803368433103,
+                "target_share": 0.7210595487789822
+              },
+              "jitter": {
+                "single": 0.75,
+                "pair": 0.5,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.15622276611795685,
+                "partner_share_total": 0.032949778814951,
+                "target_share": 0.6791060062131684
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11616,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.08284675566274086,
+                "partner_share_total": 0.002020795191466537,
+                "target_share": 0.9542044317532685
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.85,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.10194973441975971,
+                "partner_share_total": 0.02483879073870048,
+                "target_share": 0.7641504531031366
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.07590193460061748,
+                "partner_share_total": 0.010556411919803282,
+                "target_share": 0.7696417005339466
+              },
+              "jitter": {
+                "single": 0.8,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09513097002211847,
+                "partner_share_total": 0.03436032732436127,
+                "target_share": 0.6753481220244842
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6666666666666666,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.0855333248637331,
+                "partner_share_total": 0.01460413766478346,
+                "target_share": 0.7732661214297544
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.65,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.11023760700886172,
+                "partner_share_total": 0.036461588022570574,
+                "target_share": 0.6757203741061759
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1360072155463741,
+                "partner_share_total": 0.023672793777195143,
+                "target_share": 0.7597069483183506
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.6,
+                "joint_association": 0.13333333333333333,
+                "partner_share_offtarget": 0.14264801783125813,
+                "partner_share_total": 0.04757303694380247,
+                "target_share": 0.6650135698449088
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11617,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.055040895133500564,
+                "partner_share_total": 0.001693493910913464,
+                "target_share": 0.924055061303643
+              },
+              "jitter": {
+                "single": 0.95,
+                "pair": 0.6,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.07277999612840699,
+                "partner_share_total": 0.027868488948328198,
+                "target_share": 0.8278644455488559
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.05514032706999896,
+                "partner_share_total": 0.007197152346471097,
+                "target_share": 0.7131297869230541
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.07419234921054432,
+                "partner_share_total": 0.0322034946143108,
+                "target_share": 0.7189335435504964
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.06116372844166185,
+                "partner_share_total": 0.007329392956098998,
+                "target_share": 0.7152879690700298
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.07440421379047,
+                "partner_share_total": 0.03267905864983454,
+                "target_share": 0.7173271282090845
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.049096835882222196,
+                "partner_share_total": 0.008822484951266479,
+                "target_share": 0.711069118704948
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11012644030679393,
+                "partner_share_total": 0.03080929319001842,
+                "target_share": 0.7309573980876695
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11618,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.9166666666666666,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.16543025024937427,
+                "partner_share_total": 0.005988664793097524,
+                "target_share": 0.946324965327297
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.13333333333333333,
+                "partner_share_offtarget": 0.15180606484716783,
+                "partner_share_total": 0.02804424654003769,
+                "target_share": 0.8286884318816905
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.1679212892191811,
+                "partner_share_total": 0.030443441339372098,
+                "target_share": 0.7733930793772565
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.5666666666666667,
+                "joint_association": 0.2,
+                "partner_share_offtarget": 0.15159455963949936,
+                "partner_share_total": 0.03700470782287869,
+                "target_share": 0.7372818083365471
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.17728010060690452,
+                "partner_share_total": 0.03283969340043557,
+                "target_share": 0.7872401821871892
+              },
+              "jitter": {
+                "single": 0.9166666666666666,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.15857383882747053,
+                "partner_share_total": 0.03887493797309042,
+                "target_share": 0.7509154624632348
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.15541174690984905,
+                "partner_share_total": 0.035519965239989244,
+                "target_share": 0.7690175197043421
+              },
+              "jitter": {
+                "single": 0.8833333333333333,
+                "pair": 0.55,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.18559081119461793,
+                "partner_share_total": 0.04497323618219024,
+                "target_share": 0.7343925728139705
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11619,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.056546887789591015,
+                "partner_share_total": 0.0016131920920042112,
+                "target_share": 0.9677841542232991
+              },
+              "jitter": {
+                "single": 0.9833333333333333,
+                "pair": 0.8333333333333334,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.08309761560536286,
+                "partner_share_total": 0.023592549495071287,
+                "target_share": 0.8648568381284811
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.06491168918352283,
+                "partner_share_total": 0.010283497068272003,
+                "target_share": 0.8256380579280137
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.65,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.08564668961483245,
+                "partner_share_total": 0.035178919876325716,
+                "target_share": 0.7678014810029371
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.06328449953830048,
+                "partner_share_total": 0.009638315695364079,
+                "target_share": 0.8282938521185649
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.65,
+                "joint_association": 0.05,
+                "partner_share_offtarget": 0.08212281895441711,
+                "partner_share_total": 0.03364093767325559,
+                "target_share": 0.768958151239599
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.09846340427211464,
+                "partner_share_total": 0.027496078273186352,
+                "target_share": 0.8170901492584463
+              },
+              "jitter": {
+                "single": 0.9,
+                "pair": 0.6333333333333333,
+                "joint_association": 0.06666666666666667,
+                "partner_share_offtarget": 0.1122008502168091,
+                "partner_share_total": 0.0488495607847319,
+                "target_share": 0.7568712937532848
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11620,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.15471968078397202,
+                "partner_share_total": 0.007557955652519765,
+                "target_share": 0.915858232510125
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.16676974443905068,
+                "partner_share_total": 0.025458045464009243,
+                "target_share": 0.8060459605773798
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.45,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.17978664074272283,
+                "partner_share_total": 0.04973319671102689,
+                "target_share": 0.6960108257414395
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.18447780874187758,
+                "partner_share_total": 0.05935719563573732,
+                "target_share": 0.6694747479147961
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.4,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.1773460673476394,
+                "partner_share_total": 0.057561124306066955,
+                "target_share": 0.6863347970216597
+              },
+              "jitter": {
+                "single": 0.8666666666666667,
+                "pair": 0.4166666666666667,
+                "joint_association": 0.18333333333333332,
+                "partner_share_offtarget": 0.18442158022754535,
+                "partner_share_total": 0.06137116404991057,
+                "target_share": 0.6710414741731943
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.4,
+                "joint_association": 0.25,
+                "partner_share_offtarget": 0.2520025118331897,
+                "partner_share_total": 0.09066682202058282,
+                "target_share": 0.6757711190116401
+              },
+              "jitter": {
+                "single": 0.7833333333333333,
+                "pair": 0.36666666666666664,
+                "joint_association": 0.21666666666666667,
+                "partner_share_offtarget": 0.267196457122765,
+                "partner_share_total": 0.09825721373692593,
+                "target_share": 0.6476116504781682
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11621,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05579154102056691,
+                "partner_share_total": 0.0010959439609190898,
+                "target_share": 0.9687079300218001
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.7333333333333333,
+                "joint_association": 0.03333333333333333,
+                "partner_share_offtarget": 0.07755388485532436,
+                "partner_share_total": 0.0303204983603967,
+                "target_share": 0.8222198627903361
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05419579788416153,
+                "partner_share_total": 0.005313003383352044,
+                "target_share": 0.8255987698136399
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.5833333333333334,
+                "joint_association": 0.016666666666666666,
+                "partner_share_offtarget": 0.07554935583826689,
+                "partner_share_total": 0.03777724505122936,
+                "target_share": 0.699279501513438
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.8333333333333334,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.03872705534476002,
+                "partner_share_total": 0.005361512934971618,
+                "target_share": 0.7917786908567235
+              },
+              "jitter": {
+                "single": 0.7,
+                "pair": 0.48333333333333334,
+                "joint_association": 0.016666666666666666,
+                "partner_share_offtarget": 0.06685477016178254,
+                "partner_share_total": 0.037862429539204046,
+                "target_share": 0.6721099576118105
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.7,
+                "joint_association": 0.16666666666666666,
+                "partner_share_offtarget": 0.10453824227285406,
+                "partner_share_total": 0.010923962924876488,
+                "target_share": 0.8246951687143209
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.6166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11422511699545233,
+                "partner_share_total": 0.04312921461158544,
+                "target_share": 0.6988463842843934
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11622,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.011701056801175185,
+                "partner_share_total": 0.0004599912942898239,
+                "target_share": 0.8751694474044055
+              },
+              "jitter": {
+                "single": 0.8333333333333334,
+                "pair": 0.65,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.011706656290396824,
+                "partner_share_total": 0.0011729748677054644,
+                "target_share": 0.7660155051644255
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 0.6666666666666666,
+                "pair": 0.35,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.00996397690456695,
+                "partner_share_total": 0.0017320309852198383,
+                "target_share": 0.6250125908380365
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.43333333333333335,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.010340309096929122,
+                "partner_share_total": 0.0013322523139388748,
+                "target_share": 0.6727594097046204
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.75,
+                "pair": 0.38333333333333336,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.01138809590164777,
+                "partner_share_total": 0.001999762105408109,
+                "target_share": 0.6221701288662842
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.45,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.011790944845745681,
+                "partner_share_total": 0.0015924461638317472,
+                "target_share": 0.6721587511405359
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 0.6666666666666666,
+                "pair": 0.35,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.01571960049118543,
+                "partner_share_total": 0.0026819494515189293,
+                "target_share": 0.6203569847844844
+              },
+              "jitter": {
+                "single": 0.7666666666666667,
+                "pair": 0.45,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.024224282238589436,
+                "partner_share_total": 0.0020521763790290054,
+                "target_share": 0.6713628364675672
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        },
+        {
+          "seed": 11623,
+          "metrics": {
+            "isolated": {
+              "exact": {
+                "single": 1.0,
+                "pair": 1.0,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05645195818550104,
+                "partner_share_total": 0.0012993751442855574,
+                "target_share": 0.9688895571855843
+              },
+              "jitter": {
+                "single": 0.9333333333333333,
+                "pair": 0.8666666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05162853526670729,
+                "partner_share_total": 0.005430858234858568,
+                "target_share": 0.8346530327203812
+              }
+            },
+            "uniform": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.7833333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.05174934027956342,
+                "partner_share_total": 0.007134273456105225,
+                "target_share": 0.8326278164804081
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.6833333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.04541885023133999,
+                "partner_share_total": 0.008503914111668632,
+                "target_share": 0.7102600460719412
+              }
+            },
+            "shuffled": {
+              "exact": {
+                "single": 0.9166666666666666,
+                "pair": 0.5166666666666667,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.04765291354584748,
+                "partner_share_total": 0.007266500411204557,
+                "target_share": 0.783371971060261
+              },
+              "jitter": {
+                "single": 0.7333333333333333,
+                "pair": 0.5333333333333333,
+                "joint_association": 0.0,
+                "partner_share_offtarget": 0.041535623949260754,
+                "partner_share_total": 0.008699912431144438,
+                "target_share": 0.6569230265109917
+              }
+            },
+            "learned": {
+              "exact": {
+                "single": 1.0,
+                "pair": 0.8166666666666667,
+                "joint_association": 0.08333333333333333,
+                "partner_share_offtarget": 0.11976559748868223,
+                "partner_share_total": 0.01733826340809509,
+                "target_share": 0.8245492284856453
+              },
+              "jitter": {
+                "single": 0.85,
+                "pair": 0.7,
+                "joint_association": 0.11666666666666667,
+                "partner_share_offtarget": 0.1150165741176227,
+                "partner_share_total": 0.01499156159773159,
+                "target_share": 0.7055763355591907
+              }
+            }
+          },
+          "learned_edge_accuracy": 1.0
+        }
+      ]
+    }
+  },
+  "time_domain_check": {
+    "target": 0,
+    "frequency": 1.909090909090909,
+    "relative_branch_kinetic_error": 0.0001811283998784115,
+    "energy_balance_relative_error": 7.360389443896006e-08,
+    "input_work": 2.3965337041170636,
+    "damping_loss": 2.3204641021138643,
+    "stored_energy": 0.07606942560898546,
+    "time": 724.0623068273619,
+    "reciprocity_error": 0.0
+  },
+  "queries_per_configuration": {
+    "single": 120,
+    "two_tone": 120
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "profiles": [
+    {
+      "outer": 20,
+      "mass": 145.83192977155372,
+      "inertia_line": 58.599681162238355,
+      "inertia_interface": 44.262584795948364,
+      "inertia": 102.86226595818673,
+      "inertia_tail": 3.907331744559052,
+      "inertia_corrected": 106.76959770274578,
+      "mass_corrected": 145.84658226559583
+    },
+    {
+      "outer": 40,
+      "mass": 145.84475067254294,
+      "inertia_line": 60.55335776179403,
+      "inertia_interface": 44.26258503040828,
+      "inertia": 104.81594279220232,
+      "inertia_tail": 1.953678112625391,
+      "inertia_corrected": 106.76962090482772,
+      "mass_corrected": 145.84658224577353
+    },
+    {
+      "outer": 80,
+      "mass": 145.84635329935233,
+      "inertia_line": 61.5301970943109,
+      "inertia_interface": 44.26258503157523,
+      "inertia": 105.79278212588613,
+      "inertia_tail": 0.9768394545565637,
+      "inertia_corrected": 106.7696215804427,
+      "mass_corrected": 145.8465822460995
+    }
+  ],
+  "rotors": [
+    {
+      "j": 0.0,
+      "energy": 0.0,
+      "degeneracy": 1,
+      "casimir_error": 0.0,
+      "rotation_2pi_error": 0.0,
+      "rotation_4pi_error": 0.0,
+      "FR_odd_allowed": false
+    },
+    {
+      "j": 0.5,
+      "energy": 0.003512234982658118,
+      "degeneracy": 4,
+      "casimir_error": 0.0,
+      "rotation_2pi_error": 1.7178993828008385e-16,
+      "rotation_4pi_error": 3.435798765601677e-16,
+      "FR_odd_allowed": true
+    },
+    {
+      "j": 1.0,
+      "energy": 0.009365959953754981,
+      "degeneracy": 9,
+      "casimir_error": 4.440892098500626e-16,
+      "rotation_2pi_error": 1.4590850462610943e-15,
+      "rotation_4pi_error": 2.9181700925221897e-15,
+      "FR_odd_allowed": false
+    },
+    {
+      "j": 1.5,
+      "energy": 0.01756117491329059,
+      "degeneracy": 16,
+      "casimir_error": 0.0,
+      "rotation_2pi_error": 9.664619142210697e-16,
+      "rotation_4pi_error": 1.9329238284421397e-15,
+      "FR_odd_allowed": true
+    },
+    {
+      "j": 2.0,
+      "energy": 0.028097879861264944,
+      "degeneracy": 25,
+      "casimir_error": 1.2560739669470201e-15,
+      "rotation_2pi_error": 1.9098022760406854e-15,
+      "rotation_4pi_error": 3.819604552081371e-15,
+      "FR_odd_allowed": false
+    },
+    {
+      "j": 2.5,
+      "energy": 0.04097607479767804,
+      "degeneracy": 36,
+      "casimir_error": 0.0,
+      "rotation_2pi_error": 1.7634508075569303e-15,
+      "rotation_4pi_error": 3.52690161511386e-15,
+      "FR_odd_allowed": true
+    },
+    {
+      "j": 3.0,
+      "energy": 0.05619575972252989,
+      "degeneracy": 49,
+      "casimir_error": 1.7763568394002505e-15,
+      "rotation_2pi_error": 3.143931212669435e-15,
+      "rotation_4pi_error": 6.287862425338867e-15,
+      "FR_odd_allowed": false
+    },
+    {
+      "j": 3.5,
+      "energy": 0.07375693463582048,
+      "degeneracy": 64,
+      "casimir_error": 0.0,
+      "rotation_2pi_error": 3.851787682262691e-15,
+      "rotation_4pi_error": 7.703575364525378e-15,
+      "FR_odd_allowed": true
+    },
+    {
+      "j": 4.0,
+      "energy": 0.09365959953754982,
+      "degeneracy": 81,
+      "casimir_error": 3.552713678800501e-15,
+      "rotation_2pi_error": 2.2825196703525474e-15,
+      "rotation_4pi_error": 4.565039340705093e-15,
+      "FR_odd_allowed": false
+    }
+  ],
+  "composition": {
+    "casimir_eigenvalues": [
+      0.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "singlet_reduced_purity": 0.4999999999999998,
+    "singlet_total_purity": 0.9999999999999996,
+    "two_pi_error": 1.4240733844318597e-15
+  },
+  "delta_gap": 0.014048939930632472,
+  "rest_energy": 145.8465822460995
+}

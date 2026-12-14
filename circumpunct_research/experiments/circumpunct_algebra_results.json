@@ -1,0 +1,316 @@
+{
+  "trials": [
+    {
+      "gauge_covariance": 4.870723306400034e-15,
+      "spectrum_error": 8.881784197001252e-15,
+      "density_error": 5.828670879282072e-15,
+      "norm_error": 1.1102230246251565e-15,
+      "continuity_error": 1.9081958235744878e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 5.61863637519055e-16,
+      "mean_curved_loop_cost": 0.655177748584771
+    },
+    {
+      "gauge_covariance": 5.194402748079397e-15,
+      "spectrum_error": 6.439293542825908e-15,
+      "density_error": 4.107825191113079e-15,
+      "norm_error": 1.6653345369377348e-15,
+      "continuity_error": 2.220446049250313e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 7.881492946825986e-16,
+      "mean_curved_loop_cost": 0.9390673669036618
+    },
+    {
+      "gauge_covariance": 4.339248494700695e-15,
+      "spectrum_error": 5.329070518200751e-15,
+      "density_error": 3.802513859341161e-15,
+      "norm_error": 6.661338147750939e-16,
+      "continuity_error": 1.249000902703301e-16,
+      "wilson_error": 2.220446049250313e-16,
+      "flat_loop_error": 4.712579083991578e-16,
+      "mean_curved_loop_cost": 0.8190058248743854
+    },
+    {
+      "gauge_covariance": 6.0068726556256756e-15,
+      "spectrum_error": 5.329070518200751e-15,
+      "density_error": 4.191091917959966e-15,
+      "norm_error": 8.881784197001252e-16,
+      "continuity_error": 2.463307335887066e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 8.933680667789974e-16,
+      "mean_curved_loop_cost": 1.020669370995841
+    },
+    {
+      "gauge_covariance": 4.303305137118389e-15,
+      "spectrum_error": 6.050715484207103e-15,
+      "density_error": 3.6914915568786455e-15,
+      "norm_error": 4.440892098500626e-16,
+      "continuity_error": 1.734723475976807e-16,
+      "wilson_error": 5.551115123125783e-16,
+      "flat_loop_error": 8.890669993277235e-16,
+      "mean_curved_loop_cost": 0.6890351202474535
+    },
+    {
+      "gauge_covariance": 5.692713106800933e-15,
+      "spectrum_error": 8.881784197001252e-15,
+      "density_error": 4.260480856999038e-15,
+      "norm_error": 5.551115123125783e-16,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 6.694736446302242e-16,
+      "mean_curved_loop_cost": 0.9188233310682448
+    },
+    {
+      "gauge_covariance": 5.442159047921891e-15,
+      "spectrum_error": 7.993605777301127e-15,
+      "density_error": 4.801714581503802e-15,
+      "norm_error": 8.881784197001252e-16,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 6.661338147750939e-16,
+      "flat_loop_error": 8.884960396697837e-16,
+      "mean_curved_loop_cost": 0.8777658125335855
+    },
+    {
+      "gauge_covariance": 4.839323529299442e-15,
+      "spectrum_error": 6.217248937900877e-15,
+      "density_error": 3.982925100842749e-15,
+      "norm_error": 1.3322676295501878e-15,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 6.74145978123404e-16,
+      "mean_curved_loop_cost": 0.9050183438960943
+    },
+    {
+      "gauge_covariance": 6.094495401076593e-15,
+      "spectrum_error": 8.881784197001252e-15,
+      "density_error": 4.0245584642661925e-15,
+      "norm_error": 8.881784197001252e-16,
+      "continuity_error": 1.942890293094024e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 8.882804858188986e-16,
+      "mean_curved_loop_cost": 0.795162384888089
+    },
+    {
+      "gauge_covariance": 5.722783297833857e-15,
+      "spectrum_error": 5.440092820663267e-15,
+      "density_error": 3.5318969970887792e-15,
+      "norm_error": 9.992007221626409e-16,
+      "continuity_error": 1.3877787807814457e-16,
+      "wilson_error": 5.551115123125783e-16,
+      "flat_loop_error": 8.976707068132525e-16,
+      "mean_curved_loop_cost": 0.9497814264662867
+    },
+    {
+      "gauge_covariance": 5.3831647469724706e-15,
+      "spectrum_error": 9.769962616701378e-15,
+      "density_error": 4.413136522884997e-15,
+      "norm_error": 1.1102230246251565e-15,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 3.3306690738754696e-16,
+      "flat_loop_error": 6.675017507926374e-16,
+      "mean_curved_loop_cost": 0.7798561545756033
+    },
+    {
+      "gauge_covariance": 5.029385544522808e-15,
+      "spectrum_error": 7.105427357601002e-15,
+      "density_error": 5.925815393936773e-15,
+      "norm_error": 4.440892098500626e-16,
+      "continuity_error": 1.942890293094024e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 5.705055922280911e-16,
+      "mean_curved_loop_cost": 0.669130101712947
+    },
+    {
+      "gauge_covariance": 4.963433018732515e-15,
+      "spectrum_error": 6.217248937900877e-15,
+      "density_error": 3.9968028886505635e-15,
+      "norm_error": 5.551115123125783e-16,
+      "continuity_error": 2.0816681711721685e-16,
+      "wilson_error": 6.661338147750939e-16,
+      "flat_loop_error": 7.773637479578474e-16,
+      "mean_curved_loop_cost": 0.9822844008322442
+    },
+    {
+      "gauge_covariance": 4.386183507722664e-15,
+      "spectrum_error": 1.0658141036401503e-14,
+      "density_error": 3.497202527569243e-15,
+      "norm_error": 9.992007221626409e-16,
+      "continuity_error": 2.7755575615628914e-16,
+      "wilson_error": 3.3306690738754696e-16,
+      "flat_loop_error": 6.663939912731776e-16,
+      "mean_curved_loop_cost": 0.670895161334048
+    },
+    {
+      "gauge_covariance": 5.413461368776912e-15,
+      "spectrum_error": 8.881784197001252e-15,
+      "density_error": 5.245803791353865e-15,
+      "norm_error": 4.440892098500626e-16,
+      "continuity_error": 1.8041124150158794e-16,
+      "wilson_error": 6.661338147750939e-16,
+      "flat_loop_error": 8.985699601130027e-16,
+      "mean_curved_loop_cost": 0.7880186702677513
+    },
+    {
+      "gauge_covariance": 5.1998129918731895e-15,
+      "spectrum_error": 1.021405182655144e-14,
+      "density_error": 4.593547764386585e-15,
+      "norm_error": 1.3322676295501878e-15,
+      "continuity_error": 1.3877787807814457e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 6.692434280396936e-16,
+      "mean_curved_loop_cost": 0.9294120711655012
+    },
+    {
+      "gauge_covariance": 6.2085153313111714e-15,
+      "spectrum_error": 9.103828801926284e-15,
+      "density_error": 4.7878367936959876e-15,
+      "norm_error": 1.5543122344752192e-15,
+      "continuity_error": 2.220446049250313e-16,
+      "wilson_error": 6.661338147750939e-16,
+      "flat_loop_error": 1.114081300366616e-15,
+      "mean_curved_loop_cost": 0.8884747392149047
+    },
+    {
+      "gauge_covariance": 5.850683820678161e-15,
+      "spectrum_error": 5.329070518200751e-15,
+      "density_error": 3.2612801348363973e-15,
+      "norm_error": 1.2212453270876722e-15,
+      "continuity_error": 1.734723475976807e-16,
+      "wilson_error": 6.661338147750939e-16,
+      "flat_loop_error": 8.917487101551626e-16,
+      "mean_curved_loop_cost": 0.9726672791891731
+    },
+    {
+      "gauge_covariance": 4.775300104364726e-15,
+      "spectrum_error": 7.882583474838611e-15,
+      "density_error": 5.023759186428833e-15,
+      "norm_error": 8.881784197001252e-16,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 5.551115123125783e-16,
+      "flat_loop_error": 1.115350445879831e-15,
+      "mean_curved_loop_cost": 0.9481978353969783
+    },
+    {
+      "gauge_covariance": 5.162488699342683e-15,
+      "spectrum_error": 6.217248937900877e-15,
+      "density_error": 3.6290415117434804e-15,
+      "norm_error": 7.771561172376096e-16,
+      "continuity_error": 1.6653345369377348e-16,
+      "wilson_error": 3.3306690738754696e-16,
+      "flat_loop_error": 6.741756719635033e-16,
+      "mean_curved_loop_cost": 0.7358202777503867
+    },
+    {
+      "gauge_covariance": 5.518711075036483e-15,
+      "spectrum_error": 5.329070518200751e-15,
+      "density_error": 2.8657631823136853e-15,
+      "norm_error": 1.1102230246251565e-15,
+      "continuity_error": 3.400058012914542e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 7.784140153938371e-16,
+      "mean_curved_loop_cost": 0.9527042578979004
+    },
+    {
+      "gauge_covariance": 4.8316644211703005e-15,
+      "spectrum_error": 7.993605777301127e-15,
+      "density_error": 4.794775687599895e-15,
+      "norm_error": 8.881784197001252e-16,
+      "continuity_error": 1.5265566588595902e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 6.663577515934157e-16,
+      "mean_curved_loop_cost": 0.7405020978225454
+    },
+    {
+      "gauge_covariance": 5.188941352410055e-15,
+      "spectrum_error": 8.881784197001252e-15,
+      "density_error": 3.094746681142624e-15,
+      "norm_error": 1.3322676295501878e-15,
+      "continuity_error": 1.942890293094024e-16,
+      "wilson_error": 4.440892098500626e-16,
+      "flat_loop_error": 6.838720154022347e-16,
+      "mean_curved_loop_cost": 1.0084767439227698
+    },
+    {
+      "gauge_covariance": 4.836830482445502e-15,
+      "spectrum_error": 6.217248937900877e-15,
+      "density_error": 2.400857290751901e-15,
+      "norm_error": 6.661338147750939e-16,
+      "continuity_error": 1.5265566588595902e-16,
+      "wilson_error": 3.3306690738754696e-16,
+      "flat_loop_error": 6.692745327725968e-16,
+      "mean_curved_loop_cost": 0.9058672828124489
+    }
+  ],
+  "max_errors": {
+    "gauge_covariance": 6.2085153313111714e-15,
+    "spectrum_error": 1.0658141036401503e-14,
+    "density_error": 5.925815393936773e-15,
+    "norm_error": 1.6653345369377348e-15,
+    "continuity_error": 3.400058012914542e-16,
+    "wilson_error": 6.661338147750939e-16,
+    "flat_loop_error": 1.115350445879831e-15
+  },
+  "mean_curved_loop_cost": 0.855908908514734,
+  "continuum_coefficient": 0.46080000000000004,
+  "continuum_rows": [
+    {
+      "spacing": 0.5,
+      "loop_cost": 0.0264872680569488,
+      "scaled_cost": 0.4237962889111808,
+      "relative_error": 0.0803031924670556,
+      "abelian_loop_cost": 1.0468153261173095e-33
+    },
+    {
+      "spacing": 0.25,
+      "loop_cost": 0.0017628465763829973,
+      "scaled_cost": 0.4512887235540473,
+      "relative_error": 0.02064079089833492,
+      "abelian_loop_cost": 3.998912257084168e-33
+    },
+    {
+      "spacing": 0.125,
+      "loop_cost": 0.00011191542194433273,
+      "scaled_cost": 0.4584055682839869,
+      "relative_error": 0.005196249383709131,
+      "abelian_loop_cost": 3.17361382942568e-33
+    },
+    {
+      "spacing": 0.0625,
+      "loop_cost": 7.0221000424095565e-06,
+      "scaled_cost": 0.4602003483793527,
+      "relative_error": 0.001301327301752052,
+      "abelian_loop_cost": 1.2379298169377726e-32
+    },
+    {
+      "spacing": 0.03125,
+      "loop_cost": 4.393100946229599e-07,
+      "scaled_cost": 0.4606500217793648,
+      "relative_error": 0.00032547356908686493,
+      "abelian_loop_cost": 1.234873982459066e-32
+    },
+    {
+      "spacing": 0.015625,
+      "loop_cost": 2.746358521946065e-08,
+      "scaled_cost": 0.4607625013612987,
+      "relative_error": 8.137725412616913e-05,
+      "abelian_loop_cost": 1.2326089628199086e-32
+    }
+  ],
+  "error_order": 1.9989475351220514,
+  "commutator_norm": 1.3576450198781713,
+  "bell": {
+    "sampled_product_max": 1.4133237461923198,
+    "fixed_settings_exact_product_bound": 1.4142135623730951,
+    "bell_local_bound": 2,
+    "explicit_singlet": 2.8284271247461894,
+    "local_reduced_state_error": 1.5700924586837752e-16
+  },
+  "assumptions": [
+    "fixed periodic 2D grid",
+    "classical complex doublets",
+    "imposed SU(2) unitary links",
+    "fixed time-independent link background for matter propagation",
+    "constant noncommuting gauge potentials",
+    "explicit Hilbert tensor product and singlet only in comparison benchmark"
+  ]
+}

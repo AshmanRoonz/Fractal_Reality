@@ -1,0 +1,1791 @@
+{
+  "description": "Retrospective frozen-network intervention on qualified seeds from preceding experiment; exploratory, no independent holdout. Diffusion operates on whole network without labels. Group-conditioned interventions use oracle, independently detected or shuffled partitions. Weighted metrics use original stationary distribution, which need not remain stationary after group-conditioned intervention; global consensus control.",
+  "trials": [
+    {
+      "seed": 100,
+      "k": 8,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.47656202535985187,
+          "random_closure": 0.13447516772834933,
+          "fine_retention": 0.5480908748847937,
+          "broad_retention": 0.8122580109664326,
+          "fine_diversity": 0.3496537981768194,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.46399644322663436,
+          "random_closure": 0.12642987781593915,
+          "fine_retention": 0.528603810431727,
+          "broad_retention": 0.8035594688019829,
+          "fine_diversity": 0.3322741292639781,
+          "drift": 0.026892685519564745
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.4514308610934168,
+          "random_closure": 0.11838458790352899,
+          "fine_retention": 0.5091167459786605,
+          "broad_retention": 0.7948609266375333,
+          "fine_diversity": 0.3151252537697806,
+          "drift": 0.05378537103912949
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.42629969682698177,
+          "random_closure": 0.10229400807870863,
+          "fine_retention": 0.4701426170725273,
+          "broad_retention": 0.777463842308634,
+          "fine_diversity": 0.2812420207650453,
+          "drift": 0.10757074207825898
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.45218972975078076,
+          "random_closure": 0.12089283480566879,
+          "fine_retention": 0.513909573688831,
+          "broad_retention": 0.7961122407161767,
+          "fine_diversity": 0.3189087999674273,
+          "drift": 0.04580909092754941
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.4278174341417096,
+          "random_closure": 0.10731050188298825,
+          "fine_retention": 0.4797282724928683,
+          "broad_retention": 0.7799664704659207,
+          "fine_diversity": 0.28877085809527847,
+          "drift": 0.09161818185509883
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.37907284292356735,
+          "random_closure": 0.08050829606786597,
+          "fine_retention": 0.41136567010094294,
+          "broad_retention": 0.7476749299654089,
+          "fine_diversity": 0.22907247491018112,
+          "drift": 0.18323636371019766
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.43169034730790434,
+          "random_closure": 0.11385500894348013,
+          "fine_retention": 0.4938979029980635,
+          "broad_retention": 0.7841069869499551,
+          "fine_diversity": 0.3004071070198669,
+          "drift": 0.07002626515033114
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.38681866925595665,
+          "random_closure": 0.09323485015861091,
+          "fine_retention": 0.4397049311113334,
+          "broad_retention": 0.7559559629334776,
+          "fine_diversity": 0.2517728829383593,
+          "drift": 0.14005253030066228
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.2971205946685239,
+          "random_closure": 0.0541510256220742,
+          "fine_retention": 0.3313189873378732,
+          "broad_retention": 0.6996539149005225,
+          "fine_diversity": 0.15969149627447393,
+          "drift": 0.28010506060132456
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.40249429256751124,
+          "random_closure": 0.10695756982720259,
+          "fine_retention": 0.47342363244006336,
+          "broad_retention": 0.7680417133188921,
+          "fine_diversity": 0.2808710823772216,
+          "drift": 0.09368222923323097
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.3284265597751703,
+          "random_closure": 0.07954079309932292,
+          "fine_retention": 0.3987563899953331,
+          "broad_retention": 0.7238254156713515,
+          "fine_diversity": 0.21277295643823346,
+          "drift": 0.18736445846646194
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.1803311616685126,
+          "random_closure": 0.02785300420784449,
+          "fine_retention": 0.24942190510587245,
+          "broad_retention": 0.6353928203762702,
+          "fine_diversity": 0.08278714495906146,
+          "drift": 0.3747289169329239
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.3739233119540445,
+          "random_closure": 0.10247207759580476,
+          "fine_retention": 0.4594622634899158,
+          "broad_retention": 0.7528755613526756,
+          "fine_diversity": 0.2676421192057352,
+          "drift": 0.11206864342961592
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.271284598548237,
+          "random_closure": 0.07046898746326027,
+          "fine_retention": 0.370833652095038,
+          "broad_retention": 0.6934931117389187,
+          "fine_diversity": 0.18572664908551625,
+          "drift": 0.22413728685923184
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.06602262038363652,
+          "random_closure": 0.008456813203456738,
+          "fine_retention": 0.19357642930528224,
+          "broad_retention": 0.5747282125114048,
+          "fine_diversity": 0.026945614616882562,
+          "drift": 0.4482745737184637
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.359642591173801,
+          "random_closure": 0.10101083952831087,
+          "fine_retention": 0.4541941164105624,
+          "broad_retention": 0.7454092912780677,
+          "fine_diversity": 0.2628331512140918,
+          "drift": 0.12024462346156058
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.2427231569877499,
+          "random_closure": 0.06754651132827243,
+          "fine_retention": 0.3602973579363311,
+          "broad_retention": 0.6785605715897025,
+          "fine_diversity": 0.17601250425136417,
+          "drift": 0.24048924692312118
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.00888633210200293,
+          "random_closure": 0.0009323977126923656,
+          "fine_retention": 0.17250384098786856,
+          "broad_retention": 0.5448631322129724,
+          "fine_diversity": 0.003136937633620706,
+          "drift": 0.48097849384624225
+        },
+        "global_0.5": {
+          "closure": 0.238281012679926,
+          "random_closure": 0.06723758386417464,
+          "fine_retention": 0.35894474910954594,
+          "broad_retention": 0.6762475275676885,
+          "fine_diversity": 0.1748268990884097,
+          "drift": 0.24296390340310292
+        },
+        "global_1.0": {
+          "closure": 1.1102230246251565e-16,
+          "random_closure": 1.3461454173580022e-16,
+          "fine_retention": 0.16979862333429815,
+          "broad_retention": 0.5402370441689444,
+          "fine_diversity": 8.823719843535195e-17,
+          "drift": 0.48592780680620584
+        },
+        "oracle_0.5": {
+          "closure": 0.23828101267992602,
+          "random_closure": 0.12964621185329173,
+          "fine_retention": 0.5459632536391645,
+          "broad_retention": 0.8122580109664327,
+          "fine_diversity": 0.31972303366343213,
+          "drift": 0.04986563403127041
+        },
+        "independent_0.5": {
+          "closure": 0.4900714633011799,
+          "random_closure": 0.13119128453436882,
+          "fine_retention": 0.5399308540388332,
+          "broad_retention": 0.8096798955025084,
+          "fine_diversity": 0.340404167720354,
+          "drift": 0.02942148152922057
+        },
+        "random_partition_0.5": {
+          "closure": 0.475262763282589,
+          "random_closure": 0.1350734092003027,
+          "fine_retention": 0.5436555328229532,
+          "broad_retention": 0.808952055859864,
+          "fine_diversity": 0.346147990451252,
+          "drift": 0.021732463848651462
+        },
+        "oracle_1.0": {
+          "closure": 1.942890293094024e-16,
+          "random_closure": 0.12871927533637134,
+          "fine_retention": 0.5438356323935352,
+          "broad_retention": 0.8122580109664326,
+          "fine_diversity": 0.29631639599213666,
+          "drift": 0.0997312680625408
+        },
+        "independent_1.0": {
+          "closure": 0.5035809012425079,
+          "random_closure": 0.13081555360428232,
+          "fine_retention": 0.531770833192873,
+          "broad_retention": 0.8071017800385842,
+          "fine_diversity": 0.33397842540872297,
+          "drift": 0.05884296305844114
+        },
+        "random_partition_1.0": {
+          "closure": 0.47631400186400075,
+          "random_closure": 0.13491550515347192,
+          "fine_retention": 0.5300240216363349,
+          "broad_retention": 0.8049150296641281,
+          "fine_diversity": 0.3334075837679104,
+          "drift": 0.0679183630716594
+        }
+      },
+      "independent_k": 3
+    },
+    {
+      "seed": 103,
+      "k": 7,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.05699453366805621,
+          "random_closure": 0.1317190631356914,
+          "fine_retention": 0.6843951048976886,
+          "broad_retention": 0.8889142605340183,
+          "fine_diversity": 0.3918197168127881,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.057365421181723095,
+          "random_closure": 0.12382124823690002,
+          "fine_retention": 0.6630701571711133,
+          "broad_retention": 0.8801382040529752,
+          "fine_diversity": 0.37411676404958943,
+          "drift": 0.02938434330995479
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.05773630869538984,
+          "random_closure": 0.11592343333810864,
+          "fine_retention": 0.6417452094445381,
+          "broad_retention": 0.8713621475719318,
+          "fine_diversity": 0.3564138112863906,
+          "drift": 0.05876868661990958
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.05847808372272359,
+          "random_closure": 0.10012780354052586,
+          "fine_retention": 0.5990953139913875,
+          "broad_retention": 0.8538100346098451,
+          "fine_diversity": 0.3210079057599932,
+          "drift": 0.11753737323981917
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.056844909933151666,
+          "random_closure": 0.11844463849464393,
+          "fine_retention": 0.6461603865388064,
+          "broad_retention": 0.872901328638585,
+          "fine_diversity": 0.35997317095565745,
+          "drift": 0.05041765738769327
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.056695286198247125,
+          "random_closure": 0.10517021385359641,
+          "fine_retention": 0.6079256681799239,
+          "broad_retention": 0.8568883967431514,
+          "fine_diversity": 0.3281266250985267,
+          "drift": 0.10083531477538654
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.05718520182651996,
+          "random_closure": 0.07894263690897727,
+          "fine_retention": 0.531456231462159,
+          "broad_retention": 0.8248625329522844,
+          "fine_diversity": 0.2644335333842653,
+          "drift": 0.20167062955077308
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.054596798608301605,
+          "random_closure": 0.11161450524191494,
+          "fine_retention": 0.6218116552495924,
+          "broad_retention": 0.8619524366009328,
+          "fine_diversity": 0.33935355709789655,
+          "drift": 0.0779511621175627
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.05272939327044908,
+          "random_closure": 0.0915099473481385,
+          "fine_retention": 0.5592282056014963,
+          "broad_retention": 0.834990612667847,
+          "fine_diversity": 0.28688739738300484,
+          "drift": 0.1559023242351254
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.051875746534243955,
+          "random_closure": 0.052468737045854974,
+          "fine_retention": 0.4340613063053039,
+          "broad_retention": 0.7810669648016756,
+          "fine_diversity": 0.1822139115739585,
+          "drift": 0.3118046484702508
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.0497031770299175,
+          "random_closure": 0.10479891373633429,
+          "fine_retention": 0.5953821489657651,
+          "broad_retention": 0.8491219581925271,
+          "fine_diversity": 0.3163477768460835,
+          "drift": 0.10535761061922733
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.044396146682333396,
+          "random_closure": 0.07787876433697716,
+          "fine_retention": 0.5063691930338415,
+          "broad_retention": 0.8093296558510358,
+          "fine_diversity": 0.24087583687937897,
+          "drift": 0.21071522123845465
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.03520925335801234,
+          "random_closure": 0.02514869625333832,
+          "fine_retention": 0.3283432811699945,
+          "broad_retention": 0.7297450511680529,
+          "fine_diversity": 0.09532456875636262,
+          "drift": 0.4214304424769093
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.04466691536630843,
+          "random_closure": 0.10029256214506659,
+          "fine_retention": 0.5776698635769,
+          "broad_retention": 0.8396679274139981,
+          "fine_diversity": 0.29999623551810384,
+          "drift": 0.1235692956656629
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.03301540997155644,
+          "random_closure": 0.06886606115444178,
+          "fine_retention": 0.47094462225611144,
+          "broad_retention": 0.7904215942939775,
+          "fine_diversity": 0.20817275422341955,
+          "drift": 0.2471385913313258
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.012485764273006475,
+          "random_closure": 0.006503534704184612,
+          "fine_retention": 0.25749413961453405,
+          "broad_retention": 0.6919289280539366,
+          "fine_diversity": 0.030196010038683923,
+          "drift": 0.49427718266265164
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.04288358807330417,
+          "random_closure": 0.09890970100296706,
+          "fine_retention": 0.5722724909965852,
+          "broad_retention": 0.836573193747019,
+          "fine_diversity": 0.29442759273198904,
+          "drift": 0.12886977977583366
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.028772642478552157,
+          "random_closure": 0.06610033887024266,
+          "fine_retention": 0.4601498770954815,
+          "broad_retention": 0.7842321269600193,
+          "fine_diversity": 0.1970354686511899,
+          "drift": 0.25773955955166733
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.0015541776298741983,
+          "random_closure": 0.00054534083972387,
+          "fine_retention": 0.23590464929327434,
+          "broad_retention": 0.6795499933860201,
+          "fine_diversity": 0.0031563446448708995,
+          "drift": 0.5154791191033347
+        },
+        "global_0.5": {
+          "closure": 0.028497266834028062,
+          "random_closure": 0.06585953156784571,
+          "fine_retention": 0.4592199506171593,
+          "broad_retention": 0.783707829734274,
+          "fine_diversity": 0.19590985840639405,
+          "drift": 0.25860874465316486
+        },
+        "global_1.0": {
+          "closure": 2.7755575615628914e-17,
+          "random_closure": 1.1796119636642288e-16,
+          "fine_retention": 0.23404479633663022,
+          "broad_retention": 0.6785013989345293,
+          "fine_diversity": 9.707938735480734e-17,
+          "drift": 0.5172174893063297
+        },
+        "oracle_0.5": {
+          "closure": 0.02849726683402805,
+          "random_closure": 0.12858414591291562,
+          "fine_retention": 0.6843216888383392,
+          "broad_retention": 0.8889142605340183,
+          "fine_diversity": 0.38366971538368383,
+          "drift": 0.014662411558828439
+        },
+        "independent_0.5": {
+          "closure": 0.03792938178888489,
+          "random_closure": 0.12998885149785547,
+          "fine_retention": 0.6836085929049323,
+          "broad_retention": 0.8889142605340186,
+          "fine_diversity": 0.388676601631703,
+          "drift": 0.018942146620921495
+        },
+        "random_partition_0.5": {
+          "closure": 0.07191804043047587,
+          "random_closure": 0.13171122815393094,
+          "fine_retention": 0.6787468575283567,
+          "broad_retention": 0.8827116282871592,
+          "fine_diversity": 0.38835804493793347,
+          "drift": 0.03396886346645691
+        },
+        "oracle_1.0": {
+          "closure": 1.249000902703301e-16,
+          "random_closure": 0.12631702133385486,
+          "fine_retention": 0.6842482727789899,
+          "broad_retention": 0.8889142605340183,
+          "fine_diversity": 0.3755715485918339,
+          "drift": 0.02932482311765687
+        },
+        "independent_1.0": {
+          "closure": 0.02338348311702651,
+          "random_closure": 0.12892862492353346,
+          "fine_retention": 0.6828220809121758,
+          "broad_retention": 0.8889142605340183,
+          "fine_diversity": 0.38553356602156685,
+          "drift": 0.037884293241842996
+        },
+        "random_partition_1.0": {
+          "closure": 0.0626043169035963,
+          "random_closure": 0.13456742594089732,
+          "fine_retention": 0.6790185752299382,
+          "broad_retention": 0.8881423112359854,
+          "fine_diversity": 0.38614556741026873,
+          "drift": 0.03152185218973555
+        }
+      },
+      "independent_k": 3
+    },
+    {
+      "seed": 104,
+      "k": 8,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.14415159297640034,
+          "random_closure": 0.1437942614552692,
+          "fine_retention": 0.5133002823444179,
+          "broad_retention": 0.8672486952690895,
+          "fine_diversity": 0.2821633730829943,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.1454055606244224,
+          "random_closure": 0.13394187069816574,
+          "fine_retention": 0.49255160751836746,
+          "broad_retention": 0.8560945806154686,
+          "fine_diversity": 0.26568635836766774,
+          "drift": 0.02621855367984515
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.14665952827244425,
+          "random_closure": 0.124228450995103,
+          "fine_retention": 0.47180293269231716,
+          "broad_retention": 0.8449404659618476,
+          "fine_diversity": 0.2492093436523412,
+          "drift": 0.0524371073596903
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.14916746356848817,
+          "random_closure": 0.10483271912680985,
+          "fine_retention": 0.43030558304021627,
+          "broad_retention": 0.8226322366546056,
+          "fine_diversity": 0.21625531422168814,
+          "drift": 0.1048742147193806
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.14486796255959358,
+          "random_closure": 0.12759293240341457,
+          "fine_retention": 0.47751568631893576,
+          "broad_retention": 0.8465352123347084,
+          "fine_diversity": 0.2535385760134067,
+          "drift": 0.04424676565296459
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.14558433214278677,
+          "random_closure": 0.11155226272134955,
+          "fine_retention": 0.4417310902934535,
+          "broad_retention": 0.8258217294003272,
+          "fine_diversity": 0.22491377894381917,
+          "drift": 0.08849353130592919
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.1470170713091734,
+          "random_closure": 0.08049156328095196,
+          "fine_retention": 0.370161898242489,
+          "broad_retention": 0.7843947635315649,
+          "fine_diversity": 0.167664184804644,
+          "drift": 0.17698706261185837
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.14108128362344058,
+          "random_closure": 0.12013076065077424,
+          "fine_retention": 0.45810594137821237,
+          "broad_retention": 0.8311503478287376,
+          "fine_diversity": 0.23765331046217023,
+          "drift": 0.06704872674972935
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.13801097427048076,
+          "random_closure": 0.09667570123420048,
+          "fine_retention": 0.4029116004120067,
+          "broad_retention": 0.7950520003883859,
+          "fine_diversity": 0.19314324784134623,
+          "drift": 0.1340974534994587
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.13187035556456106,
+          "random_closure": 0.0522270970165218,
+          "fine_retention": 0.29252291847959555,
+          "broad_retention": 0.7228553055076822,
+          "fine_diversity": 0.10412312259969825,
+          "drift": 0.2681949069989174
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.13107393740624898,
+          "random_closure": 0.11357477060150256,
+          "fine_retention": 0.43995055260728233,
+          "broad_retention": 0.8105867512110796,
+          "fine_diversity": 0.22288025467264794,
+          "drift": 0.08836130163708115
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.11799628183609769,
+          "random_closure": 0.08354578663145185,
+          "fine_retention": 0.3666008228701467,
+          "broad_retention": 0.7539248071530698,
+          "fine_diversity": 0.16359713626230155,
+          "drift": 0.1767226032741623
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.09184097069579483,
+          "random_closure": 0.026012636696183776,
+          "fine_retention": 0.21990136339587557,
+          "broad_retention": 0.6406009190370501,
+          "fine_diversity": 0.04977225681632637,
+          "drift": 0.3534452065483246
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.11744415176049379,
+          "random_closure": 0.10951634762461993,
+          "fine_retention": 0.42894407539531926,
+          "broad_retention": 0.7908913009534333,
+          "fine_diversity": 0.21452806015740228,
+          "drift": 0.10252606653487398
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.09073671054458707,
+          "random_closure": 0.07533531667767464,
+          "fine_retention": 0.3445878684462206,
+          "broad_retention": 0.7145339066377769,
+          "fine_diversity": 0.14689274723181026,
+          "drift": 0.20505213306974795
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.037321828112773625,
+          "random_closure": 0.008195589077710137,
+          "fine_retention": 0.17587545454802334,
+          "broad_retention": 0.5618191180064642,
+          "fine_diversity": 0.016534096820083815,
+          "drift": 0.41010426613949585
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.10948300984810727,
+          "random_closure": 0.10805596342404807,
+          "fine_retention": 0.42506012324761056,
+          "broad_retention": 0.780729249214626,
+          "fine_diversity": 0.21195591930301486,
+          "drift": 0.10932527502286868
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.07481442671981398,
+          "random_closure": 0.07231766539282695,
+          "fine_retention": 0.3368199641508033,
+          "broad_retention": 0.6942098031601626,
+          "fine_diversity": 0.14174846552303544,
+          "drift": 0.21865055004573739
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.005477260463227551,
+          "random_closure": 0.001115751622752352,
+          "fine_retention": 0.16033964595718883,
+          "broad_retention": 0.5211709110512356,
+          "fine_diversity": 0.0022539953787254945,
+          "drift": 0.43730110009147477
+        },
+        "global_0.5": {
+          "closure": 0.07207579648820026,
+          "random_closure": 0.07189713072763457,
+          "fine_retention": 0.33571101122474556,
+          "broad_retention": 0.6907773045471841,
+          "fine_diversity": 0.1410816865414971,
+          "drift": 0.2211145083766104
+        },
+        "global_1.0": {
+          "closure": 8.326672684688674e-17,
+          "random_closure": 1.790234627208065e-16,
+          "fine_retention": 0.1581217401050733,
+          "broad_retention": 0.5143059138252786,
+          "fine_diversity": 5.946405375385148e-17,
+          "drift": 0.4422290167532208
+        },
+        "oracle_0.5": {
+          "closure": 0.0720757964882002,
+          "random_closure": 0.14407716747305355,
+          "fine_retention": 0.5143793699285856,
+          "broad_retention": 0.8672486952690895,
+          "fine_diversity": 0.27023836846824467,
+          "drift": 0.02508794775679408
+        },
+        "independent_0.5": {
+          "closure": 0.0720757964882002,
+          "random_closure": 0.14407716747305355,
+          "fine_retention": 0.5143793699285856,
+          "broad_retention": 0.8672486952690895,
+          "fine_diversity": 0.27023836846824467,
+          "drift": 0.02508794775679408
+        },
+        "random_partition_0.5": {
+          "closure": 0.14819713477014285,
+          "random_closure": 0.14369513108860096,
+          "fine_retention": 0.5092000888174009,
+          "broad_retention": 0.8643057017305799,
+          "fine_diversity": 0.27964969279191404,
+          "drift": 0.03217234987742855
+        },
+        "oracle_1.0": {
+          "closure": 1.6653345369377348e-16,
+          "random_closure": 0.1447148963268799,
+          "fine_retention": 0.5154584575127532,
+          "broad_retention": 0.8672486952690894,
+          "fine_diversity": 0.2583264465416816,
+          "drift": 0.050175895513588156
+        },
+        "independent_1.0": {
+          "closure": 1.6653345369377348e-16,
+          "random_closure": 0.1447148963268799,
+          "fine_retention": 0.5154584575127532,
+          "broad_retention": 0.8672486952690894,
+          "fine_diversity": 0.2583264465416816,
+          "drift": 0.050175895513588156
+        },
+        "random_partition_1.0": {
+          "closure": 0.14294153693679745,
+          "random_closure": 0.14490183292912176,
+          "fine_retention": 0.5045955938550691,
+          "broad_retention": 0.86473410284654,
+          "fine_diversity": 0.2770910938904497,
+          "drift": 0.05794789023187702
+        }
+      },
+      "independent_k": 2
+    },
+    {
+      "seed": 105,
+      "k": 8,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.11987098367876657,
+          "random_closure": 0.15635868797981875,
+          "fine_retention": 0.5393375574070719,
+          "broad_retention": 0.8675282771724286,
+          "fine_diversity": 0.2987340436903275,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.1197606998040762,
+          "random_closure": 0.14608842473235048,
+          "fine_retention": 0.5164849000915246,
+          "broad_retention": 0.8557138843127962,
+          "fine_diversity": 0.28040975312951755,
+          "drift": 0.027731799244194548
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.11965041592938547,
+          "random_closure": 0.13606979263658345,
+          "fine_retention": 0.49363224277597717,
+          "broad_retention": 0.8438994914531637,
+          "fine_diversity": 0.2620854625687075,
+          "drift": 0.055463598488389096
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.11942984818000447,
+          "random_closure": 0.11623675004932346,
+          "fine_retention": 0.44792692814488244,
+          "broad_retention": 0.8202707057338989,
+          "fine_diversity": 0.22543688144708762,
+          "drift": 0.11092719697677819
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.11851469778283823,
+          "random_closure": 0.13943334114693676,
+          "fine_retention": 0.49976011288956906,
+          "broad_retention": 0.8454906357166668,
+          "fine_diversity": 0.2670028124636089,
+          "drift": 0.04680408367969959
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.11715841188690987,
+          "random_closure": 0.12290579875530008,
+          "fine_retention": 0.46018266837206623,
+          "broad_retention": 0.8234529942609051,
+          "fine_diversity": 0.2352715812368903,
+          "drift": 0.09360816735939918
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.11444584009505321,
+          "random_closure": 0.0902089508021225,
+          "fine_retention": 0.38102777933706045,
+          "broad_retention": 0.7793777113493817,
+          "fine_diversity": 0.17180911878345312,
+          "drift": 0.18721633471879837
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.1144793946861307,
+          "random_closure": 0.13145808618584687,
+          "fine_retention": 0.4780535164943739,
+          "broad_retention": 0.8289246491481044,
+          "fine_diversity": 0.24970242949417626,
+          "drift": 0.07040419380192574
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.1090878056934947,
+          "random_closure": 0.10699204367042274,
+          "fine_retention": 0.41676947558167593,
+          "broad_retention": 0.7903210211237801,
+          "fine_diversity": 0.20067081529802505,
+          "drift": 0.1408083876038515
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.10051497358714115,
+          "random_closure": 0.059210748523602155,
+          "fine_retention": 0.29420139375628007,
+          "broad_retention": 0.7131137650751318,
+          "fine_diversity": 0.10343382051365907,
+          "drift": 0.281616775207703
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.10590711379059993,
+          "random_closure": 0.12401830627159402,
+          "fine_retention": 0.4579514736114923,
+          "broad_retention": 0.8068732872138871,
+          "fine_diversity": 0.23414680750134653,
+          "drift": 0.09349986173347208
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.09194324390243322,
+          "random_closure": 0.09207966548291686,
+          "fine_retention": 0.3765653898159127,
+          "broad_retention": 0.7462182972553457,
+          "fine_diversity": 0.16955957131236554,
+          "drift": 0.18699972346694416
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.06682501411602834,
+          "random_closure": 0.02937858872992165,
+          "fine_retention": 0.2137932222247535,
+          "broad_retention": 0.6249083173382629,
+          "fine_diversity": 0.04305739309192643,
+          "drift": 0.3739994469338883
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.0957312009574134,
+          "random_closure": 0.11914877255375253,
+          "fine_retention": 0.4463871147218308,
+          "broad_retention": 0.7866284769651927,
+          "fine_diversity": 0.22613936217350944,
+          "drift": 0.10983433954139911
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.07159141823606024,
+          "random_closure": 0.08207057109066564,
+          "fine_retention": 0.3534366720365896,
+          "broad_retention": 0.7057286767579567,
+          "fine_diversity": 0.1535446806566914,
+          "drift": 0.21966867908279822
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.024618503697597494,
+          "random_closure": 0.008644798563162007,
+          "fine_retention": 0.1675357866661074,
+          "broad_retention": 0.5439290763434848,
+          "fine_diversity": 0.01038251389640636,
+          "drift": 0.43933735816559644
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.0906076012020175,
+          "random_closure": 0.1174621117752741,
+          "fine_retention": 0.44275552355947567,
+          "broad_retention": 0.7773142673277131,
+          "fine_diversity": 0.22420581233028009,
+          "drift": 0.11553332461855953
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.06134421872526846,
+          "random_closure": 0.07856553557072941,
+          "fine_retention": 0.34617348971187956,
+          "broad_retention": 0.6871002574829976,
+          "fine_diversity": 0.14967758097023265,
+          "drift": 0.23106664923711906
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.0029949197985453535,
+          "random_closure": 0.0009102872281331914,
+          "fine_retention": 0.1530094220166871,
+          "broad_retention": 0.5066722377935668,
+          "fine_diversity": 0.0009645310242189239,
+          "drift": 0.4621332984742381
+        },
+        "global_0.5": {
+          "closure": 0.05993549183938324,
+          "random_closure": 0.07817934398990943,
+          "fine_retention": 0.3453559461145727,
+          "broad_retention": 0.6845830095622596,
+          "fine_diversity": 0.14936702184516376,
+          "drift": 0.23241870793862435
+        },
+        "global_1.0": {
+          "closure": 5.551115123125783e-17,
+          "random_closure": 1.5265566588595902e-16,
+          "fine_retention": 0.15137433482207358,
+          "broad_retention": 0.5016377419520908,
+          "fine_diversity": 8.881568083721484e-17,
+          "drift": 0.46483741587724875
+        },
+        "oracle_0.5": {
+          "closure": 0.05993549183938317,
+          "random_closure": 0.15469721211268034,
+          "fine_retention": 0.539310565651224,
+          "broad_retention": 0.8675282771724285,
+          "fine_diversity": 0.2916957840275662,
+          "drift": 0.012789905895556359
+        },
+        "independent_0.5": {
+          "closure": 0.05993549183938317,
+          "random_closure": 0.15469721211268034,
+          "fine_retention": 0.539310565651224,
+          "broad_retention": 0.8675282771724285,
+          "fine_diversity": 0.2916957840275662,
+          "drift": 0.012789905895556359
+        },
+        "random_partition_0.5": {
+          "closure": 0.12049748474458097,
+          "random_closure": 0.1573929289767106,
+          "fine_retention": 0.5376949915445088,
+          "broad_retention": 0.8672647257946443,
+          "fine_diversity": 0.2973089449442243,
+          "drift": 0.012730179848769365
+        },
+        "oracle_1.0": {
+          "closure": 1.3877787807814457e-16,
+          "random_closure": 0.15342487013830558,
+          "fine_retention": 0.5392835738953762,
+          "broad_retention": 0.8675282771724285,
+          "fine_diversity": 0.2846670472964975,
+          "drift": 0.02557981179111273
+        },
+        "independent_1.0": {
+          "closure": 1.3877787807814457e-16,
+          "random_closure": 0.15342487013830558,
+          "fine_retention": 0.5392835738953762,
+          "broad_retention": 0.8675282771724285,
+          "fine_diversity": 0.2846670472964975,
+          "drift": 0.02557981179111273
+        },
+        "random_partition_1.0": {
+          "closure": 0.10952570004332683,
+          "random_closure": 0.13752709358468276,
+          "fine_retention": 0.5172613083218641,
+          "broad_retention": 0.8612823659810476,
+          "fine_diversity": 0.2739459508358586,
+          "drift": 0.06250998791692083
+        }
+      },
+      "independent_k": 2
+    },
+    {
+      "seed": 106,
+      "k": 7,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.41445629125818817,
+          "random_closure": 0.10745493496175432,
+          "fine_retention": 0.5711165893741179,
+          "broad_retention": 0.83268494279478,
+          "fine_diversity": 0.3420468802811472,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.4033016130308988,
+          "random_closure": 0.10041060703162374,
+          "fine_retention": 0.5529757753559615,
+          "broad_retention": 0.8251098314566969,
+          "fine_diversity": 0.32555531407365473,
+          "drift": 0.02460285214137124
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.39214693480360935,
+          "random_closure": 0.09347370314286488,
+          "fine_retention": 0.5348349613378052,
+          "broad_retention": 0.8175347201186138,
+          "fine_diversity": 0.3092288106104928,
+          "drift": 0.049205704282742485
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.3698375783490305,
+          "random_closure": 0.0796714325045857,
+          "fine_retention": 0.49855333330149243,
+          "broad_retention": 0.8023844974424477,
+          "fine_diversity": 0.2778337716009115,
+          "drift": 0.09841140856548497
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.391913067777904,
+          "random_closure": 0.09573975191793234,
+          "fine_retention": 0.539494679668004,
+          "broad_retention": 0.819021408600584,
+          "fine_diversity": 0.3130805345249203,
+          "drift": 0.042331313809732776
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.36936984429761965,
+          "random_closure": 0.08420340585445334,
+          "fine_retention": 0.5078727699618903,
+          "broad_retention": 0.8053578744063877,
+          "fine_diversity": 0.2846807109761401,
+          "drift": 0.08466262761946555
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.32428339733705136,
+          "random_closure": 0.06170814704304582,
+          "fine_retention": 0.44462895054966267,
+          "broad_retention": 0.7780308060179957,
+          "fine_diversity": 0.2311525148085441,
+          "drift": 0.1693252552389311
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.3715465504667232,
+          "random_closure": 0.09011795088892084,
+          "fine_retention": 0.5212782937132157,
+          "broad_retention": 0.8099250048481832,
+          "fine_diversity": 0.2957442593652543,
+          "drift": 0.06619098749026579
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.32863680967525827,
+          "random_closure": 0.07295980379643033,
+          "fine_retention": 0.4714399980523133,
+          "broad_retention": 0.7871650669015864,
+          "fine_diversity": 0.2512885388352276,
+          "drift": 0.13238197498053159
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.24281732809232837,
+          "random_closure": 0.040428206713935856,
+          "fine_retention": 0.3717634067305089,
+          "broad_retention": 0.7416451910083928,
+          "fine_diversity": 0.16870701861120535,
+          "drift": 0.26476394996106317
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.3437472144244894,
+          "random_closure": 0.08500489303802504,
+          "fine_retention": 0.5023176041494053,
+          "broad_retention": 0.7990924188965902,
+          "fine_diversity": 0.27722108424927216,
+          "drift": 0.09219558405228492
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.2730381375907906,
+          "random_closure": 0.06273368809463867,
+          "fine_retention": 0.43351861892469257,
+          "broad_retention": 0.7654998949984001,
+          "fine_diversity": 0.21399412206595256,
+          "drift": 0.18439116810456985
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.1316199839233931,
+          "random_closure": 0.02077284828509207,
+          "fine_retention": 0.29592064847526717,
+          "broad_retention": 0.6983148472020204,
+          "fine_diversity": 0.09896673005724685,
+          "drift": 0.3687823362091397
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.32051236626343244,
+          "random_closure": 0.08179447624754693,
+          "fine_retention": 0.4883105964077301,
+          "broad_retention": 0.7905240935882116,
+          "fine_diversity": 0.2634276414194147,
+          "drift": 0.11197106169822951
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.22656844126867673,
+          "random_closure": 0.05625422049020692,
+          "fine_retention": 0.4055046034413423,
+          "broad_retention": 0.7483632443816433,
+          "fine_diversity": 0.18492921764539688,
+          "drift": 0.22394212339645903
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.038680591279165094,
+          "random_closure": 0.00687472869941432,
+          "fine_retention": 0.23989261750856672,
+          "broad_retention": 0.6640415459685065,
+          "fine_diversity": 0.03655091683269739,
+          "drift": 0.44788424679291805
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.3117576825693158,
+          "random_closure": 0.08071307656343545,
+          "fine_retention": 0.48225189298972104,
+          "broad_retention": 0.7873276912727145,
+          "fine_diversity": 0.25744867549635386,
+          "drift": 0.12103928115596091
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.20905907388044315,
+          "random_closure": 0.05398432667950568,
+          "fine_retention": 0.39338719660532406,
+          "broad_retention": 0.7419704397506487,
+          "fine_diversity": 0.1728576885183041,
+          "drift": 0.24207856231192182
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.003661856502698263,
+          "random_closure": 0.0008829640699149453,
+          "fine_retention": 0.2156578038365303,
+          "broad_retention": 0.6512559367065173,
+          "fine_diversity": 0.005341800833007289,
+          "drift": 0.48415712462384364
+        },
+        "global_0.5": {
+          "closure": 0.20722814562909414,
+          "random_closure": 0.05372746748087716,
+          "fine_retention": 0.39151472351454947,
+          "broad_retention": 0.7413042722218095,
+          "fine_diversity": 0.17102344014057363,
+          "drift": 0.2446962486234715
+        },
+        "global_1.0": {
+          "closure": 1.249000902703301e-16,
+          "random_closure": 1.0824674490095276e-16,
+          "fine_retention": 0.21191285765498113,
+          "broad_retention": 0.6499236016488387,
+          "fine_diversity": 1.2341168598464017e-16,
+          "drift": 0.489392497246943
+        },
+        "oracle_0.5": {
+          "closure": 0.20722814562909408,
+          "random_closure": 0.10549478621646224,
+          "fine_retention": 0.5712062458190563,
+          "broad_retention": 0.83268494279478,
+          "fine_diversity": 0.3248346539649951,
+          "drift": 0.031914264584593746
+        },
+        "independent_0.5": {
+          "closure": 0.4166376599892603,
+          "random_closure": 0.10754215282294088,
+          "fine_retention": 0.5624779268362394,
+          "broad_retention": 0.8304866642636302,
+          "fine_diversity": 0.3343233223326006,
+          "drift": 0.030382005434518522
+        },
+        "random_partition_0.5": {
+          "closure": 0.4153364722272987,
+          "random_closure": 0.1053897107833098,
+          "fine_retention": 0.5681946360475236,
+          "broad_retention": 0.8319179232549125,
+          "fine_diversity": 0.3392748424791601,
+          "drift": 0.01933251694972219
+        },
+        "oracle_1.0": {
+          "closure": 1.6653345369377348e-16,
+          "random_closure": 0.10430620594838369,
+          "fine_retention": 0.5712959022639948,
+          "broad_retention": 0.83268494279478,
+          "fine_diversity": 0.30810348696537043,
+          "drift": 0.06382852916918749
+        },
+        "independent_1.0": {
+          "closure": 0.41881902872033233,
+          "random_closure": 0.10771112472799341,
+          "fine_retention": 0.5538392642983611,
+          "broad_retention": 0.8282883857324803,
+          "fine_diversity": 0.32782069574200356,
+          "drift": 0.060764010869037044
+        },
+        "random_partition_1.0": {
+          "closure": 0.4332404841026285,
+          "random_closure": 0.11855739619640163,
+          "fine_retention": 0.5541054917762497,
+          "broad_retention": 0.8296657253191968,
+          "fine_diversity": 0.32512952085337987,
+          "drift": 0.07617961473034052
+        }
+      },
+      "independent_k": 3
+    },
+    {
+      "seed": 108,
+      "k": 12,
+      "k2": 3,
+      "conditions": {
+        "baseline": {
+          "closure": 0.35803314151415133,
+          "random_closure": 0.26190275867291957,
+          "fine_retention": 0.5214681668773314,
+          "broad_retention": 0.770198752671689,
+          "fine_diversity": 0.3175794188087724,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.35189779102304897,
+          "random_closure": 0.24623461211328931,
+          "fine_retention": 0.5020938769378779,
+          "broad_retention": 0.7542690155545311,
+          "fine_diversity": 0.3045644969159733,
+          "drift": 0.02759802843217231
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.3457624405319468,
+          "random_closure": 0.23094665438067857,
+          "fine_retention": 0.48271958699842427,
+          "broad_retention": 0.738339278437373,
+          "fine_diversity": 0.29155764386931626,
+          "drift": 0.05519605686434461
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.3335097696307755,
+          "random_closure": 0.20098251144625223,
+          "fine_retention": 0.44397100711951715,
+          "broad_retention": 0.7064798042030571,
+          "fine_diversity": 0.2655439377760018,
+          "drift": 0.11039211372868923
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.3439308801817246,
+          "random_closure": 0.23571364176624457,
+          "fine_retention": 0.487117657204944,
+          "broad_retention": 0.7412205751259043,
+          "fine_diversity": 0.2937038404137834,
+          "drift": 0.04728658555811097
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.329828618849298,
+          "random_closure": 0.21042435884473876,
+          "fine_retention": 0.45276714753255654,
+          "broad_retention": 0.7122423975801195,
+          "fine_diversity": 0.2698363308649362,
+          "drift": 0.09457317111622193
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.30170088912752036,
+          "random_closure": 0.16029121830767884,
+          "fine_retention": 0.3840661281877816,
+          "broad_retention": 0.6542860424885502,
+          "fine_diversity": 0.22257513675822327,
+          "drift": 0.18914634223244386
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.3274195630394277,
+          "random_closure": 0.22248894084243478,
+          "fine_retention": 0.46601647158111104,
+          "broad_retention": 0.7214737850505786,
+          "fine_diversity": 0.277140849359873,
+          "drift": 0.07374929777523406
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.2968059845647042,
+          "random_closure": 0.1840401601575294,
+          "fine_retention": 0.41056477628489063,
+          "broad_retention": 0.6727488174294682,
+          "fine_diversity": 0.23671034875711539,
+          "drift": 0.14749859555046813
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.2356847217097392,
+          "random_closure": 0.1076855158330486,
+          "fine_retention": 0.29966138569244993,
+          "broad_retention": 0.5752988821872473,
+          "fine_diversity": 0.15701399939767724,
+          "drift": 0.29499719110093625
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.30197292774105383,
+          "random_closure": 0.20879259876214468,
+          "fine_retention": 0.4433872497954819,
+          "broad_retention": 0.6979100328402406,
+          "fine_diversity": 0.2577110885035885,
+          "drift": 0.10282831658950911
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.2459127139679563,
+          "random_closure": 0.1565944640418166,
+          "fine_retention": 0.3653063327136322,
+          "broad_retention": 0.6256213130087922,
+          "fine_diversity": 0.19785082704454635,
+          "drift": 0.20565663317901822
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.13828333395293907,
+          "random_closure": 0.05399764703344036,
+          "fine_retention": 0.209144498549933,
+          "broad_retention": 0.4810438733458954,
+          "fine_diversity": 0.08087965198685378,
+          "drift": 0.41131326635803644
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.27873238452033955,
+          "random_closure": 0.1995781761861128,
+          "fine_retention": 0.42790444153869106,
+          "broad_retention": 0.6796137037053503,
+          "fine_diversity": 0.24341821364533328,
+          "drift": 0.12436185476629871
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.1994316275265278,
+          "random_closure": 0.1373300303841527,
+          "fine_retention": 0.33434071620005074,
+          "broad_retention": 0.5890286547390118,
+          "fine_diversity": 0.16926507732803592,
+          "drift": 0.24872370953259743
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.04295991203353329,
+          "random_closure": 0.015000056911580281,
+          "fine_retention": 0.14721326552277003,
+          "broad_retention": 0.40785855680633465,
+          "fine_diversity": 0.022771797925331017,
+          "drift": 0.49744741906519485
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.2694693041403544,
+          "random_closure": 0.19666438734576797,
+          "fine_retention": 0.4229446989381937,
+          "broad_retention": 0.6730854270623867,
+          "fine_diversity": 0.2386115220825305,
+          "drift": 0.13195928332078893
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.1809054667665576,
+          "random_closure": 0.13143405119190416,
+          "fine_retention": 0.3244212309990559,
+          "broad_retention": 0.5759721014530844,
+          "fine_diversity": 0.15964362535628862,
+          "drift": 0.26391856664157787
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.004009920605631198,
+          "random_closure": 0.0012668307129141305,
+          "fine_retention": 0.12737429512078038,
+          "broad_retention": 0.38174545023447987,
+          "fine_diversity": 0.0019246464465433482,
+          "drift": 0.5278371332831557
+        },
+        "global_0.5": {
+          "closure": 0.1790165707570756,
+          "random_closure": 0.13095137933645978,
+          "fine_retention": 0.32357134622005196,
+          "broad_retention": 0.5747610461826806,
+          "fine_diversity": 0.15878970940438614,
+          "drift": 0.26526029176516575
+        },
+        "global_1.0": {
+          "closure": 1.5265566588595902e-16,
+          "random_closure": 1.0755285551056204e-16,
+          "fine_retention": 0.1256745255627725,
+          "broad_retention": 0.3793233396936724,
+          "fine_diversity": 7.392486276267637e-17,
+          "drift": 0.5305205835303315
+        },
+        "oracle_0.5": {
+          "closure": 0.1790165707570755,
+          "random_closure": 0.2610137136246045,
+          "fine_retention": 0.5251826825236148,
+          "broad_retention": 0.770198752671689,
+          "fine_diversity": 0.2958981390305192,
+          "drift": 0.03533557237225193
+        },
+        "independent_0.5": {
+          "closure": 0.3660024819593657,
+          "random_closure": 0.2604027526836352,
+          "fine_retention": 0.5186335678469598,
+          "broad_retention": 0.7669655457206515,
+          "fine_diversity": 0.3053219535672122,
+          "drift": 0.029857229854654097
+        },
+        "random_partition_0.5": {
+          "closure": 0.3592396104479282,
+          "random_closure": 0.251756580341174,
+          "fine_retention": 0.5012476341633111,
+          "broad_retention": 0.7582672194436028,
+          "fine_diversity": 0.3000487812045187,
+          "drift": 0.04916040859306902
+        },
+        "oracle_1.0": {
+          "closure": 2.5326962749261384e-16,
+          "random_closure": 0.2629749979462058,
+          "fine_retention": 0.5288971981698983,
+          "broad_retention": 0.7701987526716889,
+          "fine_diversity": 0.28879475912277197,
+          "drift": 0.07067114474450388
+        },
+        "independent_1.0": {
+          "closure": 0.37397182240458027,
+          "random_closure": 0.2603117024231454,
+          "fine_retention": 0.5157989688165883,
+          "broad_retention": 0.7637323387696138,
+          "fine_diversity": 0.2976243702619128,
+          "drift": 0.05971445970930819
+        },
+        "random_partition_1.0": {
+          "closure": 0.3508895467926777,
+          "random_closure": 0.2577898887368143,
+          "fine_retention": 0.506983510574809,
+          "broad_retention": 0.7538014165562035,
+          "fine_diversity": 0.30658094799554003,
+          "drift": 0.0841177206840423
+        }
+      },
+      "independent_k": 5
+    },
+    {
+      "seed": 110,
+      "k": 10,
+      "k2": 2,
+      "conditions": {
+        "baseline": {
+          "closure": 0.11541097835202795,
+          "random_closure": 0.15446702177563515,
+          "fine_retention": 0.5410678960213008,
+          "broad_retention": 0.8616318127609626,
+          "fine_diversity": 0.32631462595752814,
+          "drift": 0.0
+        },
+        "diffusion_1_0.25": {
+          "closure": 0.1130182119445404,
+          "random_closure": 0.1433846682847489,
+          "fine_retention": 0.5170466997932072,
+          "broad_retention": 0.8492429318952194,
+          "fine_diversity": 0.30609795093077025,
+          "drift": 0.02856212106521291
+        },
+        "diffusion_1_0.5": {
+          "closure": 0.1106254455370528,
+          "random_closure": 0.13244050663540877,
+          "fine_retention": 0.49302550356511365,
+          "broad_retention": 0.8368540510294762,
+          "fine_diversity": 0.2858864584835623,
+          "drift": 0.05712424213042582
+        },
+        "diffusion_1_1.0": {
+          "closure": 0.10583991272207774,
+          "random_closure": 0.11058062042862946,
+          "fine_retention": 0.44498311110892635,
+          "broad_retention": 0.8120762892979897,
+          "fine_diversity": 0.2454721944358872,
+          "drift": 0.11424848426085164
+        },
+        "diffusion_2_0.25": {
+          "closure": 0.11031709760558932,
+          "random_closure": 0.1360873826680645,
+          "fine_retention": 0.49929579524978984,
+          "broad_retention": 0.8385770237935155,
+          "fine_diversity": 0.2911182233970787,
+          "drift": 0.04829366150040945
+        },
+        "diffusion_2_0.5": {
+          "closure": 0.10522321685915081,
+          "random_closure": 0.11784700499069967,
+          "fine_retention": 0.45752369447827884,
+          "broad_retention": 0.8155222348260684,
+          "fine_diversity": 0.2559315085356445,
+          "drift": 0.0965873230008189
+        },
+        "diffusion_2_1.0": {
+          "closure": 0.09503545536627381,
+          "random_closure": 0.08193081183360014,
+          "fine_retention": 0.3739794929352569,
+          "broad_retention": 0.7694126568911743,
+          "fine_diversity": 0.18557537849159572,
+          "drift": 0.1931746460016378
+        },
+        "diffusion_4_0.25": {
+          "closure": 0.10503644733168822,
+          "random_closure": 0.12741888421186287,
+          "fine_retention": 0.4760644647358968,
+          "broad_retention": 0.821474911140744,
+          "fine_diversity": 0.2716069339756081,
+          "drift": 0.07304211162860988
+        },
+        "diffusion_4_0.5": {
+          "closure": 0.09466191631134857,
+          "random_closure": 0.10051000807829646,
+          "fine_retention": 0.41106103345049283,
+          "broad_retention": 0.7813180095205254,
+          "fine_diversity": 0.21691015048462314,
+          "drift": 0.14608422325721976
+        },
+        "diffusion_4_1.0": {
+          "closure": 0.07391285427066926,
+          "random_closure": 0.04850976705082181,
+          "fine_retention": 0.281054170879685,
+          "broad_retention": 0.7010042062800881,
+          "fine_diversity": 0.10778136444285738,
+          "drift": 0.2921684465144395
+        },
+        "diffusion_8_0.25": {
+          "closure": 0.0970830736564099,
+          "random_closure": 0.12015373239431142,
+          "fine_retention": 0.45461056188597415,
+          "broad_retention": 0.7993283627919556,
+          "fine_diversity": 0.2542247620451412,
+          "drift": 0.09644874330046554
+        },
+        "diffusion_8_0.5": {
+          "closure": 0.07875516896079188,
+          "random_closure": 0.08597805572980668,
+          "fine_retention": 0.3681532277506477,
+          "broad_retention": 0.7370249128229487,
+          "fine_diversity": 0.182146341256549,
+          "drift": 0.19289748660093106
+        },
+        "diffusion_8_1.0": {
+          "closure": 0.04209935956955582,
+          "random_closure": 0.01961707647677412,
+          "fine_retention": 0.19523855947999458,
+          "broad_retention": 0.6124180128849347,
+          "fine_diversity": 0.03869425563605181,
+          "drift": 0.3857949732018621
+        },
+        "diffusion_16_0.25": {
+          "closure": 0.08980847867889408,
+          "random_closure": 0.11662457951016572,
+          "fine_retention": 0.4430595742891132,
+          "broad_retention": 0.7802906916192883,
+          "fine_diversity": 0.24615190878870571,
+          "drift": 0.10991404249509507
+        },
+        "diffusion_16_0.5": {
+          "closure": 0.06420597900576042,
+          "random_closure": 0.07882974421743481,
+          "fine_retention": 0.3450512525569256,
+          "broad_retention": 0.6989495704776142,
+          "fine_diversity": 0.16598919161988335,
+          "drift": 0.21982808499019013
+        },
+        "diffusion_16_1.0": {
+          "closure": 0.013000979659492762,
+          "random_closure": 0.004193095369427155,
+          "fine_retention": 0.14903460909255042,
+          "broad_retention": 0.5362673281942657,
+          "fine_diversity": 0.006139651979865355,
+          "drift": 0.4396561699803803
+        },
+        "diffusion_32_0.25": {
+          "closure": 0.08686558198256808,
+          "random_closure": 0.11589814837440313,
+          "fine_retention": 0.4401216487112766,
+          "broad_retention": 0.7726437121142296,
+          "fine_diversity": 0.24479492577779952,
+          "drift": 0.11362474106550458
+        },
+        "diffusion_32_0.5": {
+          "closure": 0.05832018561310823,
+          "random_closure": 0.07732927497317107,
+          "fine_retention": 0.33917540140125235,
+          "broad_retention": 0.6836556114674965,
+          "fine_diversity": 0.16327522559807087,
+          "drift": 0.22724948213100915
+        },
+        "diffusion_32_1.0": {
+          "closure": 0.0012293928741884674,
+          "random_closure": 0.0003013300164823124,
+          "fine_retention": 0.13728290678120397,
+          "broad_retention": 0.5056794101740305,
+          "fine_diversity": 0.0003380475031348379,
+          "drift": 0.4544989642620183
+        },
+        "global_0.5": {
+          "closure": 0.057705489176013924,
+          "random_closure": 0.07723351088781757,
+          "fine_retention": 0.33869548670014116,
+          "broad_retention": 0.6820563492667986,
+          "fine_diversity": 0.16315731297876407,
+          "drift": 0.22795461287207644
+        },
+        "global_1.0": {
+          "closure": 1.6653345369377348e-16,
+          "random_closure": 1.2906342661267446e-16,
+          "fine_retention": 0.13632307737898158,
+          "broad_retention": 0.5024808857726346,
+          "fine_diversity": 7.486150914205605e-17,
+          "drift": 0.4559092257441529
+        },
+        "oracle_0.5": {
+          "closure": 0.057705489176013924,
+          "random_closure": 0.15382513736179787,
+          "fine_retention": 0.540493543105621,
+          "broad_retention": 0.8616318127609626,
+          "fine_diversity": 0.322348883417953,
+          "drift": 0.007048826318455409
+        },
+        "independent_0.5": {
+          "closure": 0.057705489176013924,
+          "random_closure": 0.15382513736179787,
+          "fine_retention": 0.540493543105621,
+          "broad_retention": 0.8616318127609626,
+          "fine_diversity": 0.322348883417953,
+          "drift": 0.007048826318455409
+        },
+        "random_partition_0.5": {
+          "closure": 0.1157901697321369,
+          "random_closure": 0.15568361006692272,
+          "fine_retention": 0.5375603698186837,
+          "broad_retention": 0.8608735919498423,
+          "fine_diversity": 0.32310348932258004,
+          "drift": 0.021125928751744287
+        },
+        "oracle_1.0": {
+          "closure": 2.498001805406602e-16,
+          "random_closure": 0.15318325294796062,
+          "fine_retention": 0.5399191901899413,
+          "broad_retention": 0.8616318127609626,
+          "fine_diversity": 0.3183859650943717,
+          "drift": 0.014097652636910823
+        },
+        "independent_1.0": {
+          "closure": 2.498001805406602e-16,
+          "random_closure": 0.15318325294796062,
+          "fine_retention": 0.5399191901899413,
+          "broad_retention": 0.8616318127609626,
+          "fine_diversity": 0.3183859650943717,
+          "drift": 0.014097652636910823
+        },
+        "random_partition_1.0": {
+          "closure": 0.11749775438721982,
+          "random_closure": 0.15631078867331238,
+          "fine_retention": 0.535169531390361,
+          "broad_retention": 0.8604261493658694,
+          "fine_diversity": 0.32117840012706517,
+          "drift": 0.03731140936013979
+        }
+      },
+      "independent_k": 2
+    }
+  ],
+  "means": {
+    "baseline": {
+      "closure": 0.2407827924010632,
+      "random_closure": 0.1557388422442054,
+      "fine_retention": 0.5598252102581032,
+      "broad_retention": 0.8429235360242001,
+      "fine_diversity": 0.32975883668719674,
+      "drift": 0.0
+    },
+    "diffusion_1_0.25": {
+      "closure": 0.23639224869076345,
+      "random_closure": 0.14575875841614533,
+      "fine_retention": 0.5389752610428256,
+      "broad_retention": 0.83201827381281,
+      "fine_diversity": 0.31267210953302155,
+      "drift": 0.027284340484616528
+    },
+    "diffusion_1_0.5": {
+      "closure": 0.2320017049804636,
+      "random_closure": 0.13592387557603944,
+      "fine_retention": 0.5181253118275481,
+      "broad_retention": 0.8211130116014199,
+      "fine_diversity": 0.29564382632008446,
+      "drift": 0.054568680969233056
+    },
+    "diffusion_1_1.0": {
+      "closure": 0.22322319328572596,
+      "random_closure": 0.1163894064535479,
+      "fine_retention": 0.4764254133969928,
+      "broad_retention": 0.7993024871786397,
+      "fine_diversity": 0.2618274322866592,
+      "drift": 0.10913736193846611
+    },
+    "diffusion_2_0.25": {
+      "closure": 0.23122547794165457,
+      "random_closure": 0.13912921760041505,
+      "fine_retention": 0.5233219845084115,
+      "broad_retention": 0.8228369178465915,
+      "fine_diversity": 0.29961799396226896,
+      "drift": 0.046455594073737165
+    },
+    "diffusion_2_0.5": {
+      "closure": 0.22166816348224597,
+      "random_closure": 0.12277336384330371,
+      "fine_retention": 0.4868187587587197,
+      "broad_retention": 0.8027502996689829,
+      "fine_diversity": 0.26964734196446216,
+      "drift": 0.09291118814747433
+    },
+    "diffusion_2_1.0": {
+      "closure": 0.2026772425693085,
+      "random_closure": 0.09058308917774893,
+      "fine_retention": 0.4138123072593361,
+      "broad_retention": 0.7625770633137657,
+      "fine_diversity": 0.2103260488487009,
+      "drift": 0.18582237629494866
+    },
+    "diffusion_4_0.25": {
+      "closure": 0.22083576929480234,
+      "random_closure": 0.13101201956646208,
+      "fine_retention": 0.5021754637357808,
+      "broad_retention": 0.8084297316524623,
+      "fine_diversity": 0.2816583495392636,
+      "drift": 0.07120182067337981
+    },
+    "diffusion_4_0.5": {
+      "closure": 0.20096450757738463,
+      "random_closure": 0.1065603592062327,
+      "fine_retention": 0.4445257172134584,
+      "broad_retention": 0.7739359272807244,
+      "fine_diversity": 0.2339119116482431,
+      "drift": 0.14240364134675962
+    },
+    "diffusion_4_1.0": {
+      "closure": 0.1619709392038867,
+      "random_closure": 0.05924015682940849,
+      "fine_retention": 0.3292262241688138,
+      "broad_retention": 0.7049483185372487,
+      "fine_diversity": 0.14042353334478996,
+      "drift": 0.28480728269351924
+    },
+    "diffusion_8_0.25": {
+      "closure": 0.2045688195166044,
+      "random_closure": 0.12332868351873064,
+      "fine_retention": 0.4810033176364949,
+      "broad_retention": 0.7901363606378818,
+      "fine_diversity": 0.26334326517075735,
+      "drift": 0.0960533781664673
+    },
+    "diffusion_8_0.5": {
+      "closure": 0.16863832181651048,
+      "random_closure": 0.09119303105956154,
+      "fine_retention": 0.40218142501488663,
+      "broad_retention": 0.7373491852515633,
+      "fine_diversity": 0.1972566844656182,
+      "drift": 0.1921067563329346
+    },
+    "diffusion_8_1.0": {
+      "closure": 0.09802986818346231,
+      "random_closure": 0.028968642526084967,
+      "fine_retention": 0.2445376397716701,
+      "broad_retention": 0.6317748344789267,
+      "fine_diversity": 0.06992600018626133,
+      "drift": 0.3842135126658692
+    },
+    "diffusion_16_0.25": {
+      "closure": 0.1886884013572752,
+      "random_closure": 0.11848957026615274,
+      "fine_retention": 0.46739113277421435,
+      "broad_retention": 0.77435596508545,
+      "fine_diversity": 0.25161479155831495,
+      "drift": 0.11346361487588216
+    },
+    "diffusion_16_0.5": {
+      "closure": 0.13669059787162938,
+      "random_closure": 0.08130784735397667,
+      "fine_retention": 0.3749570552903254,
+      "broad_retention": 0.7057883941466999,
+      "fine_diversity": 0.17350290254153622,
+      "drift": 0.22692722975176433
+    },
+    "diffusion_16_1.0": {
+      "closure": 0.033584314205600756,
+      "random_closure": 0.008266945218419322,
+      "fine_retention": 0.19008890032254774,
+      "broad_retention": 0.5686532522691997,
+      "fine_diversity": 0.021360086015707203,
+      "drift": 0.45385445950352865
+    },
+    "diffusion_32_0.25": {
+      "closure": 0.1815299084270669,
+      "random_closure": 0.11695917543060096,
+      "fine_retention": 0.46280007069334644,
+      "broad_retention": 0.7675832617166795,
+      "fine_diversity": 0.24775394270515136,
+      "drift": 0.12008518691729671
+    },
+    "diffusion_32_0.5": {
+      "closure": 0.12227702445307051,
+      "random_closure": 0.0781825291438075,
+      "fine_retention": 0.36577493112858966,
+      "broad_retention": 0.6922429874091589,
+      "fine_diversity": 0.1657500798383551,
+      "drift": 0.24017037383459341
+    },
+    "diffusion_32_1.0": {
+      "closure": 0.0039734085680239945,
+      "random_closure": 0.0008507003146590239,
+      "fine_retention": 0.17172465199907624,
+      "broad_retention": 0.5415624387941175,
+      "fine_diversity": 0.002445186209160214,
+      "drift": 0.48034074766918683
+    },
+    "global_0.5": {
+      "closure": 0.12039139620053162,
+      "random_closure": 0.0778694211221027,
+      "fine_retention": 0.36471617335725226,
+      "broad_retention": 0.690491048440385,
+      "fine_diversity": 0.16487941834359837,
+      "drift": 0.24185957394745944
+    },
+    "global_1.0": {
+      "closure": 1.030921380009074e-16,
+      "random_closure": 1.3273112767616828e-16,
+      "fine_retention": 0.16960713645640152,
+      "broad_retention": 0.5380585608565698,
+      "fine_diversity": 8.65420540386569e-17,
+      "drift": 0.4837191478949189
+    },
+    "oracle_0.5": {
+      "closure": 0.12039139620053155,
+      "random_closure": 0.15390548207925797,
+      "fine_retention": 0.5601224785008008,
+      "broad_retention": 0.8429235360242001,
+      "fine_diversity": 0.31548693970805625,
+      "drift": 0.025243508931107196
+    },
+    "independent_0.5": {
+      "closure": 0.21433682350604114,
+      "random_closure": 0.15453207978376174,
+      "fine_retention": 0.5569763457589137,
+      "broad_retention": 0.8417793073176129,
+      "fine_diversity": 0.32185844016651904,
+      "drift": 0.0219327919157315
+    },
+    "random_partition_0.5": {
+      "closure": 0.2437488108050218,
+      "random_closure": 0.15438608551585026,
+      "fine_retention": 0.553757158677534,
+      "broad_retention": 0.839184692331515,
+      "fine_diversity": 0.32484168373308325,
+      "drift": 0.0271746730479774
+    },
+    "oracle_1.0": {
+      "closure": 1.8487195901124258e-16,
+      "random_closure": 0.1533772171397088,
+      "fine_retention": 0.5604197467434985,
+      "broad_retention": 0.8429235360242001,
+      "fine_diversity": 0.30430937851495193,
+      "drift": 0.05048701786221439
+    },
+    "independent_1.0": {
+      "closure": 0.18853646221206394,
+      "random_closure": 0.1541557178703001,
+      "fine_retention": 0.5541274812597241,
+      "broad_retention": 0.8406350786110253,
+      "fine_diversity": 0.31519093090953676,
+      "drift": 0.043865583831463016
+    },
+    "random_partition_1.0": {
+      "closure": 0.24185904871860678,
+      "random_closure": 0.15493856160210026,
+      "fine_retention": 0.5467368618263752,
+      "broad_retention": 0.837566728709853,
+      "fine_diversity": 0.3176398664114961,
+      "drift": 0.05964383402638792
+    }
+  }
+}

@@ -1,0 +1,64 @@
+hierarchy 0.28 40
+count 9.375
+ari 0.90885
+within 0.78287
+outside 0.00087
+degree 2.37639
+mse_self 0.99743
+mse_link 0.36662
+mse_rand 1.31471
+persist 0.74484
+count2 4.25
+ari2 0.87795
+mse_context_self 0.1194
+mse_context_link 0.05854
+mse_context_rand 0.48432
+exact first 13 exact second 13
+flat 0.28 40
+count 36.0
+ari 0.0
+within 0.0
+outside 0.0
+degree 0.0
+mse_self 1.00115
+mse_link 1.00115
+mse_rand 1.00115
+persist 0.0
+count2 36.0
+ari2 0.0
+mse_context_self 0.21234
+mse_context_link 0.21234
+mse_context_rand 0.21234
+exact first 0 exact second 0
+hierarchy 0.15 20
+count 4.25
+ari 0.4391
+within 0.99167
+outside 0.01632
+degree 3.49722
+mse_self 0.99961
+mse_link 0.30621
+mse_rand 1.32968
+persist 0.79213
+count2 3.4
+ari2 0.95011
+mse_context_self 0.06203
+mse_context_link 0.04557
+mse_context_rand 0.22402
+exact first 0 exact second 13
+hierarchy 0.4 20
+count 23.6
+ari 0.48976
+within 0.24815
+outside 0.0
+degree 0.74444
+mse_self 0.99961
+mse_link 0.71404
+mse_rand 1.13314
+persist 0.28236
+count2 12.3
+ari2 0.35031
+mse_context_self 0.18734
+mse_context_link 0.11179
+mse_context_rand 0.46015
+exact first 0 exact second 0

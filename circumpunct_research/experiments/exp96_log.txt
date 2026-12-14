@@ -1,0 +1,7 @@
+before {'graph': 1.0, 'isolated_0.2': 0.5064, 'uniform_0.2': 0.5049, 'learned_0.2': 0.9996, 'shuffled_0.2': 0.4518, 'frozen_0.2': 0.9998, 'lifetime_0.2': 1.0}
+early_changed {'graph': 0.1376, 'isolated_0.2': 0.5185, 'uniform_0.2': 0.5273, 'learned_0.2': 0.1425, 'shuffled_0.2': 0.5095, 'frozen_0.2': 0.0021, 'lifetime_0.2': 0.0}
+late_changed {'graph': 0.9273, 'isolated_0.2': 0.4823, 'uniform_0.2': 0.4808, 'learned_0.2': 0.9206, 'shuffled_0.2': 0.4897, 'frozen_0.2': 0.0005, 'lifetime_0.2': 0.0709}
+late_unchanged {'graph': 1.0, 'isolated_0.2': 0.4852, 'uniform_0.2': 0.4874, 'learned_0.2': 0.9987, 'shuffled_0.2': 0.4092, 'frozen_0.2': 0.9995, 'lifetime_0.2': 1.0}
+replication before {'graph': 1.0, 'isolated_0.2': 0.498, 'uniform_0.2': 0.5004, 'learned_0.2': 0.9984, 'shuffled_0.2': 0.5895, 'frozen_0.2': 0.9973, 'lifetime_0.2': 1.0}
+noise {'isolated_0.05': 0.5059, 'isolated_0.2': 0.5064, 'isolated_0.5': 0.4363, 'learned_0.05': 1.0, 'learned_0.2': 0.9996, 'learned_0.5': 0.9553}
+events {'history_valid': True, 'events': 752, 'prefix_preserved': True}

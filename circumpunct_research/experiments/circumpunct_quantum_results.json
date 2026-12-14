@@ -1,0 +1,205 @@
+{
+  "graph_trials": [
+    {
+      "seed": 3100,
+      "relative_energy_drift": 1.5543122344752192e-15,
+      "relative_norm_drift": 4.440892098500626e-16,
+      "coordinate_error": 6.661338147750939e-16
+    },
+    {
+      "seed": 3101,
+      "relative_energy_drift": 1.1102230246251565e-15,
+      "relative_norm_drift": 3.3306690738754696e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3102,
+      "relative_energy_drift": 1.5543122344752192e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3103,
+      "relative_energy_drift": 1.5543122344752192e-15,
+      "relative_norm_drift": 4.440892098500626e-16,
+      "coordinate_error": 7.771561172376096e-16
+    },
+    {
+      "seed": 3104,
+      "relative_energy_drift": 1.3322676295501878e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 6.661338147750939e-16
+    },
+    {
+      "seed": 3105,
+      "relative_energy_drift": 1.4432899320127035e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3106,
+      "relative_energy_drift": 1.2212453270876722e-15,
+      "relative_norm_drift": 6.661338147750939e-16,
+      "coordinate_error": 6.661338147750939e-16
+    },
+    {
+      "seed": 3107,
+      "relative_energy_drift": 1.1102230246251565e-15,
+      "relative_norm_drift": 3.3306690738754696e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3108,
+      "relative_energy_drift": 1.2212453270876722e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3109,
+      "relative_energy_drift": 1.3322676295501878e-15,
+      "relative_norm_drift": 4.440892098500626e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3110,
+      "relative_energy_drift": 1.7763568394002505e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3111,
+      "relative_energy_drift": 1.2212453270876722e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3112,
+      "relative_energy_drift": 1.3322676295501878e-15,
+      "relative_norm_drift": 4.440892098500626e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3113,
+      "relative_energy_drift": 8.881784197001252e-16,
+      "relative_norm_drift": 3.3306690738754696e-16,
+      "coordinate_error": 1.1102230246251565e-15
+    },
+    {
+      "seed": 3114,
+      "relative_energy_drift": 1.3322676295501878e-15,
+      "relative_norm_drift": 3.3306690738754696e-16,
+      "coordinate_error": 8.881784197001252e-16
+    },
+    {
+      "seed": 3115,
+      "relative_energy_drift": 1.3322676295501878e-15,
+      "relative_norm_drift": 2.220446049250313e-16,
+      "coordinate_error": 8.881784197001252e-16
+    }
+  ],
+  "max_energy_drift": 1.7763568394002505e-15,
+  "max_complex_norm_drift": 6.661338147750939e-16,
+  "max_coordinate_error": 1.1102230246251565e-15,
+  "classical_energy_count": 1001,
+  "classical_energy_range": [
+    0.0,
+    8.0
+  ],
+  "quantum_levels": [
+    0.4999999999999999,
+    1.5,
+    2.4999999999999996,
+    3.4999999999999996,
+    4.499999999999999,
+    5.499999999999998,
+    6.499999999999998,
+    7.5,
+    8.5,
+    9.5,
+    10.5
+  ],
+  "classical_multiplication_commutator": 0.0,
+  "quantum_commutator_error_low_subspace": 5.10702591327572e-15,
+  "quantum_truncation_top_commutator_imag": -10.999999999999996,
+  "refinement": [
+    {
+      "exponent": 0.5,
+      "before": 0.5,
+      "after": 0.627115119175411,
+      "difference": 0.12711511917541096
+    },
+    {
+      "exponent": 1.0,
+      "before": 0.5,
+      "after": 0.5857864376269051,
+      "difference": 0.08578643762690508
+    },
+    {
+      "exponent": 1.5,
+      "before": 0.5,
+      "after": 0.5432136168629449,
+      "difference": 0.04321361686294489
+    },
+    {
+      "exponent": 2.0,
+      "before": 0.5,
+      "after": 0.5,
+      "difference": 0.0
+    },
+    {
+      "exponent": 2.5,
+      "before": 0.5,
+      "after": 0.4567863831370551,
+      "difference": -0.04321361686294489
+    },
+    {
+      "exponent": 3.0,
+      "before": 0.5,
+      "after": 0.4142135623730951,
+      "difference": -0.08578643762690491
+    },
+    {
+      "exponent": 4.0,
+      "before": 0.5,
+      "after": 0.3333333333333333,
+      "difference": -0.16666666666666669
+    }
+  ],
+  "bell": {
+    "deterministic_strategies": 16,
+    "classical_CHSH_values": [
+      2,
+      2,
+      -2,
+      -2,
+      2,
+      -2,
+      2,
+      -2,
+      -2,
+      2,
+      -2,
+      2,
+      -2,
+      -2,
+      2,
+      2
+    ],
+    "max_local": 2.0,
+    "quantum_correlations": [
+      -0.7071067811865474,
+      -0.7071067811865474,
+      -0.7071067811865474,
+      0.7071067811865474
+    ],
+    "quantum_CHSH": -2.8284271247461894,
+    "closest_local_correlations": [
+      -0.5,
+      -0.5,
+      -0.5,
+      0.5
+    ],
+    "closest_local_CHSH": -2.0,
+    "minimum_max_error": 0.20710678118654735
+  }
+}

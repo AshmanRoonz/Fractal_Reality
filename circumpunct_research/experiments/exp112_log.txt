@@ -1,0 +1,17 @@
+completed 8
+completed 16
+completed 24
+shift False
+fixed_wave {'mae': 0.05862, 'first': 0.05046, 'early_second': 0.05901, 'late_second': 0.08401, 'common': 0.1235, 'coherence': 0.95219, 'probes': 245.1875, 'useful': 94.0625, 'old_gain': 1.0, 'new_gain': 1.0, 'gain_ratio': 1.0} rep mae 0.05501
+coactivation {'mae': 0.06537, 'first': 0.04504, 'early_second': 0.10393, 'late_second': 0.09282, 'common': 0.1403, 'coherence': 0.9478, 'probes': 247.8125, 'useful': 82.375, 'old_gain': 1.54998, 'new_gain': 1.54998, 'gain_ratio': 2.297} rep mae 0.06108
+reward_frozen {'mae': 0.06866, 'first': 0.04795, 'early_second': 0.10207, 'late_second': 0.09152, 'common': 0.16721, 'coherence': 0.9467, 'probes': 247.5625, 'useful': 76.5, 'old_gain': 1.56372, 'new_gain': 1.56372, 'gain_ratio': 2.46817} rep mae 0.06767
+reward_adaptive {'mae': 0.05694, 'first': 0.04556, 'early_second': 0.0626, 'late_second': 0.08279, 'common': 0.1426, 'coherence': 0.95709, 'probes': 256.75, 'useful': 83.0625, 'old_gain': 1.53568, 'new_gain': 1.53568, 'gain_ratio': 2.21526} rep mae 0.06502
+reward_direct {'mae': 0.07149, 'first': 0.04764, 'early_second': 0.09333, 'late_second': 0.11114, 'common': 0.15233, 'coherence': 0.95279, 'probes': 253.9375, 'useful': 80.8125, 'old_gain': 1.54438, 'new_gain': 1.54438, 'gain_ratio': 2.22952} rep mae 0.07151
+round_robin {'mae': 0.07579, 'first': 0.07134, 'early_second': 0.06887, 'late_second': 0.09045, 'common': 0.11012, 'coherence': 0.9182, 'probes': 256.75, 'useful': 69.75, 'old_gain': 1.0, 'new_gain': 1.0, 'gain_ratio': 1.0} rep mae 0.07958
+shift True
+fixed_wave {'mae': 0.05608, 'first': 0.05046, 'early_second': 0.0532, 'late_second': 0.07787, 'common': 0.13285, 'coherence': 0.95508, 'probes': 243.4375, 'useful': 91.9375, 'old_gain': 1.0, 'new_gain': 1.0, 'gain_ratio': 1.0} rep mae 0.04826
+coactivation {'mae': 0.07222, 'first': 0.04504, 'early_second': 0.10913, 'late_second': 0.10792, 'common': 0.14416, 'coherence': 0.92711, 'probes': 245.25, 'useful': 76.0625, 'old_gain': 1.34983, 'new_gain': 0.99553, 'gain_ratio': 2.33595} rep mae 0.07269
+reward_frozen {'mae': 0.08352, 'first': 0.04795, 'early_second': 0.13156, 'late_second': 0.12369, 'common': 0.16778, 'coherence': 0.91662, 'probes': 242.875, 'useful': 65.625, 'old_gain': 1.56372, 'new_gain': 0.68479, 'gain_ratio': 2.46817} rep mae 0.07355
+reward_adaptive {'mae': 0.05973, 'first': 0.04556, 'early_second': 0.07482, 'late_second': 0.08973, 'common': 0.14855, 'coherence': 0.95428, 'probes': 249.5, 'useful': 80.5, 'old_gain': 1.12158, 'new_gain': 1.19823, 'gain_ratio': 2.21054} rep mae 0.06982
+reward_direct {'mae': 0.06585, 'first': 0.04764, 'early_second': 0.0922, 'late_second': 0.09602, 'common': 0.15287, 'coherence': 0.96092, 'probes': 251.625, 'useful': 78.6875, 'old_gain': 1.14735, 'new_gain': 1.18853, 'gain_ratio': 2.21296} rep mae 0.07065
+round_robin {'mae': 0.07767, 'first': 0.07134, 'early_second': 0.07279, 'late_second': 0.09759, 'common': 0.11429, 'coherence': 0.9156, 'probes': 249.5, 'useful': 69.8125, 'old_gain': 1.0, 'new_gain': 1.0, 'gain_ratio': 1.0} rep mae 0.07876

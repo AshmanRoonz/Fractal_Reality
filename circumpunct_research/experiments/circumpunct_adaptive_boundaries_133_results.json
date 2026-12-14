@@ -1,0 +1,395 @@
+{
+  "settings": {
+    "seeds": 40,
+    "n": 20,
+    "epochs": 66,
+    "events": [
+      "grow",
+      "merge",
+      "split",
+      "dissolve",
+      "form",
+      "reroute"
+    ],
+    "noise": 0.003,
+    "repeats": 3,
+    "strong_threshold": 0.1,
+    "edge_threshold": 0.018,
+    "alarm_threshold": 0.021
+  },
+  "methods": {
+    "adaptive": {
+      "exact": 0.8338355574687903,
+      "pair": 0.9883467136194258,
+      "interface": 0.999904338259913,
+      "edge": 0.9915588207672421,
+      "topology": 0.8338355574687903,
+      "settled_exact": 0.9127337488869101,
+      "settled_topology": 0.9127337488869101,
+      "direct_probes": 4769,
+      "routine_probes": 25690
+    },
+    "random": {
+      "exact": 0.3930262591476539,
+      "pair": 0.8995939986908148,
+      "interface": 0.9544754475447547,
+      "edge": 0.9518330915579167,
+      "topology": 0.048643994834266034,
+      "settled_exact": 0.4701691896705254,
+      "settled_topology": 0.07569011576135352,
+      "direct_probes": 4769,
+      "routine_probes": 0
+    },
+    "frozen": {
+      "exact": 0.0,
+      "pair": 0.7973237586296683,
+      "interface": 0.9388625819103651,
+      "edge": 0.8676191941297209,
+      "topology": 0.0,
+      "settled_exact": 0.0,
+      "settled_topology": 0.0,
+      "direct_probes": 800,
+      "routine_probes": 0
+    },
+    "full": {
+      "exact": 1.0,
+      "pair": 1.0,
+      "interface": 1.0,
+      "edge": 1.0,
+      "topology": 1.0,
+      "settled_exact": 1.0,
+      "settled_topology": 1.0,
+      "direct_probes": 52800,
+      "routine_probes": 0
+    },
+    "no_explore": {
+      "exact": 0.0,
+      "pair": 0.9113590825991152,
+      "interface": 0.9989955517290859,
+      "edge": 0.9455080672159457,
+      "topology": 0.0,
+      "settled_exact": 0.0,
+      "settled_topology": 0.0,
+      "direct_probes": 1960,
+      "routine_probes": 25652
+    },
+    "random_total": {
+      "exact": 0.9427464485578992,
+      "pair": 0.9920025000436428,
+      "interface": 0.9970475308400406,
+      "edge": 0.9967603198470373,
+      "topology": 0.87343951786483,
+      "settled_exact": 1.0,
+      "settled_topology": 0.9964381121994658,
+      "direct_probes": 30459,
+      "routine_probes": 0
+    }
+  },
+  "events": {
+    "grow": {
+      "adaptive": {
+        "recovered": 29,
+        "median_latency": 3.0,
+        "end_exact": 0.725,
+        "end_topology": 0.725,
+        "local_recovered": 29,
+        "local_end": 0.725
+      },
+      "random": {
+        "recovered": 5,
+        "median_latency": 8.0,
+        "end_exact": 0.75,
+        "end_topology": 0.125,
+        "local_recovered": 5,
+        "local_end": 0.125
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 1.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    },
+    "merge": {
+      "adaptive": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random": {
+        "recovered": 6,
+        "median_latency": 4.0,
+        "end_exact": 0.95,
+        "end_topology": 0.15,
+        "local_recovered": 9,
+        "local_end": 0.225
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    },
+    "split": {
+      "adaptive": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random": {
+        "recovered": 9,
+        "median_latency": 6.0,
+        "end_exact": 0.325,
+        "end_topology": 0.225,
+        "local_recovered": 13,
+        "local_end": 0.325
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 39,
+        "local_end": 0.975
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 1.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    },
+    "dissolve": {
+      "adaptive": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random": {
+        "recovered": 1,
+        "median_latency": 2.0,
+        "end_exact": 0.025,
+        "end_topology": 0.025,
+        "local_recovered": 3,
+        "local_end": 0.075
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 2.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    },
+    "form": {
+      "adaptive": {
+        "recovered": 33,
+        "median_latency": 1.0,
+        "end_exact": 0.825,
+        "end_topology": 0.825,
+        "local_recovered": 33,
+        "local_end": 0.825
+      },
+      "random": {
+        "recovered": 2,
+        "median_latency": 6.5,
+        "end_exact": 0.15,
+        "end_topology": 0.05,
+        "local_recovered": 2,
+        "local_end": 0.05
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 2.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    },
+    "reroute": {
+      "adaptive": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random": {
+        "recovered": 3,
+        "median_latency": 9.0,
+        "end_exact": 0.75,
+        "end_topology": 0.075,
+        "local_recovered": 7,
+        "local_end": 0.175
+      },
+      "frozen": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 0,
+        "local_end": 0.0
+      },
+      "full": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "no_explore": {
+        "recovered": 0,
+        "median_latency": null,
+        "end_exact": 0.0,
+        "end_topology": 0.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      },
+      "random_total": {
+        "recovered": 40,
+        "median_latency": 0.0,
+        "end_exact": 1.0,
+        "end_topology": 1.0,
+        "local_recovered": 40,
+        "local_end": 1.0
+      }
+    }
+  },
+  "adaptive_diagnostics": {
+    "mean_compression": 0.3472348484848485,
+    "max_schur_error": 6.661338147750939e-16,
+    "initial_alarm_rate": 0.0
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "coefficient_order": [
+    "k^2 h:h",
+    "divergence squared",
+    "double contraction times trace",
+    "k^2 trace squared"
+  ],
+  "sample_momenta": [
+    [
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      3,
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      5,
+      3,
+      4,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "constraint_rank": 3,
+  "nullspace_dimension": 1,
+  "coefficients": [
+    1,
+    -2,
+    2,
+    -1
+  ],
+  "symbolic_gauge_identity": true,
+  "mode_tests": [
+    {
+      "k": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "k_squared": -4,
+      "rank": 6,
+      "kernel_dimension": 4,
+      "gauge_dimension": 4,
+      "quotient_dimension": 0
+    },
+    {
+      "k": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "k_squared": 1,
+      "rank": 6,
+      "kernel_dimension": 4,
+      "gauge_dimension": 4,
+      "quotient_dimension": 0
+    },
+    {
+      "k": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "k_squared": 12,
+      "rank": 6,
+      "kernel_dimension": 4,
+      "gauge_dimension": 4,
+      "quotient_dimension": 0
+    },
+    {
+      "k": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "k_squared": 0,
+      "rank": 4,
+      "kernel_dimension": 6,
+      "gauge_dimension": 4,
+      "quotient_dimension": 2
+    },
+    {
+      "k": [
+        5,
+        3,
+        4,
+        0
+      ],
+      "k_squared": 0,
+      "rank": 4,
+      "kernel_dimension": 6,
+      "gauge_dimension": 4,
+      "quotient_dimension": 2
+    },
+    {
+      "k": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "k_squared": 0,
+      "rank": 4,
+      "kernel_dimension": 6,
+      "gauge_dimension": 4,
+      "quotient_dimension": 2
+    },
+    {
+      "k": [
+        13,
+        3,
+        4,
+        12
+      ],
+      "k_squared": 0,
+      "rank": 4,
+      "kernel_dimension": 6,
+      "gauge_dimension": 4,
+      "quotient_dimension": 2
+    },
+    {
+      "k": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "k_squared": 0,
+      "rank": 4,
+      "kernel_dimension": 6,
+      "gauge_dimension": 4,
+      "quotient_dimension": 2
+    }
+  ],
+  "plus_cross_solve": true,
+  "gauge_plus_cross_span_rank": 6,
+  "trace_source_variation": [
+    0,
+    -2
+  ],
+  "gauge_breaking_rank_for_1_percent_trace_coefficient_shift": 1
+}

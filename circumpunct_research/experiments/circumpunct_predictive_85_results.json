@@ -1,0 +1,769 @@
+{
+  "primary": {
+    "recognition": 0.9666015625,
+    "duplicated": {
+      "reactive": {
+        "before": {
+          "body": 0.9129877143157848,
+          "prediction": 0.44585488685134617,
+          "large_error": 0.38125,
+          "disagreement": 0.0,
+          "gain_sign": 0.5152083333333334
+        },
+        "early": {
+          "body": 1.0054320480035006,
+          "prediction": 0.471513155288293,
+          "large_error": 0.4161458333333333,
+          "disagreement": 0.0,
+          "gain_sign": 0.46875
+        },
+        "recovery": {
+          "body": 0.9478709245068686,
+          "prediction": 0.4534352412286422,
+          "large_error": 0.3861228813559322,
+          "disagreement": 0.0,
+          "gain_sign": 0.49682203389830504
+        },
+        "fault": {
+          "body": 0.9723779514834482,
+          "prediction": 0.4632800666860481,
+          "large_error": 0.40056818181818177,
+          "disagreement": 1.0,
+          "gain_sign": 0.48484848484848486
+        },
+        "late": {
+          "body": 1.0414475172728728,
+          "prediction": 0.4746340974042945,
+          "large_error": 0.4146875,
+          "disagreement": 0.0,
+          "gain_sign": 0.469375
+        }
+      },
+      "frozen": {
+        "before": {
+          "body": 0.19119289668619222,
+          "prediction": 0.08156884371839551,
+          "large_error": 0.007916666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 2.0712288716354013,
+          "prediction": 0.7828115622488514,
+          "large_error": 0.909375,
+          "disagreement": 0.0,
+          "gain_sign": 0.015625
+        },
+        "recovery": {
+          "body": 2.260982611289718,
+          "prediction": 0.8010689986718964,
+          "large_error": 0.923199152542373,
+          "disagreement": 0.0,
+          "gain_sign": 0.01483050847457627
+        },
+        "fault": {
+          "body": 2.3236535517202075,
+          "prediction": 0.822620641779724,
+          "large_error": 0.9201388888888888,
+          "disagreement": 1.0,
+          "gain_sign": 0.012941919191919194
+        },
+        "late": {
+          "body": 2.3595931175930724,
+          "prediction": 0.8278596030522931,
+          "large_error": 0.91625,
+          "disagreement": 0.0,
+          "gain_sign": 0.01625
+        }
+      },
+      "naive": {
+        "before": {
+          "body": 0.19494826404115728,
+          "prediction": 0.09230432780573404,
+          "large_error": 0.010416666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 0.9384041958795184,
+          "prediction": 0.3643054335403311,
+          "large_error": 0.36822916666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.48489583333333336
+        },
+        "recovery": {
+          "body": 0.22418369392839627,
+          "prediction": 0.15746559288953865,
+          "large_error": 0.06832627118644068,
+          "disagreement": 0.0,
+          "gain_sign": 0.9427966101694916
+        },
+        "fault": {
+          "body": 0.7684007671909125,
+          "prediction": 0.807306142994662,
+          "large_error": 0.0220959595959596,
+          "disagreement": 1.0,
+          "gain_sign": 0.9870580808080809
+        },
+        "late": {
+          "body": 0.1891109881766518,
+          "prediction": 0.09593702444431412,
+          "large_error": 0.014687500000000001,
+          "disagreement": 0.0,
+          "gain_sign": 0.9837499999999999
+        }
+      },
+      "provenance": {
+        "before": {
+          "body": 0.19119289668619222,
+          "prediction": 0.08156884371839551,
+          "large_error": 0.007916666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 0.8911971635246613,
+          "prediction": 0.36137832153197547,
+          "large_error": 0.340625,
+          "disagreement": 0.0,
+          "gain_sign": 0.49791666666666673
+        },
+        "recovery": {
+          "body": 0.21929823583261332,
+          "prediction": 0.14790533852260515,
+          "large_error": 0.05296610169491525,
+          "disagreement": 0.0,
+          "gain_sign": 0.9523305084745763
+        },
+        "fault": {
+          "body": 0.19485617957920986,
+          "prediction": 0.09533875734938443,
+          "large_error": 0.011363636363636364,
+          "disagreement": 1.0,
+          "gain_sign": 0.9870580808080809
+        },
+        "late": {
+          "body": 0.19007494842857686,
+          "prediction": 0.08664394003391507,
+          "large_error": 0.0121875,
+          "disagreement": 0.0,
+          "gain_sign": 0.9837499999999999
+        }
+      },
+      "oracle": {
+        "before": {
+          "body": 0.12880695954630125,
+          "prediction": 0.05486072815748791,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "early": {
+          "body": 0.13010275914950215,
+          "prediction": 0.0544292569496959,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "recovery": {
+          "body": 0.12674871225617174,
+          "prediction": 0.054413783564963805,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "fault": {
+          "body": 0.1291741320343362,
+          "prediction": 0.056624999391714934,
+          "large_error": 0.0,
+          "disagreement": 1.0,
+          "gain_sign": 1.0
+        },
+        "late": {
+          "body": 0.12914729915682638,
+          "prediction": 0.05495575361626572,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        }
+      }
+    },
+    "common": {
+      "reactive": {
+        "before": {
+          "body": 0.9129877143157848,
+          "prediction": 0.44585488685134617,
+          "large_error": 0.38125,
+          "disagreement": 0.0,
+          "gain_sign": 0.5152083333333334
+        },
+        "early": {
+          "body": 1.0054320480035006,
+          "prediction": 0.471513155288293,
+          "large_error": 0.4161458333333333,
+          "disagreement": 0.0,
+          "gain_sign": 0.46875
+        },
+        "recovery": {
+          "body": 0.9478709245068686,
+          "prediction": 0.4534352412286422,
+          "large_error": 0.3861228813559322,
+          "disagreement": 0.0,
+          "gain_sign": 0.49682203389830504
+        },
+        "fault": {
+          "body": 1.0823630894125194,
+          "prediction": 0.6907422185150105,
+          "large_error": 0.5495580808080809,
+          "disagreement": 0.0,
+          "gain_sign": 0.48484848484848486
+        },
+        "late": {
+          "body": 1.0328033837654689,
+          "prediction": 0.47268671027124787,
+          "large_error": 0.41593749999999996,
+          "disagreement": 0.0,
+          "gain_sign": 0.469375
+        }
+      },
+      "frozen": {
+        "before": {
+          "body": 0.19119289668619222,
+          "prediction": 0.08156884371839551,
+          "large_error": 0.007916666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 2.0712288716354013,
+          "prediction": 0.7828115622488514,
+          "large_error": 0.909375,
+          "disagreement": 0.0,
+          "gain_sign": 0.015625
+        },
+        "recovery": {
+          "body": 2.260982611289718,
+          "prediction": 0.8010689986718964,
+          "large_error": 0.923199152542373,
+          "disagreement": 0.0,
+          "gain_sign": 0.01483050847457627
+        },
+        "fault": {
+          "body": 2.3694856268879483,
+          "prediction": 0.8667156621696397,
+          "large_error": 0.9065656565656566,
+          "disagreement": 0.0,
+          "gain_sign": 0.012941919191919194
+        },
+        "late": {
+          "body": 2.4376156563354634,
+          "prediction": 0.8425530251475564,
+          "large_error": 0.93625,
+          "disagreement": 0.0,
+          "gain_sign": 0.01625
+        }
+      },
+      "naive": {
+        "before": {
+          "body": 0.19494826404115728,
+          "prediction": 0.09230432780573404,
+          "large_error": 0.010416666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 0.9384041958795184,
+          "prediction": 0.3643054335403311,
+          "large_error": 0.36822916666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.48489583333333336
+        },
+        "recovery": {
+          "body": 0.22418369392839627,
+          "prediction": 0.15746559288953865,
+          "large_error": 0.06832627118644068,
+          "disagreement": 0.0,
+          "gain_sign": 0.9427966101694916
+        },
+        "fault": {
+          "body": 0.7684007671909125,
+          "prediction": 0.807306142994662,
+          "large_error": 0.0220959595959596,
+          "disagreement": 0.0,
+          "gain_sign": 0.9870580808080809
+        },
+        "late": {
+          "body": 0.1891109881766518,
+          "prediction": 0.09593702444431412,
+          "large_error": 0.014687500000000001,
+          "disagreement": 0.0,
+          "gain_sign": 0.9837499999999999
+        }
+      },
+      "provenance": {
+        "before": {
+          "body": 0.19119289668619222,
+          "prediction": 0.08156884371839551,
+          "large_error": 0.007916666666666666,
+          "disagreement": 0.0,
+          "gain_sign": 0.988125
+        },
+        "early": {
+          "body": 0.8911971635246613,
+          "prediction": 0.36137832153197547,
+          "large_error": 0.340625,
+          "disagreement": 0.0,
+          "gain_sign": 0.49791666666666673
+        },
+        "recovery": {
+          "body": 0.21929823583261332,
+          "prediction": 0.14790533852260515,
+          "large_error": 0.05296610169491525,
+          "disagreement": 0.0,
+          "gain_sign": 0.9523305084745763
+        },
+        "fault": {
+          "body": 0.7692204014818257,
+          "prediction": 0.8076528558183421,
+          "large_error": 0.014835858585858588,
+          "disagreement": 0.0,
+          "gain_sign": 0.9870580808080809
+        },
+        "late": {
+          "body": 0.18832328253553837,
+          "prediction": 0.0882742579163329,
+          "large_error": 0.010937500000000001,
+          "disagreement": 0.0,
+          "gain_sign": 0.9837499999999999
+        }
+      },
+      "oracle": {
+        "before": {
+          "body": 0.12880695954630125,
+          "prediction": 0.05486072815748791,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "early": {
+          "body": 0.13010275914950215,
+          "prediction": 0.0544292569496959,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "recovery": {
+          "body": 0.12674871225617174,
+          "prediction": 0.054413783564963805,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "fault": {
+          "body": 0.1291741320343362,
+          "prediction": 0.056624999391714934,
+          "large_error": 1.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "late": {
+          "body": 0.12914729915682638,
+          "prediction": 0.05495575361626572,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        }
+      }
+    }
+  },
+  "replication": {
+    "recognition": 0.962265625,
+    "duplicated": {
+      "reactive": {
+        "before": {
+          "body": 0.9762741231843732,
+          "prediction": 0.4714239852425736,
+          "large_error": 0.3716666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.57125
+        },
+        "early": {
+          "body": 1.2104876784583323,
+          "prediction": 0.5439447762605308,
+          "large_error": 0.4927083333333333,
+          "disagreement": 0.0,
+          "gain_sign": 0.4135416666666667
+        },
+        "recovery": {
+          "body": 1.3854320969840042,
+          "prediction": 0.5749247475349556,
+          "large_error": 0.5317796610169492,
+          "disagreement": 0.0,
+          "gain_sign": 0.399364406779661
+        },
+        "fault": {
+          "body": 1.261675204276668,
+          "prediction": 0.5273817024824228,
+          "large_error": 0.4703282828282829,
+          "disagreement": 1.0,
+          "gain_sign": 0.4273989898989899
+        },
+        "late": {
+          "body": 1.246669340120708,
+          "prediction": 0.5352246533708918,
+          "large_error": 0.47625,
+          "disagreement": 0.0,
+          "gain_sign": 0.41875
+        }
+      },
+      "frozen": {
+        "before": {
+          "body": 0.1928327070917873,
+          "prediction": 0.08771667437343095,
+          "large_error": 0.011666666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 2.3639036822682673,
+          "prediction": 0.8612275113554236,
+          "large_error": 0.93125,
+          "disagreement": 0.0,
+          "gain_sign": 0.015625
+        },
+        "recovery": {
+          "body": 2.7373269013875277,
+          "prediction": 0.9014317444915143,
+          "large_error": 0.9533898305084746,
+          "disagreement": 0.0,
+          "gain_sign": 0.020127118644067795
+        },
+        "fault": {
+          "body": 2.663800859849295,
+          "prediction": 0.8974913420134065,
+          "large_error": 0.9412878787878787,
+          "disagreement": 1.0,
+          "gain_sign": 0.018308080808080808
+        },
+        "late": {
+          "body": 2.7047933523245478,
+          "prediction": 0.9053752024454749,
+          "large_error": 0.9437500000000001,
+          "disagreement": 0.0,
+          "gain_sign": 0.014375000000000002
+        }
+      },
+      "naive": {
+        "before": {
+          "body": 0.19631222746804172,
+          "prediction": 0.09182493965015431,
+          "large_error": 0.009166666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 0.9803572103669064,
+          "prediction": 0.37625445811414027,
+          "large_error": 0.35104166666666664,
+          "disagreement": 0.0,
+          "gain_sign": 0.55
+        },
+        "recovery": {
+          "body": 0.20754948086829828,
+          "prediction": 0.13856448831482768,
+          "large_error": 0.049788135593220345,
+          "disagreement": 0.0,
+          "gain_sign": 0.9608050847457628
+        },
+        "fault": {
+          "body": 0.7705954811036063,
+          "prediction": 0.8070058073454573,
+          "large_error": 0.017045454545454548,
+          "disagreement": 1.0,
+          "gain_sign": 0.9816919191919192
+        },
+        "late": {
+          "body": 0.2141180184544192,
+          "prediction": 0.1008362731396814,
+          "large_error": 0.013125,
+          "disagreement": 0.0,
+          "gain_sign": 0.985625
+        }
+      },
+      "provenance": {
+        "before": {
+          "body": 0.1928327070917873,
+          "prediction": 0.08771667437343095,
+          "large_error": 0.011666666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 0.9592876308177052,
+          "prediction": 0.3711607777113415,
+          "large_error": 0.3354166666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.5770833333333333
+        },
+        "recovery": {
+          "body": 0.1979987934453205,
+          "prediction": 0.1359590864126856,
+          "large_error": 0.037076271186440676,
+          "disagreement": 0.0,
+          "gain_sign": 0.9661016949152543
+        },
+        "fault": {
+          "body": 0.2000727989272561,
+          "prediction": 0.10294093860293614,
+          "large_error": 0.012626262626262628,
+          "disagreement": 1.0,
+          "gain_sign": 0.9816919191919192
+        },
+        "late": {
+          "body": 0.20966795814596273,
+          "prediction": 0.08598686957476073,
+          "large_error": 0.00625,
+          "disagreement": 0.0,
+          "gain_sign": 0.985625
+        }
+      },
+      "oracle": {
+        "before": {
+          "body": 0.12878815525239246,
+          "prediction": 0.05491938942858915,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "early": {
+          "body": 0.12610195516303724,
+          "prediction": 0.05220382008749578,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "recovery": {
+          "body": 0.13095006576106527,
+          "prediction": 0.05439284127140071,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "fault": {
+          "body": 0.12815453279455957,
+          "prediction": 0.054979883471173,
+          "large_error": 0.0,
+          "disagreement": 1.0,
+          "gain_sign": 1.0
+        },
+        "late": {
+          "body": 0.1302476204508044,
+          "prediction": 0.053697907546835136,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        }
+      }
+    },
+    "common": {
+      "reactive": {
+        "before": {
+          "body": 0.9762741231843732,
+          "prediction": 0.4714239852425736,
+          "large_error": 0.3716666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.57125
+        },
+        "early": {
+          "body": 1.2104876784583323,
+          "prediction": 0.5439447762605308,
+          "large_error": 0.4927083333333333,
+          "disagreement": 0.0,
+          "gain_sign": 0.4135416666666667
+        },
+        "recovery": {
+          "body": 1.3854320969840042,
+          "prediction": 0.5749247475349556,
+          "large_error": 0.5317796610169492,
+          "disagreement": 0.0,
+          "gain_sign": 0.399364406779661
+        },
+        "fault": {
+          "body": 1.3714281687834808,
+          "prediction": 0.6141810067287137,
+          "large_error": 0.4791666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.4273989898989899
+        },
+        "late": {
+          "body": 1.2466694219280436,
+          "prediction": 0.5352246533708918,
+          "large_error": 0.47625,
+          "disagreement": 0.0,
+          "gain_sign": 0.41875
+        }
+      },
+      "frozen": {
+        "before": {
+          "body": 0.1928327070917873,
+          "prediction": 0.08771667437343095,
+          "large_error": 0.011666666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 2.3639036822682673,
+          "prediction": 0.8612275113554236,
+          "large_error": 0.93125,
+          "disagreement": 0.0,
+          "gain_sign": 0.015625
+        },
+        "recovery": {
+          "body": 2.7373269013875277,
+          "prediction": 0.9014317444915143,
+          "large_error": 0.9533898305084746,
+          "disagreement": 0.0,
+          "gain_sign": 0.020127118644067795
+        },
+        "fault": {
+          "body": 2.7008836831252934,
+          "prediction": 1.1304372497429107,
+          "large_error": 0.9191919191919191,
+          "disagreement": 0.0,
+          "gain_sign": 0.018308080808080808
+        },
+        "late": {
+          "body": 2.7566702822392717,
+          "prediction": 0.9214147411353731,
+          "large_error": 0.93125,
+          "disagreement": 0.0,
+          "gain_sign": 0.014375000000000002
+        }
+      },
+      "naive": {
+        "before": {
+          "body": 0.19631222746804172,
+          "prediction": 0.09182493965015431,
+          "large_error": 0.009166666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 0.9803572103669064,
+          "prediction": 0.37625445811414027,
+          "large_error": 0.35104166666666664,
+          "disagreement": 0.0,
+          "gain_sign": 0.55
+        },
+        "recovery": {
+          "body": 0.20754948086829828,
+          "prediction": 0.13856448831482768,
+          "large_error": 0.049788135593220345,
+          "disagreement": 0.0,
+          "gain_sign": 0.9608050847457628
+        },
+        "fault": {
+          "body": 0.7705954811036063,
+          "prediction": 0.8070058073454573,
+          "large_error": 0.017045454545454548,
+          "disagreement": 0.0,
+          "gain_sign": 0.9816919191919192
+        },
+        "late": {
+          "body": 0.2141180184544192,
+          "prediction": 0.1008362731396814,
+          "large_error": 0.013125,
+          "disagreement": 0.0,
+          "gain_sign": 0.985625
+        }
+      },
+      "provenance": {
+        "before": {
+          "body": 0.1928327070917873,
+          "prediction": 0.08771667437343095,
+          "large_error": 0.011666666666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.9824999999999999
+        },
+        "early": {
+          "body": 0.9592876308177052,
+          "prediction": 0.3711607777113415,
+          "large_error": 0.3354166666666667,
+          "disagreement": 0.0,
+          "gain_sign": 0.5770833333333333
+        },
+        "recovery": {
+          "body": 0.1979987934453205,
+          "prediction": 0.1359590864126856,
+          "large_error": 0.037076271186440676,
+          "disagreement": 0.0,
+          "gain_sign": 0.9661016949152543
+        },
+        "fault": {
+          "body": 0.7689435215896785,
+          "prediction": 0.8063759196214739,
+          "large_error": 0.013888888888888892,
+          "disagreement": 0.0,
+          "gain_sign": 0.9816919191919192
+        },
+        "late": {
+          "body": 0.21034498981819066,
+          "prediction": 0.09425859236293897,
+          "large_error": 0.00875,
+          "disagreement": 0.0,
+          "gain_sign": 0.985625
+        }
+      },
+      "oracle": {
+        "before": {
+          "body": 0.12878815525239246,
+          "prediction": 0.05491938942858915,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "early": {
+          "body": 0.12610195516303724,
+          "prediction": 0.05220382008749578,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "recovery": {
+          "body": 0.13095006576106527,
+          "prediction": 0.05439284127140071,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "fault": {
+          "body": 0.12815453279455957,
+          "prediction": 0.054979883471173,
+          "large_error": 1.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        },
+        "late": {
+          "body": 0.1302476204508044,
+          "prediction": 0.053697907546835136,
+          "large_error": 0.0,
+          "disagreement": 0.0,
+          "gain_sign": 1.0
+        }
+      }
+    }
+  },
+  "settings": {
+    "steps": 800,
+    "primary_seeds": 32,
+    "replication_seeds": 16,
+    "change": 400,
+    "fault_sensor_samples": [
+      520,
+      619
+    ],
+    "exploration": 0.12,
+    "forgetting": 0.94,
+    "notes": "Naive uses median of three copies of first sensor and one each of two others (equal to first sensor). Provenance median of three roots; disagreement diagnostic only, not a learning gate. Oracle observes true state and parameters and does not explore. Others share exploratory choices. Frozen learns until 400. Known passive decay, no temporal coupling learning. Metrics mean per-seed RMS."
+  }
+}

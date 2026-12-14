@@ -1,0 +1,89 @@
+completed 0 12401
+completed 0 12402
+completed 0 12403
+completed 0 12404
+completed 0 12405
+completed 0 12406
+completed 0 12407
+completed 0 12408
+completed 0 12409
+completed 0 12410
+completed 0 12411
+completed 0 12412
+completed 1 12401
+completed 1 12402
+completed 1 12403
+completed 1 12404
+completed 1 12405
+completed 1 12406
+completed 1 12407
+completed 1 12408
+completed 1 12409
+completed 1 12410
+completed 1 12411
+completed 1 12412
+runs 1152 cycles 276480 graphs [{'variable': False, 'concepts': 25, 'depth': 3, 'roots': 17, 'edges': 88}, {'variable': True, 'concepts': 19, 'depth': 3, 'roots': 11, 'edges': 85}]
+
+ 0 local
+flat {'pre': 0.0313, 'post': 0.0, 'latent': 0.00102, 'cancel_hidden': 0.00108, 'cancel_root': 0.05365, 'ops': 16577.0, 'probes': 38.33333, 'updates': 2.91667}
+hierarchical {'pre': 0.0313, 'post': 0.0, 'latent': 0.00102, 'cancel_hidden': 0.00108, 'cancel_root': 0.05365, 'ops': 182.375, 'probes': 29.29167, 'updates': 2.91667}
+flat_audit {'pre': 0.03115, 'post': 0.0, 'latent': 0.00112, 'cancel_hidden': 0.00108, 'cancel_root': 0.05365, 'ops': 16577.0, 'probes': 85.0, 'updates': 3.0}
+hierarchical_audit {'pre': 0.03115, 'post': 0.0, 'latent': 0.00112, 'cancel_hidden': 0.00108, 'cancel_root': 0.05365, 'ops': 182.375, 'probes': 76.58333, 'updates': 3.0}
+hierarchical_full_refresh {'pre': 0.0313, 'post': 0.0, 'latent': 0.00102, 'cancel_hidden': 0.00108, 'cancel_root': 0.05365, 'ops': 252.75, 'probes': 29.29167, 'updates': 2.91667}
+stale {'pre': 1.4471, 'post': 1.4471, 'latent': 0.06313, 'cancel_hidden': 0.07188, 'cancel_root': 1.91033, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0 global
+flat {'pre': 0.26135, 'post': 0.0, 'latent': 0.02471, 'cancel_hidden': 0.03976, 'cancel_root': 0.29401, 'ops': 16577.0, 'probes': 59.91667, 'updates': 30.0}
+hierarchical {'pre': 0.26135, 'post': 0.0, 'latent': 0.02471, 'cancel_hidden': 0.03976, 'cancel_root': 0.29401, 'ops': 1305.5, 'probes': 69.58333, 'updates': 30.0}
+flat_audit {'pre': 0.26089, 'post': 0.0, 'latent': 0.01529, 'cancel_hidden': 0.01659, 'cancel_root': 0.29323, 'ops': 16577.0, 'probes': 105.33333, 'updates': 32.0}
+hierarchical_audit {'pre': 0.26089, 'post': 0.0, 'latent': 0.01529, 'cancel_hidden': 0.01659, 'cancel_root': 0.29323, 'ops': 1305.5, 'probes': 115.875, 'updates': 32.0}
+hierarchical_full_refresh {'pre': 0.26135, 'post': 0.0, 'latent': 0.02471, 'cancel_hidden': 0.03976, 'cancel_root': 0.29401, 'ops': 2002.5, 'probes': 69.58333, 'updates': 30.0}
+stale {'pre': 12.83578, 'post': 12.83578, 'latent': 0.36, 'cancel_hidden': 0.6, 'cancel_root': 21.4901, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0 cancel
+flat {'pre': 0.00813, 'post': 0.0, 'latent': 0.05271, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 20836.16667, 'probes': 12.875, 'updates': 1.66667}
+hierarchical {'pre': 0.00906, 'post': 0.00094, 'latent': 0.05275, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 139.04167, 'probes': 12.58333, 'updates': 1.66667}
+flat_audit {'pre': 0.01391, 'post': 0.01391, 'latent': 0.01221, 'cancel_hidden': 0.03052, 'cancel_root': 0.03477, 'ops': 20836.16667, 'probes': 62.0, 'updates': 2.0}
+hierarchical_audit {'pre': 0.01391, 'post': 0.01391, 'latent': 0.01221, 'cancel_hidden': 0.03052, 'cancel_root': 0.03477, 'ops': 151.54167, 'probes': 59.29167, 'updates': 2.0}
+hierarchical_full_refresh {'pre': 0.00906, 'post': 0.00094, 'latent': 0.05275, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 171.75, 'probes': 12.58333, 'updates': 1.66667}
+stale {'pre': 0.36656, 'post': 0.36656, 'latent': 0.09, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0 noise_only
+flat {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 16577.0, 'probes': 0.0, 'updates': 0.0}
+hierarchical {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+flat_audit {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 16577.0, 'probes': 48.0, 'updates': 0.0}
+hierarchical_audit {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 48.0, 'updates': 0.0}
+hierarchical_full_refresh {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+stale {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0.08 local
+flat {'pre': 0.15719, 'post': 0.12635, 'latent': 0.01905, 'cancel_hidden': 0.01925, 'cancel_root': 0.20176, 'ops': 16577.0, 'probes': 470.29167, 'updates': 116.33333}
+hierarchical {'pre': 0.18899, 'post': 0.16044, 'latent': 0.00632, 'cancel_hidden': 0.00592, 'cancel_root': 0.20534, 'ops': 246.25, 'probes': 212.375, 'updates': 4.375}
+flat_audit {'pre': 0.21709, 'post': 0.18122, 'latent': 0.02492, 'cancel_hidden': 0.02561, 'cancel_root': 0.25585, 'ops': 16577.0, 'probes': 776.29167, 'updates': 195.66667}
+hierarchical_audit {'pre': 0.29294, 'post': 0.26676, 'latent': 0.01532, 'cancel_hidden': 0.01649, 'cancel_root': 0.32596, 'ops': 637.125, 'probes': 429.41667, 'updates': 14.0}
+hierarchical_full_refresh {'pre': 0.18899, 'post': 0.16044, 'latent': 0.00632, 'cancel_hidden': 0.00592, 'cancel_root': 0.20534, 'ops': 347.5, 'probes': 212.375, 'updates': 4.375}
+stale {'pre': 1.4471, 'post': 1.4471, 'latent': 0.06313, 'cancel_hidden': 0.07188, 'cancel_root': 1.91033, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0.08 global
+flat {'pre': 0.40618, 'post': 0.14426, 'latent': 0.05149, 'cancel_hidden': 0.07419, 'cancel_root': 0.47466, 'ops': 16577.0, 'probes': 556.08333, 'updates': 173.29167}
+hierarchical {'pre': 0.50619, 'post': 0.25128, 'latent': 0.05209, 'cancel_hidden': 0.07335, 'cancel_root': 0.5883, 'ops': 1460.875, 'probes': 428.125, 'updates': 33.375}
+flat_audit {'pre': 0.45145, 'post': 0.19008, 'latent': 0.04393, 'cancel_hidden': 0.05123, 'cancel_root': 0.53133, 'ops': 16577.0, 'probes': 814.54167, 'updates': 236.41667}
+hierarchical_audit {'pre': 0.54579, 'post': 0.29234, 'latent': 0.04471, 'cancel_hidden': 0.05222, 'cancel_root': 0.59618, 'ops': 1897.70833, 'probes': 537.66667, 'updates': 46.0}
+hierarchical_full_refresh {'pre': 0.50619, 'post': 0.25128, 'latent': 0.05209, 'cancel_hidden': 0.07335, 'cancel_root': 0.5883, 'ops': 2222.5, 'probes': 428.125, 'updates': 33.375}
+stale {'pre': 12.83578, 'post': 12.83578, 'latent': 0.36, 'cancel_hidden': 0.6, 'cancel_root': 21.4901, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0.08 cancel
+flat {'pre': 0.05154, 'post': 0.04509, 'latent': 0.05923, 'cancel_hidden': 0.11269, 'cancel_root': 0.00308, 'ops': 20836.16667, 'probes': 134.16667, 'updates': 31.5}
+hierarchical {'pre': 0.08042, 'post': 0.07323, 'latent': 0.05483, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 155.70833, 'probes': 106.5, 'updates': 2.0}
+flat_audit {'pre': 0.18434, 'post': 0.18337, 'latent': 0.02708, 'cancel_hidden': 0.03678, 'cancel_root': 0.22989, 'ops': 20836.16667, 'probes': 680.16667, 'updates': 176.58333}
+hierarchical_audit {'pre': 0.33686, 'post': 0.33891, 'latent': 0.02145, 'cancel_hidden': 0.03355, 'cancel_root': 0.47918, 'ops': 552.25, 'probes': 549.41667, 'updates': 11.75}
+hierarchical_full_refresh {'pre': 0.08042, 'post': 0.07323, 'latent': 0.05483, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 193.375, 'probes': 106.5, 'updates': 2.0}
+stale {'pre': 0.36656, 'post': 0.36656, 'latent': 0.09, 'cancel_hidden': 0.1125, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}
+
+ 0.08 noise_only
+flat {'pre': 0.00963, 'post': 0.00998, 'latent': 0.00082, 'cancel_hidden': 0.00032, 'cancel_root': 0.00216, 'ops': 16577.0, 'probes': 30.08333, 'updates': 7.29167}
+hierarchical {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.875, 'updates': 0.0}
+flat_audit {'pre': 0.15577, 'post': 0.15203, 'latent': 0.02161, 'cancel_hidden': 0.02213, 'cancel_root': 0.17067, 'ops': 16577.0, 'probes': 593.79167, 'updates': 148.58333}
+hierarchical_audit {'pre': 0.22883, 'post': 0.2298, 'latent': 0.0115, 'cancel_hidden': 0.01222, 'cancel_root': 0.27216, 'ops': 378.25, 'probes': 338.04167, 'updates': 7.79167}
+hierarchical_full_refresh {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.875, 'updates': 0.0}
+stale {'pre': 0.0, 'post': 0.0, 'latent': 0.0, 'cancel_hidden': 0.0, 'cancel_root': 0.0, 'ops': 64.5, 'probes': 0.0, 'updates': 0.0}

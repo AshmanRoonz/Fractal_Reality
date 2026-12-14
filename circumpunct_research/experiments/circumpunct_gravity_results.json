@@ -1,0 +1,255 @@
+{
+  "radial": [
+    {
+      "alpha": 0.5,
+      "acceleration_slope": -1.4792876104258925,
+      "flux_slope": 0.520712389574107,
+      "flux_relative_range": 0.5143103897039597
+    },
+    {
+      "alpha": 1.0,
+      "acceleration_slope": -2.0076098739834114,
+      "flux_slope": -0.007609873983411534,
+      "flux_relative_range": 0.008560250512438708
+    },
+    {
+      "alpha": 1.5,
+      "acceleration_slope": -2.5495580937529576,
+      "flux_slope": -0.5495580937529576,
+      "flux_relative_range": 0.605039547503744
+    }
+  ],
+  "runs": [
+    {
+      "L": 16,
+      "seed": 1,
+      "chi": 0.12,
+      "linear_max_growth": 0.01558170055692564,
+      "mean_error": 3.373073425510458e-19,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.029835966147351886,
+          "longest_shell_fraction": 0.0003607898556389562,
+          "spectral_wavelength": 1.3763243602671953
+        },
+        {
+          "time": 50.0,
+          "std": 0.0008084502922944206,
+          "longest_shell_fraction": 0.9700050895533854,
+          "spectral_wavelength": 15.780222832444293
+        },
+        {
+          "time": 100.0,
+          "std": 0.001119256727938327,
+          "longest_shell_fraction": 0.9994150288744167,
+          "spectral_wavelength": 15.996090142033573
+        },
+        {
+          "time": 200.0,
+          "std": 0.0022096209654819975,
+          "longest_shell_fraction": 0.9999997368022047,
+          "spectral_wavelength": 15.999998255306929
+        }
+      ]
+    },
+    {
+      "L": 16,
+      "seed": 2,
+      "chi": 0.12,
+      "linear_max_growth": 0.01558170055692564,
+      "mean_error": 6.023345402697247e-19,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.03000533124666469,
+          "longest_shell_fraction": 0.0008189583039791845,
+          "spectral_wavelength": 1.3827223602282845
+        },
+        {
+          "time": 50.0,
+          "std": 0.0012185220862409667,
+          "longest_shell_fraction": 0.9804220829498047,
+          "spectral_wavelength": 15.860174306077207
+        },
+        {
+          "time": 100.0,
+          "std": 0.0016958330266425743,
+          "longest_shell_fraction": 0.999608627520473,
+          "spectral_wavelength": 15.997391386441214
+        },
+        {
+          "time": 200.0,
+          "std": 0.003348025306842024,
+          "longest_shell_fraction": 0.9999998231179428,
+          "spectral_wavelength": 15.999998825728365
+        }
+      ]
+    },
+    {
+      "L": 32,
+      "seed": 1,
+      "chi": 0.12,
+      "linear_max_growth": 0.09612494229851797,
+      "mean_error": 1.5339452958868987e-17,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.029835966147351886,
+          "longest_shell_fraction": 0.0003607898556389562,
+          "spectral_wavelength": 2.7526487205343906
+        },
+        {
+          "time": 50.0,
+          "std": 0.02107658720606054,
+          "longest_shell_fraction": 0.9212570010495259,
+          "spectral_wavelength": 30.802187953651554
+        },
+        {
+          "time": 100.0,
+          "std": 0.6250761002152188,
+          "longest_shell_fraction": 0.989347486961269,
+          "spectral_wavelength": 31.614133683806813
+        },
+        {
+          "time": 200.0,
+          "std": 1.4094053601224596,
+          "longest_shell_fraction": 0.9621543446674939,
+          "spectral_wavelength": 29.230466134883063
+        }
+      ]
+    },
+    {
+      "L": 32,
+      "seed": 2,
+      "chi": 0.12,
+      "linear_max_growth": 0.09612494229851797,
+      "mean_error": 3.3369333530942747e-17,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.03000533124666469,
+          "longest_shell_fraction": 0.0008189583039791845,
+          "spectral_wavelength": 2.765444720456569
+        },
+        {
+          "time": 50.0,
+          "std": 0.0314660130048692,
+          "longest_shell_fraction": 0.9485154359848531,
+          "spectral_wavelength": 31.242623608592325
+        },
+        {
+          "time": 100.0,
+          "std": 0.8109223144154956,
+          "longest_shell_fraction": 0.9726624092929143,
+          "spectral_wavelength": 30.955980402754456
+        },
+        {
+          "time": 200.0,
+          "std": 1.4054391494516392,
+          "longest_shell_fraction": 0.9613440604364653,
+          "spectral_wavelength": 29.258472835520223
+        }
+      ]
+    },
+    {
+      "L": 64,
+      "seed": 1,
+      "chi": 0.12,
+      "linear_max_growth": 0.1141705803970849,
+      "mean_error": 9.47110831120115e-16,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.029835966147351886,
+          "longest_shell_fraction": 0.0003607898556389562,
+          "spectral_wavelength": 5.505297441068781
+        },
+        {
+          "time": 50.0,
+          "std": 0.12786131249746552,
+          "longest_shell_fraction": 0.5828503830019744,
+          "spectral_wavelength": 49.281318165971705
+        },
+        {
+          "time": 100.0,
+          "std": 2.987984994092356,
+          "longest_shell_fraction": 0.9204864639129097,
+          "spectral_wavelength": 53.7254593880284
+        },
+        {
+          "time": 200.0,
+          "std": 3.0709026624512603,
+          "longest_shell_fraction": 0.9089432861573165,
+          "spectral_wavelength": 41.95211622193231
+        }
+      ]
+    },
+    {
+      "L": 64,
+      "seed": 2,
+      "chi": 0.12,
+      "linear_max_growth": 0.1141705803970849,
+      "mean_error": 3.9521980081617894e-16,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.03000533124666469,
+          "longest_shell_fraction": 0.0008189583039791845,
+          "spectral_wavelength": 5.530889440913138
+        },
+        {
+          "time": 50.0,
+          "std": 0.1751010884654366,
+          "longest_shell_fraction": 0.7110931213918504,
+          "spectral_wavelength": 54.0085083556788
+        },
+        {
+          "time": 100.0,
+          "std": 2.9534921990802796,
+          "longest_shell_fraction": 0.9007272683867652,
+          "spectral_wavelength": 52.52179461053466
+        },
+        {
+          "time": 200.0,
+          "std": 3.052981503682302,
+          "longest_shell_fraction": 0.9142938286838828,
+          "spectral_wavelength": 42.92021616936562
+        }
+      ]
+    },
+    {
+      "L": 32,
+      "seed": 1,
+      "chi": 0.0,
+      "linear_max_growth": 0.0,
+      "mean_error": 2.0780541639305495e-19,
+      "history": [
+        {
+          "time": 0.0,
+          "std": 0.029835966147351886,
+          "longest_shell_fraction": 0.0003607898556389562,
+          "spectral_wavelength": 2.7526487205343906
+        },
+        {
+          "time": 50.0,
+          "std": 0.00031994159555731144,
+          "longest_shell_fraction": 0.5099892362593655,
+          "spectral_wavelength": 21.71593685744858
+        },
+        {
+          "time": 100.0,
+          "std": 9.860561840924579e-05,
+          "longest_shell_fraction": 0.873026929951991,
+          "spectral_wavelength": 30.026292014593206
+        },
+        {
+          "time": 200.0,
+          "std": 1.5060134105239064e-05,
+          "longest_shell_fraction": 0.9895336020066248,
+          "spectral_wavelength": 31.85826430064894
+        }
+      ]
+    }
+  ]
+}

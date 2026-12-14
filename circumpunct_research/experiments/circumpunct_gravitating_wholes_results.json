@@ -1,0 +1,602 @@
+[
+  {
+    "alpha": 0,
+    "outer": 40,
+    "tol": 1e-07,
+    "nodes": 1974,
+    "mass_4pi": 11.605956517065179,
+    "radius": 0.8763143684756094,
+    "E2": 5.802905382409388,
+    "E4": 5.803051134547979,
+    "energy_integral": 11.605956516957367,
+    "komar_mass_4pi": 11.606102269095958,
+    "integrated_pressure_trace": 0.0001457521385923575,
+    "central_lapse": 1.0,
+    "max_compactness": 0.0,
+    "flat_pressure_identity_error": 4.129873356615621e-08,
+    "komar_profile_error": null,
+    "central_active_over_rho": 1.6023990845530407,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.0017189090979043236,
+        "mass_active_flat": 0.0027494870521391494,
+        "radial_pressure": 11.960837701538065,
+        "tangential_pressure": 11.71294637799906,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.024739361691158746,
+        "mass_active_flat": 0.03920671569813185,
+        "radial_pressure": 10.746077449007945,
+        "tangential_pressure": 9.39731934240943,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.15144430085434094,
+        "mass_active_flat": 0.23239312814547136,
+        "radial_pressure": 7.515909096299887,
+        "tangential_pressure": 4.108036447394107,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.35115323878764815,
+        "mass_active_flat": 0.5123554217389181,
+        "radial_pressure": 4.434741118419212,
+        "tangential_pressure": 0.49976127377450835,
+        "lapse": 1.0
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.5457236599010481,
+        "mass_active_flat": 0.7475432636266839,
+        "radial_pressure": 2.342311431163337,
+        "tangential_pressure": -0.8343834813390422,
+        "lapse": 1.0
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.7969474561685251,
+        "mass_active_flat": 0.9574741215349406,
+        "radial_pressure": 0.5520196736527232,
+        "tangential_pressure": -0.6806704886244038,
+        "lapse": 1.0
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9045113751767925,
+        "mass_active_flat": 0.9943377586718007,
+        "radial_pressure": 0.1303151645266948,
+        "tangential_pressure": -0.2259679613390804,
+        "lapse": 1.0
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.970517602027068,
+        "mass_active_flat": 0.9998297350592695,
+        "radial_pressure": 0.012599808424747751,
+        "tangential_pressure": -0.024726148781287656,
+        "lapse": 1.0
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9935898302347324,
+        "mass_active_flat": 1.0000107166598415,
+        "radial_pressure": 0.0005961582297212452,
+        "tangential_pressure": -0.0011904276475525586,
+        "lapse": 1.0
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9992088757064389,
+        "mass_active_flat": 1.000012623963842,
+        "radial_pressure": 9.327476930448538e-06,
+        "tangential_pressure": -1.865355869276049e-05,
+        "lapse": 1.0
+      }
+    ]
+  },
+  {
+    "alpha": 0.002,
+    "outer": 40,
+    "tol": 1e-07,
+    "nodes": 915,
+    "mass_4pi": 11.454932509702086,
+    "radius": 0.8606797196631008,
+    "E2": 5.624920218157023,
+    "E4": 5.830012290430259,
+    "energy_integral": 11.454932508587284,
+    "komar_mass_4pi": 11.45505968665396,
+    "integrated_pressure_trace": 0.20509207227323667,
+    "central_lapse": 0.9607120802327408,
+    "max_compactness": 0.02625267947496457,
+    "flat_pressure_identity_error": null,
+    "komar_profile_error": 7.02632293190532e-08,
+    "central_active_over_rho": 1.6107289725877958,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.001825730010721054,
+        "mass_active_flat": 0.002935547165053537,
+        "radial_pressure": 12.702686354206847,
+        "tangential_pressure": 12.450826176899241,
+        "lapse": 0.961038224748935
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.026229380183595153,
+        "mass_active_flat": 0.04178486858030068,
+        "radial_pressure": 11.349761500464746,
+        "tangential_pressure": 9.978128015746588,
+        "lapse": 0.9626619718324877
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.15953067356316805,
+        "mass_active_flat": 0.24606234361123236,
+        "radial_pressure": 7.80140633853646,
+        "tangential_pressure": 4.337216926965567,
+        "lapse": 0.9674503893880002
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.36637277054042516,
+        "mass_active_flat": 0.5371843655321719,
+        "radial_pressure": 4.499275508855169,
+        "tangential_pressure": 0.5275572879345287,
+        "lapse": 0.973017455569669
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.5636170348950337,
+        "mass_active_flat": 0.7756929587040894,
+        "radial_pressure": 2.3202061249413255,
+        "tangential_pressure": -0.8431294715745024,
+        "lapse": 0.9779474995427092
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.8103974068485659,
+        "mass_active_flat": 0.979677054421455,
+        "radial_pressure": 0.5235198499867779,
+        "tangential_pressure": -0.6591220268941707,
+        "lapse": 0.9846919641168813
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9123291822778017,
+        "mass_active_flat": 1.0130613341225052,
+        "radial_pressure": 0.12007111130881201,
+        "tangential_pressure": -0.2103414363671408,
+        "lapse": 0.9884869666040677
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.9733258962730122,
+        "mass_active_flat": 1.0177548845092752,
+        "radial_pressure": 0.011345584079658256,
+        "tangential_pressure": -0.02230473078745449,
+        "lapse": 0.9923343478456451
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9942580418475918,
+        "mass_active_flat": 1.0179028068436318,
+        "radial_pressure": 0.0005295033406760527,
+        "tangential_pressure": -0.0010575057820508991,
+        "lapse": 0.9954074615048938
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9992962600722772,
+        "mass_active_flat": 1.0179043259965186,
+        "radial_pressure": 8.207210239296627e-06,
+        "tangential_pressure": -1.6413607613161056e-05,
+        "lapse": 0.9977063645484777
+      }
+    ]
+  },
+  {
+    "alpha": 0.005,
+    "outer": 40,
+    "tol": 1e-07,
+    "nodes": 919,
+    "mass_4pi": 11.2250309786798,
+    "radius": 0.8353929449328148,
+    "E2": 5.346818355560338,
+    "E4": 5.87821262209256,
+    "energy_integral": 11.225030977652898,
+    "komar_mass_4pi": 11.225133043272878,
+    "integrated_pressure_trace": 0.5313942665322231,
+    "central_lapse": 0.9003957545160999,
+    "max_compactness": 0.06716051695789216,
+    "flat_pressure_identity_error": null,
+    "komar_profile_error": 7.020817425803718e-08,
+    "central_active_over_rho": 1.6244537518318283,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.0020176325514989846,
+        "mass_active_flat": 0.0032717653159729165,
+        "radial_pressure": 14.047413532096297,
+        "tangential_pressure": 13.789582434247903,
+        "lapse": 0.9012312308302706
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.028893524204546987,
+        "mass_active_flat": 0.04642210469249615,
+        "radial_pressure": 12.432119464755901,
+        "tangential_pressure": 11.025106967630988,
+        "lapse": 0.9054012422600379
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.17373478362265254,
+        "mass_active_flat": 0.27022335173331086,
+        "radial_pressure": 8.290559211041664,
+        "tangential_pressure": 4.736345306175525,
+        "lapse": 0.9177735745893735
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.3923523315581009,
+        "mass_active_flat": 0.5798662027208749,
+        "radial_pressure": 4.595074517052136,
+        "tangential_pressure": 0.5681645628090267,
+        "lapse": 0.932204619504217
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.5931563640290867,
+        "mass_active_flat": 0.8226371813045261,
+        "radial_pressure": 2.274268343870415,
+        "tangential_pressure": -0.8589825128215696,
+        "lapse": 0.9449181492929852
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.8313214349099461,
+        "mass_active_flat": 1.0155975637407477,
+        "radial_pressure": 0.4771446490237196,
+        "tangential_pressure": -0.6218483789357514,
+        "lapse": 0.9620574159374415
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9240436951554739,
+        "mass_active_flat": 1.0436388394566223,
+        "radial_pressure": 0.10452287489089583,
+        "tangential_pressure": -0.18600223970324392,
+        "lapse": 0.9715559953461617
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.9773972923024048,
+        "mass_active_flat": 1.04723327138447,
+        "radial_pressure": 0.009538103793208418,
+        "tangential_pressure": -0.018799534523584505,
+        "lapse": 0.9811149507064199
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9952059694878088,
+        "mass_active_flat": 1.04733913991258,
+        "radial_pressure": 0.00043616798599870716,
+        "tangential_pressure": -0.0008712924115164923,
+        "lapse": 0.9887112851243387
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9994184134784462,
+        "mass_active_flat": 1.0473401863608855,
+        "radial_pressure": 6.667825474791059e-06,
+        "tangential_pressure": -1.3335418495135109e-05,
+        "lapse": 0.99437160996473
+      }
+    ]
+  },
+  {
+    "alpha": 0.01,
+    "outer": 40,
+    "tol": 1e-07,
+    "nodes": 927,
+    "mass_4pi": 10.829771412391407,
+    "radius": 0.7863847012297905,
+    "E2": 4.840448918557215,
+    "E4": 5.989322492982908,
+    "energy_integral": 10.829771411540124,
+    "komar_mass_4pi": 10.829838193307971,
+    "integrated_pressure_trace": 1.1488735744256937,
+    "central_lapse": 0.7940352373065552,
+    "max_compactness": 0.1412481017026499,
+    "flat_pressure_identity_error": null,
+    "komar_profile_error": 7.01034427632536e-08,
+    "central_active_over_rho": 1.6518672698355275,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.002471225103603553,
+        "mass_active_flat": 0.004074962855460813,
+        "radial_pressure": 17.28140664274502,
+        "tangential_pressure": 17.01555974244415,
+        "lapse": 0.7958100582252203
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.035128843512113254,
+        "mass_active_flat": 0.05739318153694477,
+        "radial_pressure": 14.975642043794448,
+        "tangential_pressure": 13.514317633776226,
+        "lapse": 0.8047151194273595
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.2057674163157027,
+        "mass_active_flat": 0.32533179786846056,
+        "radial_pressure": 9.332839608803676,
+        "tangential_pressure": 5.6177853522655825,
+        "lapse": 0.8314600033977527
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.4475618465113193,
+        "mass_active_flat": 0.6717671743736199,
+        "radial_pressure": 4.735999247138656,
+        "tangential_pressure": 0.6238939601225907,
+        "lapse": 0.8627827049061471
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.6518437778388179,
+        "mass_active_flat": 0.9178364501055631,
+        "radial_pressure": 2.146206555365997,
+        "tangential_pressure": -0.8943577457162997,
+        "lapse": 0.8899527872804837
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.8684705089834295,
+        "mass_active_flat": 1.0849982170525037,
+        "radial_pressure": 0.3883605713971077,
+        "tangential_pressure": -0.5420508848928431,
+        "lapse": 0.9253380028600351
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9435217177515511,
+        "mass_active_flat": 1.1039797757662433,
+        "radial_pressure": 0.07817554505293563,
+        "tangential_pressure": -0.14295468186842747,
+        "lapse": 0.9443492006690528
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.9838081445619449,
+        "mass_active_flat": 1.1060304547457327,
+        "radial_pressure": 0.006725986506421377,
+        "tangential_pressure": -0.013309421969705866,
+        "lapse": 0.9632290851040736
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9966474300019685,
+        "mass_active_flat": 1.106084323622155,
+        "radial_pressure": 0.0002975088023702934,
+        "tangential_pressure": -0.0005944812835126774,
+        "lapse": 0.9781008764114115
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9995998873461518,
+        "mass_active_flat": 1.1060848239991785,
+        "radial_pressure": 4.448319326289367e-06,
+        "tangential_pressure": -8.896833542468873e-06,
+        "lapse": 0.9891109006445783
+      }
+    ]
+  },
+  {
+    "alpha": 0.02,
+    "outer": 40,
+    "tol": 1e-07,
+    "nodes": 1735,
+    "mass_4pi": 9.932680426295628,
+    "radius": 0.5855645189072985,
+    "E2": 3.148052115241215,
+    "E4": 6.784628310791574,
+    "energy_integral": 9.93268042603279,
+    "komar_mass_4pi": 9.93269255058766,
+    "integrated_pressure_trace": 3.63657619555036,
+    "central_lapse": 0.4743093586984502,
+    "max_compactness": 0.38436902415317287,
+    "flat_pressure_identity_error": null,
+    "komar_profile_error": 7.164497190504358e-08,
+    "central_active_over_rho": 1.7711415873281042,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.0066133677555475666,
+        "mass_active_flat": 0.011692389657247358,
+        "radial_pressure": 49.2813053037779,
+        "tangential_pressure": 49.35443942841495,
+        "lapse": 0.4799841259989689
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.0887568900624229,
+        "mass_active_flat": 0.1554216656020382,
+        "radial_pressure": 36.67365967885585,
+        "tangential_pressure": 36.464773814683056,
+        "lapse": 0.5094047071708124
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.4258099922539224,
+        "mass_active_flat": 0.7192509937163475,
+        "radial_pressure": 13.83128451215822,
+        "tangential_pressure": 10.493860188475214,
+        "lapse": 0.60292652095965
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.7233407045109215,
+        "mass_active_flat": 1.1561989074871462,
+        "radial_pressure": 3.9913362333104696,
+        "tangential_pressure": 0.13739255416214774,
+        "lapse": 0.7057826668274307
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.8715042818876928,
+        "mass_active_flat": 1.316995345315079,
+        "radial_pressure": 1.1515722525352008,
+        "tangential_pressure": -0.9342841014160428,
+        "lapse": 0.7795049708133406
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.965180065335021,
+        "mass_active_flat": 1.3642152744492198,
+        "radial_pressure": 0.11458804421044003,
+        "tangential_pressure": -0.20293187382043334,
+        "lapse": 0.8575907312960939
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9866891906354592,
+        "mass_active_flat": 1.3659998281606418,
+        "radial_pressure": 0.018375392530720343,
+        "tangential_pressure": -0.03586976103862354,
+        "lapse": 0.8952134376814042
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.9964603687852469,
+        "mass_active_flat": 1.3661199312235015,
+        "radial_pressure": 0.0013996652590754575,
+        "tangential_pressure": -0.0027903503825845704,
+        "lapse": 0.9314348063531626
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9992991493328324,
+        "mass_active_flat": 1.3661224136509305,
+        "radial_pressure": 5.8173339939268236e-05,
+        "tangential_pressure": -0.00011628985140031071,
+        "lapse": 0.9594471998981302
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9999187762774924,
+        "mass_active_flat": 1.3661224341882023,
+        "radial_pressure": 8.357048539840836e-07,
+        "tangential_pressure": -1.6715097616422714e-06,
+        "lapse": 0.9799332890185625
+      }
+    ]
+  },
+  {
+    "alpha": 0,
+    "outer": 80,
+    "tol": 1e-08,
+    "nodes": 2192,
+    "mass_4pi": 11.606084050022677,
+    "radius": 0.8763143654046135,
+    "E2": 5.803032911394885,
+    "E4": 5.8030511183643645,
+    "energy_integral": 11.60608402975925,
+    "komar_mass_4pi": 11.606102236728729,
+    "integrated_pressure_trace": 1.8206969480905055e-05,
+    "central_lapse": 1.0,
+    "max_compactness": 0.0,
+    "flat_pressure_identity_error": 3.058693899760491e-08,
+    "komar_profile_error": null,
+    "central_active_over_rho": 1.6023986141295836,
+    "profile": [
+      {
+        "r": 0.1,
+        "mass_energy": 0.0017188899104197712,
+        "mass_active_flat": 0.002749453525971304,
+        "radial_pressure": 11.960837716127493,
+        "tangential_pressure": 11.71294640551197,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.25,
+        "mass_energy": 0.024739093150216836,
+        "mass_active_flat": 0.039206286842826774,
+        "radial_pressure": 10.746077397740464,
+        "tangential_pressure": 9.397319271609184,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.5,
+        "mass_energy": 0.1514426341786565,
+        "mass_active_flat": 0.23239057047113323,
+        "radial_pressure": 7.515909087680441,
+        "tangential_pressure": 4.108036378842558,
+        "lapse": 1.0
+      },
+      {
+        "r": 0.75,
+        "mass_energy": 0.35114938112540695,
+        "mass_active_flat": 0.5123498032962666,
+        "radial_pressure": 4.434741012217123,
+        "tangential_pressure": 0.49976103599073135,
+        "lapse": 1.0
+      },
+      {
+        "r": 1.0,
+        "mass_energy": 0.5457176849797988,
+        "mass_active_flat": 0.7475351037292874,
+        "radial_pressure": 2.3423110180082216,
+        "tangential_pressure": -0.8343840114910328,
+        "lapse": 1.0
+      },
+      {
+        "r": 1.5,
+        "mass_energy": 0.7969386774408914,
+        "mass_active_flat": 0.9574635741160624,
+        "radial_pressure": 0.5520198569019216,
+        "tangential_pressure": -0.6806704987575236,
+        "lapse": 1.0
+      },
+      {
+        "r": 2.0,
+        "mass_energy": 0.9045014502250734,
+        "mass_active_flat": 0.9943268229047412,
+        "radial_pressure": 0.13031509858933224,
+        "tangential_pressure": -0.22596788304254872,
+        "lapse": 1.0
+      },
+      {
+        "r": 3.0,
+        "mass_energy": 0.9705069342202305,
+        "mass_active_flat": 0.999818729467613,
+        "radial_pressure": 0.012599813378407662,
+        "tangential_pressure": -0.024726158104480263,
+        "lapse": 1.0
+      },
+      {
+        "r": 5.0,
+        "mass_energy": 0.9935789114156518,
+        "mass_active_flat": 0.9999997090748379,
+        "radial_pressure": 0.0005961584875210073,
+        "tangential_pressure": -0.001190428162495034,
+        "lapse": 1.0
+      },
+      {
+        "r": 10.0,
+        "mass_energy": 0.9991978961469553,
+        "mass_active_flat": 1.0000016163579653,
+        "radial_pressure": 9.327468408784178e-06,
+        "tangential_pressure": -1.865354173354018e-05,
+        "lapse": 1.0
+      }
+    ]
+  }
+]

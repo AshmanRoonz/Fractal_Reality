@@ -1,0 +1,962 @@
+{
+  "cycles": [
+    {
+      "name": "cycle8",
+      "vertices": 8,
+      "edges": 8,
+      "degree": 2,
+      "gradient_tangent": 1.6593434697924047e-16,
+      "local": 0.28580469516507634,
+      "harmonic_max": 0.08371025711889687,
+      "hierarchies": {
+        "ordered": {
+          "values": {
+            "unit": {
+              "gap": 0.24999999999999994,
+              "kcrit": 0.13492276465444336,
+              "hierarchy_only": 0.32042223416381044,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.5,
+              "kcrit": 0.09837520080906885,
+              "hierarchy_only": 0.16132093603556324,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.0647464584861243,
+              "hierarchy_only": 0.08371025711889686,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.24999999999999986,
+              "kcrit": 0.13492276465444325,
+              "hierarchy_only": 0.3204222341638105,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.5,
+              "kcrit": 0.09837520080906885,
+              "hierarchy_only": 0.16132093603556324,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.0647464584861243,
+              "hierarchy_only": 0.08371025711889686,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.2500000000000002,
+              "kcrit": 0.1075409212782321,
+              "hierarchy_only": 0.28550010736896114,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": -9.898964906496111e-17,
+              "kcrit": 0.22708746761380585,
+              "hierarchy_only": null,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.0647464584861243,
+              "hierarchy_only": 0.08371025711889686,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 4.0,
+          "zero_cross_merges": 3
+        }
+      }
+    },
+    {
+      "name": "cycle16",
+      "vertices": 16,
+      "edges": 16,
+      "degree": 2,
+      "gradient_tangent": 4.868764039419698e-16,
+      "local": 1.169559504189325,
+      "harmonic_max": 0.08902741621475888,
+      "hierarchies": {
+        "ordered": {
+          "values": {
+            "unit": {
+              "gap": 0.12499999999999994,
+              "kcrit": 0.34081781137730344,
+              "hierarchy_only": 0.6846283366371357,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.24999999999999928,
+              "kcrit": 0.2375893997993148,
+              "hierarchy_only": 0.34345802820708216,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999981,
+              "kcrit": 0.0827299720657833,
+              "hierarchy_only": 0.08902741621475893,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.12499999999999985,
+              "kcrit": 0.34081781137730405,
+              "hierarchy_only": 0.6846283366371362,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.2499999999999991,
+              "kcrit": 0.23758939979931434,
+              "hierarchy_only": 0.34345802820708216,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999981,
+              "kcrit": 0.0827299720657833,
+              "hierarchy_only": 0.08902741621475893,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.1250000000000001,
+              "kcrit": 0.15931361706316874,
+              "hierarchy_only": 0.6043167721593737,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": -3.2897611487848567e-16,
+              "kcrit": 0.5408831353463539,
+              "hierarchy_only": null,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999981,
+              "kcrit": 0.0827299720657833,
+              "hierarchy_only": 0.08902741621475893,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 6.0,
+          "zero_cross_merges": 8
+        }
+      }
+    },
+    {
+      "name": "cycle32",
+      "vertices": 32,
+      "edges": 32,
+      "degree": 2,
+      "gradient_tangent": 7.305540237866489e-16,
+      "local": 4.709052855790008,
+      "harmonic_max": 0.09048313019037157,
+      "hierarchies": {
+        "ordered": {
+          "values": {
+            "unit": {
+              "gap": 0.06250000000000029,
+              "kcrit": 0.7807083035260405,
+              "hierarchy_only": 1.4121031624740512,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.12499999999999914,
+              "kcrit": 0.5227075867369089,
+              "hierarchy_only": 0.7068582774127781,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.08877729927818272,
+              "hierarchy_only": 0.09048313019037149,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.06249999999999989,
+              "kcrit": 0.7807083035260431,
+              "hierarchy_only": 1.4121031624740614,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.12499999999999914,
+              "kcrit": 0.5227075867369089,
+              "hierarchy_only": 0.7068582774127781,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.08877729927818272,
+              "hierarchy_only": 0.09048313019037149,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.06249999999999968,
+              "kcrit": 0.23069824454590593,
+              "hierarchy_only": 1.0531714456656267,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": -3.1848377396194623e-16,
+              "kcrit": 4.042955690958543,
+              "hierarchy_only": null,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999987,
+              "kcrit": 0.08877729927818272,
+              "hierarchy_only": 0.09048313019037149,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 20.0,
+          "zero_cross_merges": 25
+        }
+      }
+    },
+    {
+      "name": "cycle64",
+      "vertices": 64,
+      "edges": 64,
+      "degree": 2,
+      "gradient_tangent": 1.3415910945684824e-15,
+      "local": 18.868436522755914,
+      "harmonic_max": 0.09085667912537157,
+      "hierarchies": {
+        "ordered": {
+          "values": {
+            "unit": {
+              "gap": 0.031249999999999303,
+              "kcrit": 1.7042088237666566,
+              "hierarchy_only": 2.8674368650899957,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.06250000000000001,
+              "kcrit": 1.1037985661859162,
+              "hierarchy_only": 1.4342254994683448,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999976,
+              "kcrit": 0.09042127596694205,
+              "hierarchy_only": 0.09085667912537161,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.031249999999999556,
+              "kcrit": 1.7042088237666524,
+              "hierarchy_only": 2.8674368650899913,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.06250000000000033,
+              "kcrit": 1.1037985661859167,
+              "hierarchy_only": 1.4342254994683445,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999976,
+              "kcrit": 0.09042127596694205,
+              "hierarchy_only": 0.09085667912537161,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.03125000000000027,
+              "kcrit": 0.2444282340173281,
+              "hierarchy_only": 2.2871841298729763,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": -4.0637751563525372e-16,
+              "kcrit": 4.4487423308799965,
+              "hierarchy_only": null,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999976,
+              "kcrit": 0.09042127596694205,
+              "hierarchy_only": 0.09085667912537161,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 30.0,
+          "zero_cross_merges": 47
+        }
+      }
+    },
+    {
+      "name": "cycle128",
+      "vertices": 128,
+      "edges": 128,
+      "degree": 2,
+      "gradient_tangent": 2.0679686478240532e-15,
+      "local": 75.5063328967564,
+      "harmonic_max": 0.09095068476095754,
+      "hierarchies": {
+        "ordered": {
+          "values": {
+            "unit": {
+              "gap": 0.015625000000000604,
+              "kcrit": 3.62916805833417,
+              "hierarchy_only": 5.778584577079171,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.031249999999999205,
+              "kcrit": 2.288012856845577,
+              "hierarchy_only": 2.8895947646529576,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999879,
+              "kcrit": 0.09084126248192124,
+              "hierarchy_only": 0.09095068476095806,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.015625000000000586,
+              "kcrit": 3.6291680583341437,
+              "hierarchy_only": 5.778584577079123,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": 0.03124999999999909,
+              "kcrit": 2.2880128568455635,
+              "hierarchy_only": 2.8895947646529563,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999879,
+              "kcrit": 0.09084126248192124,
+              "hierarchy_only": 0.09095068476095806,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 2.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.01562500000000189,
+              "kcrit": 0.23994568889255147,
+              "hierarchy_only": 4.394521184998803,
+              "uniform_energy": 0.0
+            },
+            "interface": {
+              "gap": -3.079620927533208e-16,
+              "kcrit": 9.417890818339526,
+              "hierarchy_only": null,
+              "uniform_energy": 0.0
+            },
+            "additive": {
+              "gap": 0.9999999999999879,
+              "kcrit": 0.09084126248192124,
+              "hierarchy_only": 0.09095068476095806,
+              "uniform_energy": 0.0
+            }
+          },
+          "projector_error": 0.0,
+          "root_cross_edges": 70.0,
+          "zero_cross_merges": 110
+        }
+      }
+    }
+  ],
+  "topologies": [
+    {
+      "name": "ring6",
+      "vertices": 64,
+      "edges": 192,
+      "degree": 6,
+      "gradient_tangent": 0.025077671062988274,
+      "local": 3.430583521906722,
+      "harmonic_max": 0.07671890813910351,
+      "hierarchies": {
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666665714,
+              "kcrit": 1.6825197806740837,
+              "hierarchy_only": 6.999429286094124,
+              "uniform_energy": -8.82735724794248e-15
+            },
+            "interface": {
+              "gap": 0.45833333333333265,
+              "kcrit": 0.1403950183161982,
+              "hierarchy_only": 0.16043707777085484,
+              "uniform_energy": -2.4771851236948805e-15
+            },
+            "additive": {
+              "gap": 0.9999999999999989,
+              "kcrit": 0.07504074335390673,
+              "hierarchy_only": 0.07671890813910302,
+              "uniform_energy": -2.3203661214665772e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 44.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666666451,
+              "kcrit": 0.13793333253923076,
+              "hierarchy_only": 2.430614728080868,
+              "uniform_energy": -6.3373785386122705e-15
+            },
+            "interface": {
+              "gap": -2.6378717448776655e-15,
+              "kcrit": 0.8563176000578439,
+              "hierarchy_only": null,
+              "uniform_energy": -4.163336342344337e-16
+            },
+            "additive": {
+              "gap": 0.9999999999999993,
+              "kcrit": 0.07504074335390669,
+              "hierarchy_only": 0.07671890813910298,
+              "uniform_energy": -2.101964435841097e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 472.0,
+          "zero_cross_merges": 140
+        }
+      }
+    },
+    {
+      "name": "triangular",
+      "vertices": 64,
+      "edges": 192,
+      "degree": 6,
+      "gradient_tangent": 1.3345194561561874e-15,
+      "local": 0.3635067988975668,
+      "harmonic_max": 0.07098098079861959,
+      "hierarchies": {
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666666092,
+              "kcrit": 0.2599989288173313,
+              "hierarchy_only": 5.92368981820969,
+              "uniform_energy": -5.6235398282478144e-15
+            },
+            "interface": {
+              "gap": 0.6249999999999933,
+              "kcrit": 0.06872424364057031,
+              "hierarchy_only": 0.09710199014870438,
+              "uniform_energy": -2.1584296849841422e-15
+            },
+            "additive": {
+              "gap": 0.9999999999999992,
+              "kcrit": 0.059384184659471165,
+              "hierarchy_only": 0.07098098079861938,
+              "uniform_energy": -2.1859250520783746e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 144.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666666451,
+              "kcrit": 0.10602401507858247,
+              "hierarchy_only": 2.3088637074123115,
+              "uniform_energy": -6.3373785386122705e-15
+            },
+            "interface": {
+              "gap": -2.96274207720638e-15,
+              "kcrit": 0.28977584426956,
+              "hierarchy_only": null,
+              "uniform_energy": -1.8665624601510444e-15
+            },
+            "additive": {
+              "gap": 0.9999999999999993,
+              "kcrit": 0.05938418465947125,
+              "hierarchy_only": 0.07098098079861935,
+              "uniform_energy": -2.101964435841097e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 486.0,
+          "zero_cross_merges": 138
+        }
+      }
+    },
+    {
+      "name": "cubic",
+      "vertices": 64,
+      "edges": 192,
+      "degree": 6,
+      "gradient_tangent": 1.8451322179118e-15,
+      "local": 0.1985107706434192,
+      "harmonic_max": 0.0661702568811398,
+      "hierarchies": {
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666665983,
+              "kcrit": 0.1511770885927199,
+              "hierarchy_only": 5.214776833224928,
+              "uniform_energy": -2.511933803323041e-15
+            },
+            "interface": {
+              "gap": 0.33333333333333953,
+              "kcrit": 0.06105849107632627,
+              "hierarchy_only": 0.11520918732492555,
+              "uniform_energy": 7.554720737878995e-15
+            },
+            "additive": {
+              "gap": 0.9999999999999991,
+              "kcrit": 0.04962769266085464,
+              "hierarchy_only": 0.06617025688113944,
+              "uniform_energy": -2.2011906186669705e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 208.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666666451,
+              "kcrit": 0.078924830420268,
+              "hierarchy_only": 2.5165297889294695,
+              "uniform_energy": -6.3373785386122705e-15
+            },
+            "interface": {
+              "gap": -4.669996367192506e-15,
+              "kcrit": 0.17797302702263623,
+              "hierarchy_only": null,
+              "uniform_energy": -1.3825746103535153e-14
+            },
+            "additive": {
+              "gap": 0.9999999999999993,
+              "kcrit": 0.04962769266085467,
+              "hierarchy_only": 0.06617025688113955,
+              "uniform_energy": -2.101964435841097e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 470.0,
+          "zero_cross_merges": 145
+        }
+      }
+    },
+    {
+      "name": "random",
+      "vertices": 64,
+      "edges": 192,
+      "degree": 6,
+      "gradient_tangent": 0.012781644485070836,
+      "local": 0.21862008143863282,
+      "harmonic_max": 0.0671193841944328,
+      "hierarchies": {
+        "spectral": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666665944,
+              "kcrit": 0.16276177245099444,
+              "hierarchy_only": 5.464483424905925,
+              "uniform_energy": -2.267717263970681e-15
+            },
+            "interface": {
+              "gap": 0.3333333333333319,
+              "kcrit": 0.05178018925075614,
+              "hierarchy_only": 0.10524467442000966,
+              "uniform_energy": -5.172945405362839e-15
+            },
+            "additive": {
+              "gap": 0.999999999999999,
+              "kcrit": 0.05135233974612806,
+              "hierarchy_only": 0.06711938419443261,
+              "uniform_energy": -2.2388341180956672e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 184.0,
+          "zero_cross_merges": 0
+        },
+        "random": {
+          "values": {
+            "unit": {
+              "gap": 0.010416666666666451,
+              "kcrit": 0.07562469928030184,
+              "hierarchy_only": 2.327313347295128,
+              "uniform_energy": -6.3373785386122705e-15
+            },
+            "interface": {
+              "gap": -4.716196239677734e-15,
+              "kcrit": 0.17004478842174375,
+              "hierarchy_only": null,
+              "uniform_energy": 2.02546313055052e-14
+            },
+            "additive": {
+              "gap": 0.9999999999999993,
+              "kcrit": 0.05135233974612807,
+              "hierarchy_only": 0.06711938419443264,
+              "uniform_energy": -2.101964435841097e-14
+            }
+          },
+          "projector_error": 5.967852167788757e-16,
+          "root_cross_edges": 490.0,
+          "zero_cross_merges": 133
+        }
+      }
+    }
+  ],
+  "dynamics": [
+    {
+      "model": "local",
+      "dt": 0.025,
+      "stopped": true,
+      "t": 19.6,
+      "deviation": 3.3074973677097494,
+      "max_deviation": 3.3074973677097494,
+      "energy_drift": 1.7335045328081833e-05,
+      "budget_error": 0.0,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.045863389150725624
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.19036226394396674
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.8286736992768955
+        }
+      ]
+    },
+    {
+      "model": "local",
+      "dt": 0.0125,
+      "stopped": true,
+      "t": 19.6,
+      "deviation": 3.3075369482944854,
+      "max_deviation": 3.3075369482944854,
+      "energy_drift": 4.334132519545619e-06,
+      "budget_error": 0.0,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.04586349194716338
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.19036320766260093
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.8286799625959264
+        }
+      ]
+    },
+    {
+      "model": "unit",
+      "dt": 0.025,
+      "stopped": true,
+      "t": 24.775000000000002,
+      "deviation": 3.616181911305766,
+      "max_deviation": 3.616181911305766,
+      "energy_drift": 1.2613213655754407e-05,
+      "budget_error": 3.552713678800501e-15,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.035397650987116606
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.10611153413618474
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.3429481118634282
+        },
+        {
+          "t": 20.0,
+          "deviation": 1.120562851775559
+        }
+      ]
+    },
+    {
+      "model": "unit",
+      "dt": 0.0125,
+      "stopped": true,
+      "t": 24.775000000000002,
+      "deviation": 3.616213038136744,
+      "max_deviation": 3.616213038136744,
+      "energy_drift": 3.153537466715761e-06,
+      "budget_error": 7.105427357601002e-15,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.03539768856659024
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.10611180247252384
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.34294943684066514
+        },
+        {
+          "t": 20.0,
+          "deviation": 1.120568769396786
+        }
+      ]
+    },
+    {
+      "model": "interface",
+      "dt": 0.025,
+      "stopped": true,
+      "t": 24.775000000000002,
+      "deviation": 3.6156325207475706,
+      "max_deviation": 3.6156325207475706,
+      "energy_drift": 1.2578370949256623e-05,
+      "budget_error": 7.105427357601002e-15,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.035397272583745774
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.1061084233241601
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.3429305595151235
+        },
+        {
+          "t": 20.0,
+          "deviation": 1.1204732138298679
+        }
+      ]
+    },
+    {
+      "model": "interface",
+      "dt": 0.0125,
+      "stopped": true,
+      "t": 24.7875,
+      "deviation": 3.6276010721993264,
+      "max_deviation": 3.6276010721993264,
+      "energy_drift": 3.20455457369917e-06,
+      "budget_error": 1.7763568394002505e-14,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.0353973101610483
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.1061086916381154
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.34293188433462574
+        },
+        {
+          "t": 20.0,
+          "deviation": 1.120479130392241
+        }
+      ]
+    },
+    {
+      "model": "additive",
+      "dt": 0.025,
+      "stopped": false,
+      "t": 40.0,
+      "deviation": 0.012413118677291031,
+      "max_deviation": 0.020000000000000007,
+      "energy_drift": 4.015703325421782e-10,
+      "budget_error": 1.4210854715202004e-14,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.002248338950160314
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.019494536044170466
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.00663120355626099
+        },
+        {
+          "t": 20.0,
+          "deviation": 0.018003642944373472
+        },
+        {
+          "t": 25.0,
+          "deviation": 0.010678950879914675
+        },
+        {
+          "t": 30.0,
+          "deviation": 0.01560273532001942
+        },
+        {
+          "t": 35.0,
+          "deviation": 0.01418686048483683
+        },
+        {
+          "t": 40.0,
+          "deviation": 0.012413118677291031
+        }
+      ]
+    },
+    {
+      "model": "additive",
+      "dt": 0.0125,
+      "stopped": false,
+      "t": 40.0,
+      "deviation": 0.012413586269101778,
+      "max_deviation": 0.020000000000000007,
+      "energy_drift": 1.0039258313554456e-10,
+      "budget_error": 4.263256414560601e-14,
+      "history": [
+        {
+          "t": 0.0,
+          "deviation": 0.020000000000000007
+        },
+        {
+          "t": 5.0,
+          "deviation": 0.002248264878393625
+        },
+        {
+          "t": 10.0,
+          "deviation": 0.01949456935111687
+        },
+        {
+          "t": 15.0,
+          "deviation": 0.006630992569958244
+        },
+        {
+          "t": 20.0,
+          "deviation": 0.018003772804300027
+        },
+        {
+          "t": 25.0,
+          "deviation": 0.010678635731320643
+        },
+        {
+          "t": 30.0,
+          "deviation": 0.015603015133757902
+        },
+        {
+          "t": 35.0,
+          "deviation": 0.014186492669825444
+        },
+        {
+          "t": 40.0,
+          "deviation": 0.012413586269101778
+        }
+      ]
+    }
+  ]
+}

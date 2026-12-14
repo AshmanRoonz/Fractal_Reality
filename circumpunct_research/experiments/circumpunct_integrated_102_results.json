@@ -1,0 +1,1263 @@
+{
+  "results": {
+    "standard": [
+      {
+        "baseline": {
+          "mse": 0.8709530418753776,
+          "partial_mse": 1.1499098256288778,
+          "leaves": 2.892857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.238950577516609e-05,
+          "switches": 20,
+          "phases": [
+            0.07596940776810722,
+            0.38677108214826567,
+            0.0637974618378881,
+            0.22054131359468243
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.869600831443784,
+          "partial_mse": 1.1476693637655235,
+          "leaves": 2.892857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.00030120222693483397,
+          "switches": 20,
+          "phases": [
+            0.07617281628963814,
+            0.3894456330606965,
+            0.06361539647268032,
+            0.22083124273667956
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999323258689718,
+            "off_energy_ratio": 6.92876002538059e-06,
+            "mean_abs_current": 0.03638833846350484
+          }
+        },
+        "neural_only": {
+          "mse": 0.8709530418753776,
+          "partial_mse": 1.1499098256288778,
+          "leaves": 2.892857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.238950577516609e-05,
+          "switches": 20,
+          "phases": [
+            0.07596940776810722,
+            0.38677108214826567,
+            0.0637974618378881,
+            0.22054131359468243
+          ]
+        },
+        "full": {
+          "mse": 0.8696048363806599,
+          "partial_mse": 1.1476741107818145,
+          "leaves": 2.892857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.00030105219134755293,
+          "switches": 20,
+          "phases": [
+            0.07617271637521886,
+            0.38944794045409575,
+            0.06361478680011699,
+            0.2208312130646027
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999529365808628,
+            "off_energy_ratio": 6.928760024848701e-06,
+            "mean_abs_current": 0.03638940908775407
+          }
+        },
+        "direct_neural": {
+          "mse": 0.8707132822267256,
+          "partial_mse": 1.1497325724809369,
+          "leaves": 2.892857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 20,
+          "phases": [
+            0.07615726792081756,
+            0.38794465764867664,
+            0.06349264248413994,
+            0.22131025350191016
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.8015456870432879,
+          "partial_mse": 1.0195038608864362,
+          "leaves": 2.75,
+          "surface_accuracy": 0.99993896484375,
+          "wave_gap": 8.734435507683314e-05,
+          "switches": 16,
+          "phases": [
+            0.060885422859118465,
+            0.28282267458059973,
+            0.059053229771147686,
+            0.11493351312997335
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.8009306669248664,
+          "partial_mse": 1.0196714667711364,
+          "leaves": 2.75,
+          "surface_accuracy": 0.99993896484375,
+          "wave_gap": 9.125642957957469e-05,
+          "switches": 16,
+          "phases": [
+            0.06103041661577532,
+            0.2819090805582995,
+            0.058796846926214175,
+            0.11542669403991189
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999385692383778,
+            "off_energy_ratio": 6.928760027819861e-06,
+            "mean_abs_current": 0.03675112053948902
+          }
+        },
+        "neural_only": {
+          "mse": 0.8017139244289954,
+          "partial_mse": 1.019842161605562,
+          "leaves": 2.75,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.73393192347029e-05,
+          "switches": 16,
+          "phases": [
+            0.060885422859118465,
+            0.2827860875355609,
+            0.059053229771147686,
+            0.11493351312997335
+          ]
+        },
+        "full": {
+          "mse": 0.8011006391349385,
+          "partial_mse": 1.0200145085271297,
+          "leaves": 2.75,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.122828365864207e-05,
+          "switches": 16,
+          "phases": [
+            0.0610301319102208,
+            0.2818777401343396,
+            0.05879711697858394,
+            0.11542688660192678
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999600579045648,
+            "off_energy_ratio": 6.928760027145518e-06,
+            "mean_abs_current": 0.03675107408076741
+          }
+        },
+        "direct_neural": {
+          "mse": 0.8012803407190416,
+          "partial_mse": 1.0193956255666141,
+          "leaves": 2.75,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 16,
+          "phases": [
+            0.061072929740063196,
+            0.2821646358935593,
+            0.058988418199352556,
+            0.11583584556228414
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.7027639026302227,
+          "partial_mse": 1.001060284592403,
+          "leaves": 2.8392857142857144,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.122446013120611e-05,
+          "switches": 16,
+          "phases": [
+            0.07113211022780895,
+            0.32293602745371236,
+            0.07069058402289348,
+            0.1781012195002676
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.7020739383806723,
+          "partial_mse": 0.9998288070232164,
+          "leaves": 2.8392857142857144,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.00011939497616787333,
+          "switches": 16,
+          "phases": [
+            0.0713175127405905,
+            0.3224564216070041,
+            0.07061819105530848,
+            0.17809600316670712
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999422677205542,
+            "off_energy_ratio": 6.928760027787591e-06,
+            "mean_abs_current": 0.03624884579279681
+          }
+        },
+        "neural_only": {
+          "mse": 0.7027639026302227,
+          "partial_mse": 1.001060284592403,
+          "leaves": 2.8392857142857144,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.122446013120611e-05,
+          "switches": 16,
+          "phases": [
+            0.07113211022780895,
+            0.32293602745371236,
+            0.07069058402289348,
+            0.1781012195002676
+          ]
+        },
+        "full": {
+          "mse": 0.7020724831723401,
+          "partial_mse": 0.9998243795966372,
+          "leaves": 2.8392857142857144,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.00011986813963191727,
+          "switches": 16,
+          "phases": [
+            0.07131788158552986,
+            0.3224478171254652,
+            0.07061770638514224,
+            0.1780949287337854
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999616303796744,
+            "off_energy_ratio": 6.92876002717092e-06,
+            "mean_abs_current": 0.03624792232688489
+          }
+        },
+        "direct_neural": {
+          "mse": 0.7024154517422804,
+          "partial_mse": 1.0007139244729713,
+          "leaves": 2.8392857142857144,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 16,
+          "phases": [
+            0.07118586058114751,
+            0.3228604041571952,
+            0.07059540637085397,
+            0.17718765485100674
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.7668728350884307,
+          "partial_mse": 0.8797556283385077,
+          "leaves": 2.8035714285714284,
+          "surface_accuracy": 0.999267578125,
+          "wave_gap": 8.492306340920024e-05,
+          "switches": 12,
+          "phases": [
+            0.05641006239387123,
+            0.22939501513193442,
+            0.06639828009924421,
+            0.11190806672300231
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.7668708787001018,
+          "partial_mse": 0.8790478293683059,
+          "leaves": 2.8035714285714284,
+          "surface_accuracy": 0.999267578125,
+          "wave_gap": 8.710855059636012e-05,
+          "switches": 12,
+          "phases": [
+            0.05664217325692431,
+            0.22918594826275318,
+            0.06606594157201434,
+            0.11181098841589214
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999392216211983,
+            "off_energy_ratio": 6.928760027314119e-06,
+            "mean_abs_current": 0.03667612681820105
+          }
+        },
+        "neural_only": {
+          "mse": 0.7771526005704766,
+          "partial_mse": 0.8745940113889465,
+          "leaves": 2.8214285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.102381479834441e-05,
+          "switches": 20,
+          "phases": [
+            0.056409177514048135,
+            0.22918295901966004,
+            0.06634518705459802,
+            0.10961690247044768
+          ]
+        },
+        "full": {
+          "mse": 0.7771447293369951,
+          "partial_mse": 0.8743543509607518,
+          "leaves": 2.8214285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.83922509098298e-05,
+          "switches": 20,
+          "phases": [
+            0.05664185083761893,
+            0.22897594353065306,
+            0.06631266200794717,
+            0.10933716529061145
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999606274421923,
+            "off_energy_ratio": 6.928760026663828e-06,
+            "mean_abs_current": 0.03667649322243774
+          }
+        },
+        "direct_neural": {
+          "mse": 0.7770150434122337,
+          "partial_mse": 0.8750236850665429,
+          "leaves": 2.8214285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 20,
+          "phases": [
+            0.056497973781164494,
+            0.22925031876793012,
+            0.06624831127893235,
+            0.10925144008377408
+          ]
+        }
+      }
+    ],
+    "xor": [
+      {
+        "baseline": {
+          "mse": 0.8746694580168118,
+          "partial_mse": 1.408945304000354,
+          "leaves": 2.4107142857142856,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.061272336475001e-05,
+          "switches": 11,
+          "phases": [
+            0.07596940776810722,
+            0.5441017230430761,
+            0.06305472489873337,
+            0.42035655950377754
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.8747995511037061,
+          "partial_mse": 1.4084662565952704,
+          "leaves": 2.4107142857142856,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.194609534963931e-05,
+          "switches": 11,
+          "phases": [
+            0.07617281628963814,
+            0.5439669399604686,
+            0.06354379139234617,
+            0.4225616735485411
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999174253925801,
+            "off_energy_ratio": 6.92876003027053e-06,
+            "mean_abs_current": 0.0364007816918078
+          }
+        },
+        "neural_only": {
+          "mse": 0.8746694580168118,
+          "partial_mse": 1.408945304000354,
+          "leaves": 2.4107142857142856,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.061272336475001e-05,
+          "switches": 11,
+          "phases": [
+            0.07596940776810722,
+            0.5441017230430761,
+            0.06305472489873337,
+            0.42035655950377754
+          ]
+        },
+        "full": {
+          "mse": 0.8748072939441072,
+          "partial_mse": 1.4084971194801585,
+          "leaves": 2.4107142857142856,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.189591730194047e-05,
+          "switches": 11,
+          "phases": [
+            0.07617271637521886,
+            0.5439750322779977,
+            0.06354402345342632,
+            0.4225594779542976
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999397075772227,
+            "off_energy_ratio": 6.928760029228487e-06,
+            "mean_abs_current": 0.03640011092830619
+          }
+        },
+        "direct_neural": {
+          "mse": 0.874744170952633,
+          "partial_mse": 1.4084206994682014,
+          "leaves": 2.4107142857142856,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 11,
+          "phases": [
+            0.07615726792081756,
+            0.5441689472102671,
+            0.06349264248413994,
+            0.4207662995886818
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.839034074375232,
+          "partial_mse": 1.2926701871856694,
+          "leaves": 2.4464285714285716,
+          "surface_accuracy": 0.99993896484375,
+          "wave_gap": 9.312621270607082e-05,
+          "switches": 15,
+          "phases": [
+            0.060885422859118465,
+            0.3610733709141805,
+            0.05932594424619005,
+            0.4526684387528608
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.8386876932073548,
+          "partial_mse": 1.2940430014389934,
+          "leaves": 2.4464285714285716,
+          "surface_accuracy": 0.99993896484375,
+          "wave_gap": 8.942419568289028e-05,
+          "switches": 15,
+          "phases": [
+            0.06103041661577532,
+            0.36105858228077153,
+            0.05944158324504739,
+            0.4529871380495001
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999207909094218,
+            "off_energy_ratio": 6.928760030740578e-06,
+            "mean_abs_current": 0.03675183795130653
+          }
+        },
+        "neural_only": {
+          "mse": 0.83888304124514,
+          "partial_mse": 1.2922909713884478,
+          "leaves": 2.4464285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.313599952705533e-05,
+          "switches": 15,
+          "phases": [
+            0.060885422859118465,
+            0.36074050394392976,
+            0.05932594424619005,
+            0.4526684387528608
+          ]
+        },
+        "full": {
+          "mse": 0.8385433663969538,
+          "partial_mse": 1.293696194949321,
+          "leaves": 2.4464285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 8.940508451551376e-05,
+          "switches": 15,
+          "phases": [
+            0.0610301319102208,
+            0.36072485238369767,
+            0.05944180549961478,
+            0.4529881469684753
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999450628624142,
+            "off_energy_ratio": 6.928760029613866e-06,
+            "mean_abs_current": 0.03675167464919216
+          }
+        },
+        "direct_neural": {
+          "mse": 0.838659230794063,
+          "partial_mse": 1.2934277115453032,
+          "leaves": 2.4464285714285716,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 15,
+          "phases": [
+            0.061072929740063196,
+            0.3600964068566756,
+            0.058988418199352556,
+            0.45309864699083313
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.7761194587925235,
+          "partial_mse": 1.0430702732282642,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.478701957983282e-05,
+          "switches": 11,
+          "phases": [
+            0.07113211022780895,
+            0.27737758071221824,
+            0.07054671114461598,
+            0.46675627257785984
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.7765286477231187,
+          "partial_mse": 1.0431458284349566,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.87558046229891e-05,
+          "switches": 11,
+          "phases": [
+            0.0713175127405905,
+            0.2767076847461922,
+            0.07091511879361383,
+            0.4675206144295673
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999156071093532,
+            "off_energy_ratio": 6.92876003088093e-06,
+            "mean_abs_current": 0.036254201315532364
+          }
+        },
+        "neural_only": {
+          "mse": 0.7761194587925235,
+          "partial_mse": 1.0430702732282642,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.478701957983282e-05,
+          "switches": 11,
+          "phases": [
+            0.07113211022780895,
+            0.27737758071221824,
+            0.07054671114461598,
+            0.46675627257785984
+          ]
+        },
+        "full": {
+          "mse": 0.7765290328142245,
+          "partial_mse": 1.0431474818206183,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.876134960262534e-05,
+          "switches": 11,
+          "phases": [
+            0.07131788158552986,
+            0.27670285658619065,
+            0.07091486177280698,
+            0.4675182874303059
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999386888480524,
+            "off_energy_ratio": 6.928760029801938e-06,
+            "mean_abs_current": 0.036252675926207706
+          }
+        },
+        "direct_neural": {
+          "mse": 0.7765532328213762,
+          "partial_mse": 1.0431016836723843,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 11,
+          "phases": [
+            0.07118586058114751,
+            0.2770037485126318,
+            0.07059540637085397,
+            0.46683168005116965
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 0.8943761661926638,
+          "partial_mse": 1.2558295112399684,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 0.999267578125,
+          "wave_gap": 9.396930032906599e-05,
+          "switches": 9,
+          "phases": [
+            0.05641006239387123,
+            0.31801157070196023,
+            0.0659520755953585,
+            0.3549438171625894
+          ]
+        },
+        "dynamic_only": {
+          "mse": 0.8942458890154678,
+          "partial_mse": 1.2556805410249356,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 0.999267578125,
+          "wave_gap": 9.405760119730319e-05,
+          "switches": 9,
+          "phases": [
+            0.05664217325692431,
+            0.3175870655154734,
+            0.06650030315146077,
+            0.3540720907998425
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999154575278503,
+            "off_energy_ratio": 6.928760030997143e-06,
+            "mean_abs_current": 0.03667662073066759
+          }
+        },
+        "neural_only": {
+          "mse": 0.8933788005821653,
+          "partial_mse": 1.253334275789033,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.394076635791506e-05,
+          "switches": 9,
+          "phases": [
+            0.056409177514048135,
+            0.31811760501644065,
+            0.06594284045238785,
+            0.346673282348635
+          ]
+        },
+        "full": {
+          "mse": 0.8932499088734931,
+          "partial_mse": 1.2532364101941595,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 9.400971753922618e-05,
+          "switches": 9,
+          "phases": [
+            0.05664185083761893,
+            0.3176986672905013,
+            0.06649015584000677,
+            0.3457341404778444
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999400685279842,
+            "off_energy_ratio": 6.9287600298391e-06,
+            "mean_abs_current": 0.03667690026310101
+          }
+        },
+        "direct_neural": {
+          "mse": 0.893340670505579,
+          "partial_mse": 1.2532803807738406,
+          "leaves": 2.392857142857143,
+          "surface_accuracy": 1.0,
+          "wave_gap": 0.0,
+          "switches": 9,
+          "phases": [
+            0.056497973781164494,
+            0.317676808071201,
+            0.06624831127893235,
+            0.34621813893635034
+          ]
+        }
+      }
+    ],
+    "shared_corruption": [
+      {
+        "baseline": {
+          "mse": 1.521021182753181,
+          "partial_mse": 1.661465211136901,
+          "leaves": 2.7857142857142856,
+          "surface_accuracy": 0.92498779296875,
+          "wave_gap": 6.580381654415534e-05,
+          "switches": 87,
+          "phases": [
+            0.07596940776810722,
+            0.9311804697835505,
+            0.06364271129931233,
+            3.293412129156336
+          ]
+        },
+        "dynamic_only": {
+          "mse": 1.521242585069136,
+          "partial_mse": 1.6607656840131064,
+          "leaves": 2.7857142857142856,
+          "surface_accuracy": 0.92498779296875,
+          "wave_gap": 7.240843373269603e-05,
+          "switches": 87,
+          "phases": [
+            0.07617281628963814,
+            0.9302940468640966,
+            0.06351140347672303,
+            3.2973986847124053
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999751815518563,
+            "off_energy_ratio": 6.9287600279424084e-06,
+            "mean_abs_current": 0.03639294491694819
+          }
+        },
+        "neural_only": {
+          "mse": 1.521021182753181,
+          "partial_mse": 1.661465211136901,
+          "leaves": 2.7857142857142856,
+          "surface_accuracy": 0.92498779296875,
+          "wave_gap": 6.580381654415534e-05,
+          "switches": 87,
+          "phases": [
+            0.07596940776810722,
+            0.9311804697835505,
+            0.06364271129931233,
+            3.293412129156336
+          ]
+        },
+        "full": {
+          "mse": 1.5212414032236674,
+          "partial_mse": 1.6607611518642618,
+          "leaves": 2.7857142857142856,
+          "surface_accuracy": 0.92498779296875,
+          "wave_gap": 7.236537248136342e-05,
+          "switches": 87,
+          "phases": [
+            0.07617271637521886,
+            0.9303280793559973,
+            0.06351091381539876,
+            3.297386223338279
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999833310306513,
+            "off_energy_ratio": 6.928760027549956e-06,
+            "mean_abs_current": 0.03639318908337798
+          }
+        },
+        "direct_neural": {
+          "mse": 1.5215797712125865,
+          "partial_mse": 1.6615301342324467,
+          "leaves": 2.7857142857142856,
+          "surface_accuracy": 0.92498779296875,
+          "wave_gap": 0.0,
+          "switches": 87,
+          "phases": [
+            0.07615726792081756,
+            0.9316671934802893,
+            0.06349264248413994,
+            3.295752913203124
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 1.4850939536831593,
+          "partial_mse": 1.6814796806337746,
+          "leaves": 2.3214285714285716,
+          "surface_accuracy": 0.92242431640625,
+          "wave_gap": 7.19385912116287e-05,
+          "switches": 61,
+          "phases": [
+            0.060885422859118465,
+            1.237361604182955,
+            0.05887766534878697,
+            2.7810281237532775
+          ]
+        },
+        "dynamic_only": {
+          "mse": 1.485658532172992,
+          "partial_mse": 1.6846434478879582,
+          "leaves": 2.3214285714285716,
+          "surface_accuracy": 0.92242431640625,
+          "wave_gap": 7.452441038858257e-05,
+          "switches": 61,
+          "phases": [
+            0.06103041661577532,
+            1.2364864481699394,
+            0.05883300807506128,
+            2.7828600988271983
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999664329762661,
+            "off_energy_ratio": 6.928760025931217e-06,
+            "mean_abs_current": 0.036750556400599196
+          }
+        },
+        "neural_only": {
+          "mse": 1.4852512259131767,
+          "partial_mse": 1.6817390349294645,
+          "leaves": 2.3214285714285716,
+          "surface_accuracy": 0.92242431640625,
+          "wave_gap": 7.193100691554472e-05,
+          "switches": 61,
+          "phases": [
+            0.060885422859118465,
+            1.237356380114799,
+            0.05887766534878697,
+            2.7810281237532775
+          ]
+        },
+        "full": {
+          "mse": 1.4858166570642564,
+          "partial_mse": 1.6849106583346811,
+          "leaves": 2.3214285714285716,
+          "surface_accuracy": 0.92242431640625,
+          "wave_gap": 7.447787761681891e-05,
+          "switches": 61,
+          "phases": [
+            0.0610301319102208,
+            1.2364635606279728,
+            0.05883273261170429,
+            2.7828585849736562
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.03697256162490757,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999798019545596,
+            "off_energy_ratio": 6.928760026017316e-06,
+            "mean_abs_current": 0.036750600234466746
+          }
+        },
+        "direct_neural": {
+          "mse": 1.4854072129592044,
+          "partial_mse": 1.6836963389726545,
+          "leaves": 2.3214285714285716,
+          "surface_accuracy": 0.92242431640625,
+          "wave_gap": 0.0,
+          "switches": 61,
+          "phases": [
+            0.061072929740063196,
+            1.2369964514734333,
+            0.058988418199352556,
+            2.781394657411715
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 1.3247238729126656,
+          "partial_mse": 1.5576466830886662,
+          "leaves": 2.0714285714285716,
+          "surface_accuracy": 0.92236328125,
+          "wave_gap": 6.683943330492788e-05,
+          "switches": 62,
+          "phases": [
+            0.07113211022780895,
+            1.0205235153622703,
+            0.0704655760885655,
+            2.718415678610016
+          ]
+        },
+        "dynamic_only": {
+          "mse": 1.3248500460162946,
+          "partial_mse": 1.5575150226278427,
+          "leaves": 2.0714285714285716,
+          "surface_accuracy": 0.92236328125,
+          "wave_gap": 0.00010562675582905373,
+          "switches": 62,
+          "phases": [
+            0.0713175127405905,
+            1.0259977783124747,
+            0.07067427795692031,
+            2.716624428055456
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999733255557226,
+            "off_energy_ratio": 6.928760021993209e-06,
+            "mean_abs_current": 0.036247864296753675
+          }
+        },
+        "neural_only": {
+          "mse": 1.3247238729126656,
+          "partial_mse": 1.5576466830886662,
+          "leaves": 2.0714285714285716,
+          "surface_accuracy": 0.92236328125,
+          "wave_gap": 6.683943330492788e-05,
+          "switches": 62,
+          "phases": [
+            0.07113211022780895,
+            1.0205235153622703,
+            0.0704655760885655,
+            2.718415678610016
+          ]
+        },
+        "full": {
+          "mse": 1.3248469027183387,
+          "partial_mse": 1.5575022444973443,
+          "leaves": 2.0714285714285716,
+          "surface_accuracy": 0.92236328125,
+          "wave_gap": 0.00010577831804524402,
+          "switches": 62,
+          "phases": [
+            0.07131788158552986,
+            1.0259917274676726,
+            0.07067359682367576,
+            2.716628056357786
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": 1.0,
+              "energy": 17.142121026029926,
+              "current": 0.036972561624907564,
+              "coherent": true
+            },
+            "coherent_fraction": 0.96875,
+            "recovery_events": 128,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999800602692042,
+            "off_energy_ratio": 6.9287600234352335e-06,
+            "mean_abs_current": 0.03624697035448497
+          }
+        },
+        "direct_neural": {
+          "mse": 1.324737649613064,
+          "partial_mse": 1.5577394302354874,
+          "leaves": 2.0714285714285716,
+          "surface_accuracy": 0.92236328125,
+          "wave_gap": 0.0,
+          "switches": 62,
+          "phases": [
+            0.07118586058114751,
+            1.024009201273011,
+            0.07059540637085397,
+            2.717235111929547
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "mse": 1.4850362672601405,
+          "partial_mse": 1.5700136655991859,
+          "leaves": 2.5892857142857144,
+          "surface_accuracy": 0.925048828125,
+          "wave_gap": 6.864298139112385e-05,
+          "switches": 97,
+          "phases": [
+            0.05641006239387123,
+            0.8035251169983048,
+            0.06622138674735809,
+            2.6890695268114673
+          ]
+        },
+        "dynamic_only": {
+          "mse": 1.485631223277617,
+          "partial_mse": 1.5700814590591317,
+          "leaves": 2.5892857142857144,
+          "surface_accuracy": 0.925048828125,
+          "wave_gap": 7.30406864363755e-05,
+          "switches": 97,
+          "phases": [
+            0.05664217325692431,
+            0.8019402662485113,
+            0.06628464884014183,
+            2.6918520088905464
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999819032443166,
+            "off_energy_ratio": 6.928760027197722e-06,
+            "mean_abs_current": 0.03667618104920521
+          }
+        },
+        "neural_only": {
+          "mse": 1.493756251066367,
+          "partial_mse": 1.5696591681173366,
+          "leaves": 2.5535714285714284,
+          "surface_accuracy": 0.9256591796875,
+          "wave_gap": 6.663234373262465e-05,
+          "switches": 99,
+          "phases": [
+            0.056409177514048135,
+            0.8059358538082306,
+            0.06602077852769452,
+            2.6894781391999607
+          ]
+        },
+        "full": {
+          "mse": 1.4938560878017353,
+          "partial_mse": 1.568481660727017,
+          "leaves": 2.5535714285714284,
+          "surface_accuracy": 0.9256591796875,
+          "wave_gap": 7.625241947538711e-05,
+          "switches": 99,
+          "phases": [
+            0.05664185083761893,
+            0.803293552126538,
+            0.06615721328583578,
+            2.6856799687054167
+          ],
+          "field": {
+            "initial": {
+              "purity": 1.0,
+              "chirality": -1.0,
+              "energy": 17.142121026029926,
+              "current": -0.03697256162490758,
+              "coherent": true
+            },
+            "coherent_fraction": 1.0,
+            "recovery_events": 0,
+            "idle_coherent": true,
+            "idle_energy_ratio": 0.9999878295338095,
+            "off_energy_ratio": 6.928760026336624e-06,
+            "mean_abs_current": 0.03667647134876691
+          }
+        },
+        "direct_neural": {
+          "mse": 1.4933519712786132,
+          "partial_mse": 1.5691104879104247,
+          "leaves": 2.5535714285714284,
+          "surface_accuracy": 0.9256591796875,
+          "wave_gap": 0.0,
+          "switches": 99,
+          "phases": [
+            0.056497973781164494,
+            0.8028096227984826,
+            0.06624831127893235,
+            2.686822985293798
+          ]
+        }
+      }
+    ]
+  },
+  "translation": [
+    {
+      "native": 1.0,
+      "translated_overlap": 1.0,
+      "translated_unseen": 0.4765625
+    },
+    {
+      "native": 1.0,
+      "translated_overlap": 1.0,
+      "translated_unseen": 0.48372395833333337
+    },
+    {
+      "native": 1.0,
+      "translated_overlap": 1.0,
+      "translated_unseen": 0.49609375
+    },
+    {
+      "native": 1.0,
+      "translated_overlap": 1.0,
+      "translated_unseen": 0.4973958333333333
+    }
+  ],
+  "seeds": [
+    10200,
+    10201,
+    10202,
+    10203
+  ],
+  "primary_count": 3
+}

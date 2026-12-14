@@ -1,0 +1,579 @@
+seed 1
+seed 2
+seed 3
+seed 4
+seed 5
+seed 6
+seed 7
+seed 8
+seed 9
+seed 10
+seed 11
+seed 12
+seed 13
+seed 14
+seed 15
+seed 16
+seed 17
+seed 18
+seed 19
+seed 20
+seed 21
+seed 22
+seed 23
+seed 24
+{
+  "all": {
+    "modulation": {
+      "methods": {
+        "independent": {
+          "brier": 0.231687506897185,
+          "accuracy": 0.6116239107572116,
+          "latent_mse": 0.04155404265929619
+        },
+        "frozen_relation": {
+          "brier": 0.2302916289849253,
+          "accuracy": 0.6176037910657052,
+          "latent_mse": 0.035877731130371036
+        },
+        "adaptive_relation": {
+          "brier": 0.23033986554889552,
+          "accuracy": 0.6173377403846154,
+          "latent_mse": 0.03608791064363587
+        },
+        "oracle_relation": {
+          "brier": 0.2302737442911056,
+          "accuracy": 0.6177164713541666,
+          "latent_mse": 0.035795073788829665
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "harmonic": {
+      "methods": {
+        "independent": {
+          "brier": 0.23371684576930232,
+          "accuracy": 0.6050180288461539,
+          "latent_mse": 0.042306603326898874
+        },
+        "frozen_relation": {
+          "brier": 0.23318967042012193,
+          "accuracy": 0.6066299829727565,
+          "latent_mse": 0.04046314489069804
+        },
+        "adaptive_relation": {
+          "brier": 0.23321709634089624,
+          "accuracy": 0.6062856820913461,
+          "latent_mse": 0.04063475505175272
+        },
+        "oracle_relation": {
+          "brier": 0.23324714482554335,
+          "accuracy": 0.6060446714743589,
+          "latent_mse": 0.04069778202382014
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "independent": {
+      "methods": {
+        "independent": {
+          "brier": 0.23264730408181222,
+          "accuracy": 0.6092983148036859,
+          "latent_mse": 0.04520100690052181
+        },
+        "frozen_relation": {
+          "brier": 0.23264730408181222,
+          "accuracy": 0.6092983148036859,
+          "latent_mse": 0.04520100690052181
+        },
+        "adaptive_relation": {
+          "brier": 0.23264730408181222,
+          "accuracy": 0.6092983148036859,
+          "latent_mse": 0.04520100690052181
+        },
+        "oracle_relation": {
+          "brier": 0.23264730408181222,
+          "accuracy": 0.6092983148036859,
+          "latent_mse": 0.04520100690052181
+        }
+      },
+      "mean_modes": 2.125,
+      "mean_matches": 2.125,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    },
+    "reversal": {
+      "methods": {
+        "independent": {
+          "brier": 0.23178110470215474,
+          "accuracy": 0.611652080829327,
+          "latent_mse": 0.042027272112003945
+        },
+        "frozen_relation": {
+          "brier": 0.2340027129823241,
+          "accuracy": 0.6084203475560898,
+          "latent_mse": 0.05068444683057099
+        },
+        "adaptive_relation": {
+          "brier": 0.23149076488831485,
+          "accuracy": 0.613918206630609,
+          "latent_mse": 0.04085743586195631
+        },
+        "oracle_relation": {
+          "brier": 0.23028361579632003,
+          "accuracy": 0.617877666766827,
+          "latent_mse": 0.03622649659252193
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "noise": {
+      "methods": {
+        "independent": {
+          "brier": 0.25,
+          "accuracy": 0.4998184595352564,
+          "latent_mse": 0.0
+        },
+        "frozen_relation": {
+          "brier": 0.25,
+          "accuracy": 0.4998184595352564,
+          "latent_mse": 0.0
+        },
+        "adaptive_relation": {
+          "brier": 0.25,
+          "accuracy": 0.4998184595352564,
+          "latent_mse": 0.0
+        },
+        "oracle_relation": {
+          "brier": 0.25,
+          "accuracy": 0.4998184595352564,
+          "latent_mse": 0.0
+        }
+      },
+      "mean_modes": 0.0,
+      "mean_matches": 0.0,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    }
+  },
+  "primary": {
+    "modulation": {
+      "methods": {
+        "independent": {
+          "brier": 0.23149133874840655,
+          "accuracy": 0.611968994140625,
+          "latent_mse": 0.04120748249247677
+        },
+        "frozen_relation": {
+          "brier": 0.23006849044921385,
+          "accuracy": 0.6180326021634616,
+          "latent_mse": 0.03542138599496514
+        },
+        "adaptive_relation": {
+          "brier": 0.23011725218194892,
+          "accuracy": 0.6180302546574519,
+          "latent_mse": 0.03562933595819296
+        },
+        "oracle_relation": {
+          "brier": 0.2300443364377926,
+          "accuracy": 0.6182227501502404,
+          "latent_mse": 0.035317097486959
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "harmonic": {
+      "methods": {
+        "independent": {
+          "brier": 0.23354946675864155,
+          "accuracy": 0.6055086576021634,
+          "latent_mse": 0.04262271649943907
+        },
+        "frozen_relation": {
+          "brier": 0.2330103401837031,
+          "accuracy": 0.6074383075420673,
+          "latent_mse": 0.04064021367701531
+        },
+        "adaptive_relation": {
+          "brier": 0.2330362633509629,
+          "accuracy": 0.6072833721454327,
+          "latent_mse": 0.04085298876790465
+        },
+        "oracle_relation": {
+          "brier": 0.23307112968444316,
+          "accuracy": 0.6067434457632213,
+          "latent_mse": 0.04092285794518663
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "independent": {
+      "methods": {
+        "independent": {
+          "brier": 0.23261144142180887,
+          "accuracy": 0.6095346304086539,
+          "latent_mse": 0.045059383731064405
+        },
+        "frozen_relation": {
+          "brier": 0.23261144142180887,
+          "accuracy": 0.6095346304086539,
+          "latent_mse": 0.045059383731064405
+        },
+        "adaptive_relation": {
+          "brier": 0.23261144142180887,
+          "accuracy": 0.6095346304086539,
+          "latent_mse": 0.045059383731064405
+        },
+        "oracle_relation": {
+          "brier": 0.23261144142180887,
+          "accuracy": 0.6095346304086539,
+          "latent_mse": 0.045059383731064405
+        }
+      },
+      "mean_modes": 2.125,
+      "mean_matches": 2.125,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    },
+    "reversal": {
+      "methods": {
+        "independent": {
+          "brier": 0.23165880945502654,
+          "accuracy": 0.6120957594651442,
+          "latent_mse": 0.042008654915354056
+        },
+        "frozen_relation": {
+          "brier": 0.23382938076373486,
+          "accuracy": 0.6090299166165866,
+          "latent_mse": 0.050469517450098124
+        },
+        "adaptive_relation": {
+          "brier": 0.23139487266095982,
+          "accuracy": 0.6143657977764423,
+          "latent_mse": 0.0408763552985834
+        },
+        "oracle_relation": {
+          "brier": 0.2301716102923489,
+          "accuracy": 0.6187180739182693,
+          "latent_mse": 0.03611744185022667
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "noise": {
+      "methods": {
+        "independent": {
+          "brier": 0.25,
+          "accuracy": 0.5000469501201923,
+          "latent_mse": 0.0
+        },
+        "frozen_relation": {
+          "brier": 0.25,
+          "accuracy": 0.5000469501201923,
+          "latent_mse": 0.0
+        },
+        "adaptive_relation": {
+          "brier": 0.25,
+          "accuracy": 0.5000469501201923,
+          "latent_mse": 0.0
+        },
+        "oracle_relation": {
+          "brier": 0.25,
+          "accuracy": 0.5000469501201923,
+          "latent_mse": 0.0
+        }
+      },
+      "mean_modes": 0.0,
+      "mean_matches": 0.0,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    }
+  },
+  "replication": {
+    "modulation": {
+      "methods": {
+        "independent": {
+          "brier": 0.23207984319474195,
+          "accuracy": 0.6109337439903846,
+          "latent_mse": 0.042247162992935045
+        },
+        "frozen_relation": {
+          "brier": 0.2307379060563483,
+          "accuracy": 0.6167461688701923,
+          "latent_mse": 0.03679042140118283
+        },
+        "adaptive_relation": {
+          "brier": 0.23078509228278873,
+          "accuracy": 0.6159527118389423,
+          "latent_mse": 0.03700506001452168
+        },
+        "oracle_relation": {
+          "brier": 0.23073255999773157,
+          "accuracy": 0.6167039137620192,
+          "latent_mse": 0.036751026392570996
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "harmonic": {
+      "methods": {
+        "independent": {
+          "brier": 0.2340516037906239,
+          "accuracy": 0.6040367713341346,
+          "latent_mse": 0.0416743769818185
+        },
+        "frozen_relation": {
+          "brier": 0.2335483308929596,
+          "accuracy": 0.6050133338341346,
+          "latent_mse": 0.04010900731806351
+        },
+        "adaptive_relation": {
+          "brier": 0.2335787623207629,
+          "accuracy": 0.6042903019831731,
+          "latent_mse": 0.04019828761944886
+        },
+        "oracle_relation": {
+          "brier": 0.2335991751077438,
+          "accuracy": 0.6046471228966346,
+          "latent_mse": 0.040247630181087166
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "independent": {
+      "methods": {
+        "independent": {
+          "brier": 0.2327190294018189,
+          "accuracy": 0.60882568359375,
+          "latent_mse": 0.045484253239436626
+        },
+        "frozen_relation": {
+          "brier": 0.2327190294018189,
+          "accuracy": 0.60882568359375,
+          "latent_mse": 0.045484253239436626
+        },
+        "adaptive_relation": {
+          "brier": 0.2327190294018189,
+          "accuracy": 0.60882568359375,
+          "latent_mse": 0.045484253239436626
+        },
+        "oracle_relation": {
+          "brier": 0.2327190294018189,
+          "accuracy": 0.60882568359375,
+          "latent_mse": 0.045484253239436626
+        }
+      },
+      "mean_modes": 2.125,
+      "mean_matches": 2.125,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    },
+    "reversal": {
+      "methods": {
+        "independent": {
+          "brier": 0.2320256951964112,
+          "accuracy": 0.6107647235576923,
+          "latent_mse": 0.042064506505303745
+        },
+        "frozen_relation": {
+          "brier": 0.23434937741950274,
+          "accuracy": 0.607201209435096,
+          "latent_mse": 0.051114305591516696
+        },
+        "adaptive_relation": {
+          "brier": 0.23168254934302496,
+          "accuracy": 0.6130230243389423,
+          "latent_mse": 0.040819596988702134
+        },
+        "oracle_relation": {
+          "brier": 0.2305076268042623,
+          "accuracy": 0.6161968524639423,
+          "latent_mse": 0.03644460607711246
+        }
+      },
+      "mean_modes": 4.0,
+      "mean_matches": 4.0,
+      "mean_relations": 2.0,
+      "any_relation": 1.0,
+      "mean_oracle_relations": 2.0
+    },
+    "noise": {
+      "methods": {
+        "independent": {
+          "brier": 0.25,
+          "accuracy": 0.49936147836538464,
+          "latent_mse": 0.0
+        },
+        "frozen_relation": {
+          "brier": 0.25,
+          "accuracy": 0.49936147836538464,
+          "latent_mse": 0.0
+        },
+        "adaptive_relation": {
+          "brier": 0.25,
+          "accuracy": 0.49936147836538464,
+          "latent_mse": 0.0
+        },
+        "oracle_relation": {
+          "brier": 0.25,
+          "accuracy": 0.49936147836538464,
+          "latent_mse": 0.0
+        }
+      },
+      "mean_modes": 0.0,
+      "mean_matches": 0.0,
+      "mean_relations": 0.0,
+      "any_relation": 0.0,
+      "mean_oracle_relations": 0.0
+    }
+  },
+  "reversal_periods": {
+    "0-31": {
+      "independent": {
+        "brier": 0.2318550820896419,
+        "accuracy": 0.6113594250801282,
+        "latent_mse": 0.04198378742777661
+      },
+      "frozen_relation": {
+        "brier": 0.2304968768158131,
+        "accuracy": 0.6173502604166666,
+        "latent_mse": 0.036613691674445774
+      },
+      "adaptive_relation": {
+        "brier": 0.23057477690102346,
+        "accuracy": 0.6167242588141025,
+        "latent_mse": 0.036873543222004986
+      },
+      "oracle_relation": {
+        "brier": 0.23048637275870135,
+        "accuracy": 0.6172876602564102,
+        "latent_mse": 0.036531934709384706
+      }
+    },
+    "32-39": {
+      "independent": {
+        "brier": 0.2315231824339983,
+        "accuracy": 0.6123923277243589,
+        "latent_mse": 0.04147638870336859
+      },
+      "frozen_relation": {
+        "brier": 0.23753786115378053,
+        "accuracy": 0.6010116185897435,
+        "latent_mse": 0.06473792565620963
+      },
+      "adaptive_relation": {
+        "brier": 0.2350550625654961,
+        "accuracy": 0.6063326322115384,
+        "latent_mse": 0.05520247969260486
+      },
+      "oracle_relation": {
+        "brier": 0.22982591616051332,
+        "accuracy": 0.619052984775641,
+        "latent_mse": 0.035002059545700064
+      }
+    },
+    "40-47": {
+      "independent": {
+        "brier": 0.2327046069281035,
+        "accuracy": 0.608748998397436,
+        "latent_mse": 0.043641924621443
+      },
+      "frozen_relation": {
+        "brier": 0.23836139049480817,
+        "accuracy": 0.5956530448717948,
+        "latent_mse": 0.06640676652871261
+      },
+      "adaptive_relation": {
+        "brier": 0.2327046069281035,
+        "accuracy": 0.608748998397436,
+        "latent_mse": 0.043641924621443
+      },
+      "oracle_relation": {
+        "brier": 0.23130510400450702,
+        "accuracy": 0.6136192908653846,
+        "latent_mse": 0.03849679122541331
+      }
+    },
+    "48-55": {
+      "independent": {
+        "brier": 0.23136698457754915,
+        "accuracy": 0.6122921674679488,
+        "latent_mse": 0.04148830614709657
+      },
+      "frozen_relation": {
+        "brier": 0.23739407924564424,
+        "accuracy": 0.5987079326923076,
+        "latent_mse": 0.06403309919847984
+      },
+      "adaptive_relation": {
+        "brier": 0.23136698457754915,
+        "accuracy": 0.6122921674679488,
+        "latent_mse": 0.04148830614709657
+      },
+      "oracle_relation": {
+        "brier": 0.22968201804415808,
+        "accuracy": 0.6205553886217948,
+        "latent_mse": 0.03483956842530095
+      }
+    },
+    "56-63": {
+      "independent": {
+        "brier": 0.2312337353190194,
+        "accuracy": 0.614345452724359,
+        "latent_mse": 0.041676407713017005
+      },
+      "frozen_relation": {
+        "brier": 0.23674086570110778,
+        "accuracy": 0.6025891426282052,
+        "latent_mse": 0.06384301656338269
+      },
+      "adaptive_relation": {
+        "brier": 0.23050035743127625,
+        "accuracy": 0.6170748197115384,
+        "latent_mse": 0.03903260354648612
+      },
+      "oracle_relation": {
+        "brier": 0.2295103971265764,
+        "accuracy": 0.6206430288461539,
+        "latent_mse": 0.03534581470622231
+      }
+    }
+  }
+}

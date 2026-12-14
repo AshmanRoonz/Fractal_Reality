@@ -1,0 +1,1255 @@
+{
+  "seeds": [
+    10400,
+    10401,
+    10402
+  ],
+  "events_per_run": 3072,
+  "results": [
+    {
+      "adaptive": {
+        "overall": {
+          "success": 0.6810344827586207,
+          "harvest_fraction": 0.453125,
+          "net": 0.411628324558099,
+          "energy": 9.841146908381623,
+          "collapses": 0,
+          "compute": 0.059318359375,
+          "field_cost": 0.053404022389711425,
+          "sleep": 0.24837239583333334,
+          "high": 0.5387369791666666,
+          "leaves": 1.7509765625,
+          "reset": 0.0,
+          "spill": 1257.83652820144
+        },
+        "late": [
+          {
+            "success": 0.8384279475982532,
+            "harvest_fraction": 0.89453125,
+            "net": 1.0640260319142716,
+            "energy": 12.313221302463518,
+            "collapses": 0,
+            "compute": 0.02834375,
+            "field_cost": 0.040933081604301355,
+            "sleep": 0.046875,
+            "high": 0.07421875,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 272.39066417005336
+          },
+          {
+            "success": 0.3333333333333333,
+            "harvest_fraction": 0.2109375,
+            "net": 0.0727763429218734,
+            "energy": 8.732859549495634,
+            "collapses": 0,
+            "compute": 0.06715625,
+            "field_cost": 0.060092013292490205,
+            "sleep": 0.25,
+            "high": 0.671875,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 20.386353321674065
+          },
+          {
+            "success": 0.8186813186813187,
+            "harvest_fraction": 0.7109375,
+            "net": 0.7800544687381079,
+            "energy": 12.755458963343344,
+            "collapses": 0,
+            "compute": 0.09512500000000002,
+            "field_cost": 0.10592490441084959,
+            "sleep": 0.0,
+            "high": 0.96484375,
+            "leaves": 3.33203125,
+            "reset": 0.0,
+            "spill": 199.69394399695565
+          }
+        ],
+        "rebuilds": 55,
+        "sleep_rebuilds": 10,
+        "body_balance_error": 5.826450433232822e-13,
+        "field": {
+          "coherent": 0.9915364583333334,
+          "sleep_coherent": 0.9829619921363041,
+          "awake_norm": 10.631655138975255,
+          "sleep_norm": 4.324118307467974,
+          "balance_error": 1.609823385706477e-15
+        }
+      },
+      "fixed_high": {
+        "overall": {
+          "success": 0.6905424200278164,
+          "harvest_fraction": 0.4680989583333333,
+          "net": 0.4017678063067612,
+          "energy": 9.879626469619941,
+          "collapses": 0,
+          "compute": 0.07564257812499998,
+          "field_cost": 0.06740258285546125,
+          "sleep": 0.2451171875,
+          "high": 0.7548828125,
+          "leaves": 1.8277994791666667,
+          "reset": 0.0,
+          "spill": 1227.5450161333304
+        },
+        "late": [
+          {
+            "success": 0.8378378378378378,
+            "harvest_fraction": 0.8671875,
+            "net": 0.9291631917296,
+            "energy": 11.991628920024192,
+            "collapses": 0,
+            "compute": 0.09234375,
+            "field_cost": 0.09364839184210769,
+            "sleep": 0.078125,
+            "high": 0.921875,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 237.8657770827776
+          },
+          {
+            "success": 0.7226277372262774,
+            "harvest_fraction": 0.53515625,
+            "net": 0.4632161073661513,
+            "energy": 9.883642319117616,
+            "collapses": 0,
+            "compute": 0.080546875,
+            "field_cost": 0.07178875508389873,
+            "sleep": 0.1953125,
+            "high": 0.8046875,
+            "leaves": 3.41015625,
+            "reset": 0.0,
+            "spill": 114.09045810649197
+          },
+          {
+            "success": 0.7192982456140351,
+            "harvest_fraction": 0.4453125,
+            "net": 0.44103117950980025,
+            "energy": 11.472582695000149,
+            "collapses": 0,
+            "compute": 0.0906640625,
+            "field_cost": 0.09775666050472634,
+            "sleep": 0.05859375,
+            "high": 0.94140625,
+            "leaves": 1.76953125,
+            "reset": 0.0,
+            "spill": 112.90398195450888
+          }
+        ],
+        "rebuilds": 63,
+        "sleep_rebuilds": 13,
+        "body_balance_error": 5.684341886080802e-14,
+        "field": {
+          "coherent": 0.9921875,
+          "sleep_coherent": 0.9933598937583001,
+          "awake_norm": 12.43437371165953,
+          "sleep_norm": 5.275934695357315,
+          "balance_error": 1.0408340855860843e-15
+        }
+      },
+      "fixed_low": {
+        "overall": {
+          "success": 0.6947227788911156,
+          "harvest_fraction": 0.4873046875,
+          "net": 0.5037954360345706,
+          "energy": 10.233035519403694,
+          "collapses": 0,
+          "compute": 0.019640625,
+          "field_cost": 0.024621063373827443,
+          "sleep": 0.21875,
+          "high": 0.0,
+          "leaves": 1.8251953125,
+          "reset": 0.0,
+          "spill": 1546.6680445513791
+        },
+        "late": [
+          {
+            "success": 0.8384279475982532,
+            "harvest_fraction": 0.89453125,
+            "net": 1.0756729457796632,
+            "energy": 12.331696867758954,
+            "collapses": 0,
+            "compute": 0.020812499999999998,
+            "field_cost": 0.03681741773890973,
+            "sleep": 0.046875,
+            "high": 0.0,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 275.3722741195933
+          },
+          {
+            "success": 0.7307692307692307,
+            "harvest_fraction": 0.609375,
+            "net": 0.5760441340995034,
+            "energy": 10.145471512550312,
+            "collapses": 0,
+            "compute": 0.022453125,
+            "field_cost": 0.02504768318578811,
+            "sleep": 0.2109375,
+            "high": 0.0,
+            "leaves": 4.1640625,
+            "reset": 0.0,
+            "spill": 144.84548835668153
+          },
+          {
+            "success": 0.5,
+            "harvest_fraction": 0.25,
+            "net": 0.29357162324868635,
+            "energy": 11.86056453985423,
+            "collapses": 0,
+            "compute": 0.020890625,
+            "field_cost": 0.03877162941736699,
+            "sleep": 0.0390625,
+            "high": 0.0,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 80.84848544588542
+          }
+        ],
+        "rebuilds": 42,
+        "sleep_rebuilds": 28,
+        "body_balance_error": 1.829647544582258e-12,
+        "field": {
+          "coherent": 0.9300130208333334,
+          "sleep_coherent": 0.8660714285714286,
+          "awake_norm": 6.277283479195765,
+          "sleep_norm": 2.227506330972067,
+          "balance_error": 1.9817480989559044e-14
+        }
+      },
+      "adaptive_no_sleep_rebuild": {
+        "overall": {
+          "success": 0.6692131398013751,
+          "harvest_fraction": 0.4261067708333333,
+          "net": 0.3920875120455469,
+          "energy": 9.895732295305596,
+          "collapses": 0,
+          "compute": 0.060130208333333324,
+          "field_cost": 0.054903039683233325,
+          "sleep": 0.23828125,
+          "high": 0.5524088541666666,
+          "leaves": 1.4814453125,
+          "reset": 0.0,
+          "spill": 1197.8071521628783
+        },
+        "late": [
+          {
+            "success": 0.8384279475982532,
+            "harvest_fraction": 0.89453125,
+            "net": 1.0640260319142716,
+            "energy": 12.313221302463518,
+            "collapses": 0,
+            "compute": 0.02834375,
+            "field_cost": 0.040933081604301355,
+            "sleep": 0.046875,
+            "high": 0.07421875,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 272.39066417005336
+          },
+          {
+            "success": 0.34545454545454546,
+            "harvest_fraction": 0.21484375,
+            "net": 0.07703076308313117,
+            "energy": 8.758834107401672,
+            "collapses": 0,
+            "compute": 0.06779687499999999,
+            "field_cost": 0.0606910194916188,
+            "sleep": 0.2421875,
+            "high": 0.6796875,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 20.17911365127148
+          },
+          {
+            "success": 0.6923076923076923,
+            "harvest_fraction": 0.40625,
+            "net": 0.3858592518350867,
+            "energy": 11.413254440431764,
+            "collapses": 0,
+            "compute": 0.0899375,
+            "field_cost": 0.09805607775493633,
+            "sleep": 0.046875,
+            "high": 0.9296875,
+            "leaves": 2.25,
+            "reset": 0.0,
+            "spill": 98.77996846978216
+          }
+        ],
+        "rebuilds": 52,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 5.400124791776761e-13,
+        "field": {
+          "coherent": 0.9775390625,
+          "sleep_coherent": 0.9385245901639344,
+          "awake_norm": 10.731558933555608,
+          "sleep_norm": 4.545681749608086,
+          "balance_error": 7.771561172376096e-15
+        }
+      },
+      "adaptive_direct": {
+        "overall": {
+          "success": 0.6785975164353543,
+          "harvest_fraction": 0.4456380208333333,
+          "net": 0.4646599445050614,
+          "energy": 10.14159119401512,
+          "collapses": 0,
+          "compute": 0.05852278645833333,
+          "field_cost": 0.0,
+          "sleep": 0.23470052083333334,
+          "high": 0.5283203125,
+          "leaves": 1.7600911458333333,
+          "reset": 0.0,
+          "spill": 1422.723594288961
+        },
+        "late": [
+          {
+            "success": 0.8391304347826087,
+            "harvest_fraction": 0.8984375,
+            "net": 1.1107172736186766,
+            "energy": 12.410515332411848,
+            "collapses": 0,
+            "compute": 0.0283828125,
+            "field_cost": 0.0,
+            "sleep": 0.04296875,
+            "high": 0.07421875,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 284.3436220463811
+          },
+          {
+            "success": 0.34545454545454546,
+            "harvest_fraction": 0.21484375,
+            "net": 0.13997328775606058,
+            "energy": 9.35676972136999,
+            "collapses": 0,
+            "compute": 0.0704921875,
+            "field_cost": 0.0,
+            "sleep": 0.25390625,
+            "high": 0.71875,
+            "leaves": 1.01953125,
+            "reset": 0.0,
+            "spill": 35.58557391617819
+          },
+          {
+            "success": 0.515625,
+            "harvest_fraction": 0.25,
+            "net": 0.2832862170300725,
+            "energy": 11.80749359711179,
+            "collapses": 0,
+            "compute": 0.0912109375,
+            "field_cost": 0.0,
+            "sleep": 0.03515625,
+            "high": 0.9609375,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 73.80951632908877
+          }
+        ],
+        "rebuilds": 53,
+        "sleep_rebuilds": 10,
+        "body_balance_error": 5.329070518200751e-13
+      },
+      "adaptive_no_guard": {
+        "overall": {
+          "success": 0.740423614240649,
+          "harvest_fraction": 0.7223307291666666,
+          "net": 0.5229226998517235,
+          "energy": 11.047556665979116,
+          "collapses": 62,
+          "compute": 0.05636584727295805,
+          "field_cost": 0.0694234990518513,
+          "sleep": 0.0,
+          "high": 0.4495442708333333,
+          "leaves": 2.1468098958333335,
+          "reset": 588.9669636106787,
+          "spill": 2188.699812714131
+        },
+        "late": [
+          {
+            "success": 0.8298755186721992,
+            "harvest_fraction": 0.94140625,
+            "net": 1.0326651486396776,
+            "energy": 12.28721182248229,
+            "collapses": 1,
+            "compute": 0.028812499999999998,
+            "field_cost": 0.0451218567867795,
+            "sleep": 0.0,
+            "high": 0.07421875,
+            "leaves": 2.0,
+            "reset": 8.125785038856401,
+            "spill": 272.488063090614
+          },
+          {
+            "success": 0.8073770491803278,
+            "harvest_fraction": 0.953125,
+            "net": 0.899461838819863,
+            "energy": 11.87079845229578,
+            "collapses": 2,
+            "compute": 0.0335625,
+            "field_cost": 0.04842845559048005,
+            "sleep": 0.0,
+            "high": 0.125,
+            "leaves": 4.0,
+            "reset": 18.530684391235006,
+            "spill": 248.46749820317234
+          },
+          {
+            "success": 0.8653061224489796,
+            "harvest_fraction": 0.95703125,
+            "net": 1.2527989060553286,
+            "energy": 13.166641184663575,
+            "collapses": 0,
+            "compute": 0.02853125,
+            "field_cost": 0.04473509915276669,
+            "sleep": 0.0,
+            "high": 0.0703125,
+            "leaves": 4.0,
+            "reset": 0.0,
+            "spill": 320.71651995016396
+          }
+        ],
+        "rebuilds": 66,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 9.769962616701378e-13,
+        "field": {
+          "coherent": 0.9944661458333334,
+          "sleep_coherent": null,
+          "awake_norm": 11.764505749061875,
+          "sleep_norm": null,
+          "balance_error": 4.440892098500626e-15
+        }
+      }
+    },
+    {
+      "adaptive": {
+        "overall": {
+          "success": 0.7332985386221295,
+          "harvest_fraction": 0.6236979166666666,
+          "net": 0.5380473765169625,
+          "energy": 9.814137468025129,
+          "collapses": 0,
+          "compute": 0.051236328125,
+          "field_cost": 0.042705764276194914,
+          "sleep": 0.2672526041666667,
+          "high": 0.4088541666666667,
+          "leaves": 2.0074869791666665,
+          "reset": 0.0,
+          "spill": 1646.1958558190659
+        },
+        "late": [
+          {
+            "success": 0.8686440677966102,
+            "harvest_fraction": 0.921875,
+            "net": 1.2672336718886301,
+            "energy": 12.736335379307503,
+            "collapses": 0,
+            "compute": 0.028671875,
+            "field_cost": 0.0404738227415812,
+            "sleep": 0.0390625,
+            "high": 0.0625,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 324.4118200034892
+          },
+          {
+            "success": 0.8478260869565217,
+            "harvest_fraction": 0.8984375,
+            "net": 1.106653484810023,
+            "energy": 11.993036810494093,
+            "collapses": 0,
+            "compute": 0.0477265625,
+            "field_cost": 0.053013516639616606,
+            "sleep": 0.07421875,
+            "high": 0.33203125,
+            "leaves": 4.6640625,
+            "reset": 0.0,
+            "spill": 279.1566661041325
+          },
+          {
+            "success": 0.8734177215189873,
+            "harvest_fraction": 0.92578125,
+            "net": 1.195654387490535,
+            "energy": 12.63650724827636,
+            "collapses": 0,
+            "compute": 0.071515625,
+            "field_cost": 0.07902914201107564,
+            "sleep": 0.0234375,
+            "high": 0.625,
+            "leaves": 3.953125,
+            "reset": 0.0,
+            "spill": 295.18017585215824
+          }
+        ],
+        "rebuilds": 71,
+        "sleep_rebuilds": 15,
+        "body_balance_error": 7.283063041541027e-13,
+        "field": {
+          "coherent": 0.9772135416666666,
+          "sleep_coherent": 0.9439707673568819,
+          "awake_norm": 9.133619936791453,
+          "sleep_norm": 4.456832936443152,
+          "balance_error": 2.7755575615628914e-16
+        }
+      },
+      "fixed_high": {
+        "overall": {
+          "success": 0.7186379928315412,
+          "harvest_fraction": 0.544921875,
+          "net": 0.45726902742025627,
+          "energy": 10.028719210886214,
+          "collapses": 0,
+          "compute": 0.0770703125,
+          "field_cost": 0.06813920527594795,
+          "sleep": 0.234375,
+          "high": 0.765625,
+          "leaves": 2.0602213541666665,
+          "reset": 0.0,
+          "spill": 1405.6372593055164
+        },
+        "late": [
+          {
+            "success": 0.8680851063829788,
+            "harvest_fraction": 0.91796875,
+            "net": 1.1348423524365367,
+            "energy": 12.555478549566217,
+            "collapses": 0,
+            "compute": 0.0952265625,
+            "field_cost": 0.10005950452129508,
+            "sleep": 0.04296875,
+            "high": 0.95703125,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 290.51964222375335
+          },
+          {
+            "success": 0.8377192982456141,
+            "harvest_fraction": 0.890625,
+            "net": 0.9714783184500201,
+            "energy": 11.829395666306215,
+            "collapses": 0,
+            "compute": 0.091703125,
+            "field_cost": 0.09138307063548029,
+            "sleep": 0.0859375,
+            "high": 0.9140625,
+            "leaves": 4.45703125,
+            "reset": 0.0,
+            "spill": 248.6984495232052
+          },
+          {
+            "success": 0.5797101449275363,
+            "harvest_fraction": 0.26953125,
+            "net": 0.29203279527625087,
+            "energy": 10.631750175877833,
+            "collapses": 0,
+            "compute": 0.08078906250000001,
+            "field_cost": 0.08235056611553285,
+            "sleep": 0.15234375,
+            "high": 0.84765625,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 75.6407325817593
+          }
+        ],
+        "rebuilds": 69,
+        "sleep_rebuilds": 7,
+        "body_balance_error": 1.1546319456101628e-14,
+        "field": {
+          "coherent": 0.9899088541666666,
+          "sleep_coherent": 1.0,
+          "awake_norm": 12.351597851521703,
+          "sleep_norm": 6.134251522862072,
+          "balance_error": 3.3306690738754696e-15
+        }
+      },
+      "fixed_low": {
+        "overall": {
+          "success": 0.6657283603096411,
+          "harvest_fraction": 0.4625651041666667,
+          "net": 0.431375655204331,
+          "energy": 10.054756874050161,
+          "collapses": 0,
+          "compute": 0.01971875,
+          "field_cost": 0.023822524796507028,
+          "sleep": 0.23828125,
+          "high": 0.0,
+          "leaves": 1.6018880208333333,
+          "reset": 0.0,
+          "spill": 1328.3488260055938
+        },
+        "late": [
+          {
+            "success": 0.8686440677966102,
+            "harvest_fraction": 0.921875,
+            "net": 1.2780049191697442,
+            "energy": 12.731963328936018,
+            "collapses": 0,
+            "compute": 0.020890625,
+            "field_cost": 0.03748382546046715,
+            "sleep": 0.0390625,
+            "high": 0.0,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 327.16925930745424
+          },
+          {
+            "success": 0.6046511627906976,
+            "harvest_fraction": 0.3359375,
+            "net": 0.3817646693438897,
+            "energy": 11.410533114238454,
+            "collapses": 0,
+            "compute": 0.020187499999999997,
+            "field_cost": 0.0293737892360652,
+            "sleep": 0.109375,
+            "high": 0.0,
+            "leaves": 1.484375,
+            "reset": 0.0,
+            "spill": 95.69517313790324
+          },
+          {
+            "success": 0.5666666666666667,
+            "harvest_fraction": 0.234375,
+            "net": 0.4129350483384813,
+            "energy": 11.63638261502029,
+            "collapses": 0,
+            "compute": 0.020812499999999998,
+            "field_cost": 0.03735153261441659,
+            "sleep": 0.046875,
+            "high": 0.0,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 109.40702444135158
+          }
+        ],
+        "rebuilds": 45,
+        "sleep_rebuilds": 29,
+        "body_balance_error": 1.8207657603852567e-12,
+        "field": {
+          "coherent": 0.9052734375,
+          "sleep_coherent": 0.7622950819672131,
+          "awake_norm": 6.228142680886669,
+          "sleep_norm": 2.0140322725919275,
+          "balance_error": 2.398081733190338e-14
+        }
+      },
+      "adaptive_no_sleep_rebuild": {
+        "overall": {
+          "success": 0.699228791773779,
+          "harvest_fraction": 0.5065104166666666,
+          "net": 0.4436518976914015,
+          "energy": 10.065465981383111,
+          "collapses": 0,
+          "compute": 0.057514322916666666,
+          "field_cost": 0.05151219736496501,
+          "sleep": 0.23763020833333334,
+          "high": 0.505859375,
+          "leaves": 1.6220703125,
+          "reset": 0.0,
+          "spill": 1363.779227084289
+        },
+        "late": [
+          {
+            "success": 0.8686440677966102,
+            "harvest_fraction": 0.921875,
+            "net": 1.2672336718886301,
+            "energy": 12.736335379307503,
+            "collapses": 0,
+            "compute": 0.028671875,
+            "field_cost": 0.0404738227415812,
+            "sleep": 0.0390625,
+            "high": 0.0625,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 324.4118200034892
+          },
+          {
+            "success": 0.782608695652174,
+            "harvest_fraction": 0.62890625,
+            "net": 0.6788536424068051,
+            "energy": 11.435626290870577,
+            "collapses": 0,
+            "compute": 0.069265625,
+            "field_cost": 0.07045872716198513,
+            "sleep": 0.1171875,
+            "high": 0.65234375,
+            "leaves": 2.6484375,
+            "reset": 0.0,
+            "spill": 169.48017375346018
+          },
+          {
+            "success": 0.5614035087719298,
+            "harvest_fraction": 0.22265625,
+            "net": 0.3088198557622038,
+            "energy": 11.106753375510237,
+            "collapses": 0,
+            "compute": 0.08190625,
+            "field_cost": 0.08605387229841605,
+            "sleep": 0.125,
+            "high": 0.859375,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 79.88367115893277
+          }
+        ],
+        "rebuilds": 60,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 5.986322548778844e-13,
+        "field": {
+          "coherent": 0.9576822916666666,
+          "sleep_coherent": 0.8712328767123287,
+          "awake_norm": 10.20099010787345,
+          "sleep_norm": 4.995561094190708,
+          "balance_error": 1.6653345369377348e-15
+        }
+      },
+      "adaptive_direct": {
+        "overall": {
+          "success": 0.7053020961775586,
+          "harvest_fraction": 0.5279947916666666,
+          "net": 0.5038971301682399,
+          "energy": 10.289263087240888,
+          "collapses": 0,
+          "compute": 0.05790559895833333,
+          "field_cost": 0.0,
+          "sleep": 0.2099609375,
+          "high": 0.5061848958333334,
+          "leaves": 1.7229817708333333,
+          "reset": 0.0,
+          "spill": 1551.6067295452792
+        },
+        "late": [
+          {
+            "success": 0.869198312236287,
+            "harvest_fraction": 0.92578125,
+            "net": 1.3140818541742973,
+            "energy": 12.815861126794523,
+            "collapses": 0,
+            "compute": 0.0287109375,
+            "field_cost": 0.0,
+            "sleep": 0.03515625,
+            "high": 0.0625,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 336.40495466861967
+          },
+          {
+            "success": 0.8108108108108109,
+            "harvest_fraction": 0.72265625,
+            "net": 0.8877496067906223,
+            "energy": 12.052804134577013,
+            "collapses": 0,
+            "compute": 0.0672109375,
+            "field_cost": 0.0,
+            "sleep": 0.06640625,
+            "high": 0.6015625,
+            "leaves": 3.41015625,
+            "reset": 0.0,
+            "spill": 225.62871470868077
+          },
+          {
+            "success": 0.559322033898305,
+            "harvest_fraction": 0.23046875,
+            "net": 0.3792119258772259,
+            "energy": 11.480853445600713,
+            "collapses": 0,
+            "compute": 0.0862265625,
+            "field_cost": 0.0,
+            "sleep": 0.05859375,
+            "high": 0.91015625,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 100.39755257862024
+          }
+        ],
+        "rebuilds": 61,
+        "sleep_rebuilds": 10,
+        "body_balance_error": 6.483702463810914e-13
+      },
+      "adaptive_no_guard": {
+        "overall": {
+          "success": 0.7715609408410549,
+          "harvest_fraction": 0.9134114583333334,
+          "net": 0.679795975711452,
+          "energy": 11.286251663186427,
+          "collapses": 64,
+          "compute": 0.04606669503141007,
+          "field_cost": 0.05869722134697638,
+          "sleep": 0.0,
+          "high": 0.2926432291666667,
+          "leaves": 2.6861979166666665,
+          "reset": 612.5634421655233,
+          "spill": 2694.2109947100676
+        },
+        "late": [
+          {
+            "success": 0.8693877551020408,
+            "harvest_fraction": 0.95703125,
+            "net": 1.2898671204736452,
+            "energy": 12.839149019333938,
+            "collapses": 0,
+            "compute": 0.029062499999999998,
+            "field_cost": 0.043956042638113715,
+            "sleep": 0.0,
+            "high": 0.0625,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 330.2059828412529
+          },
+          {
+            "success": 0.8477366255144033,
+            "harvest_fraction": 0.94921875,
+            "net": 1.1614701664826779,
+            "energy": 12.698992028030712,
+            "collapses": 1,
+            "compute": 0.0288125,
+            "field_cost": 0.04524632190581127,
+            "sleep": 0.0,
+            "high": 0.07421875,
+            "leaves": 4.0,
+            "reset": 9.239286949277028,
+            "spill": 306.5756495688425
+          },
+          {
+            "success": 0.885593220338983,
+            "harvest_fraction": 0.921875,
+            "net": 1.3367574244867637,
+            "energy": 12.982993338133298,
+            "collapses": 0,
+            "compute": 0.029375000000000005,
+            "field_cost": 0.04553690721801741,
+            "sleep": 0.0,
+            "high": 0.08203125,
+            "leaves": 4.0,
+            "reset": 0.0,
+            "spill": 337.8063571572413
+          }
+        ],
+        "rebuilds": 77,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 1.3589129821411916e-12,
+        "field": {
+          "coherent": 0.98828125,
+          "sleep_coherent": null,
+          "awake_norm": 10.606232269637323,
+          "sleep_norm": null,
+          "balance_error": 4.6629367034256575e-15
+        }
+      }
+    },
+    {
+      "adaptive": {
+        "overall": {
+          "success": 0.6693786982248521,
+          "harvest_fraction": 0.4401041666666667,
+          "net": 0.39798183450049507,
+          "energy": 9.534832603141218,
+          "collapses": 0,
+          "compute": 0.054861979166666665,
+          "field_cost": 0.04588325594037954,
+          "sleep": 0.2864583333333333,
+          "high": 0.4833984375,
+          "leaves": 1.5983072916666667,
+          "reset": 0.0,
+          "spill": 1218.3591314669832
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.3388653099534567,
+            "energy": 13.183651656065209,
+            "collapses": 0,
+            "compute": 0.02878125,
+            "field_cost": 0.04402316366038515,
+            "sleep": 0.0,
+            "high": 0.05859375,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 347.47422102519545
+          },
+          {
+            "success": 0.47540983606557374,
+            "harvest_fraction": 0.23828125,
+            "net": 0.18728137284609797,
+            "energy": 9.962343630471274,
+            "collapses": 0,
+            "compute": 0.074328125,
+            "field_cost": 0.07267414001287581,
+            "sleep": 0.1796875,
+            "high": 0.76171875,
+            "leaves": 1.0,
+            "reset": 0.0,
+            "spill": 50.760498191182876
+          },
+          {
+            "success": 0.5945945945945946,
+            "harvest_fraction": 0.2890625,
+            "net": 0.31887704591945293,
+            "energy": 10.296084288922923,
+            "collapses": 0,
+            "compute": 0.0782734375,
+            "field_cost": 0.07093162416125266,
+            "sleep": 0.17578125,
+            "high": 0.80078125,
+            "leaves": 1.890625,
+            "reset": 0.0,
+            "spill": 76.75265670554462
+          }
+        ],
+        "rebuilds": 54,
+        "sleep_rebuilds": 10,
+        "body_balance_error": 6.004086117172847e-13,
+        "field": {
+          "coherent": 0.9703776041666666,
+          "sleep_coherent": 0.9488636363636364,
+          "awake_norm": 9.569783600727307,
+          "sleep_norm": 3.9504148810941824,
+          "balance_error": 1.2906342661267445e-15
+        }
+      },
+      "fixed_high": {
+        "overall": {
+          "success": 0.7202753441802253,
+          "harvest_fraction": 0.5201822916666666,
+          "net": 0.4716265287439397,
+          "energy": 9.929421358537114,
+          "collapses": 0,
+          "compute": 0.07509960937499999,
+          "field_cost": 0.06584262996549828,
+          "sleep": 0.2561848958333333,
+          "high": 0.7438151041666666,
+          "leaves": 1.9449869791666667,
+          "reset": 0.0,
+          "spill": 1444.5881391894563
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.2038457593469247,
+            "energy": 13.073857808167745,
+            "collapses": 0,
+            "compute": 0.09875,
+            "field_cost": 0.10907396426691712,
+            "sleep": 0.0,
+            "high": 1.0,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 313.6869223724233
+          },
+          {
+            "success": 0.7950819672131147,
+            "harvest_fraction": 0.4765625,
+            "net": 0.631829939786736,
+            "energy": 12.252743705857242,
+            "collapses": 0,
+            "compute": 0.0918125,
+            "field_cost": 0.10359751560173908,
+            "sleep": 0.03125,
+            "high": 0.96875,
+            "leaves": 2.11328125,
+            "reset": 0.0,
+            "spill": 161.74846458540443
+          },
+          {
+            "success": 0.8367346938775511,
+            "harvest_fraction": 0.765625,
+            "net": 0.8957749486561071,
+            "energy": 12.164096156859056,
+            "collapses": 0,
+            "compute": 0.0928515625,
+            "field_cost": 0.09416949908226675,
+            "sleep": 0.05859375,
+            "high": 0.94140625,
+            "leaves": 4.36328125,
+            "reset": 0.0,
+            "spill": 224.93356785750808
+          }
+        ],
+        "rebuilds": 67,
+        "sleep_rebuilds": 7,
+        "body_balance_error": 3.552713678800501e-15,
+        "field": {
+          "coherent": 0.9755859375,
+          "sleep_coherent": 0.9504447268106735,
+          "awake_norm": 12.288591326257286,
+          "sleep_norm": 4.784575859364826,
+          "balance_error": 5.814793091474257e-15
+        }
+      },
+      "fixed_low": {
+        "overall": {
+          "success": 0.7330574236937403,
+          "harvest_fraction": 0.6292317708333334,
+          "net": 0.5895361475025656,
+          "energy": 9.801610648262349,
+          "collapses": 0,
+          "compute": 0.019197916666666665,
+          "field_cost": 0.020377853079322415,
+          "sleep": 0.28125,
+          "high": 0.0,
+          "leaves": 2.1829427083333335,
+          "reset": 0.0,
+          "spill": 1806.5278651114716
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.349508296335558,
+            "energy": 13.192764852290395,
+            "collapses": 0,
+            "compute": 0.021281249999999998,
+            "field_cost": 0.0408801772782837,
+            "sleep": 0.0,
+            "high": 0.0,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 350.27749070789804
+          },
+          {
+            "success": 0.8841201716738197,
+            "harvest_fraction": 0.91015625,
+            "net": 1.3439122607704763,
+            "energy": 12.792658968457092,
+            "collapses": 0,
+            "compute": 0.0209296875,
+            "field_cost": 0.038242003135576144,
+            "sleep": 0.03515625,
+            "high": 0.0,
+            "leaves": 4.0,
+            "reset": 0.0,
+            "spill": 334.27845440868407
+          },
+          {
+            "success": 0.8502202643171806,
+            "harvest_fraction": 0.88671875,
+            "net": 1.1597886279848297,
+            "energy": 12.465759238002539,
+            "collapses": 0,
+            "compute": 0.020734374999999996,
+            "field_cost": 0.0345083410280401,
+            "sleep": 0.0546875,
+            "high": 0.0,
+            "leaves": 4.4921875,
+            "reset": 0.0,
+            "spill": 299.06439358875116
+          }
+        ],
+        "rebuilds": 44,
+        "sleep_rebuilds": 30,
+        "body_balance_error": 1.6253665080512292e-12,
+        "field": {
+          "coherent": 0.9651692708333334,
+          "sleep_coherent": 0.9432870370370371,
+          "awake_norm": 5.525279775041683,
+          "sleep_norm": 2.0947525868253316,
+          "balance_error": 2.2815083156046967e-14
+        }
+      },
+      "adaptive_no_sleep_rebuild": {
+        "overall": {
+          "success": 0.7171532846715328,
+          "harvest_fraction": 0.53515625,
+          "net": 0.5026307477357261,
+          "energy": 9.765679472702903,
+          "collapses": 0,
+          "compute": 0.05292838541666667,
+          "field_cost": 0.04397551606450761,
+          "sleep": 0.2740885416666667,
+          "high": 0.4459635416666667,
+          "leaves": 1.8922526041666667,
+          "reset": 0.0,
+          "spill": 1539.8165523884072
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.3388334658740468,
+            "energy": 13.183611903660863,
+            "collapses": 0,
+            "compute": 0.02878125,
+            "field_cost": 0.04405500773979483,
+            "sleep": 0.0,
+            "high": 0.05859375,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 347.466069016395
+          },
+          {
+            "success": 0.8864628820960698,
+            "harvest_fraction": 0.89453125,
+            "net": 1.295828544933612,
+            "energy": 12.742158708117596,
+            "collapses": 0,
+            "compute": 0.0521484375,
+            "field_cost": 0.05912398143338355,
+            "sleep": 0.05078125,
+            "high": 0.375,
+            "leaves": 3.9140625,
+            "reset": 0.0,
+            "spill": 323.84506523058326
+          },
+          {
+            "success": 0.7441860465116279,
+            "harvest_fraction": 0.50390625,
+            "net": 0.5284981901440827,
+            "energy": 11.014694954329535,
+            "collapses": 0,
+            "compute": 0.083484375,
+            "field_cost": 0.08226598721243099,
+            "sleep": 0.1015625,
+            "high": 0.84765625,
+            "leaves": 2.71875,
+            "reset": 0.0,
+            "spill": 130.9772368752985
+          }
+        ],
+        "rebuilds": 61,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 8.029132914089132e-13,
+        "field": {
+          "coherent": 0.9576822916666666,
+          "sleep_coherent": 0.9038004750593824,
+          "awake_norm": 9.299140463227328,
+          "sleep_norm": 3.968898828543109,
+          "balance_error": 1.4432899320127035e-15
+        }
+      },
+      "adaptive_direct": {
+        "overall": {
+          "success": 0.7033523086654017,
+          "harvest_fraction": 0.5146484375,
+          "net": 0.5079970459871911,
+          "energy": 9.806306855837132,
+          "collapses": 0,
+          "compute": 0.05372395833333332,
+          "field_cost": 0.0,
+          "sleep": 0.26953125,
+          "high": 0.4563802083333333,
+          "leaves": 1.7604166666666667,
+          "reset": 0.0,
+          "spill": 1556.785558309017
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.3828884736138418,
+            "energy": 13.21413995400104,
+            "collapses": 0,
+            "compute": 0.02878125,
+            "field_cost": 0.0,
+            "sleep": 0.0,
+            "high": 0.05859375,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 358.48235039834174
+          },
+          {
+            "success": 0.8721461187214612,
+            "harvest_fraction": 0.85546875,
+            "net": 1.2506143859379102,
+            "energy": 12.227488604359333,
+            "collapses": 0,
+            "compute": 0.049953125,
+            "field_cost": 0.0,
+            "sleep": 0.1015625,
+            "high": 0.3515625,
+            "leaves": 4.35546875,
+            "reset": 0.0,
+            "spill": 309.63960770719905
+          },
+          {
+            "success": 0.48333333333333334,
+            "harvest_fraction": 0.234375,
+            "net": 0.2826107534714637,
+            "energy": 10.871873536246493,
+            "collapses": 0,
+            "compute": 0.0835078125,
+            "field_cost": 0.0,
+            "sleep": 0.10546875,
+            "high": 0.87890625,
+            "leaves": 1.125,
+            "reset": 0.0,
+            "spill": 67.54335660627116
+          }
+        ],
+        "rebuilds": 61,
+        "sleep_rebuilds": 15,
+        "body_balance_error": 5.826450433232822e-13
+      },
+      "adaptive_no_guard": {
+        "overall": {
+          "success": 0.7786204405922715,
+          "harvest_fraction": 0.9013671875,
+          "net": 0.7139828804591133,
+          "energy": 11.467231573536735,
+          "collapses": 63,
+          "compute": 0.046637705110775106,
+          "field_cost": 0.0594533358957155,
+          "sleep": 0.0,
+          "high": 0.3017578125,
+          "leaves": 2.8196614583333335,
+          "reset": 615.6274254558435,
+          "spill": 2804.4590127727884
+        },
+        "late": [
+          {
+            "success": 0.8816326530612245,
+            "harvest_fraction": 0.95703125,
+            "net": 1.3389061332810632,
+            "energy": 13.183655649228712,
+            "collapses": 0,
+            "compute": 0.02878125,
+            "field_cost": 0.043982340332778494,
+            "sleep": 0.0,
+            "high": 0.05859375,
+            "leaves": 2.0,
+            "reset": 0.0,
+            "spill": 347.4846721026182
+          },
+          {
+            "success": 0.8916666666666667,
+            "harvest_fraction": 0.9375,
+            "net": 1.3919197760189173,
+            "energy": 13.273546413280112,
+            "collapses": 0,
+            "compute": 0.029906250000000002,
+            "field_cost": 0.044978113654388016,
+            "sleep": 0.0,
+            "high": 0.07421875,
+            "leaves": 4.0,
+            "reset": 0.0,
+            "spill": 356.3314626608425
+          },
+          {
+            "success": 0.8613445378151261,
+            "harvest_fraction": 0.9296875,
+            "net": 1.221177309312269,
+            "energy": 12.883249128600553,
+            "collapses": 0,
+            "compute": 0.030468750000000003,
+            "field_cost": 0.04545179418601837,
+            "sleep": 0.0,
+            "high": 0.08203125,
+            "leaves": 4.0,
+            "reset": 0.0,
+            "spill": 314.78325457153113
+          }
+        ],
+        "rebuilds": 76,
+        "sleep_rebuilds": 0,
+        "body_balance_error": 1.341149413747189e-12,
+        "field": {
+          "coherent": 0.9850260416666666,
+          "sleep_coherent": null,
+          "awake_norm": 10.6643641401927,
+          "sleep_norm": null,
+          "balance_error": 7.494005416219807e-15
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "design": {
+    "discovery_observations": 24,
+    "bounded_audit_budget": 32,
+    "full_audit_max": 320,
+    "hypotheses": 2442,
+    "trials_per_condition_per_seed": 128,
+    "noise": 0.05,
+    "confidence_threshold": 0.9,
+    "confirmation": "one discrepancy triggers four additional readings; reject on at least three discrepancies in five, or withhold if budget insufficient",
+    "masked_exception": "physical output differs from base at one input but a fixed measurement bias conceals it from every query"
+  },
+  "primary": {
+    "clean": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.46875,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9999999999999998
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.328125,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9999999999999998
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 32.0,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9999999999999998
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 64.0,
+        "mean_distinct_audit_inputs": 64.0,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9999999999999998
+      }
+    },
+    "noisy": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 120,
+        "accepted_incorrect": 1,
+        "withheld": 7,
+        "exact_before_audit": 125,
+        "audit_pass": 121,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.6015625,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9910366228601893
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 105,
+        "accepted_incorrect": 0,
+        "withheld": 23,
+        "exact_before_audit": 125,
+        "audit_pass": 105,
+        "mean_audit_observations": 31.0859375,
+        "mean_distinct_audit_inputs": 21.5,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9910366228601893
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 103,
+        "accepted_incorrect": 0,
+        "withheld": 25,
+        "exact_before_audit": 125,
+        "audit_pass": 103,
+        "mean_audit_observations": 31.1171875,
+        "mean_distinct_audit_inputs": 26.7109375,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9910366228601893
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 123,
+        "accepted_incorrect": 0,
+        "withheld": 5,
+        "exact_before_audit": 125,
+        "audit_pass": 123,
+        "mean_audit_observations": 73.984375,
+        "mean_distinct_audit_inputs": 61.828125,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9910366228601893
+      }
+    },
+    "rare_exception": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 84,
+        "withheld": 44,
+        "exact_before_audit": 0,
+        "audit_pass": 104,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.640625,
+        "exception_sampled": 56,
+        "mean_confidence": 0.8396603768701867
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 48,
+        "withheld": 80,
+        "exact_before_audit": 0,
+        "audit_pass": 58,
+        "mean_audit_observations": 24.828125,
+        "mean_distinct_audit_inputs": 16.359375,
+        "exception_sampled": 32,
+        "mean_confidence": 0.8396603768701867
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 31,
+        "withheld": 97,
+        "exact_before_audit": 0,
+        "audit_pass": 34,
+        "mean_audit_observations": 18.4296875,
+        "mean_distinct_audit_inputs": 13.4609375,
+        "exception_sampled": 73,
+        "mean_confidence": 0.8396603768701867
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 4,
+        "withheld": 124,
+        "exact_before_audit": 0,
+        "audit_pass": 4,
+        "mean_audit_observations": 41.2734375,
+        "mean_distinct_audit_inputs": 30.9921875,
+        "exception_sampled": 107,
+        "mean_confidence": 0.8396603768701867
+      }
+    },
+    "masked_exception": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 120,
+        "withheld": 8,
+        "exact_before_audit": 0,
+        "audit_pass": 124,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.1328125,
+        "exception_sampled": 44,
+        "mean_confidence": 0.9842366051726157
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 95,
+        "withheld": 33,
+        "exact_before_audit": 0,
+        "audit_pass": 98,
+        "mean_audit_observations": 31.4453125,
+        "mean_distinct_audit_inputs": 22.1640625,
+        "exception_sampled": 39,
+        "mean_confidence": 0.9842366051726157
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 95,
+        "withheld": 33,
+        "exact_before_audit": 0,
+        "audit_pass": 98,
+        "mean_audit_observations": 31.0625,
+        "mean_distinct_audit_inputs": 26.71875,
+        "exception_sampled": 46,
+        "mean_confidence": 0.9842366051726157
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 116,
+        "withheld": 12,
+        "exact_before_audit": 0,
+        "audit_pass": 120,
+        "mean_audit_observations": 74.734375,
+        "mean_distinct_audit_inputs": 62.171875,
+        "exception_sampled": 123,
+        "mean_confidence": 0.9842366051726157
+      }
+    }
+  },
+  "replication": {
+    "clean": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.375,
+        "exception_sampled": 0,
+        "mean_confidence": 1.0
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.0390625,
+        "exception_sampled": 0,
+        "mean_confidence": 1.0
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 32.0,
+        "exception_sampled": 0,
+        "mean_confidence": 1.0
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 128,
+        "accepted_incorrect": 0,
+        "withheld": 0,
+        "exact_before_audit": 128,
+        "audit_pass": 128,
+        "mean_audit_observations": 64.0,
+        "mean_distinct_audit_inputs": 64.0,
+        "exception_sampled": 0,
+        "mean_confidence": 1.0
+      }
+    },
+    "noisy": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 116,
+        "accepted_incorrect": 0,
+        "withheld": 12,
+        "exact_before_audit": 122,
+        "audit_pass": 122,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.2578125,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9562581831203749
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 96,
+        "accepted_incorrect": 0,
+        "withheld": 32,
+        "exact_before_audit": 122,
+        "audit_pass": 100,
+        "mean_audit_observations": 30.609375,
+        "mean_distinct_audit_inputs": 21.0390625,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9562581831203749
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 96,
+        "accepted_incorrect": 0,
+        "withheld": 32,
+        "exact_before_audit": 122,
+        "audit_pass": 100,
+        "mean_audit_observations": 30.671875,
+        "mean_distinct_audit_inputs": 25.953125,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9562581831203749
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 112,
+        "accepted_incorrect": 0,
+        "withheld": 16,
+        "exact_before_audit": 122,
+        "audit_pass": 116,
+        "mean_audit_observations": 71.9375,
+        "mean_distinct_audit_inputs": 59.21875,
+        "exception_sampled": 0,
+        "mean_confidence": 0.9562581831203749
+      }
+    },
+    "rare_exception": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 87,
+        "withheld": 41,
+        "exact_before_audit": 0,
+        "audit_pass": 101,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.2890625,
+        "exception_sampled": 51,
+        "mean_confidence": 0.822134951325098
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 48,
+        "withheld": 80,
+        "exact_before_audit": 0,
+        "audit_pass": 55,
+        "mean_audit_observations": 23.875,
+        "mean_distinct_audit_inputs": 16.21875,
+        "exception_sampled": 38,
+        "mean_confidence": 0.822134951325098
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 36,
+        "withheld": 92,
+        "exact_before_audit": 0,
+        "audit_pass": 37,
+        "mean_audit_observations": 20.2578125,
+        "mean_distinct_audit_inputs": 15.4453125,
+        "exception_sampled": 64,
+        "mean_confidence": 0.822134951325098
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 7,
+        "withheld": 121,
+        "exact_before_audit": 0,
+        "audit_pass": 7,
+        "mean_audit_observations": 38.5078125,
+        "mean_distinct_audit_inputs": 28.5390625,
+        "exception_sampled": 100,
+        "mean_confidence": 0.822134951325098
+      }
+    },
+    "masked_exception": {
+      "random_batch": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 125,
+        "withheld": 3,
+        "exact_before_audit": 0,
+        "audit_pass": 126,
+        "mean_audit_observations": 32.0,
+        "mean_distinct_audit_inputs": 25.3515625,
+        "exception_sampled": 53,
+        "mean_confidence": 0.9892579455131918
+      },
+      "random_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 98,
+        "withheld": 30,
+        "exact_before_audit": 0,
+        "audit_pass": 98,
+        "mean_audit_observations": 31.15625,
+        "mean_distinct_audit_inputs": 21.84375,
+        "exception_sampled": 52,
+        "mean_confidence": 0.9892579455131918
+      },
+      "coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 98,
+        "withheld": 30,
+        "exact_before_audit": 0,
+        "audit_pass": 99,
+        "mean_audit_observations": 31.046875,
+        "mean_distinct_audit_inputs": 26.828125,
+        "exception_sampled": 54,
+        "mean_confidence": 0.9892579455131918
+      },
+      "full_coverage_confirm": {
+        "trials": 128,
+        "accepted_correct": 0,
+        "accepted_incorrect": 120,
+        "withheld": 8,
+        "exact_before_audit": 0,
+        "audit_pass": 121,
+        "mean_audit_observations": 73.3125,
+        "mean_distinct_audit_inputs": 61.53125,
+        "exception_sampled": 124,
+        "mean_confidence": 0.9892579455131918
+      }
+    }
+  }
+}

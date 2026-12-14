@@ -1,0 +1,1293 @@
+{
+  "seeds": [
+    33201,
+    33202,
+    33203,
+    33204,
+    33205,
+    33206,
+    33207,
+    33208,
+    33209,
+    33210,
+    33211,
+    33212,
+    33213,
+    33214,
+    33215,
+    33216,
+    33217,
+    33218,
+    33219,
+    33220,
+    33221,
+    33222,
+    33223,
+    33224,
+    33225,
+    33226,
+    33227,
+    33228,
+    33229,
+    33230,
+    33231,
+    33232,
+    33233,
+    33234,
+    33235,
+    33236,
+    33237,
+    33238,
+    33239,
+    33240
+  ],
+  "primary": {
+    "2": {
+      "direct_response": 0.015745775267923076,
+      "scratch_inverse": 5.621666936274775,
+      "reuse_unknown_wiring": 20.89646525650742,
+      "reuse_discovered_ports": 0.00897896786324125,
+      "reuse_known_support": 0.0047852519818439455,
+      "reuse_known_wiring": 0.0016610520925539815,
+      "frozen": 0.11608825921982673
+    },
+    "8": {
+      "direct_response": 0.0041713706054850915,
+      "scratch_inverse": 7.177973867161675,
+      "reuse_unknown_wiring": 0.10269578824857484,
+      "reuse_discovered_ports": 0.00428601033460241,
+      "reuse_known_support": 0.0024036175049990858,
+      "reuse_known_wiring": 0.0016610520925539815,
+      "frozen": 0.11608825921982673
+    },
+    "36": {
+      "direct_response": 0.000872584403276697,
+      "scratch_inverse": 0.007944017939254939,
+      "reuse_unknown_wiring": 0.006524634025849329,
+      "reuse_discovered_ports": 0.0026908852108231533,
+      "reuse_known_support": 0.0015659494323123802,
+      "reuse_known_wiring": 0.0016610520925539815,
+      "frozen": 0.11608825921982673
+    }
+  },
+  "replication": {
+    "2": {
+      "direct_response": 0.018100680638410374,
+      "scratch_inverse": 15.113771853672418,
+      "reuse_unknown_wiring": 0.8431734383065624,
+      "reuse_discovered_ports": 0.03535609955662402,
+      "reuse_known_support": 0.00404392476336352,
+      "reuse_known_wiring": 0.0017377128435690033,
+      "frozen": 0.16364982567822792
+    },
+    "8": {
+      "direct_response": 0.004157333266590492,
+      "scratch_inverse": 0.10045805960230142,
+      "reuse_unknown_wiring": 0.05461503598762831,
+      "reuse_discovered_ports": 0.033153792132449615,
+      "reuse_known_support": 0.001758980080952965,
+      "reuse_known_wiring": 0.0017377128435690033,
+      "frozen": 0.16364982567822792
+    },
+    "36": {
+      "direct_response": 0.0008965907469772079,
+      "scratch_inverse": 0.013520195444975262,
+      "reuse_unknown_wiring": 0.005684602355464498,
+      "reuse_discovered_ports": 0.03259487536611306,
+      "reuse_known_support": 0.0020121852646170332,
+      "reuse_known_wiring": 0.0017377128435690033,
+      "frozen": 0.16364982567822792
+    }
+  },
+  "all": {
+    "2": {
+      "direct_response": 0.016452246879069266,
+      "scratch_inverse": 8.469298411494067,
+      "reuse_unknown_wiring": 14.880477711047163,
+      "reuse_discovered_ports": 0.01689210737125608,
+      "reuse_known_support": 0.004562853816299817,
+      "reuse_known_wiring": 0.0016840503178584879,
+      "frozen": 0.13035672915734708
+    },
+    "8": {
+      "direct_response": 0.004167159403816713,
+      "scratch_inverse": 5.054719124893863,
+      "reuse_unknown_wiring": 0.08827156257029087,
+      "reuse_discovered_ports": 0.012946344873956572,
+      "reuse_known_support": 0.0022102262777852497,
+      "reuse_known_wiring": 0.0016840503178584879,
+      "frozen": 0.13035672915734708
+    },
+    "36": {
+      "direct_response": 0.0008797863063868504,
+      "scratch_inverse": 0.009616871190971035,
+      "reuse_unknown_wiring": 0.0062726245247338806,
+      "reuse_discovered_ports": 0.011662082257410123,
+      "reuse_known_support": 0.001699820182003776,
+      "reuse_known_wiring": 0.0016840503178584879,
+      "frozen": 0.13035672915734708
+    }
+  },
+  "runs": [
+    {
+      "2": {
+        "direct_response": 0.013583896950487322,
+        "scratch_inverse": 0.20424390609334026,
+        "reuse_unknown_wiring": 0.18469284956448676,
+        "reuse_discovered_ports": 0.020043162252172793,
+        "reuse_known_support": 0.0024986831044059867,
+        "reuse_known_wiring": 0.0008275772225757627,
+        "frozen": 0.0821124487357488
+      },
+      "8": {
+        "direct_response": 0.0044206463909298895,
+        "scratch_inverse": 0.09981230159873755,
+        "reuse_unknown_wiring": 0.07456996267026414,
+        "reuse_discovered_ports": 0.012385650126352416,
+        "reuse_known_support": 0.0013295094906975757,
+        "reuse_known_wiring": 0.0008275772225757627,
+        "frozen": 0.0821124487357488
+      },
+      "36": {
+        "direct_response": 0.0010247350069932297,
+        "scratch_inverse": 0.011361512365056337,
+        "reuse_unknown_wiring": 0.008759795047376642,
+        "reuse_discovered_ports": 0.0011351435640771465,
+        "reuse_known_support": 0.0009644317281921049,
+        "reuse_known_wiring": 0.0008275772225757627,
+        "frozen": 0.0821124487357488
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01322904734106476,
+        "scratch_inverse": 1.1860440346037613,
+        "reuse_unknown_wiring": 0.07735298168937375,
+        "reuse_discovered_ports": 0.003843351797819484,
+        "reuse_known_support": 0.0010205477091583118,
+        "reuse_known_wiring": 0.0010892209736840432,
+        "frozen": 0.062432718751021146
+      },
+      "8": {
+        "direct_response": 0.004809082075985276,
+        "scratch_inverse": 0.04513684497522492,
+        "reuse_unknown_wiring": 0.04260133952788955,
+        "reuse_discovered_ports": 0.004124724143057632,
+        "reuse_known_support": 0.0011510348043102146,
+        "reuse_known_wiring": 0.0010892209736840432,
+        "frozen": 0.062432718751021146
+      },
+      "36": {
+        "direct_response": 0.0007350055855750338,
+        "scratch_inverse": 0.0014267169565148803,
+        "reuse_unknown_wiring": 0.0013125954426383161,
+        "reuse_discovered_ports": 0.004081269566795476,
+        "reuse_known_support": 0.0010465392860287096,
+        "reuse_known_wiring": 0.0010892209736840432,
+        "frozen": 0.062432718751021146
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.018832685061452782,
+        "scratch_inverse": 4.859069369901841,
+        "reuse_unknown_wiring": 15.412708661041915,
+        "reuse_discovered_ports": 0.0035734824932239853,
+        "reuse_known_support": 0.0020852679504588982,
+        "reuse_known_wiring": 0.0012838122140668327,
+        "frozen": 0.06684241227474888
+      },
+      "8": {
+        "direct_response": 0.0036060172152628765,
+        "scratch_inverse": 0.07251542007559685,
+        "reuse_unknown_wiring": 0.02857971267136023,
+        "reuse_discovered_ports": 0.0013975059665634814,
+        "reuse_known_support": 0.0013327919902175098,
+        "reuse_known_wiring": 0.0012838122140668327,
+        "frozen": 0.06684241227474888
+      },
+      "36": {
+        "direct_response": 0.0006899402431252556,
+        "scratch_inverse": 0.0004749605739343644,
+        "reuse_unknown_wiring": 0.00137617397199574,
+        "reuse_discovered_ports": 0.0012995583968428222,
+        "reuse_known_support": 0.0012891925275770007,
+        "reuse_known_wiring": 0.0012838122140668327,
+        "frozen": 0.06684241227474888
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01650789042575312,
+        "scratch_inverse": 0.17463355012781118,
+        "reuse_unknown_wiring": 0.36610152205332064,
+        "reuse_discovered_ports": 0.006403065540904275,
+        "reuse_known_support": 0.0020565673134225653,
+        "reuse_known_wiring": 0.0016712873540796233,
+        "frozen": 0.07724462791284037
+      },
+      "8": {
+        "direct_response": 0.004826785086047062,
+        "scratch_inverse": 0.5573742404542633,
+        "reuse_unknown_wiring": 0.13740623947927502,
+        "reuse_discovered_ports": 0.0022055106931732583,
+        "reuse_known_support": 0.0019876314762946722,
+        "reuse_known_wiring": 0.0016712873540796233,
+        "frozen": 0.07724462791284037
+      },
+      "36": {
+        "direct_response": 0.000995953094124571,
+        "scratch_inverse": 0.0021921638922204516,
+        "reuse_unknown_wiring": 0.0014109515161495189,
+        "reuse_discovered_ports": 0.0014883166014755976,
+        "reuse_known_support": 0.0014799968224576293,
+        "reuse_known_wiring": 0.0016712873540796233,
+        "frozen": 0.07724462791284037
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01466923558016718,
+        "scratch_inverse": 0.7858677763250671,
+        "reuse_unknown_wiring": 22.22481244019723,
+        "reuse_discovered_ports": 0.005582372752209923,
+        "reuse_known_support": 0.005209077894080303,
+        "reuse_known_wiring": 0.0006839112853781851,
+        "frozen": 0.3971236971272498
+      },
+      "8": {
+        "direct_response": 0.003323555229717494,
+        "scratch_inverse": 0.10960207448545672,
+        "reuse_unknown_wiring": 0.047857340267894066,
+        "reuse_discovered_ports": 0.008213006025566842,
+        "reuse_known_support": 0.00641873428585037,
+        "reuse_known_wiring": 0.0006839112853781851,
+        "frozen": 0.3971236971272498
+      },
+      "36": {
+        "direct_response": 0.0011395439087081083,
+        "scratch_inverse": 0.0025894040029718294,
+        "reuse_unknown_wiring": 0.0006362500061825288,
+        "reuse_discovered_ports": 0.0006951512074565133,
+        "reuse_known_support": 0.0008237262998161233,
+        "reuse_known_wiring": 0.0006839112853781851,
+        "frozen": 0.3971236971272498
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.016678040478790745,
+        "scratch_inverse": 0.3715972869087103,
+        "reuse_unknown_wiring": 0.05205533621091027,
+        "reuse_discovered_ports": 0.0008313709993334797,
+        "reuse_known_support": 0.0009474611975299461,
+        "reuse_known_wiring": 0.0003625565199171711,
+        "frozen": 0.09185884190279689
+      },
+      "8": {
+        "direct_response": 0.004253980358210819,
+        "scratch_inverse": 0.11136539276594541,
+        "reuse_unknown_wiring": 0.008748511248361788,
+        "reuse_discovered_ports": 0.00044113264192119497,
+        "reuse_known_support": 0.0007052604310716421,
+        "reuse_known_wiring": 0.0003625565199171711,
+        "frozen": 0.09185884190279689
+      },
+      "36": {
+        "direct_response": 0.0015169479022176515,
+        "scratch_inverse": 0.0020552542937473666,
+        "reuse_unknown_wiring": 0.0014602858927998833,
+        "reuse_discovered_ports": 0.0003860221357603772,
+        "reuse_known_support": 0.0003438957930433919,
+        "reuse_known_wiring": 0.0003625565199171711,
+        "frozen": 0.09185884190279689
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.013236116706176268,
+        "scratch_inverse": 5.57816036217715,
+        "reuse_unknown_wiring": 0.7803539416922298,
+        "reuse_discovered_ports": 0.021303607719558092,
+        "reuse_known_support": 0.02166524816199916,
+        "reuse_known_wiring": 0.0023915027381753956,
+        "frozen": 0.13431932471336802
+      },
+      "8": {
+        "direct_response": 0.004895501302730553,
+        "scratch_inverse": 0.12071587534833343,
+        "reuse_unknown_wiring": 0.11498509866682799,
+        "reuse_discovered_ports": 0.004562712660172019,
+        "reuse_known_support": 0.006374820032713863,
+        "reuse_known_wiring": 0.0023915027381753956,
+        "frozen": 0.13431932471336802
+      },
+      "36": {
+        "direct_response": 0.000510296416580525,
+        "scratch_inverse": 0.0174180934927585,
+        "reuse_unknown_wiring": 0.013698348879634144,
+        "reuse_discovered_ports": 0.002125118184533286,
+        "reuse_known_support": 0.0019051389373571995,
+        "reuse_known_wiring": 0.0023915027381753956,
+        "frozen": 0.13431932471336802
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.017701049704874013,
+        "scratch_inverse": 62.430677193091974,
+        "reuse_unknown_wiring": 0.2523428467540223,
+        "reuse_discovered_ports": 0.002158209705924268,
+        "reuse_known_support": 0.002178773997155736,
+        "reuse_known_wiring": 0.002115188661966477,
+        "frozen": 0.21527235768616837
+      },
+      "8": {
+        "direct_response": 0.0030591922067921286,
+        "scratch_inverse": 0.03783283603251608,
+        "reuse_unknown_wiring": 0.02866597986910317,
+        "reuse_discovered_ports": 0.0024614606557493406,
+        "reuse_known_support": 0.002469774388127482,
+        "reuse_known_wiring": 0.002115188661966477,
+        "frozen": 0.21527235768616837
+      },
+      "36": {
+        "direct_response": 0.0009095624675358751,
+        "scratch_inverse": 0.003629037587029745,
+        "reuse_unknown_wiring": 0.0025852766352576243,
+        "reuse_discovered_ports": 0.0021975919659520293,
+        "reuse_known_support": 0.002182867731073268,
+        "reuse_known_wiring": 0.002115188661966477,
+        "frozen": 0.21527235768616837
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01360655714021131,
+        "scratch_inverse": 0.24450228998637025,
+        "reuse_unknown_wiring": 0.33379761777848926,
+        "reuse_discovered_ports": 0.0006245987342658917,
+        "reuse_known_support": 0.0005911300758879479,
+        "reuse_known_wiring": 0.000641540748237873,
+        "frozen": 0.11721189503526075
+      },
+      "8": {
+        "direct_response": 0.005415269713857462,
+        "scratch_inverse": 0.06434135464754645,
+        "reuse_unknown_wiring": 0.032265441519572835,
+        "reuse_discovered_ports": 0.0008991002378268681,
+        "reuse_known_support": 0.0007430640805925184,
+        "reuse_known_wiring": 0.000641540748237873,
+        "frozen": 0.11721189503526075
+      },
+      "36": {
+        "direct_response": 0.0010661202804984403,
+        "scratch_inverse": 0.0027953921653754484,
+        "reuse_unknown_wiring": 0.0009128862566148023,
+        "reuse_discovered_ports": 0.0010101718917947177,
+        "reuse_known_support": 0.0009640950288491352,
+        "reuse_known_wiring": 0.000641540748237873,
+        "frozen": 0.11721189503526075
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.012623227090960825,
+        "scratch_inverse": 0.17289281877189439,
+        "reuse_unknown_wiring": 0.1380047391940991,
+        "reuse_discovered_ports": 0.02006126768134953,
+        "reuse_known_support": 0.009832171351868872,
+        "reuse_known_wiring": 0.006330430921199134,
+        "frozen": 0.20465915276613533
+      },
+      "8": {
+        "direct_response": 0.0031375879459854036,
+        "scratch_inverse": 0.3459774526064475,
+        "reuse_unknown_wiring": 0.07745325837543954,
+        "reuse_discovered_ports": 0.010442952138744566,
+        "reuse_known_support": 0.007661266572334683,
+        "reuse_known_wiring": 0.006330430921199134,
+        "frozen": 0.20465915276613533
+      },
+      "36": {
+        "direct_response": 0.0006820304485738354,
+        "scratch_inverse": 0.005246414756588603,
+        "reuse_unknown_wiring": 0.0036132369245140523,
+        "reuse_discovered_ports": 0.004458717332096895,
+        "reuse_known_support": 0.00445667179503313,
+        "reuse_known_wiring": 0.006330430921199134,
+        "frozen": 0.20465915276613533
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.013081716363678499,
+        "scratch_inverse": 1.0793716131073245,
+        "reuse_unknown_wiring": 0.26228416898898205,
+        "reuse_discovered_ports": 0.020321077835393445,
+        "reuse_known_support": 0.006972780364813862,
+        "reuse_known_wiring": 0.003558726107407392,
+        "frozen": 0.24171285637450668
+      },
+      "8": {
+        "direct_response": 0.0033010978930830283,
+        "scratch_inverse": 197.6237187821506,
+        "reuse_unknown_wiring": 0.44215875164441465,
+        "reuse_discovered_ports": 0.006936796642416021,
+        "reuse_known_support": 0.004384166126724841,
+        "reuse_known_wiring": 0.003558726107407392,
+        "frozen": 0.24171285637450668
+      },
+      "36": {
+        "direct_response": 0.0007855424043040444,
+        "scratch_inverse": 0.019419619617736427,
+        "reuse_unknown_wiring": 0.004096615905500628,
+        "reuse_discovered_ports": 0.002956203511779713,
+        "reuse_known_support": 0.0030103524669161373,
+        "reuse_known_wiring": 0.003558726107407392,
+        "frozen": 0.24171285637450668
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.012138949818381373,
+        "scratch_inverse": 3.7621210054407843,
+        "reuse_unknown_wiring": 0.07244316305984144,
+        "reuse_discovered_ports": 0.0012611054509214553,
+        "reuse_known_support": 0.0012731355449500997,
+        "reuse_known_wiring": 0.0014130146556643923,
+        "frozen": 0.23635521545494478
+      },
+      "8": {
+        "direct_response": 0.0036655066388796317,
+        "scratch_inverse": 0.03938069450262062,
+        "reuse_unknown_wiring": 0.049199214821327795,
+        "reuse_discovered_ports": 0.0016851062935283208,
+        "reuse_known_support": 0.001660168890170297,
+        "reuse_known_wiring": 0.0014130146556643923,
+        "frozen": 0.23635521545494478
+      },
+      "36": {
+        "direct_response": 0.0007949224574002801,
+        "scratch_inverse": 0.009203066084217297,
+        "reuse_unknown_wiring": 0.0024861256443996947,
+        "reuse_discovered_ports": 0.0013435088200228163,
+        "reuse_known_support": 0.0013557565217066619,
+        "reuse_known_wiring": 0.0014130146556643923,
+        "frozen": 0.23635521545494478
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.013718971072281242,
+        "scratch_inverse": 3.675306996659255,
+        "reuse_unknown_wiring": 0.0656676425328435,
+        "reuse_discovered_ports": 0.0015094920588749202,
+        "reuse_known_support": 0.0013587200040071446,
+        "reuse_known_wiring": 0.0010398695015130174,
+        "frozen": 0.02913407803544769
+      },
+      "8": {
+        "direct_response": 0.004965947636639268,
+        "scratch_inverse": 0.01756803313941377,
+        "reuse_unknown_wiring": 0.014889648352899347,
+        "reuse_discovered_ports": 0.0014001123046334311,
+        "reuse_known_support": 0.0013513192053015374,
+        "reuse_known_wiring": 0.0010398695015130174,
+        "frozen": 0.02913407803544769
+      },
+      "36": {
+        "direct_response": 0.0007464926598894934,
+        "scratch_inverse": 0.0035621857441806024,
+        "reuse_unknown_wiring": 0.0016879142757501584,
+        "reuse_discovered_ports": 0.001148680519111945,
+        "reuse_known_support": 0.0011251915717188496,
+        "reuse_known_wiring": 0.0010398695015130174,
+        "frozen": 0.02913407803544769
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.014982705858075611,
+        "scratch_inverse": 6.439415205899602,
+        "reuse_unknown_wiring": 0.3904711872505471,
+        "reuse_discovered_ports": 0.002286276360153918,
+        "reuse_known_support": 0.0010399849331175941,
+        "reuse_known_wiring": 0.0005924728452004477,
+        "frozen": 0.03804186269502869
+      },
+      "8": {
+        "direct_response": 0.006049187293728295,
+        "scratch_inverse": 0.06633412590262278,
+        "reuse_unknown_wiring": 0.0563104570813492,
+        "reuse_discovered_ports": 0.0007905401436912214,
+        "reuse_known_support": 0.0008323118256989277,
+        "reuse_known_wiring": 0.0005924728452004477,
+        "frozen": 0.03804186269502869
+      },
+      "36": {
+        "direct_response": 0.0007289260185933208,
+        "scratch_inverse": 0.0011085240187403602,
+        "reuse_unknown_wiring": 0.0013240126961552906,
+        "reuse_discovered_ports": 0.0011448427102515606,
+        "reuse_known_support": 0.0012516303220897222,
+        "reuse_known_wiring": 0.0005924728452004477,
+        "frozen": 0.03804186269502869
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.014012719885829663,
+        "scratch_inverse": 0.23226158468819935,
+        "reuse_unknown_wiring": 0.7785790840546465,
+        "reuse_discovered_ports": 0.005138441212894633,
+        "reuse_known_support": 0.0035580953109753096,
+        "reuse_known_wiring": 0.0006877334326175378,
+        "frozen": 0.013784912536100084
+      },
+      "8": {
+        "direct_response": 0.0040901050224044205,
+        "scratch_inverse": 0.008837674431836022,
+        "reuse_unknown_wiring": 0.008478031988415947,
+        "reuse_discovered_ports": 0.0007748056390656978,
+        "reuse_known_support": 0.0006795183597261098,
+        "reuse_known_wiring": 0.0006877334326175378,
+        "frozen": 0.013784912536100084
+      },
+      "36": {
+        "direct_response": 0.0007449732034960348,
+        "scratch_inverse": 0.0013369477077484178,
+        "reuse_unknown_wiring": 0.0009865787822534112,
+        "reuse_discovered_ports": 0.0006890445236008579,
+        "reuse_known_support": 0.0006827765793010826,
+        "reuse_known_wiring": 0.0006877334326175378,
+        "frozen": 0.013784912536100084
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.0147938021964072,
+        "scratch_inverse": 0.3170861425652097,
+        "reuse_unknown_wiring": 0.43123414605363136,
+        "reuse_discovered_ports": 0.009176890948515024,
+        "reuse_known_support": 0.011445501880875491,
+        "reuse_known_wiring": 0.0004128418162264013,
+        "frozen": 0.1293028414843124
+      },
+      "8": {
+        "direct_response": 0.003937722596731456,
+        "scratch_inverse": 0.09143765701067462,
+        "reuse_unknown_wiring": 0.025895638091271565,
+        "reuse_discovered_ports": 0.0011109428668712813,
+        "reuse_known_support": 0.0009379507419733119,
+        "reuse_known_wiring": 0.0004128418162264013,
+        "frozen": 0.1293028414843124
+      },
+      "36": {
+        "direct_response": 0.0007627482187277876,
+        "scratch_inverse": 0.005709113715563261,
+        "reuse_unknown_wiring": 0.003553309836038606,
+        "reuse_discovered_ports": 0.0008151807839167942,
+        "reuse_known_support": 0.0007803956266007314,
+        "reuse_known_wiring": 0.0004128418162264013,
+        "frozen": 0.1293028414843124
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.018949203287907807,
+        "scratch_inverse": 23.77336718851193,
+        "reuse_unknown_wiring": 0.784615950771987,
+        "reuse_discovered_ports": 0.012526059972191837,
+        "reuse_known_support": 0.0009690802234040021,
+        "reuse_known_wiring": 0.0003931268232411989,
+        "frozen": 0.04721063579068749
+      },
+      "8": {
+        "direct_response": 0.004572830516898524,
+        "scratch_inverse": 0.027023762338659073,
+        "reuse_unknown_wiring": 0.014432130217096727,
+        "reuse_discovered_ports": 0.012786391835249664,
+        "reuse_known_support": 0.0007685933424918226,
+        "reuse_known_wiring": 0.0003931268232411989,
+        "frozen": 0.04721063579068749
+      },
+      "36": {
+        "direct_response": 0.0008489380418134061,
+        "scratch_inverse": 0.000750715029473365,
+        "reuse_unknown_wiring": 0.00043977354791814523,
+        "reuse_discovered_ports": 0.012481274969472876,
+        "reuse_known_support": 0.00038990897330355847,
+        "reuse_known_wiring": 0.0003931268232411989,
+        "frozen": 0.04721063579068749
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.022657864164448406,
+        "scratch_inverse": 1.212679685833266,
+        "reuse_unknown_wiring": 0.7863517031626911,
+        "reuse_discovered_ports": 0.0042196169318864515,
+        "reuse_known_support": 0.003004505070952837,
+        "reuse_known_wiring": 0.0044264382928061435,
+        "frozen": 0.2852394868678335
+      },
+      "8": {
+        "direct_response": 0.004192258404902307,
+        "scratch_inverse": 0.6490428949166291,
+        "reuse_unknown_wiring": 1.1930478672690898,
+        "reuse_discovered_ports": 0.004539813070446707,
+        "reuse_known_support": 0.004332822875773915,
+        "reuse_known_wiring": 0.0044264382928061435,
+        "frozen": 0.2852394868678335
+      },
+      "36": {
+        "direct_response": 0.0008990259664002891,
+        "scratch_inverse": 0.014617471292851354,
+        "reuse_unknown_wiring": 0.01514628332368518,
+        "reuse_discovered_ports": 0.004213907489896324,
+        "reuse_known_support": 0.003876206984026319,
+        "reuse_known_wiring": 0.0044264382928061435,
+        "frozen": 0.2852394868678335
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.017222834713789617,
+        "scratch_inverse": 0.34377531727613786,
+        "reuse_unknown_wiring": 0.034475292572773625,
+        "reuse_discovered_ports": 0.016266370549902497,
+        "reuse_known_support": 0.00485692420432663,
+        "reuse_known_wiring": 0.00038448797706499806,
+        "frozen": 0.06784024822131268
+      },
+      "8": {
+        "direct_response": 0.00376489141272674,
+        "scratch_inverse": 0.05848145891045674,
+        "reuse_unknown_wiring": 0.05082448126287975,
+        "reuse_discovered_ports": 0.0008073580071115077,
+        "reuse_known_support": 0.0008966031495759581,
+        "reuse_known_wiring": 0.00038448797706499806,
+        "frozen": 0.06784024822131268
+      },
+      "36": {
+        "direct_response": 0.001073358835266943,
+        "scratch_inverse": 0.001234796065185977,
+        "reuse_unknown_wiring": 0.0010339775750431717,
+        "reuse_discovered_ports": 0.00043565840529686205,
+        "reuse_known_support": 0.0004905914508857449,
+        "reuse_known_wiring": 0.00038448797706499806,
+        "frozen": 0.06784024822131268
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01477247158234653,
+        "scratch_inverse": 1.2955353291330916,
+        "reuse_unknown_wiring": 0.08174238794611173,
+        "reuse_discovered_ports": 0.015907123272256855,
+        "reuse_known_support": 0.003494652529648449,
+        "reuse_known_wiring": 0.0010393067897394338,
+        "frozen": 0.016621626157247146
+      },
+      "8": {
+        "direct_response": 0.004379503642972224,
+        "scratch_inverse": 0.01859211328020465,
+        "reuse_unknown_wiring": 0.016408287524455688,
+        "reuse_discovered_ports": 0.01593897744663705,
+        "reuse_known_support": 0.000986437606043825,
+        "reuse_known_wiring": 0.0010393067897394338,
+        "frozen": 0.016621626157247146
+      },
+      "36": {
+        "direct_response": 0.0008204418070975044,
+        "scratch_inverse": 0.0015052873467665765,
+        "reuse_unknown_wiring": 0.0008802330473326873,
+        "reuse_discovered_ports": 0.016154120831077035,
+        "reuse_known_support": 0.001214200321010275,
+        "reuse_known_wiring": 0.0010393067897394338,
+        "frozen": 0.016621626157247146
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.013448667590104112,
+        "scratch_inverse": 0.22746447861049376,
+        "reuse_unknown_wiring": 0.8818385588931525,
+        "reuse_discovered_ports": 0.00438627106503571,
+        "reuse_known_support": 0.004672123395276859,
+        "reuse_known_wiring": 0.0011034932962174686,
+        "frozen": 0.07958271686534128
+      },
+      "8": {
+        "direct_response": 0.003796458974340725,
+        "scratch_inverse": 0.06075545316515502,
+        "reuse_unknown_wiring": 0.04555122392152617,
+        "reuse_discovered_ports": 0.0006361115938523139,
+        "reuse_known_support": 0.0009567846844754022,
+        "reuse_known_wiring": 0.0011034932962174686,
+        "frozen": 0.07958271686534128
+      },
+      "36": {
+        "direct_response": 0.001213291039932537,
+        "scratch_inverse": 0.004541870984364789,
+        "reuse_unknown_wiring": 0.003785909654392422,
+        "reuse_discovered_ports": 0.0017451032001808155,
+        "reuse_known_support": 0.0010581842141333883,
+        "reuse_known_wiring": 0.0011034932962174686,
+        "frozen": 0.07958271686534128
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.022036584218826837,
+        "scratch_inverse": 0.1905417033571994,
+        "reuse_unknown_wiring": 0.0977014617453694,
+        "reuse_discovered_ports": 0.019045244536031077,
+        "reuse_known_support": 0.014860473605602727,
+        "reuse_known_wiring": 0.000838153988520736,
+        "frozen": 0.1940790346439063
+      },
+      "8": {
+        "direct_response": 0.003492930871791791,
+        "scratch_inverse": 0.23672732362012566,
+        "reuse_unknown_wiring": 0.0612315598491178,
+        "reuse_discovered_ports": 0.001048830784010813,
+        "reuse_known_support": 0.0010141763071029634,
+        "reuse_known_wiring": 0.000838153988520736,
+        "frozen": 0.1940790346439063
+      },
+      "36": {
+        "direct_response": 0.0009333958770832878,
+        "scratch_inverse": 0.03214701324909164,
+        "reuse_unknown_wiring": 0.029963243695186246,
+        "reuse_discovered_ports": 0.0009514560437933019,
+        "reuse_known_support": 0.0008494217714829404,
+        "reuse_known_wiring": 0.000838153988520736,
+        "frozen": 0.1940790346439063
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.014325843242649159,
+        "scratch_inverse": 25.955056851078787,
+        "reuse_unknown_wiring": 538.649962012689,
+        "reuse_discovered_ports": 0.009362061715480905,
+        "reuse_known_support": 0.006456443156941243,
+        "reuse_known_wiring": 0.0020636489006490137,
+        "frozen": 0.10687664086238818
+      },
+      "8": {
+        "direct_response": 0.004552882331308517,
+        "scratch_inverse": 0.061499009214393496,
+        "reuse_unknown_wiring": 0.04981821487527324,
+        "reuse_discovered_ports": 0.0041676831246227975,
+        "reuse_known_support": 0.003735908390232136,
+        "reuse_known_wiring": 0.0020636489006490137,
+        "frozen": 0.10687664086238818
+      },
+      "36": {
+        "direct_response": 0.000754795331720732,
+        "scratch_inverse": 0.0019291451636904021,
+        "reuse_unknown_wiring": 0.0013738241974692608,
+        "reuse_discovered_ports": 0.002481803456222138,
+        "reuse_known_support": 0.002542004792426597,
+        "reuse_known_wiring": 0.0020636489006490137,
+        "frozen": 0.10687664086238818
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01532261268705465,
+        "scratch_inverse": 0.28005007568639195,
+        "reuse_unknown_wiring": 0.3571015731086456,
+        "reuse_discovered_ports": 0.022994122199899956,
+        "reuse_known_support": 0.014280504778430358,
+        "reuse_known_wiring": 0.00691593830511285,
+        "frozen": 0.10603070244832061
+      },
+      "8": {
+        "direct_response": 0.00435171741970385,
+        "scratch_inverse": 0.04504419871770538,
+        "reuse_unknown_wiring": 0.04784906073716425,
+        "reuse_discovered_ports": 0.006163507729541425,
+        "reuse_known_support": 0.005300616667031513,
+        "reuse_known_wiring": 0.00691593830511285,
+        "frozen": 0.10603070244832061
+      },
+      "36": {
+        "direct_response": 0.0007667506329039386,
+        "scratch_inverse": 0.0012894321652735198,
+        "reuse_unknown_wiring": 0.00825057768337107,
+        "reuse_discovered_ports": 0.005523909131670259,
+        "reuse_known_support": 0.005188749758731188,
+        "reuse_known_wiring": 0.00691593830511285,
+        "frozen": 0.10603070244832061
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.016485593534337928,
+        "scratch_inverse": 1.9034835012316562,
+        "reuse_unknown_wiring": 0.5984994391356926,
+        "reuse_discovered_ports": 0.0035870093278479766,
+        "reuse_known_support": 0.002312644622133489,
+        "reuse_known_wiring": 0.002295817856874789,
+        "frozen": 0.032632926598001
+      },
+      "8": {
+        "direct_response": 0.003475589689872263,
+        "scratch_inverse": 0.21672186049297035,
+        "reuse_unknown_wiring": 0.07596745101130646,
+        "reuse_discovered_ports": 0.008952014839573858,
+        "reuse_known_support": 0.005685753883243466,
+        "reuse_known_wiring": 0.002295817856874789,
+        "frozen": 0.032632926598001
+      },
+      "36": {
+        "direct_response": 0.000686962827108999,
+        "scratch_inverse": 0.0652416417456972,
+        "reuse_unknown_wiring": 0.06849899090410352,
+        "reuse_discovered_ports": 0.002228427330668752,
+        "reuse_known_support": 0.0024157891369390857,
+        "reuse_known_wiring": 0.002295817856874789,
+        "frozen": 0.032632926598001
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.016541829592586536,
+        "scratch_inverse": 2.4330117226532932,
+        "reuse_unknown_wiring": 0.16117115440680208,
+        "reuse_discovered_ports": 0.00418804380603264,
+        "reuse_known_support": 0.002651765594568395,
+        "reuse_known_wiring": 0.0015927350060090256,
+        "frozen": 0.034939188437179226
+      },
+      "8": {
+        "direct_response": 0.004413938559566958,
+        "scratch_inverse": 0.08125190356794429,
+        "reuse_unknown_wiring": 0.06071077932017929,
+        "reuse_discovered_ports": 0.002459420835954762,
+        "reuse_known_support": 0.0020933235143694683,
+        "reuse_known_wiring": 0.0015927350060090256,
+        "frozen": 0.034939188437179226
+      },
+      "36": {
+        "direct_response": 0.000786198984123327,
+        "scratch_inverse": 0.007477321756101944,
+        "reuse_unknown_wiring": 0.0018250592019687722,
+        "reuse_discovered_ports": 0.0017372375730392415,
+        "reuse_known_support": 0.0017343881861673054,
+        "reuse_known_wiring": 0.0015927350060090256,
+        "frozen": 0.034939188437179226
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01572396019035915,
+        "scratch_inverse": 7.629490601996111,
+        "reuse_unknown_wiring": 0.40141763545681136,
+        "reuse_discovered_ports": 0.004014722552586926,
+        "reuse_known_support": 0.0008887776099395377,
+        "reuse_known_wiring": 0.00025815593346816744,
+        "frozen": 0.08400239090193193
+      },
+      "8": {
+        "direct_response": 0.003984443915348321,
+        "scratch_inverse": 0.07775742875856075,
+        "reuse_unknown_wiring": 0.034621950439459606,
+        "reuse_discovered_ports": 0.0003525027981423814,
+        "reuse_known_support": 0.0002603279000590469,
+        "reuse_known_wiring": 0.00025815593346816744,
+        "frozen": 0.08400239090193193
+      },
+      "36": {
+        "direct_response": 0.0008538987385345345,
+        "scratch_inverse": 0.0013880830937631867,
+        "reuse_unknown_wiring": 0.0008765325429337207,
+        "reuse_discovered_ports": 0.00024724943778267443,
+        "reuse_known_support": 0.0002601417034668475,
+        "reuse_known_wiring": 0.00025815593346816744,
+        "frozen": 0.08400239090193193
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01999763102284348,
+        "scratch_inverse": 0.6489666239770197,
+        "reuse_unknown_wiring": 0.44324768420204796,
+        "reuse_discovered_ports": 0.010796680698087088,
+        "reuse_known_support": 0.0018060139056987196,
+        "reuse_known_wiring": 9.646842389797182e-05,
+        "frozen": 0.058006416875320085
+      },
+      "8": {
+        "direct_response": 0.004063746607165301,
+        "scratch_inverse": 0.038420113416268546,
+        "reuse_unknown_wiring": 0.03495443825687954,
+        "reuse_discovered_ports": 0.00232361812439059,
+        "reuse_known_support": 0.0012506191177693322,
+        "reuse_known_wiring": 9.646842389797182e-05,
+        "frozen": 0.058006416875320085
+      },
+      "36": {
+        "direct_response": 0.0009615648934185302,
+        "scratch_inverse": 0.0007813174324944497,
+        "reuse_unknown_wiring": 0.000714989637115995,
+        "reuse_discovered_ports": 0.0001701163184794655,
+        "reuse_known_support": 0.0001643377744125167,
+        "reuse_known_wiring": 9.646842389797182e-05,
+        "frozen": 0.058006416875320085
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.012819527141843909,
+        "scratch_inverse": 1.2695397136392592,
+        "reuse_unknown_wiring": 2.061532999219661,
+        "reuse_discovered_ports": 0.002504734610346542,
+        "reuse_known_support": 0.0026303074760146363,
+        "reuse_known_wiring": 0.0010052592903946028,
+        "frozen": 0.13034435804654232
+      },
+      "8": {
+        "direct_response": 0.0033197456541853676,
+        "scratch_inverse": 0.03931057727946277,
+        "reuse_unknown_wiring": 0.03414377522767425,
+        "reuse_discovered_ports": 0.001180948541819079,
+        "reuse_known_support": 0.0011302087775115297,
+        "reuse_known_wiring": 0.0010052592903946028,
+        "frozen": 0.13034435804654232
+      },
+      "36": {
+        "direct_response": 0.0012140771289561357,
+        "scratch_inverse": 0.007217319140126892,
+        "reuse_unknown_wiring": 0.003203292775309988,
+        "reuse_discovered_ports": 0.0011285301507704172,
+        "reuse_known_support": 0.0011006993865063349,
+        "reuse_known_wiring": 0.0010052592903946028,
+        "frozen": 0.13034435804654232
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.021907777445513133,
+        "scratch_inverse": 1.1579197609772351,
+        "reuse_unknown_wiring": 0.26054268752484605,
+        "reuse_discovered_ports": 0.005472571397106778,
+        "reuse_known_support": 0.0023601909349941106,
+        "reuse_known_wiring": 0.0005766935881189298,
+        "frozen": 0.01727848361163462
+      },
+      "8": {
+        "direct_response": 0.004181729348389286,
+        "scratch_inverse": 0.028316365079311904,
+        "reuse_unknown_wiring": 0.016899185582761978,
+        "reuse_discovered_ports": 0.0010546267135455884,
+        "reuse_known_support": 0.0005918480715669887,
+        "reuse_known_wiring": 0.0005766935881189298,
+        "frozen": 0.01727848361163462
+      },
+      "36": {
+        "direct_response": 0.0011173117996429987,
+        "scratch_inverse": 0.007567488039027994,
+        "reuse_unknown_wiring": 0.006218940538161858,
+        "reuse_discovered_ports": 0.0010323464927442048,
+        "reuse_known_support": 0.0006475441026855158,
+        "reuse_known_wiring": 0.0005766935881189298,
+        "frozen": 0.01727848361163462
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.024172507480312907,
+        "scratch_inverse": 0.7912330821199893,
+        "reuse_unknown_wiring": 0.04147736255228102,
+        "reuse_discovered_ports": 0.0015811503815746826,
+        "reuse_known_support": 0.0022520322926471185,
+        "reuse_known_wiring": 0.0009516317150771962,
+        "frozen": 0.09573923824544382
+      },
+      "8": {
+        "direct_response": 0.006654382932493824,
+        "scratch_inverse": 0.20153442042626096,
+        "reuse_unknown_wiring": 0.12205323413399467,
+        "reuse_discovered_ports": 0.0009427132425937392,
+        "reuse_known_support": 0.0009681455317634189,
+        "reuse_known_wiring": 0.0009516317150771962,
+        "frozen": 0.09573923824544382
+      },
+      "36": {
+        "direct_response": 0.000747795854434175,
+        "scratch_inverse": 0.0032883018249015906,
+        "reuse_unknown_wiring": 0.0018286743291886327,
+        "reuse_discovered_ports": 0.0009606242617817126,
+        "reuse_known_support": 0.0010035517038670479,
+        "reuse_known_wiring": 0.0009516317150771962,
+        "frozen": 0.09573923824544382
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.024069010945685948,
+        "scratch_inverse": 0.1183983391349765,
+        "reuse_unknown_wiring": 0.04208368631616708,
+        "reuse_discovered_ports": 0.00334512320826434,
+        "reuse_known_support": 0.00031019020231189685,
+        "reuse_known_wiring": 1.945370419075522e-05,
+        "frozen": 0.015173950752136092
+      },
+      "8": {
+        "direct_response": 0.003296992918208674,
+        "scratch_inverse": 0.003497113225730523,
+        "reuse_unknown_wiring": 0.0007921000570057623,
+        "reuse_discovered_ports": 0.00013380413540502065,
+        "reuse_known_support": 0.00017413905663507501,
+        "reuse_known_wiring": 1.945370419075522e-05,
+        "frozen": 0.015173950752136092
+      },
+      "36": {
+        "direct_response": 0.0009011140649582,
+        "scratch_inverse": 0.00148522931265161,
+        "reuse_unknown_wiring": 0.0006298529522499537,
+        "reuse_discovered_ports": 0.00017290168243129438,
+        "reuse_known_support": 0.0001997152117577084,
+        "reuse_known_wiring": 1.945370419075522e-05,
+        "frozen": 0.015173950752136092
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.022004663241308512,
+        "scratch_inverse": 1.9634849469822475,
+        "reuse_unknown_wiring": 0.4749065763532848,
+        "reuse_discovered_ports": 0.013126425500200838,
+        "reuse_known_support": 0.008503206118457889,
+        "reuse_known_wiring": 0.005443697965572587,
+        "frozen": 0.35509164265416454
+      },
+      "8": {
+        "direct_response": 0.0034932600585555816,
+        "scratch_inverse": 0.09458942832808274,
+        "reuse_unknown_wiring": 0.11128814157713345,
+        "reuse_discovered_ports": 0.0035364971316792066,
+        "reuse_known_support": 0.002970640474370096,
+        "reuse_known_wiring": 0.005443697965572587,
+        "frozen": 0.35509164265416454
+      },
+      "36": {
+        "direct_response": 0.0007089362960472841,
+        "scratch_inverse": 0.021311833087544595,
+        "reuse_unknown_wiring": 0.010206712717511023,
+        "reuse_discovered_ports": 0.008573405803587182,
+        "reuse_known_support": 0.007372765981342154,
+        "reuse_known_wiring": 0.005443697965572587,
+        "frozen": 0.35509164265416454
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.015673164994430267,
+        "scratch_inverse": 23.163123011631352,
+        "reuse_unknown_wiring": 0.20721499326496126,
+        "reuse_discovered_ports": 0.006241132403267462,
+        "reuse_known_support": 0.0020070745954894097,
+        "reuse_known_wiring": 0.0014213163410389308,
+        "frozen": 0.03490247502582202
+      },
+      "8": {
+        "direct_response": 0.004216791342191167,
+        "scratch_inverse": 0.06380959472286968,
+        "reuse_unknown_wiring": 0.05888541298068512,
+        "reuse_discovered_ports": 0.006363436345191042,
+        "reuse_known_support": 0.0013706174379802599,
+        "reuse_known_wiring": 0.0014213163410389308,
+        "frozen": 0.03490247502582202
+      },
+      "36": {
+        "direct_response": 0.0010003873354829471,
+        "scratch_inverse": 0.000414180524827281,
+        "reuse_unknown_wiring": 0.001664271181104402,
+        "reuse_discovered_ports": 0.0014086855286917944,
+        "reuse_known_support": 0.0014351513041156588,
+        "reuse_known_wiring": 0.0014213163410389308,
+        "frozen": 0.03490247502582202
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.012256261607233825,
+        "scratch_inverse": 131.48782584808816,
+        "reuse_unknown_wiring": 1.5213237862549744,
+        "reuse_discovered_ports": 0.08714505081266138,
+        "reuse_known_support": 0.0013822941678772105,
+        "reuse_known_wiring": 0.0011710304721313308,
+        "frozen": 0.10815088315712544
+      },
+      "8": {
+        "direct_response": 0.0026566886892869235,
+        "scratch_inverse": 0.012131914313343505,
+        "reuse_unknown_wiring": 0.0035520696395135373,
+        "reuse_discovered_ports": 0.08708684575556601,
+        "reuse_known_support": 0.0014846733842005919,
+        "reuse_known_wiring": 0.0011710304721313308,
+        "frozen": 0.10815088315712544
+      },
+      "36": {
+        "direct_response": 0.0008015979376400943,
+        "scratch_inverse": 0.005941438768572536,
+        "reuse_unknown_wiring": 0.0014246937633631029,
+        "reuse_discovered_ports": 0.08703428379656114,
+        "reuse_known_support": 0.0010631359890576945,
+        "reuse_known_wiring": 0.0011710304721313308,
+        "frozen": 0.10815088315712544
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.019375605433258437,
+        "scratch_inverse": 5.663520526036378,
+        "reuse_unknown_wiring": 0.7638952674202754,
+        "reuse_discovered_ports": 0.0024387474490362967,
+        "reuse_known_support": 0.0024664145458419317,
+        "reuse_known_wiring": 0.0025235512284727175,
+        "frozen": 0.09498640140073342
+      },
+      "8": {
+        "direct_response": 0.005571645017115125,
+        "scratch_inverse": 0.07197617393077808,
+        "reuse_unknown_wiring": 0.01794569264514942,
+        "reuse_discovered_ports": 0.0022679769290072766,
+        "reuse_known_support": 0.0022856939462783223,
+        "reuse_known_wiring": 0.0025235512284727175,
+        "frozen": 0.09498640140073342
+      },
+      "36": {
+        "direct_response": 0.0010593048860197836,
+        "scratch_inverse": 0.007913635823728716,
+        "reuse_unknown_wiring": 0.005531516313419154,
+        "reuse_discovered_ports": 0.0025456565670911487,
+        "reuse_known_support": 0.002513380909250267,
+        "reuse_known_wiring": 0.0025235512284727175,
+        "frozen": 0.09498640140073342
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.016025133454176128,
+        "scratch_inverse": 4.272765830242772,
+        "reuse_unknown_wiring": 0.28786833023232533,
+        "reuse_discovered_ports": 0.0040310292547485775,
+        "reuse_known_support": 0.004374955581623621,
+        "reuse_known_wiring": 0.001448910103806139,
+        "frozen": 0.11747075315946715
+      },
+      "8": {
+        "direct_response": 0.004722927799998177,
+        "scratch_inverse": 0.03505291146268209,
+        "reuse_unknown_wiring": 0.022456178371440632,
+        "reuse_discovered_ports": 0.0016620332042603552,
+        "reuse_known_support": 0.0015573038292693415,
+        "reuse_known_wiring": 0.001448910103806139,
+        "frozen": 0.11747075315946715
+      },
+      "36": {
+        "direct_response": 0.0008378309089145646,
+        "scratch_inverse": 0.008148955643109933,
+        "reuse_unknown_wiring": 0.0017879345120729714,
+        "reuse_discovered_ports": 0.0017196776159582798,
+        "reuse_known_support": 0.0016398942764624753,
+        "reuse_known_wiring": 0.001448910103806139,
+        "frozen": 0.11747075315946715
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.015395426191429607,
+        "scratch_inverse": 0.13139198108569952,
+        "reuse_unknown_wiring": 0.16809189230851349,
+        "reuse_discovered_ports": 0.009817034080708033,
+        "reuse_known_support": 0.0016240285789464997,
+        "reuse_known_wiring": 0.0005406826764289031,
+        "frozen": 0.06841442220247414
+      },
+      "8": {
+        "direct_response": 0.00401997320101938,
+        "scratch_inverse": 0.03289437455440875,
+        "reuse_unknown_wiring": 0.026448268532642417,
+        "reuse_discovered_ports": 0.0021621069705296384,
+        "reuse_known_support": 0.001734614509066651,
+        "reuse_known_wiring": 0.0005406826764289031,
+        "frozen": 0.06841442220247414
+      },
+      "36": {
+        "direct_response": 0.0008464677120481155,
+        "scratch_inverse": 0.002631389591864829,
+        "reuse_unknown_wiring": 0.0006595477649618795,
+        "reuse_discovered_ports": 0.0005234904969730585,
+        "reuse_known_support": 0.0004929545188230225,
+        "reuse_known_wiring": 0.0005406826764289031,
+        "frozen": 0.06841442220247414
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.01465268834682743,
+        "scratch_inverse": 0.555044762239606,
+        "reuse_unknown_wiring": 0.3161830834826276,
+        "reuse_discovered_ports": 0.0027140092041129226,
+        "reuse_known_support": 0.0007459643019154813,
+        "reuse_known_wiring": 0.00032014197685720496,
+        "frozen": 0.034280626355029986
+      },
+      "8": {
+        "direct_response": 0.0035149163564919886,
+        "scratch_inverse": 0.07071360477474407,
+        "reuse_unknown_wiring": 0.0281218661517041,
+        "reuse_discovered_ports": 0.00034318320604277924,
+        "reuse_known_support": 0.00032081744723634235,
+        "reuse_known_wiring": 0.00032014197685720496,
+        "frozen": 0.034280626355029986
+      },
+      "36": {
+        "direct_response": 0.0007567604178264776,
+        "scratch_inverse": 0.0012115648767600628,
+        "reuse_unknown_wiring": 0.0010771708392086027,
+        "reuse_discovered_ports": 0.0003111042594770325,
+        "reuse_known_support": 0.0003129155313521894,
+        "reuse_known_wiring": 0.00032014197685720496,
+        "frozen": 0.034280626355029986
+      }
+    },
+    {
+      "2": {
+        "direct_response": 0.018856401378904382,
+        "scratch_inverse": 10.791014441891345,
+        "reuse_unknown_wiring": 3.972960594748833,
+        "reuse_discovered_ports": 0.2858561863774604,
+        "reuse_known_support": 0.019870438364242442,
+        "reuse_known_wiring": 0.005430185060738741,
+        "frozen": 0.8919646735281616
+      },
+      "8": {
+        "direct_response": 0.004238945881150417,
+        "scratch_inverse": 0.5516702371299419,
+        "reuse_unknown_wiring": 0.21279450695183444,
+        "reuse_discovered_ports": 0.2911113334137556,
+        "reuse_known_support": 0.006519058505556962,
+        "reuse_known_wiring": 0.005430185060738741,
+        "frozen": 0.8919646735281616
+      },
+      "36": {
+        "direct_response": 0.0007675046217557191,
+        "scratch_inverse": 0.09511100870658709,
+        "reuse_unknown_wiring": 0.0339826205790224,
+        "reuse_discovered_ports": 0.2857277977372894,
+        "reuse_known_support": 0.006364514260184332,
+        "reuse_known_wiring": 0.005430185060738741,
+        "frozen": 0.8919646735281616
+      }
+    }
+  ]
+}

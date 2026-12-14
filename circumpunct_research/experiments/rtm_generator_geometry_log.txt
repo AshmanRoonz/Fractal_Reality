@@ -1,0 +1,28 @@
+{'name': '1D torus', 'generators': 1, 'degree': 2, 'commuting': 1, 'mean_distance': np.float64(1024.0), 'diameter': np.int64(2048), 'ball1': np.int64(3), 'ball2': np.int64(5), 'ball3': np.int64(7)}
+{'name': '2D torus', 'generators': 2, 'degree': 4, 'commuting': 1, 'mean_distance': np.float64(32.0), 'diameter': np.int64(64), 'ball1': np.int64(5), 'ball2': np.int64(13), 'ball3': np.int64(25)}
+{'name': '3D torus', 'generators': 3, 'degree': 6, 'commuting': 1, 'mean_distance': np.float64(12.0), 'diameter': np.int64(24), 'ball1': np.int64(7), 'ball2': np.int64(25), 'ball3': np.int64(63)}
+{'name': '4D torus', 'generators': 4, 'degree': 8, 'commuting': 1, 'mean_distance': np.float64(8.0), 'diameter': np.int64(16), 'ball1': np.int64(9), 'ball2': np.int64(41), 'ball3': np.int64(129)}
+{'name': '5D torus', 'generators': 5, 'degree': 10, 'commuting': 1, 'mean_distance': np.float64(7.0), 'diameter': np.int64(14), 'ball1': np.int64(11), 'ball2': np.int64(58), 'ball3': np.int64(198)}
+{'name': '6D torus', 'generators': 6, 'degree': 12, 'commuting': 1, 'mean_distance': np.float64(6.0), 'diameter': np.int64(12), 'ball1': np.int64(13), 'ball2': np.int64(79), 'ball3': np.int64(299)}
+{'name': '2D + redundant generator', 'generators': 3, 'degree': 6, 'commuting': 1, 'mean_distance': np.float64(24.88623046875), 'diameter': np.int64(42), 'ball1': np.int64(7), 'ball2': np.int64(19), 'ball3': np.int64(37)}
+{'name': 'Random 2 generators (20 mean)', 'generators': 2, 'degree': np.float64(3.997900390625), 'commuting': np.float64(0.00025634765625), 'mean_distance': np.float64(6.926806640625), 'diameter': np.float64(9.45), 'ball1': np.float64(5.0), 'ball2': np.float64(16.9), 'ball3': np.float64(52.45)}
+{'name': 'Random 3 generators (20 mean)', 'generators': 3, 'degree': np.float64(5.99483642578125), 'commuting': np.float64(0.00021565755208333338), 'mean_distance': np.float64(5.05938720703125), 'diameter': np.float64(7.0), 'ball1': np.float64(7.0), 'ball2': np.float64(37.0), 'ball3': np.float64(183.7)}
+{'name': 'Random 4 generators (20 mean)', 'generators': 4, 'degree': np.float64(7.9907470703125), 'commuting': np.float64(0.00019938151041666666), 'mean_distance': np.float64(4.3390625), 'diameter': np.float64(6.0), 'ball1': np.float64(9.0), 'ball2': np.float64(64.65), 'ball3': np.float64(433.6)}
+{'radius': 4, 'heisenberg': 135, 'abelian2': 41, 'abelian3': 129}
+{'radius': 8, 'heisenberg': 1793, 'abelian2': 145, 'abelian3': 833}
+{'radius': 16, 'heisenberg': 27905, 'abelian2': 545, 'abelian3': 6017}
+{'radius': 32, 'heisenberg': 446969, 'abelian2': 2113, 'abelian3': 45825}
+heisenberg growth exponent 16->32 4.001579223761934
+abelian2 growth exponent 16->32 1.954964632270652
+abelian3 growth exponent 16->32 2.9290186188847565
+cost 0 6D torus 6.0
+cost 0.5 6D torus 9.0
+cost 1 4D torus 12.0
+cost 2 4D torus 16.0
+cost 4 3D torus 24.0
+cost 5 3D torus 27.0
+cost 8 3D torus 36.0
+cost 16 3D torus 60.0
+cost 24 2D torus 80.0
+cost 64 2D torus 160.0
+cost 1100 1D torus 2124.0

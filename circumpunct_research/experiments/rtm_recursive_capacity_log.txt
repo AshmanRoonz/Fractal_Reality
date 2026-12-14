@@ -1,0 +1,29 @@
+single coherent block inner 0 720
+single coherent block flat4 0 720
+single coherent block flat8 0 720
+single coherent block recursive 720 720
+single coherent block hybrid 720 720
+independent 3% none 0.0 0.0 0.0
+independent 3% inner 0.0078125 0.0078125 0.0
+independent 3% flat4 0.9765625 0.9609375 0.0
+independent 3% flat8 0.9765625 0.9375 0.0078125
+independent 3% recursive 0.875 0.8515625 0.0
+independent 3% hybrid 0.96875 0.9453125 0.015625
+independent 8% none 0.0 0.0 0.0
+independent 8% inner 0.0 0.0 0.0
+independent 8% flat4 0.4765625 0.1015625 0.25
+independent 8% flat8 0.484375 0.140625 0.25
+independent 8% recursive 0.015625 0.0078125 0.015625
+independent 8% hybrid 0.5390625 0.2734375 0.390625
+coherent block shocks none 0.0 0.0 0.0
+coherent block shocks inner 0.0 0.0 0.0
+coherent block shocks flat4 0.0 0.0 0.0
+coherent block shocks flat8 0.0 0.0 0.0
+coherent block shocks recursive 1.0 1.0 0.0
+coherent block shocks hybrid 1.0 1.0 0.0
+mixed none 0.0 0.0 0.0
+mixed inner 0.0 0.0 0.0
+mixed flat4 0.03125 0.0 0.125
+mixed flat8 0.03125 0.0 0.1171875
+mixed recursive 0.53125 0.5 0.0
+mixed hybrid 0.890625 0.8046875 0.0390625

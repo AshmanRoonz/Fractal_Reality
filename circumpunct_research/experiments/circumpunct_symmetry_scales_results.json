@@ -1,0 +1,194 @@
+{
+  "2": {
+    "dimension": 4,
+    "ground": 0.0,
+    "gap": 2.0,
+    "singlet_residual": 0.0,
+    "blocks": [
+      {
+        "k": 1,
+        "rank": 2,
+        "expected_rank": 2,
+        "entropy_bits": 1.0,
+        "casimir": 0.7499999999999998,
+        "expected_casimir": 0.75
+      },
+      {
+        "k": 2,
+        "rank": 1,
+        "expected_rank": 1,
+        "entropy_bits": 3.2034265038149176e-16,
+        "casimir": 0.0,
+        "expected_casimir": 0.0
+      }
+    ]
+  },
+  "3": {
+    "dimension": 27,
+    "ground": -4.440892098500626e-16,
+    "gap": 2.999999999999996,
+    "singlet_residual": 2.0770370905276122e-16,
+    "blocks": [
+      {
+        "k": 1,
+        "rank": 3,
+        "expected_rank": 3,
+        "entropy_bits": 1.584962500721156,
+        "casimir": 1.3333333333333335,
+        "expected_casimir": 1.3333333333333333
+      },
+      {
+        "k": 2,
+        "rank": 3,
+        "expected_rank": 3,
+        "entropy_bits": 1.584962500721156,
+        "casimir": 1.3333333333333335,
+        "expected_casimir": 1.3333333333333333
+      },
+      {
+        "k": 3,
+        "rank": 1,
+        "expected_rank": 1,
+        "entropy_bits": -3.2034265038149176e-16,
+        "casimir": -2.220446049250313e-16,
+        "expected_casimir": 0.0
+      }
+    ]
+  },
+  "4": {
+    "dimension": 256,
+    "ground": -7.217615868775072e-15,
+    "gap": 3.999999999999999,
+    "singlet_residual": 5.346101418296008e-16,
+    "blocks": [
+      {
+        "k": 1,
+        "rank": 4,
+        "expected_rank": 4,
+        "entropy_bits": 2.0,
+        "casimir": 1.8750000000000004,
+        "expected_casimir": 1.875
+      },
+      {
+        "k": 2,
+        "rank": 6,
+        "expected_rank": 6,
+        "entropy_bits": 2.5849625007211565,
+        "casimir": 2.5000000000000004,
+        "expected_casimir": 2.5
+      },
+      {
+        "k": 3,
+        "rank": 4,
+        "expected_rank": 4,
+        "entropy_bits": 2.0,
+        "casimir": 1.8750000000000004,
+        "expected_casimir": 1.875
+      },
+      {
+        "k": 4,
+        "rank": 1,
+        "expected_rank": 1,
+        "entropy_bits": -6.406853007629837e-16,
+        "casimir": -5.898059818321144e-16,
+        "expected_casimir": 0.0
+      }
+    ]
+  },
+  "5": {
+    "dimension": 3125,
+    "ground": 0.0,
+    "gap": 4.999999999999997,
+    "singlet_residual": 0.0,
+    "blocks": [
+      {
+        "k": 1,
+        "rank": 5,
+        "expected_rank": 5,
+        "entropy_bits": 2.321928094887362,
+        "casimir": 2.3999999999999995,
+        "expected_casimir": 2.4
+      },
+      {
+        "k": 2,
+        "rank": 10,
+        "expected_rank": 10,
+        "entropy_bits": 3.3219280948873617,
+        "casimir": 3.5999999999999988,
+        "expected_casimir": 3.6
+      },
+      {
+        "k": 3,
+        "rank": 10,
+        "expected_rank": 10,
+        "entropy_bits": 3.321928094887362,
+        "casimir": 3.599999999999999,
+        "expected_casimir": 3.6
+      },
+      {
+        "k": 4,
+        "rank": 5,
+        "expected_rank": 5,
+        "entropy_bits": 2.321928094887362,
+        "casimir": 2.4000000000000004,
+        "expected_casimir": 2.4
+      },
+      {
+        "k": 5,
+        "rank": 1,
+        "expected_rank": 1,
+        "entropy_bits": -6.406853007629837e-16,
+        "casimir": 0.0,
+        "expected_casimir": 0.0
+      }
+    ]
+  },
+  "two_blocks": {
+    "first_order": 2.7755575615628914e-17,
+    "second_order_coefficient": -0.03703703703703706,
+    "rows": [
+      {
+        "coupling": 0,
+        "energy": -3.0400757865950423e-15,
+        "singlet_pair_fidelity": 1.0,
+        "local_casimir_sum": 1.5728159515523081e-16,
+        "global_casimir": 1.9428902930940272e-16
+      },
+      {
+        "coupling": 0.05,
+        "energy": -9.284906984843848e-05,
+        "singlet_pair_fidelity": 0.9999844825312062,
+        "local_casimir_sum": 9.310481276529571e-05,
+        "global_casimir": -5.0932291354735974e-17
+      },
+      {
+        "coupling": 0.1,
+        "energy": -0.0003724162338083485,
+        "singlet_pair_fidelity": 0.9999375916620038,
+        "local_casimir_sum": 0.00037445002798204563,
+        "global_casimir": 2.354510216194219e-17
+      },
+      {
+        "coupling": 0.2,
+        "energy": -0.0014977492645024155,
+        "singlet_pair_fidelity": 0.9997476977258304,
+        "local_casimir_sum": 0.0015138136450196186,
+        "global_casimir": -4.1044811808714286e-17
+      },
+      {
+        "coupling": 0.4,
+        "energy": -0.006054358006480354,
+        "singlet_pair_fidelity": 0.9989701327891658,
+        "local_casimir_sum": 0.006179203265004714,
+        "global_casimir": 1.4978066514145197e-16
+      },
+      {
+        "coupling": 0.8,
+        "energy": -0.02469979229352976,
+        "singlet_pair_fidelity": 0.9957286991040208,
+        "local_casimir_sum": 0.025627805375878963,
+        "global_casimir": 2.341422558995397e-17
+      }
+    ]
+  }
+}

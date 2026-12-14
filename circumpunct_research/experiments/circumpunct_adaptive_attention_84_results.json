@@ -1,0 +1,683 @@
+{
+  "primary": {
+    "duplicated_fault": {
+      "recognition": 0.9631076388888888,
+      "reconstruction": 0.9703007450810185,
+      "modes": {
+        "fixed": {
+          "before": {
+            "delivery": 0.2037037037037037,
+            "target": 0.46319444444444446,
+            "success": 0.16921296296296295
+          },
+          "early": {
+            "delivery": 0.185546875,
+            "target": 0.194921875,
+            "success": 0.031640625000000006
+          },
+          "late": {
+            "delivery": 0.183,
+            "target": 0.19075,
+            "success": 0.0225
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.20742187499999998
+          },
+          "false_redirect": 0.03169642857142857,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "adaptive_timing": {
+          "before": {
+            "delivery": 0.8435185185185186,
+            "target": 0.8574074074074074,
+            "success": 0.7212962962962963
+          },
+          "early": {
+            "delivery": 0.455859375,
+            "target": 0.0109375,
+            "success": 0.005859375
+          },
+          "late": {
+            "delivery": 0.8302499999999999,
+            "target": 0.011,
+            "success": 0.010000000000000002
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.696875
+          },
+          "false_redirect": 0.03169642857142857,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "adaptive_association": {
+          "before": {
+            "delivery": 0.2037037037037037,
+            "target": 0.46319444444444446,
+            "success": 0.16921296296296295
+          },
+          "early": {
+            "delivery": 0.1046875,
+            "target": 0.26445312499999996,
+            "success": 0.05312499999999999
+          },
+          "late": {
+            "delivery": 0.09925,
+            "target": 0.32075000000000004,
+            "success": 0.07175000000000001
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.20742187499999998
+          },
+          "false_redirect": 0.03169642857142857,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "frozen_timing": {
+          "before": {
+            "delivery": 0.8435185185185186,
+            "target": 0.8574074074074074,
+            "success": 0.7212962962962963
+          },
+          "early": {
+            "delivery": 0.0,
+            "target": 0.05,
+            "success": 0.0
+          },
+          "late": {
+            "delivery": 0.0,
+            "target": 0.03950000000000001,
+            "success": 0.0
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.37812500000000004
+          },
+          "false_redirect": 0.03169642857142857,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "full_naive": {
+          "before": {
+            "delivery": 0.8425925925925926,
+            "target": 0.8469907407407407,
+            "success": 0.7122685185185185
+          },
+          "early": {
+            "delivery": 0.451171875,
+            "target": 0.26718749999999997,
+            "success": 0.173828125
+          },
+          "late": {
+            "delivery": 0.8265,
+            "target": 0.85075,
+            "success": 0.7015
+          },
+          "alerts": {
+            "redirect": 0.938671875,
+            "success": 0.655078125
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.014144736842105262
+        },
+        "full_provenance": {
+          "before": {
+            "delivery": 0.8435185185185186,
+            "target": 0.8574074074074074,
+            "success": 0.7212962962962963
+          },
+          "early": {
+            "delivery": 0.43632812499999996,
+            "target": 0.2453125,
+            "success": 0.15859374999999998
+          },
+          "late": {
+            "delivery": 0.8332499999999999,
+            "target": 0.8615,
+            "success": 0.718
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.696875
+          },
+          "false_redirect": 0.03169642857142857,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "oracle": {
+          "before": {
+            "delivery": 0.9877314814814815,
+            "target": 1.0,
+            "success": 0.9877314814814815
+          },
+          "early": {
+            "delivery": 0.980859375,
+            "target": 1.0,
+            "success": 0.980859375
+          },
+          "late": {
+            "delivery": 0.98675,
+            "target": 1.0,
+            "success": 0.98675
+          },
+          "alerts": {
+            "redirect": 1.0,
+            "success": 0.9859374999999999
+          },
+          "false_redirect": 0.0,
+          "ordinary_false_redirect": 0.0
+        }
+      }
+    },
+    "common_fault": {
+      "recognition": 0.9631076388888888,
+      "reconstruction": 0.9703007450810185,
+      "modes": {
+        "fixed": {
+          "before": {
+            "delivery": 0.2037037037037037,
+            "target": 0.46319444444444446,
+            "success": 0.16921296296296295
+          },
+          "early": {
+            "delivery": 0.185546875,
+            "target": 0.194921875,
+            "success": 0.031640625000000006
+          },
+          "late": {
+            "delivery": 0.183,
+            "target": 0.19075,
+            "success": 0.0225
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.20742187499999998
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "adaptive_timing": {
+          "before": {
+            "delivery": 0.8428240740740741,
+            "target": 0.8574074074074074,
+            "success": 0.7208333333333334
+          },
+          "early": {
+            "delivery": 0.47539062499999996,
+            "target": 0.0109375,
+            "success": 0.00625
+          },
+          "late": {
+            "delivery": 0.82225,
+            "target": 0.011,
+            "success": 0.010000000000000002
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.6828125
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "adaptive_association": {
+          "before": {
+            "delivery": 0.2037037037037037,
+            "target": 0.46319444444444446,
+            "success": 0.16921296296296295
+          },
+          "early": {
+            "delivery": 0.1046875,
+            "target": 0.26445312499999996,
+            "success": 0.05312499999999999
+          },
+          "late": {
+            "delivery": 0.09925,
+            "target": 0.32075000000000004,
+            "success": 0.07175000000000001
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.20742187499999998
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "frozen_timing": {
+          "before": {
+            "delivery": 0.8428240740740741,
+            "target": 0.8574074074074074,
+            "success": 0.7208333333333334
+          },
+          "early": {
+            "delivery": 0.0,
+            "target": 0.05,
+            "success": 0.0
+          },
+          "late": {
+            "delivery": 0.0,
+            "target": 0.03950000000000001,
+            "success": 0.0
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.380859375
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "full_naive": {
+          "before": {
+            "delivery": 0.8425925925925926,
+            "target": 0.8469907407407407,
+            "success": 0.7122685185185185
+          },
+          "early": {
+            "delivery": 0.451171875,
+            "target": 0.26718749999999997,
+            "success": 0.173828125
+          },
+          "late": {
+            "delivery": 0.8265,
+            "target": 0.85075,
+            "success": 0.7015
+          },
+          "alerts": {
+            "redirect": 0.938671875,
+            "success": 0.655078125
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.014144736842105262
+        },
+        "full_provenance": {
+          "before": {
+            "delivery": 0.8428240740740741,
+            "target": 0.8574074074074074,
+            "success": 0.7208333333333334
+          },
+          "early": {
+            "delivery": 0.46171875,
+            "target": 0.273828125,
+            "success": 0.17890625000000002
+          },
+          "late": {
+            "delivery": 0.8240000000000001,
+            "target": 0.8615,
+            "success": 0.7084999999999999
+          },
+          "alerts": {
+            "redirect": 0.989453125,
+            "success": 0.6828125
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0007127192982456141
+        },
+        "oracle": {
+          "before": {
+            "delivery": 0.9877314814814815,
+            "target": 1.0,
+            "success": 0.9877314814814815
+          },
+          "early": {
+            "delivery": 0.980859375,
+            "target": 1.0,
+            "success": 0.980859375
+          },
+          "late": {
+            "delivery": 0.98675,
+            "target": 1.0,
+            "success": 0.98675
+          },
+          "alerts": {
+            "redirect": 1.0,
+            "success": 0.9859374999999999
+          },
+          "false_redirect": 0.0,
+          "ordinary_false_redirect": 0.0
+        }
+      }
+    }
+  },
+  "replication": {
+    "duplicated_fault": {
+      "recognition": 0.9654513888888889,
+      "reconstruction": 0.9712782118055556,
+      "modes": {
+        "fixed": {
+          "before": {
+            "delivery": 0.24583333333333335,
+            "target": 0.5092592592592592,
+            "success": 0.2060185185185185
+          },
+          "early": {
+            "delivery": 0.24140625000000002,
+            "target": 0.14765625,
+            "success": 0.059375
+          },
+          "late": {
+            "delivery": 0.218,
+            "target": 0.15500000000000003,
+            "success": 0.059000000000000004
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.23124999999999998
+          },
+          "false_redirect": 0.02857142857142857,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "adaptive_timing": {
+          "before": {
+            "delivery": 0.8527777777777777,
+            "target": 0.8597222222222223,
+            "success": 0.737037037037037
+          },
+          "early": {
+            "delivery": 0.459375,
+            "target": 0.013281250000000001,
+            "success": 0.0078125
+          },
+          "late": {
+            "delivery": 0.8285,
+            "target": 0.017,
+            "success": 0.013000000000000001
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.72734375
+          },
+          "false_redirect": 0.02857142857142857,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "adaptive_association": {
+          "before": {
+            "delivery": 0.24583333333333335,
+            "target": 0.5092592592592592,
+            "success": 0.2060185185185185
+          },
+          "early": {
+            "delivery": 0.09531250000000001,
+            "target": 0.21796875,
+            "success": 0.04453125
+          },
+          "late": {
+            "delivery": 0.0865,
+            "target": 0.274,
+            "success": 0.0675
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.23124999999999998
+          },
+          "false_redirect": 0.02857142857142857,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "frozen_timing": {
+          "before": {
+            "delivery": 0.8527777777777777,
+            "target": 0.8597222222222223,
+            "success": 0.737037037037037
+          },
+          "early": {
+            "delivery": 0.0,
+            "target": 0.049218750000000006,
+            "success": 0.0
+          },
+          "late": {
+            "delivery": 0.0,
+            "target": 0.0545,
+            "success": 0.0
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.38515625000000003
+          },
+          "false_redirect": 0.02857142857142857,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "full_naive": {
+          "before": {
+            "delivery": 0.8518518518518519,
+            "target": 0.8458333333333333,
+            "success": 0.7250000000000001
+          },
+          "early": {
+            "delivery": 0.46875,
+            "target": 0.2421875,
+            "success": 0.1671875
+          },
+          "late": {
+            "delivery": 0.8255,
+            "target": 0.8450000000000001,
+            "success": 0.699
+          },
+          "alerts": {
+            "redirect": 0.93671875,
+            "success": 0.690625
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.01787280701754386
+        },
+        "full_provenance": {
+          "before": {
+            "delivery": 0.8527777777777777,
+            "target": 0.8597222222222223,
+            "success": 0.737037037037037
+          },
+          "early": {
+            "delivery": 0.44765625000000003,
+            "target": 0.22890625,
+            "success": 0.1515625
+          },
+          "late": {
+            "delivery": 0.8320000000000001,
+            "target": 0.859,
+            "success": 0.715
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.72734375
+          },
+          "false_redirect": 0.02857142857142857,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "oracle": {
+          "before": {
+            "delivery": 0.9833333333333333,
+            "target": 1.0,
+            "success": 0.9833333333333333
+          },
+          "early": {
+            "delivery": 0.984375,
+            "target": 1.0,
+            "success": 0.984375
+          },
+          "late": {
+            "delivery": 0.981,
+            "target": 1.0,
+            "success": 0.981
+          },
+          "alerts": {
+            "redirect": 1.0,
+            "success": 0.984375
+          },
+          "false_redirect": 0.0,
+          "ordinary_false_redirect": 0.0
+        }
+      }
+    },
+    "common_fault": {
+      "recognition": 0.9654513888888889,
+      "reconstruction": 0.9712782118055556,
+      "modes": {
+        "fixed": {
+          "before": {
+            "delivery": 0.24583333333333335,
+            "target": 0.5092592592592592,
+            "success": 0.2060185185185185
+          },
+          "early": {
+            "delivery": 0.24140625000000002,
+            "target": 0.14765625,
+            "success": 0.059375
+          },
+          "late": {
+            "delivery": 0.218,
+            "target": 0.15500000000000003,
+            "success": 0.059000000000000004
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.23124999999999998
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "adaptive_timing": {
+          "before": {
+            "delivery": 0.8509259259259259,
+            "target": 0.8597222222222223,
+            "success": 0.7361111111111112
+          },
+          "early": {
+            "delivery": 0.475,
+            "target": 0.013281250000000001,
+            "success": 0.0078125
+          },
+          "late": {
+            "delivery": 0.829,
+            "target": 0.017,
+            "success": 0.013000000000000001
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.7109375
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "adaptive_association": {
+          "before": {
+            "delivery": 0.24583333333333335,
+            "target": 0.5092592592592592,
+            "success": 0.2060185185185185
+          },
+          "early": {
+            "delivery": 0.09531250000000001,
+            "target": 0.21796875,
+            "success": 0.04453125
+          },
+          "late": {
+            "delivery": 0.0865,
+            "target": 0.274,
+            "success": 0.0675
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.23124999999999998
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "frozen_timing": {
+          "before": {
+            "delivery": 0.8509259259259259,
+            "target": 0.8597222222222223,
+            "success": 0.7361111111111112
+          },
+          "early": {
+            "delivery": 0.0,
+            "target": 0.049218750000000006,
+            "success": 0.0
+          },
+          "late": {
+            "delivery": 0.0,
+            "target": 0.0545,
+            "success": 0.0
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.3890625
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "full_naive": {
+          "before": {
+            "delivery": 0.8518518518518519,
+            "target": 0.8458333333333333,
+            "success": 0.7250000000000001
+          },
+          "early": {
+            "delivery": 0.46875,
+            "target": 0.2421875,
+            "success": 0.1671875
+          },
+          "late": {
+            "delivery": 0.8255,
+            "target": 0.8450000000000001,
+            "success": 0.699
+          },
+          "alerts": {
+            "redirect": 0.93671875,
+            "success": 0.690625
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.01787280701754386
+        },
+        "full_provenance": {
+          "before": {
+            "delivery": 0.8509259259259259,
+            "target": 0.8597222222222223,
+            "success": 0.7361111111111112
+          },
+          "early": {
+            "delivery": 0.47812499999999997,
+            "target": 0.2453125,
+            "success": 0.17265625
+          },
+          "late": {
+            "delivery": 0.8240000000000001,
+            "target": 0.8595,
+            "success": 0.7095
+          },
+          "alerts": {
+            "redirect": 0.98984375,
+            "success": 0.7109375
+          },
+          "false_redirect": 1.0,
+          "ordinary_false_redirect": 0.0012061403508771928
+        },
+        "oracle": {
+          "before": {
+            "delivery": 0.9833333333333333,
+            "target": 1.0,
+            "success": 0.9833333333333333
+          },
+          "early": {
+            "delivery": 0.984375,
+            "target": 1.0,
+            "success": 0.984375
+          },
+          "late": {
+            "delivery": 0.981,
+            "target": 1.0,
+            "success": 0.981
+          },
+          "alerts": {
+            "redirect": 1.0,
+            "success": 0.984375
+          },
+          "false_redirect": 0.0,
+          "ordinary_false_redirect": 0.0
+        }
+      }
+    }
+  },
+  "settings": {
+    "seeds_primary": 32,
+    "seeds_replication": 16,
+    "steps": 720,
+    "change": 360,
+    "phase_choices": 8,
+    "receive_window_halfwidth": 0.115,
+    "notes": "Synthetic phase arrival model; one packet per decision, 4 contextual memory regions and 5 communication targets. No intelligent deception. Three evidence roots, first root copied three times. All non-oracle methods use distinct-root confirmation except full_naive. Oracle has true mapping and phase, no sensor error. Fixed association freezes at step 360; adaptive timing-only learns association before change. All non-oracle policies explore associations in the first half. Frozen timing learns phase until step 360, then freezes while continuing association learning. Fixed phase is zero. Exploration after change differs by which learning mechanisms are enabled."
+  }
+}

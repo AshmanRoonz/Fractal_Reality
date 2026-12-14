@@ -1,0 +1,501 @@
+{
+  "seed": 6501,
+  "condition": "noisy",
+  "target_for_offline_evaluation": "((NOT C AND E) AND NOT F)",
+  "selected": "((NOT C AND E) AND NOT F)",
+  "confidence": 0.9991397579390308,
+  "audit_errors": 2,
+  "accepted": true,
+  "events": [
+    {
+      "step": 1,
+      "input": 12,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "A",
+      "confidence_before": 0.0004095004095004095
+    },
+    {
+      "step": 2,
+      "input": 34,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "A",
+      "confidence_before": 0.0007780507780507781
+    },
+    {
+      "step": 3,
+      "input": 17,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "observation": 1,
+      "candidate_before": "A",
+      "confidence_before": 0.0014428803248679024
+    },
+    {
+      "step": 4,
+      "input": 59,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "A",
+      "confidence_before": 0.0028794404842867097
+    },
+    {
+      "step": 5,
+      "input": 29,
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "(A AND NOT B)",
+      "confidence_before": 0.005547792168494929
+    },
+    {
+      "step": 6,
+      "input": 23,
+      "bits": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "(A AND NOT D)",
+      "confidence_before": 0.010504727744549492
+    },
+    {
+      "step": 7,
+      "input": 0,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "(NOT B AND NOT C)",
+      "confidence_before": 0.020799532515375654
+    },
+    {
+      "step": 8,
+      "input": 19,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "observation": 1,
+      "candidate_before": "((A AND NOT B) AND NOT C)",
+      "confidence_before": 0.04074712537810975
+    },
+    {
+      "step": 9,
+      "input": 3,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "((A XOR C) AND NOT D)",
+      "confidence_before": 0.0714400842804113
+    },
+    {
+      "step": 10,
+      "input": 50,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((C XOR E) AND NOT D)",
+      "confidence_before": 0.13604111058432572
+    },
+    {
+      "step": 11,
+      "input": 53,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((C XOR NOT F) AND E)",
+      "confidence_before": 0.27327061307719536
+    },
+    {
+      "step": 12,
+      "input": 26,
+      "bits": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "observation": 1,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.4648537730728992
+    },
+    {
+      "step": 13,
+      "input": 40,
+      "bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.7327020237134423
+    },
+    {
+      "step": 14,
+      "input": 62,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.822525106400918
+    },
+    {
+      "step": 15,
+      "input": 5,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.8821429453014749
+    },
+    {
+      "step": 16,
+      "input": 16,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "observation": 1,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9350140237116139
+    },
+    {
+      "step": 17,
+      "input": 27,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "observation": 1,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9672533404330094
+    },
+    {
+      "step": 18,
+      "input": 11,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.979845102847843
+    },
+    {
+      "step": 19,
+      "input": 49,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9845146978189208
+    },
+    {
+      "step": 20,
+      "input": 22,
+      "bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9879815611255568
+    },
+    {
+      "step": 21,
+      "input": 14,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9910940460260825
+    },
+    {
+      "step": 22,
+      "input": 60,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9937230957139972
+    },
+    {
+      "step": 23,
+      "input": 33,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9963497145156045
+    },
+    {
+      "step": 24,
+      "input": 59,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "observation": 0,
+      "candidate_before": "((NOT C AND E) AND NOT F)",
+      "confidence_before": 0.9989759596800466
+    }
+  ],
+  "independent_audit": [
+    {
+      "input": 44,
+      "observation": 0
+    },
+    {
+      "input": 47,
+      "observation": 0
+    },
+    {
+      "input": 22,
+      "observation": 0
+    },
+    {
+      "input": 6,
+      "observation": 0
+    },
+    {
+      "input": 29,
+      "observation": 0
+    },
+    {
+      "input": 29,
+      "observation": 0
+    },
+    {
+      "input": 22,
+      "observation": 0
+    },
+    {
+      "input": 43,
+      "observation": 0
+    },
+    {
+      "input": 24,
+      "observation": 1
+    },
+    {
+      "input": 44,
+      "observation": 0
+    },
+    {
+      "input": 7,
+      "observation": 0
+    },
+    {
+      "input": 56,
+      "observation": 0
+    },
+    {
+      "input": 54,
+      "observation": 0
+    },
+    {
+      "input": 29,
+      "observation": 0
+    },
+    {
+      "input": 34,
+      "observation": 0
+    },
+    {
+      "input": 24,
+      "observation": 1
+    },
+    {
+      "input": 20,
+      "observation": 0
+    },
+    {
+      "input": 3,
+      "observation": 0
+    },
+    {
+      "input": 46,
+      "observation": 0
+    },
+    {
+      "input": 22,
+      "observation": 1
+    },
+    {
+      "input": 50,
+      "observation": 0
+    },
+    {
+      "input": 60,
+      "observation": 0
+    },
+    {
+      "input": 13,
+      "observation": 0
+    },
+    {
+      "input": 24,
+      "observation": 1
+    },
+    {
+      "input": 7,
+      "observation": 0
+    },
+    {
+      "input": 55,
+      "observation": 0
+    },
+    {
+      "input": 53,
+      "observation": 0
+    },
+    {
+      "input": 37,
+      "observation": 1
+    },
+    {
+      "input": 33,
+      "observation": 0
+    },
+    {
+      "input": 6,
+      "observation": 0
+    },
+    {
+      "input": 7,
+      "observation": 0
+    },
+    {
+      "input": 9,
+      "observation": 0
+    }
+  ]
+}

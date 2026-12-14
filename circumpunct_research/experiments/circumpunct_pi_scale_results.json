@@ -1,0 +1,115 @@
+{
+  "parameters": {
+    "scales": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "amplitude": 0.12,
+    "log_width": 0.22
+  },
+  "convergence": [
+    {
+      "n": 301,
+      "recovered_scales": [
+        1.0,
+        9.999999999999998,
+        99.99999999999986
+      ],
+      "max_dimensionless_curvature_error": 0.010885501893769245,
+      "relative_l2_error": 0.00484846861668355
+    },
+    {
+      "n": 1201,
+      "recovered_scales": [
+        1.0,
+        9.999999999999998,
+        99.99999999999986
+      ],
+      "max_dimensionless_curvature_error": 0.0006862685050776918,
+      "relative_l2_error": 0.0003038591760126602
+    },
+    {
+      "n": 4801,
+      "recovered_scales": [
+        1.0,
+        9.999999999999998,
+        99.99999999999986
+      ],
+      "max_dimensionless_curvature_error": 4.2925226099832514e-05,
+      "relative_l2_error": 1.8994447615699035e-05
+    }
+  ],
+  "rescaling": {
+    "factor": 7.3,
+    "ratio_max_error": 2.220446049250313e-16,
+    "dimensionless_curvature_max_error": 2.9976021664879227e-15
+  },
+  "angular_counterexample": {
+    "radius": 1,
+    "Pi_over_pi": 1.0,
+    "K_min": -2.8174305033809173,
+    "K_max": 2.2136953955135774
+  },
+  "samples": [
+    {
+      "radius": 0.1,
+      "Pi_over_pi": 1.0,
+      "dimensionless_curvature": -4.487656103266552e-22
+    },
+    {
+      "radius": 0.5,
+      "Pi_over_pi": 1.0008387305006972,
+      "dimensionless_curvature": -0.16656426359895052
+    },
+    {
+      "radius": 1.0,
+      "Pi_over_pi": 1.12,
+      "dimensionless_curvature": 2.2136953955135774
+    },
+    {
+      "radius": 2.0,
+      "Pi_over_pi": 1.000838730500984,
+      "dimensionless_curvature": -0.14256110346564851
+    },
+    {
+      "radius": 5.0,
+      "Pi_over_pi": 1.000838730500984,
+      "dimensionless_curvature": -0.16656426390047674
+    },
+    {
+      "radius": 10.0,
+      "Pi_over_pi": 1.12,
+      "dimensionless_curvature": 2.2136953955135774
+    },
+    {
+      "radius": 20.0,
+      "Pi_over_pi": 1.000838730500984,
+      "dimensionless_curvature": -0.14256110346564851
+    },
+    {
+      "radius": 50.0,
+      "Pi_over_pi": 1.000838730500984,
+      "dimensionless_curvature": -0.16656426390047674
+    },
+    {
+      "radius": 100.0,
+      "Pi_over_pi": 1.12,
+      "dimensionless_curvature": 2.2136953955135774
+    },
+    {
+      "radius": 200.0,
+      "Pi_over_pi": 1.0008387305006972,
+      "dimensionless_curvature": -0.14256110314504744
+    },
+    {
+      "radius": 1000.0,
+      "Pi_over_pi": 1.0,
+      "dimensionless_curvature": -4.301213360119287e-22
+    }
+  ],
+  "controls": {
+    "flat_peak_count": 0,
+    "single_peak_count": 1
+  }
+}

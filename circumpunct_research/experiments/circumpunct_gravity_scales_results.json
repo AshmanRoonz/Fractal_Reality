@@ -1,0 +1,300 @@
+{
+  "flat_radius": 0.8763143588537029,
+  "flat_mass_4pi": 11.606059343357208,
+  "active_mass_4pi": 11.606102529180287,
+  "probes": [
+    {
+      "R": 1,
+      "energy": 0.4537721939498698,
+      "active": 0.6420348036524551
+    },
+    {
+      "R": 2,
+      "energy": 0.8631637383510697,
+      "active": 0.9846840031137258
+    },
+    {
+      "R": 3,
+      "energy": 0.95647307872075,
+      "active": 0.9994194969232856
+    },
+    {
+      "R": 5,
+      "energy": 0.9904672310804727,
+      "active": 0.9999937497343212
+    },
+    {
+      "R": 10,
+      "energy": 0.9988095119620065,
+      "active": 0.9999999877043386
+    },
+    {
+      "R": 20,
+      "energy": 0.9998544287785792,
+      "active": 0.9999999999759924
+    }
+  ],
+  "extended": [
+    {
+      "R": 1,
+      "energy": 0.19528427379420804,
+      "active": 0.2573033756505726,
+      "active_refined": 0.2573043537226931
+    },
+    {
+      "R": 2,
+      "energy": 0.6474562176723077,
+      "active": 0.7580798929047564,
+      "active_refined": 0.7580813831009159
+    },
+    {
+      "R": 3,
+      "energy": 0.8738040021149813,
+      "active": 0.9354413609412573,
+      "active_refined": 0.9354418214164113
+    },
+    {
+      "R": 5,
+      "energy": 0.9757495602452604,
+      "active": 0.9891152338977618,
+      "active_refined": 0.9891152581431287
+    },
+    {
+      "R": 10,
+      "energy": 0.9974291094381197,
+      "active": 0.9987727777070132,
+      "active_refined": 0.9987727781883493
+    },
+    {
+      "R": 20,
+      "energy": 0.999702722750957,
+      "active": 0.9998533152899987,
+      "active_refined": 0.9998533153036611
+    }
+  ],
+  "relativistic": [
+    {
+      "alpha": 0.002,
+      "mass": 11.455022187053558,
+      "radius": 0.8606797084656838,
+      "rows": [
+        {
+          "R": 1,
+          "mass_fraction": 0.4584783857319697,
+          "acceleration_ratio": 0.6376364151573155,
+          "lapse_ratio": 1.0023695084990534
+        },
+        {
+          "R": 2,
+          "mass_fraction": 0.867185480202502,
+          "acceleration_ratio": 0.9847670205900084,
+          "lapse_ratio": 1.0000287500067726
+        },
+        {
+          "R": 3,
+          "mass_fraction": 0.9583020476876032,
+          "acceleration_ratio": 0.9994411191442167,
+          "lapse_ratio": 1.0000011656710897
+        },
+        {
+          "R": 5,
+          "mass_fraction": 0.9909673195050821,
+          "acceleration_ratio": 0.9999973661761534,
+          "lapse_ratio": 1.0000000388165062
+        },
+        {
+          "R": 10,
+          "mass_fraction": 0.9988808808220198,
+          "acceleration_ratio": 1.0000032831255468,
+          "lapse_ratio": 0.9999999940653866
+        },
+        {
+          "R": 20,
+          "mass_fraction": 0.9998635359085049,
+          "acceleration_ratio": 1.000003291684999,
+          "lapse_ratio": 0.9999999969188774
+        }
+      ]
+    },
+    {
+      "alpha": 0.005,
+      "mass": 11.22510316490763,
+      "radius": 0.8353929006007639,
+      "rows": [
+        {
+          "R": 1,
+          "mass_fraction": 0.46615228471171877,
+          "acceleration_ratio": 0.630104700732819,
+          "lapse_ratio": 1.0069346049565955
+        },
+        {
+          "R": 2,
+          "mass_fraction": 0.8734780264232225,
+          "acceleration_ratio": 0.9848560319005999,
+          "lapse_ratio": 1.0000936299016867
+        },
+        {
+          "R": 3,
+          "mass_fraction": 0.9610954479422792,
+          "acceleration_ratio": 0.9994651261042508,
+          "lapse_ratio": 1.0000053996278169
+        },
+        {
+          "R": 5,
+          "mass_fraction": 0.9917158899512158,
+          "acceleration_ratio": 0.9999970513461723,
+          "lapse_ratio": 1.0000002846422855
+        },
+        {
+          "R": 10,
+          "mass_fraction": 0.9989861591300226,
+          "acceleration_ratio": 1.000002688675087,
+          "lapse_ratio": 0.9999999935751339
+        },
+        {
+          "R": 20,
+          "mass_fraction": 0.9998769013219448,
+          "acceleration_ratio": 1.0000026985933013,
+          "lapse_ratio": 0.9999999937103438
+        }
+      ]
+    },
+    {
+      "alpha": 0.01,
+      "mass": 10.829818868332879,
+      "radius": 0.7863846533083007,
+      "rows": [
+        {
+          "R": 1,
+          "mass_fraction": 0.48123385643145394,
+          "acceleration_ratio": 0.6139552164675516,
+          "lapse_ratio": 1.0186814259211312
+        },
+        {
+          "R": 2,
+          "mass_fraction": 0.884913205620537,
+          "acceleration_ratio": 0.9848906316607443,
+          "lapse_ratio": 1.000270142075099
+        },
+        {
+          "R": 3,
+          "mass_fraction": 0.9659571953267265,
+          "acceleration_ratio": 0.9994972319210212,
+          "lapse_ratio": 1.0000189896450058
+        },
+        {
+          "R": 5,
+          "mass_fraction": 0.9929743252562221,
+          "acceleration_ratio": 0.9999961650643933,
+          "lapse_ratio": 1.000001124503288
+        },
+        {
+          "R": 10,
+          "mass_fraction": 0.9991588267896737,
+          "acceleration_ratio": 1.0000018059488063,
+          "lapse_ratio": 1.000000010857677
+        },
+        {
+          "R": 20,
+          "mass_fraction": 0.9998986351288565,
+          "acceleration_ratio": 1.0000018332462584,
+          "lapse_ratio": 0.9999999915795551
+        }
+      ]
+    },
+    {
+      "alpha": 0.02,
+      "mass": 9.93268911382831,
+      "radius": 0.5855643984680842,
+      "rows": [
+        {
+          "R": 1,
+          "mass_fraction": 0.5453794889521282,
+          "acceleration_ratio": 0.5213079770692362,
+          "lapse_ratio": 1.1289114801019418
+        },
+        {
+          "R": 2,
+          "mass_fraction": 0.9212177568328024,
+          "acceleration_ratio": 0.9827809234543576,
+          "lapse_ratio": 1.0012837323183261
+        },
+        {
+          "R": 3,
+          "mass_fraction": 0.9794912539970099,
+          "acceleration_ratio": 0.9994906216021582,
+          "lapse_ratio": 1.000082894723965
+        },
+        {
+          "R": 5,
+          "mass_fraction": 0.9961707358537767,
+          "acceleration_ratio": 0.9999928234625776,
+          "lapse_ratio": 1.00000438238785
+        },
+        {
+          "R": 10,
+          "mass_fraction": 0.9995712438702243,
+          "acceleration_ratio": 1.0000002582835326,
+          "lapse_ratio": 1.0000000978574681
+        },
+        {
+          "R": 20,
+          "mass_fraction": 0.9999494873283749,
+          "acceleration_ratio": 1.0000003629181924,
+          "lapse_ratio": 0.9999999979651143
+        }
+      ]
+    }
+  ],
+  "multipoles": [
+    {
+      "r_over_a": 2,
+      "axis_ratio": 2.2222222222222223,
+      "equator_ratio": 0.7155417527999327,
+      "axis_scaled": 4.888888888888889,
+      "equator_scaled": -1.1378329888002692
+    },
+    {
+      "r_over_a": 3,
+      "axis_ratio": 1.40625,
+      "equator_ratio": 0.8538149682454623,
+      "axis_scaled": 3.65625,
+      "equator_scaled": -1.315665285790839
+    },
+    {
+      "r_over_a": 5,
+      "axis_ratio": 1.128472222222222,
+      "equator_ratio": 0.9428660343181924,
+      "axis_scaled": 3.2118055555555527,
+      "equator_scaled": -1.4283491420451906
+    },
+    {
+      "r_over_a": 10,
+      "axis_ratio": 1.0305070911131518,
+      "equator_ratio": 0.9851853368415734,
+      "axis_scaled": 3.050709111315175,
+      "equator_scaled": -1.481466315842661
+    },
+    {
+      "r_over_a": 20,
+      "axis_ratio": 1.0075313597276399,
+      "equator_ratio": 0.9962616846661793,
+      "axis_scaled": 3.012543891055941,
+      "equator_scaled": -1.4953261335282964
+    },
+    {
+      "r_over_a": 40,
+      "axis_ratio": 1.0018769548353588,
+      "equator_ratio": 0.9990632318881925,
+      "axis_scaled": 3.0031277365740294,
+      "equator_scaled": -1.498828978892064
+    },
+    {
+      "r_over_a": 80,
+      "axis_ratio": 1.0004688720970207,
+      "equator_ratio": 0.9997656707680239,
+      "axis_scaled": 3.0007814209326966,
+      "equator_scaled": -1.4997070846469285
+    }
+  ]
+}

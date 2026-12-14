@@ -1,0 +1,22 @@
+Maximum hierarchical vs flat posterior discrepancy: 2.220446049250313e-16
+Example: [{'leaf_ids': [4, 7, 6], 'posterior': [0.19007009095859514, 0.040760021751972374, 0.7691698872894325], 'actual': 1, 'predicted': 1}]
+independent curiosity               all    n=600 acc=0.8417 loss=0.6389 H=0.5660 obs=0.72,1.28,1.00
+independent softmax curiosity       all    n=600 acc=0.8317 loss=0.6583 H=0.5935 obs=0.68,1.13,1.19
+independent reliability             all    n=600 acc=0.8333 loss=0.6582 H=0.5717 obs=0.00,2.00,1.00
+independent random                  all    n=600 acc=0.8517 loss=0.6216 H=0.6192 obs=0.98,1.00,1.01
+redundant   curiosity               all    n=600 acc=0.8617 loss=0.5614 H=0.5139 obs=1.00,2.00,0.00
+redundant   softmax curiosity       all    n=600 acc=0.8617 loss=0.5990 H=0.5362 obs=1.10,1.59,0.31
+redundant   reliability             all    n=600 acc=0.8200 loss=0.8638 H=0.7872 obs=3.00,0.00,0.00
+redundant   random                  all    n=600 acc=0.8333 loss=0.6593 H=0.6678 obs=0.98,1.00,1.01
+shift       curiosity frozen        before n=300 acc=0.8133 loss=0.7265 H=0.5771 obs=1.00,1.47,0.53
+shift       curiosity frozen        early  n=100 acc=0.6300 loss=1.1620 H=0.7327 obs=1.00,1.45,0.55
+shift       curiosity frozen        late   n=200 acc=0.6050 loss=1.3596 H=0.7321 obs=1.00,1.48,0.53
+shift       curiosity corrigible    before n=300 acc=0.7900 loss=0.7945 H=0.5369 obs=1.00,1.79,0.20
+shift       curiosity corrigible    early  n=100 acc=0.8200 loss=0.9031 H=0.5538 obs=2.04,0.25,0.71
+shift       curiosity corrigible    late   n=200 acc=0.8050 loss=0.7972 H=0.5544 obs=2.35,0.01,0.64
+shift       reliability corrigible  before n=300 acc=0.7733 loss=1.0064 H=0.8184 obs=2.76,0.24,0.00
+shift       reliability corrigible  early  n=100 acc=0.8300 loss=0.7223 H=0.6172 obs=3.00,0.00,0.00
+shift       reliability corrigible  late   n=200 acc=0.8000 loss=0.6877 H=0.5771 obs=2.83,0.00,0.17
+shift       random corrigible       before n=300 acc=0.8033 loss=0.8278 H=0.7433 obs=0.97,1.03,1.00
+shift       random corrigible       early  n=100 acc=0.6900 loss=1.1896 H=0.9725 obs=0.95,1.18,0.87
+shift       random corrigible       late   n=200 acc=0.7050 loss=1.1146 H=0.8391 obs=1.01,0.88,1.11

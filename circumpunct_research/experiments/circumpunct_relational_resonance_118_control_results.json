@@ -1,0 +1,1121 @@
+{
+  "summary": {
+    "modulation": {
+      "modes": 4.458333333333333,
+      "matches": 4.458333333333333,
+      "brier": 0.2316362993885787,
+      "accuracy": 0.6118461413261218,
+      "latent_mse": 0.041375031329567116
+    },
+    "harmonic": {
+      "modes": 4.541666666666667,
+      "matches": 4.541666666666667,
+      "brier": 0.23366238352558102,
+      "accuracy": 0.604953863681891,
+      "latent_mse": 0.042152070827147614
+    },
+    "independent": {
+      "modes": 4.333333333333333,
+      "matches": 4.333333333333333,
+      "brier": 0.231664045808224,
+      "accuracy": 0.6120840219350961,
+      "latent_mse": 0.04119618485815354
+    },
+    "reversal": {
+      "modes": 4.458333333333333,
+      "matches": 4.458333333333333,
+      "brier": 0.23172710586453085,
+      "accuracy": 0.6116489508213142,
+      "latent_mse": 0.041828569994568486
+    },
+    "noise": {
+      "modes": 0.0,
+      "matches": 0.0,
+      "brier": 0.25,
+      "accuracy": 0.49981845953525644,
+      "latent_mse": 0.0
+    }
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23125711997514264,
+      "accuracy": 0.6113656850961539,
+      "latent_mse": 0.04107417909240552
+    },
+    {
+      "seed": 0,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23337828282377945,
+      "accuracy": 0.6069711538461539,
+      "latent_mse": 0.04572979774663782
+    },
+    {
+      "seed": 0,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2329598244144641,
+      "accuracy": 0.6096754807692307,
+      "latent_mse": 0.045454062832792505
+    },
+    {
+      "seed": 0,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23272394024960102,
+      "accuracy": 0.6080603966346154,
+      "latent_mse": 0.04522597771378374
+    },
+    {
+      "seed": 0,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5028921274038461,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 1,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23101596389610782,
+      "accuracy": 0.61181640625,
+      "latent_mse": 0.03880282520386148
+    },
+    {
+      "seed": 1,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23272422639770257,
+      "accuracy": 0.6120042067307693,
+      "latent_mse": 0.042165714522794544
+    },
+    {
+      "seed": 1,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23005350689724532,
+      "accuracy": 0.6162860576923077,
+      "latent_mse": 0.03824248980490204
+    },
+    {
+      "seed": 1,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2308369311352827,
+      "accuracy": 0.6150465745192307,
+      "latent_mse": 0.03979138324024921
+    },
+    {
+      "seed": 1,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49815955528846156,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 2,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23117219058455898,
+      "accuracy": 0.6143704927884616,
+      "latent_mse": 0.03987601022094874
+    },
+    {
+      "seed": 2,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23334148484816952,
+      "accuracy": 0.6019005408653846,
+      "latent_mse": 0.04140257375914506
+    },
+    {
+      "seed": 2,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23215946064149404,
+      "accuracy": 0.6135817307692307,
+      "latent_mse": 0.039682154545051265
+    },
+    {
+      "seed": 2,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23215579055990895,
+      "accuracy": 0.6111027644230769,
+      "latent_mse": 0.04113753745987426
+    },
+    {
+      "seed": 2,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4987229567307692,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 3,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2344513408395435,
+      "accuracy": 0.6027644230769231,
+      "latent_mse": 0.04304624362134241
+    },
+    {
+      "seed": 3,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2329545591314467,
+      "accuracy": 0.6082106370192307,
+      "latent_mse": 0.03787578787852845
+    },
+    {
+      "seed": 3,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23427251490495182,
+      "accuracy": 0.6031024639423077,
+      "latent_mse": 0.041569863095429885
+    },
+    {
+      "seed": 3,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23460894153024855,
+      "accuracy": 0.6026893028846154,
+      "latent_mse": 0.04549665374884253
+    },
+    {
+      "seed": 3,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5040940504807693,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 4,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23037197264668935,
+      "accuracy": 0.6160982572115384,
+      "latent_mse": 0.04290532213100237
+    },
+    {
+      "seed": 4,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2349833105620026,
+      "accuracy": 0.5988581730769231,
+      "latent_mse": 0.0487014263453573
+    },
+    {
+      "seed": 4,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2302420124995628,
+      "accuracy": 0.6160982572115384,
+      "latent_mse": 0.04275709348723037
+    },
+    {
+      "seed": 4,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2302845617542517,
+      "accuracy": 0.6166616586538461,
+      "latent_mse": 0.042961354660084335
+    },
+    {
+      "seed": 4,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5013897235576923,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 5,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23194314507408217,
+      "accuracy": 0.6091120793269231,
+      "latent_mse": 0.041594414673759
+    },
+    {
+      "seed": 5,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2331278486525459,
+      "accuracy": 0.6102388822115384,
+      "latent_mse": 0.04072366513581145
+    },
+    {
+      "seed": 5,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23128640493077585,
+      "accuracy": 0.6143704927884616,
+      "latent_mse": 0.03886375873261136
+    },
+    {
+      "seed": 5,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23186226873559937,
+      "accuracy": 0.6087740384615384,
+      "latent_mse": 0.04199967844173214
+    },
+    {
+      "seed": 5,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49954927884615385,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 6,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.22984274732013105,
+      "accuracy": 0.61474609375,
+      "latent_mse": 0.038504180297122985
+    },
+    {
+      "seed": 6,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23442746744986545,
+      "accuracy": 0.6014498197115384,
+      "latent_mse": 0.041723052138589005
+    },
+    {
+      "seed": 6,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2309408369684091,
+      "accuracy": 0.6149714543269231,
+      "latent_mse": 0.04140814765758613
+    },
+    {
+      "seed": 6,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23023702835057308,
+      "accuracy": 0.61669921875,
+      "latent_mse": 0.03914398876465124
+    },
+    {
+      "seed": 6,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5021033653846154,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 7,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23092588793531213,
+      "accuracy": 0.6120042067307693,
+      "latent_mse": 0.042602840424633734
+    },
+    {
+      "seed": 7,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2333897632734218,
+      "accuracy": 0.6056565504807693,
+      "latent_mse": 0.04428631485195426
+    },
+    {
+      "seed": 7,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23124365362609428,
+      "accuracy": 0.6121920072115384,
+      "latent_mse": 0.04203111684811022
+    },
+    {
+      "seed": 7,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2306567603231184,
+      "accuracy": 0.6127554086538461,
+      "latent_mse": 0.04237410223569637
+    },
+    {
+      "seed": 7,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4989483173076923,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 8,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23088681850716194,
+      "accuracy": 0.6113656850961539,
+      "latent_mse": 0.039890754464409456
+    },
+    {
+      "seed": 8,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2318380292978714,
+      "accuracy": 0.6060321514423077,
+      "latent_mse": 0.04150745566146492
+    },
+    {
+      "seed": 8,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23193448407980258,
+      "accuracy": 0.6124549278846154,
+      "latent_mse": 0.043685551664187604
+    },
+    {
+      "seed": 8,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23123772204984963,
+      "accuracy": 0.6114408052884616,
+      "latent_mse": 0.041408030163157895
+    },
+    {
+      "seed": 8,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5029672475961539,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 9,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23033369847805402,
+      "accuracy": 0.6153094951923077,
+      "latent_mse": 0.03957118695194494
+    },
+    {
+      "seed": 9,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23519270592757954,
+      "accuracy": 0.6000225360576923,
+      "latent_mse": 0.04327574719574279
+    },
+    {
+      "seed": 9,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2308334192523397,
+      "accuracy": 0.6174504206730769,
+      "latent_mse": 0.04142779810655143
+    },
+    {
+      "seed": 9,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2304231686827586,
+      "accuracy": 0.6121920072115384,
+      "latent_mse": 0.04096489518066601
+    },
+    {
+      "seed": 9,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4995868389423077,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 10,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2334750086494545,
+      "accuracy": 0.6148212139423077,
+      "latent_mse": 0.04268845098643125
+    },
+    {
+      "seed": 10,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2336172219506224,
+      "accuracy": 0.6038161057692307,
+      "latent_mse": 0.041775978183980905
+    },
+    {
+      "seed": 10,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23302215059149803,
+      "accuracy": 0.6109900841346154,
+      "latent_mse": 0.04009842665858531
+    },
+    {
+      "seed": 10,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23248008487477037,
+      "accuracy": 0.6152719350961539,
+      "latent_mse": 0.041771682418948006
+    },
+    {
+      "seed": 10,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5021409254807693,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 11,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2320620246267289,
+      "accuracy": 0.6097881610576923,
+      "latent_mse": 0.04142556386082699
+    },
+    {
+      "seed": 11,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2325005454444852,
+      "accuracy": 0.6087740384615384,
+      "latent_mse": 0.04154868845991252
+    },
+    {
+      "seed": 11,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2328961780716258,
+      "accuracy": 0.6071965144230769,
+      "latent_mse": 0.0438106393402407
+    },
+    {
+      "seed": 11,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23313477862837204,
+      "accuracy": 0.6057316706730769,
+      "latent_mse": 0.043104663733740854
+    },
+    {
+      "seed": 11,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4953801081730769,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 12,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23026787972550625,
+      "accuracy": 0.6195537860576923,
+      "latent_mse": 0.039460674001196266
+    },
+    {
+      "seed": 12,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2342585429938334,
+      "accuracy": 0.6014122596153846,
+      "latent_mse": 0.04325555206405158
+    },
+    {
+      "seed": 12,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2291093087362696,
+      "accuracy": 0.6198167067307693,
+      "latent_mse": 0.03568237148589865
+    },
+    {
+      "seed": 12,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23034321532209226,
+      "accuracy": 0.6173001802884616,
+      "latent_mse": 0.03836325440178824
+    },
+    {
+      "seed": 12,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4998121995192308,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 13,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2311242059219529,
+      "accuracy": 0.6132436899038461,
+      "latent_mse": 0.03878718659412182
+    },
+    {
+      "seed": 13,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23293449936038188,
+      "accuracy": 0.6104642427884616,
+      "latent_mse": 0.04266897269198382
+    },
+    {
+      "seed": 13,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23188638152368626,
+      "accuracy": 0.6114783653846154,
+      "latent_mse": 0.039175261525744354
+    },
+    {
+      "seed": 13,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23142628033815976,
+      "accuracy": 0.6119290865384616,
+      "latent_mse": 0.03939093045822047
+    },
+    {
+      "seed": 13,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4957932692307692,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 14,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23367891133739324,
+      "accuracy": 0.6071589543269231,
+      "latent_mse": 0.047283376541391746
+    },
+    {
+      "seed": 14,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23324249371379807,
+      "accuracy": 0.6062575120192307,
+      "latent_mse": 0.040657228336649004
+    },
+    {
+      "seed": 14,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23310391780051448,
+      "accuracy": 0.6096379206730769,
+      "latent_mse": 0.044037815350110525
+    },
+    {
+      "seed": 14,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23341078544114943,
+      "accuracy": 0.6103515625,
+      "latent_mse": 0.04680781515849794
+    },
+    {
+      "seed": 14,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49936147836538464,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 15,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23051659208387482,
+      "accuracy": 0.61279296875,
+      "latent_mse": 0.04017559940854066
+    },
+    {
+      "seed": 15,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23394065957977864,
+      "accuracy": 0.603515625,
+      "latent_mse": 0.04262641892986328
+    },
+    {
+      "seed": 15,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2307304968715799,
+      "accuracy": 0.6116661658653846,
+      "latent_mse": 0.040857290931063654
+    },
+    {
+      "seed": 15,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23016898397444804,
+      "accuracy": 0.61767578125,
+      "latent_mse": 0.04025217283740261
+    },
+    {
+      "seed": 15,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49984975961538464,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 16,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23332949695577923,
+      "accuracy": 0.6094125600961539,
+      "latent_mse": 0.044253403769766914
+    },
+    {
+      "seed": 16,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2340665772814152,
+      "accuracy": 0.6011117788461539,
+      "latent_mse": 0.042497993051326434
+    },
+    {
+      "seed": 16,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2327543561533016,
+      "accuracy": 0.6084735576923077,
+      "latent_mse": 0.044808697666228185
+    },
+    {
+      "seed": 16,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2330916893042088,
+      "accuracy": 0.6097506009615384,
+      "latent_mse": 0.04309014112288794
+    },
+    {
+      "seed": 16,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.4989483173076923,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 17,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23262387028093143,
+      "accuracy": 0.6083984375,
+      "latent_mse": 0.03997609470024047
+    },
+    {
+      "seed": 17,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23269078286151015,
+      "accuracy": 0.6088491586538461,
+      "latent_mse": 0.03766715169321424
+    },
+    {
+      "seed": 17,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.232270530495379,
+      "accuracy": 0.6099384014423077,
+      "latent_mse": 0.04036785958988724
+    },
+    {
+      "seed": 17,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23326064526331958,
+      "accuracy": 0.6065579927884616,
+      "latent_mse": 0.042789695653828605
+    },
+    {
+      "seed": 17,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49669471153846156,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 18,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23215459469060692,
+      "accuracy": 0.6107271634615384,
+      "latent_mse": 0.04256225198207585
+    },
+    {
+      "seed": 18,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23290235663791561,
+      "accuracy": 0.60888671875,
+      "latent_mse": 0.03865966431535277
+    },
+    {
+      "seed": 18,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23162517703751176,
+      "accuracy": 0.6141075721153846,
+      "latent_mse": 0.04031076186679717
+    },
+    {
+      "seed": 18,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2319659655113114,
+      "accuracy": 0.6114783653846154,
+      "latent_mse": 0.04071296528140939
+    },
+    {
+      "seed": 18,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49759615384615385,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 19,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23194974512528577,
+      "accuracy": 0.6049053485576923,
+      "latent_mse": 0.045312618874907
+    },
+    {
+      "seed": 19,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23609778343425392,
+      "accuracy": 0.5973557692307693,
+      "latent_mse": 0.046839241751692344
+    },
+    {
+      "seed": 19,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23167405963088938,
+      "accuracy": 0.6086237980769231,
+      "latent_mse": 0.04211435773482949
+    },
+    {
+      "seed": 19,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23277830829054308,
+      "accuracy": 0.6032151442307693,
+      "latent_mse": 0.0460109597288488
+    },
+    {
+      "seed": 19,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5000751201923077,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 20,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23138927894992162,
+      "accuracy": 0.6153470552884616,
+      "latent_mse": 0.04026983242406316
+    },
+    {
+      "seed": 20,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23367042070681465,
+      "accuracy": 0.6067082331730769,
+      "latent_mse": 0.04020583315053697
+    },
+    {
+      "seed": 20,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23079700414939433,
+      "accuracy": 0.6115910456730769,
+      "latent_mse": 0.04034668602126046
+    },
+    {
+      "seed": 20,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.22993325319290733,
+      "accuracy": 0.6189903846153846,
+      "latent_mse": 0.03804589037947813
+    },
+    {
+      "seed": 20,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5018028846153846,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 21,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23204455960679468,
+      "accuracy": 0.6102388822115384,
+      "latent_mse": 0.04463805215149947
+    },
+    {
+      "seed": 21,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23287646651713212,
+      "accuracy": 0.6061823918269231,
+      "latent_mse": 0.03764205660600233
+    },
+    {
+      "seed": 21,
+      "kind": "independent",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2311186329890635,
+      "accuracy": 0.6130934495192307,
+      "latent_mse": 0.041757253653537246
+    },
+    {
+      "seed": 21,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23176785361130048,
+      "accuracy": 0.6093374399038461,
+      "latent_mse": 0.04350911388770269
+    },
+    {
+      "seed": 21,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.49376502403846156,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 22,
+      "kind": "modulation",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2316135857892357,
+      "accuracy": 0.61328125,
+      "latent_mse": 0.037322130186466705
+    },
+    {
+      "seed": 22,
+      "kind": "harmonic",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23545958031493422,
+      "accuracy": 0.6023888221153846,
+      "latent_mse": 0.04362550483935313
+    },
+    {
+      "seed": 22,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.2320453730280708,
+      "accuracy": 0.6095628004807693,
+      "latent_mse": 0.038414581231111945
+    },
+    {
+      "seed": 22,
+      "kind": "reversal",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23230021369957662,
+      "accuracy": 0.6101637620192307,
+      "latent_mse": 0.038680278638879045
+    },
+    {
+      "seed": 22,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5036808894230769,
+      "latent_mse": 0.0
+    },
+    {
+      "seed": 23,
+      "kind": "modulation",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23084054632563983,
+      "accuracy": 0.6156850961538461,
+      "latent_mse": 0.04097755934665189
+    },
+    {
+      "seed": 23,
+      "kind": "harmonic",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.23428159545268376,
+      "accuracy": 0.6018254206730769,
+      "latent_mse": 0.04458788054159768
+    },
+    {
+      "seed": 23,
+      "kind": "independent",
+      "modes": 4,
+      "matches": 4,
+      "brier": 0.23097741410345163,
+      "accuracy": 0.6136568509615384,
+      "latent_mse": 0.04180439676593707
+    },
+    {
+      "seed": 23,
+      "kind": "reversal",
+      "modes": 5,
+      "matches": 5,
+      "brier": 0.2303613699253891,
+      "accuracy": 0.6163987379807693,
+      "latent_mse": 0.04085251455927318
+    },
+    {
+      "seed": 23,
+      "kind": "noise",
+      "modes": 0,
+      "matches": 0,
+      "brier": 0.25,
+      "accuracy": 0.5023287259615384,
+      "latent_mse": 0.0
+    }
+  ]
+}

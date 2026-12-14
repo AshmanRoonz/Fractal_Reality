@@ -1,0 +1,242 @@
+{
+  "primary": {
+    "matched": {
+      "fraction": 0.3306328948531229,
+      "peak": 1.0
+    },
+    "random_phase": {
+      "fraction": 0.03288112568531539,
+      "peak": 0.17
+    },
+    "single_time": {
+      "fraction": 0.012497929379437517,
+      "peak": 0.0
+    }
+  },
+  "replication": {
+    "matched": {
+      "fraction": 0.33189365384107994,
+      "peak": 1.0
+    },
+    "random_phase": {
+      "fraction": 0.03217866683144727,
+      "peak": 0.16249999999999998
+    },
+    "single_time": {
+      "fraction": 0.012497929379437556,
+      "peak": 0.0
+    }
+  },
+  "trials": [
+    {
+      "seed": 92002,
+      "matched": {
+        "fraction": 0.3316164283484693,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.02773730157780746,
+        "peak": 0.1
+      },
+      "single_time": {
+        "fraction": 0.012497929379437554,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92003,
+      "matched": {
+        "fraction": 0.3268062845152208,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.038540915978509796,
+        "peak": 0.225
+      },
+      "single_time": {
+        "fraction": 0.012497929379437554,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92004,
+      "matched": {
+        "fraction": 0.3278891159386556,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03900054375568045,
+        "peak": 0.225
+      },
+      "single_time": {
+        "fraction": 0.012497929379437483,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92005,
+      "matched": {
+        "fraction": 0.33314041005188966,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03378020438677927,
+        "peak": 0.175
+      },
+      "single_time": {
+        "fraction": 0.012497929379437472,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92006,
+      "matched": {
+        "fraction": 0.33352222328671444,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03892401650562597,
+        "peak": 0.25
+      },
+      "single_time": {
+        "fraction": 0.012497929379437554,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92007,
+      "matched": {
+        "fraction": 0.3253602970977683,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03606378261840617,
+        "peak": 0.2
+      },
+      "single_time": {
+        "fraction": 0.012497929379437583,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92008,
+      "matched": {
+        "fraction": 0.33373560662222446,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03548378995260919,
+        "peak": 0.225
+      },
+      "single_time": {
+        "fraction": 0.012497929379437512,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92009,
+      "matched": {
+        "fraction": 0.33075479127685714,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.024064244386610985,
+        "peak": 0.075
+      },
+      "single_time": {
+        "fraction": 0.012497929379437483,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92010,
+      "matched": {
+        "fraction": 0.3299627196661824,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.026582019037951776,
+        "peak": 0.1
+      },
+      "single_time": {
+        "fraction": 0.012497929379437533,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92011,
+      "matched": {
+        "fraction": 0.3335410717272472,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.0286344386531729,
+        "peak": 0.125
+      },
+      "single_time": {
+        "fraction": 0.012497929379437455,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92012,
+      "matched": {
+        "fraction": 0.3274813817574032,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03266120320465403,
+        "peak": 0.15
+      },
+      "single_time": {
+        "fraction": 0.012497929379437571,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92013,
+      "matched": {
+        "fraction": 0.33400803173311466,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.028704871523141606,
+        "peak": 0.075
+      },
+      "single_time": {
+        "fraction": 0.012497929379437663,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92014,
+      "matched": {
+        "fraction": 0.3327081950765274,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03220243798701029,
+        "peak": 0.225
+      },
+      "single_time": {
+        "fraction": 0.012497929379437554,
+        "peak": 0.0
+      }
+    },
+    {
+      "seed": 92015,
+      "matched": {
+        "fraction": 0.3333770067972746,
+        "peak": 1.0
+      },
+      "random_phase": {
+        "fraction": 0.03514615461098314,
+        "peak": 0.2
+      },
+      "single_time": {
+        "fraction": 0.01249792937943743,
+        "peak": 0.0
+      }
+    }
+  ]
+}

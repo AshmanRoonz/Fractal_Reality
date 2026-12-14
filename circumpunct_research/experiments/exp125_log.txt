@@ -1,0 +1,249 @@
+root 0 24 unique 9 expanded 12 rank4 4
+root 0 25 unique 9 expanded 12 rank4 4
+root 0 26 unique 11 expanded 12 rank4 4
+root 0 27 unique 8 expanded 12 rank4 4
+root 0 28 unique 9 expanded 12 rank4 4
+root 0 29 unique 10 expanded 12 rank4 4
+root 0 30 unique 12 expanded 48 rank4 4
+root 0 31 unique 13 expanded 24 rank4 4
+root 0 32 unique 11 expanded 48 rank4 4
+root 0 33 unique 12 expanded 48 rank4 4
+root 0 34 unique 12 expanded 48 rank4 4
+root 0 35 unique 13 expanded 48 rank4 4
+root 0 36 unique 12 expanded 48 rank4 4
+root 0 37 unique 13 expanded 48 rank4 4
+root 0 38 unique 12 expanded 48 rank4 4
+root 0 39 unique 13 expanded 48 rank4 4
+root 0 40 unique 12 expanded 24 rank4 4
+root 1 24 unique 14 expanded 21 rank4 4
+root 1 25 unique 13 expanded 18 rank4 4
+root 1 26 unique 12 expanded 17 rank4 4
+root 1 27 unique 13 expanded 20 rank4 4
+root 1 28 unique 16 expanded 68 rank4 4
+root 1 29 unique 16 expanded 59 rank4 4
+root 1 30 unique 13 expanded 28 rank4 4
+root 1 31 unique 16 expanded 48 rank4 4
+root 1 32 unique 13 expanded 56 rank4 4
+root 1 33 unique 13 expanded 56 rank4 4
+root 1 34 unique 13 expanded 28 rank4 4
+rows 11100 evaluated snapshots (including repeated policy/budget) 88800
+
+ 0.0 single
+low_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 6.0}
+low_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.0668, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+low_harmonics full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+independent_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 6.0}
+independent_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.0668, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+independent_harmonics full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+random_projections 1 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 6.0}
+random_projections 8 {'detect': 1.0, 'baseline_mse': 0.0668, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 6.0}
+orthogonalized_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.0668, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.07143, 'baseline_mse': 0.06803, 'corrected_mse': 0.06328, 'unguarded_mse': 0.06328, 'exact': 0.07143, 'accepted': 0.07143, 'measurements': 1.14286}
+direct_probes 4 {'detect': 0.29688, 'baseline_mse': 0.06803, 'corrected_mse': 0.04715, 'unguarded_mse': 0.04715, 'exact': 0.29688, 'accepted': 0.29688, 'measurements': 4.59375}
+direct_probes 8 {'detect': 0.6713, 'baseline_mse': 0.0668, 'corrected_mse': 0.02084, 'unguarded_mse': 0.02084, 'exact': 0.6713, 'accepted': 0.6713, 'measurements': 9.34259}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+
+ 0.0 cancel
+low_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.00049, 'unguarded_mse': 0.00049, 'exact': 0.99777, 'accepted': 1.0, 'measurements': 6.0}
+low_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.10185, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+low_harmonics full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+independent_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.00049, 'unguarded_mse': 0.00049, 'exact': 0.99777, 'accepted': 1.0, 'measurements': 6.0}
+independent_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.10185, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+independent_harmonics full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+random_projections 1 {'detect': 0.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 6.0}
+random_projections 8 {'detect': 1.0, 'baseline_mse': 0.10185, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.00049, 'unguarded_mse': 0.00049, 'exact': 0.99777, 'accepted': 1.0, 'measurements': 6.0}
+orthogonalized_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.10185, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 10.0}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.17634, 'baseline_mse': 0.10332, 'corrected_mse': 0.0962, 'unguarded_mse': 0.09342, 'exact': 0.0, 'accepted': 0.11384, 'measurements': 1.35268}
+direct_probes 4 {'detect': 0.59821, 'baseline_mse': 0.10332, 'corrected_mse': 0.07233, 'unguarded_mse': 0.06517, 'exact': 0.08705, 'accepted': 0.45536, 'measurements': 5.19643}
+direct_probes 8 {'detect': 0.88194, 'baseline_mse': 0.10185, 'corrected_mse': 0.03824, 'unguarded_mse': 0.03412, 'exact': 0.41667, 'accepted': 0.7662, 'measurements': 9.76389}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+
+ 0.0 dense
+low_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.31377, 'unguarded_mse': 0.76814, 'exact': 0.0, 'accepted': 0.3683, 'measurements': 6.0}
+low_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.23187, 'unguarded_mse': 0.26914, 'exact': 0.0, 'accepted': 0.53935, 'measurements': 10.0}
+low_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.00675, 'unguarded_mse': 0.00616, 'exact': 0.96429, 'accepted': 0.99107, 'measurements': 14.25}
+independent_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.31377, 'unguarded_mse': 0.76814, 'exact': 0.0, 'accepted': 0.3683, 'measurements': 6.0}
+independent_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.23187, 'unguarded_mse': 0.26914, 'exact': 0.0, 'accepted': 0.53935, 'measurements': 10.0}
+independent_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+random_projections 1 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.28985, 'unguarded_mse': 0.91358, 'exact': 0.0, 'accepted': 0.37277, 'measurements': 6.0}
+random_projections 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.23593, 'unguarded_mse': 0.2672, 'exact': 0.0, 'accepted': 0.47685, 'measurements': 10.0}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.30801, 'unguarded_mse': 0.75611, 'exact': 0.0, 'accepted': 0.37277, 'measurements': 6.0}
+orthogonalized_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.20573, 'unguarded_mse': 0.2186, 'exact': 0.0, 'accepted': 0.57407, 'measurements': 10.0}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+direct_probes 1 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.23326, 'unguarded_mse': 0.22653, 'exact': 0.0, 'accepted': 0.55804, 'measurements': 3.0}
+direct_probes 4 {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.18983, 'unguarded_mse': 0.16647, 'exact': 0.0, 'accepted': 0.68527, 'measurements': 6.0}
+direct_probes 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.10663, 'unguarded_mse': 0.0834, 'exact': 0.0, 'accepted': 0.82407, 'measurements': 10.0}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+
+ 0.0 null4
+low_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.0}
+low_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.21246, 'unguarded_mse': 0.26212, 'exact': 0.0, 'accepted': 0.50694, 'measurements': 10.0}
+low_harmonics full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.00701, 'unguarded_mse': 0.00583, 'exact': 0.96429, 'accepted': 0.98661, 'measurements': 14.25}
+independent_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.0}
+independent_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.21246, 'unguarded_mse': 0.26212, 'exact': 0.0, 'accepted': 0.50694, 'measurements': 10.0}
+independent_harmonics full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+random_projections 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.25284, 'unguarded_mse': 0.59533, 'exact': 0.0, 'accepted': 0.32812, 'measurements': 6.0}
+random_projections 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.22551, 'unguarded_mse': 0.25873, 'exact': 0.0, 'accepted': 0.53009, 'measurements': 10.0}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.0}
+orthogonalized_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.20469, 'unguarded_mse': 0.24622, 'exact': 0.0, 'accepted': 0.50694, 'measurements': 10.0}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+direct_probes 1 {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.21085, 'unguarded_mse': 0.20348, 'exact': 0.0, 'accepted': 0.57812, 'measurements': 3.0}
+direct_probes 4 {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.16883, 'unguarded_mse': 0.14426, 'exact': 0.0, 'accepted': 0.65625, 'measurements': 6.0}
+direct_probes 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.09657, 'unguarded_mse': 0.07369, 'exact': 0.0, 'accepted': 0.8287, 'measurements': 10.0}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 1.0, 'measurements': 14.25}
+
+ 0.0 none
+low_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+low_harmonics 8 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+low_harmonics full {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25}
+independent_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+independent_harmonics 8 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+independent_harmonics full {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25}
+random_projections 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+random_projections 8 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+random_projections full {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25}
+orthogonalized_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+orthogonalized_harmonics 8 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+orthogonalized_harmonics full {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25}
+direct_probes 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+direct_probes 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+direct_probes 8 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+direct_probes full {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25}
+
+ 0.08 single
+low_harmonics 1 {'detect': 0.35045, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.77679, 'baseline_mse': 0.06803, 'corrected_mse': 0.03177, 'unguarded_mse': 0.03595, 'exact': 0.0, 'accepted': 0.62723, 'measurements': 5.55357}
+low_harmonics 8 {'detect': 0.94444, 'baseline_mse': 0.0668, 'corrected_mse': 0.01234, 'unguarded_mse': 0.00683, 'exact': 0.0, 'accepted': 0.8287, 'measurements': 9.88889}
+low_harmonics full {'detect': 0.98661, 'baseline_mse': 0.06803, 'corrected_mse': 0.05868, 'unguarded_mse': 4534850.4657, 'exact': 0.0, 'accepted': 0.25446, 'measurements': 14.22321}
+independent_harmonics 1 {'detect': 0.35045, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.77679, 'baseline_mse': 0.06803, 'corrected_mse': 0.03177, 'unguarded_mse': 0.03595, 'exact': 0.0, 'accepted': 0.62723, 'measurements': 5.55357}
+independent_harmonics 8 {'detect': 0.94444, 'baseline_mse': 0.0668, 'corrected_mse': 0.01234, 'unguarded_mse': 0.00683, 'exact': 0.0, 'accepted': 0.8287, 'measurements': 9.88889}
+independent_harmonics full {'detect': 0.98661, 'baseline_mse': 0.06803, 'corrected_mse': 0.06198, 'unguarded_mse': 4534850.48135, 'exact': 0.0, 'accepted': 0.23438, 'measurements': 14.22321}
+random_projections 1 {'detect': 0.35045, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.82366, 'baseline_mse': 0.06803, 'corrected_mse': 0.0259, 'unguarded_mse': 0.03831, 'exact': 0.0, 'accepted': 0.66071, 'measurements': 5.64732}
+random_projections 8 {'detect': 0.94907, 'baseline_mse': 0.0668, 'corrected_mse': 0.01184, 'unguarded_mse': 0.00562, 'exact': 0.0, 'accepted': 0.84028, 'measurements': 9.89815}
+random_projections full {'detect': 0.9933, 'baseline_mse': 0.06803, 'corrected_mse': 0.09473, 'unguarded_mse': 4.68069, 'exact': 0.0, 'accepted': 0.375, 'measurements': 14.23661}
+orthogonalized_harmonics 1 {'detect': 0.35045, 'baseline_mse': 0.06803, 'corrected_mse': 0.06803, 'unguarded_mse': 0.06803, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.84152, 'baseline_mse': 0.06803, 'corrected_mse': 0.02443, 'unguarded_mse': 0.02847, 'exact': 0.0, 'accepted': 0.6942, 'measurements': 5.68304}
+orthogonalized_harmonics 8 {'detect': 0.98148, 'baseline_mse': 0.0668, 'corrected_mse': 0.00972, 'unguarded_mse': 0.00269, 'exact': 0.0, 'accepted': 0.86806, 'measurements': 9.96296}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.01834, 'unguarded_mse': 0.0063, 'exact': 0.0, 'accepted': 0.79464, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.07143, 'baseline_mse': 0.06803, 'corrected_mse': 0.06423, 'unguarded_mse': 0.06331, 'exact': 0.0, 'accepted': 0.0558, 'measurements': 1.14286}
+direct_probes 4 {'detect': 0.29688, 'baseline_mse': 0.06803, 'corrected_mse': 0.05109, 'unguarded_mse': 0.04774, 'exact': 0.0, 'accepted': 0.24554, 'measurements': 4.59375}
+direct_probes 8 {'detect': 0.6713, 'baseline_mse': 0.0668, 'corrected_mse': 0.03075, 'unguarded_mse': 0.02364, 'exact': 0.0, 'accepted': 0.55787, 'measurements': 9.34259}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.06803, 'corrected_mse': 0.01739, 'unguarded_mse': 0.0063, 'exact': 0.0, 'accepted': 0.8125, 'measurements': 14.25}
+
+ 0.08 cancel
+low_harmonics 1 {'detect': 0.00223, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.77455, 'baseline_mse': 0.10332, 'corrected_mse': 0.0953, 'unguarded_mse': 1.50564, 'exact': 0.0, 'accepted': 0.41071, 'measurements': 5.54911}
+low_harmonics 8 {'detect': 0.9537, 'baseline_mse': 0.10185, 'corrected_mse': 0.02524, 'unguarded_mse': 0.02094, 'exact': 0.0, 'accepted': 0.81713, 'measurements': 9.90741}
+low_harmonics full {'detect': 0.99107, 'baseline_mse': 0.10332, 'corrected_mse': 0.09794, 'unguarded_mse': 5450760.90264, 'exact': 0.0, 'accepted': 0.26786, 'measurements': 14.23214}
+independent_harmonics 1 {'detect': 0.00223, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.77455, 'baseline_mse': 0.10332, 'corrected_mse': 0.0953, 'unguarded_mse': 1.50564, 'exact': 0.0, 'accepted': 0.41071, 'measurements': 5.54911}
+independent_harmonics 8 {'detect': 0.9537, 'baseline_mse': 0.10185, 'corrected_mse': 0.02524, 'unguarded_mse': 0.02094, 'exact': 0.0, 'accepted': 0.81713, 'measurements': 9.90741}
+independent_harmonics full {'detect': 0.99107, 'baseline_mse': 0.10332, 'corrected_mse': 0.10216, 'unguarded_mse': 5450760.92464, 'exact': 0.0, 'accepted': 0.24107, 'measurements': 14.23214}
+random_projections 1 {'detect': 0.00223, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.77679, 'baseline_mse': 0.10332, 'corrected_mse': 0.08759, 'unguarded_mse': 0.14605, 'exact': 0.0, 'accepted': 0.42188, 'measurements': 5.55357}
+random_projections 8 {'detect': 0.95602, 'baseline_mse': 0.10185, 'corrected_mse': 0.01919, 'unguarded_mse': 0.01094, 'exact': 0.0, 'accepted': 0.84491, 'measurements': 9.91204}
+random_projections full {'detect': 0.99554, 'baseline_mse': 0.10332, 'corrected_mse': 0.09856, 'unguarded_mse': 3.82121, 'exact': 0.0, 'accepted': 0.4375, 'measurements': 14.24107}
+orthogonalized_harmonics 1 {'detect': 0.00223, 'baseline_mse': 0.10332, 'corrected_mse': 0.10332, 'unguarded_mse': 0.10332, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.82366, 'baseline_mse': 0.10332, 'corrected_mse': 0.08881, 'unguarded_mse': 0.17079, 'exact': 0.0, 'accepted': 0.49107, 'measurements': 5.64732}
+orthogonalized_harmonics 8 {'detect': 0.98843, 'baseline_mse': 0.10185, 'corrected_mse': 0.01454, 'unguarded_mse': 0.00535, 'exact': 0.0, 'accepted': 0.875, 'measurements': 9.97685}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.01784, 'unguarded_mse': 0.00629, 'exact': 0.0, 'accepted': 0.87277, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.17188, 'baseline_mse': 0.10332, 'corrected_mse': 0.09637, 'unguarded_mse': 0.09362, 'exact': 0.0, 'accepted': 0.10491, 'measurements': 1.34375}
+direct_probes 4 {'detect': 0.57366, 'baseline_mse': 0.10332, 'corrected_mse': 0.07562, 'unguarded_mse': 0.06656, 'exact': 0.0, 'accepted': 0.40402, 'measurements': 5.14732}
+direct_probes 8 {'detect': 0.85417, 'baseline_mse': 0.10185, 'corrected_mse': 0.04794, 'unguarded_mse': 0.03778, 'exact': 0.0, 'accepted': 0.66204, 'measurements': 9.70833}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.10332, 'corrected_mse': 0.01763, 'unguarded_mse': 0.00629, 'exact': 0.0, 'accepted': 0.8817, 'measurements': 14.25}
+
+ 0.08 dense
+low_harmonics 1 {'detect': 0.57589, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.94643, 'baseline_mse': 0.24532, 'corrected_mse': 0.30961, 'unguarded_mse': 0.78368, 'exact': 0.0, 'accepted': 0.35045, 'measurements': 5.89286}
+low_harmonics 8 {'detect': 0.99537, 'baseline_mse': 0.24367, 'corrected_mse': 0.23743, 'unguarded_mse': 0.28075, 'exact': 0.0, 'accepted': 0.50231, 'measurements': 9.99074}
+low_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.22739, 'unguarded_mse': 4455747.04279, 'exact': 0.0, 'accepted': 0.38839, 'measurements': 14.25}
+independent_harmonics 1 {'detect': 0.57589, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.94643, 'baseline_mse': 0.24532, 'corrected_mse': 0.30961, 'unguarded_mse': 0.78368, 'exact': 0.0, 'accepted': 0.35045, 'measurements': 5.89286}
+independent_harmonics 8 {'detect': 0.99537, 'baseline_mse': 0.24367, 'corrected_mse': 0.23743, 'unguarded_mse': 0.28075, 'exact': 0.0, 'accepted': 0.50231, 'measurements': 9.99074}
+independent_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.22825, 'unguarded_mse': 4455747.048, 'exact': 0.0, 'accepted': 0.38839, 'measurements': 14.25}
+random_projections 1 {'detect': 0.57589, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.95759, 'baseline_mse': 0.24532, 'corrected_mse': 0.3028, 'unguarded_mse': 0.75269, 'exact': 0.0, 'accepted': 0.32589, 'measurements': 5.91518}
+random_projections 8 {'detect': 0.99769, 'baseline_mse': 0.24367, 'corrected_mse': 0.23727, 'unguarded_mse': 0.2685, 'exact': 0.0, 'accepted': 0.46759, 'measurements': 9.99537}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.22336, 'unguarded_mse': 5.27913, 'exact': 0.0, 'accepted': 0.56027, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 0.57589, 'baseline_mse': 0.24532, 'corrected_mse': 0.24532, 'unguarded_mse': 0.24532, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.97098, 'baseline_mse': 0.24532, 'corrected_mse': 0.31283, 'unguarded_mse': 0.80978, 'exact': 0.0, 'accepted': 0.36384, 'measurements': 5.94196}
+orthogonalized_harmonics 8 {'detect': 1.0, 'baseline_mse': 0.24367, 'corrected_mse': 0.2139, 'unguarded_mse': 0.22714, 'exact': 0.0, 'accepted': 0.55093, 'measurements': 10.0}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.24532, 'corrected_mse': 0.02173, 'unguarded_mse': 0.00651, 'exact': 0.0, 'accepted': 0.92188, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.5558, 'baseline_mse': 0.24532, 'corrected_mse': 0.23441, 'unguarded_mse': 0.22788, 'exact': 0.0, 'accepted': 0.29688, 'measurements': 2.11161}
+direct_probes 4 {'detect': 0.96875, 'baseline_mse': 0.24532, 'corrected_mse': 0.19331, 'unguarded_mse': 0.169, 'exact': 0.0, 'accepted': 0.6317, 'measurements': 5.9375}
+direct_probes 8 {'detect': 0.99537, 'baseline_mse': 0.24367, 'corrected_mse': 0.11877, 'unguarded_mse': 0.08773, 'exact': 0.0, 'accepted': 0.78009, 'measurements': 9.99074}
+direct_probes full {'detect': 0.99777, 'baseline_mse': 0.24532, 'corrected_mse': 0.02155, 'unguarded_mse': 0.00658, 'exact': 0.0, 'accepted': 0.91964, 'measurements': 14.24554}
+
+ 0.08 null4
+low_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.00223, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22294, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.00446}
+low_harmonics 8 {'detect': 0.93287, 'baseline_mse': 0.22162, 'corrected_mse': 0.21833, 'unguarded_mse': 0.26254, 'exact': 0.0, 'accepted': 0.47222, 'measurements': 9.86111}
+low_harmonics full {'detect': 0.9933, 'baseline_mse': 0.22287, 'corrected_mse': 0.22332, 'unguarded_mse': 3881145.52161, 'exact': 0.0, 'accepted': 0.3683, 'measurements': 14.23661}
+independent_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.00223, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22294, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.00446}
+independent_harmonics 8 {'detect': 0.93287, 'baseline_mse': 0.22162, 'corrected_mse': 0.21833, 'unguarded_mse': 0.26254, 'exact': 0.0, 'accepted': 0.47222, 'measurements': 9.86111}
+independent_harmonics full {'detect': 0.99107, 'baseline_mse': 0.22287, 'corrected_mse': 0.22401, 'unguarded_mse': 3881145.53678, 'exact': 0.0, 'accepted': 0.35714, 'measurements': 14.23214}
+random_projections 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.91518, 'baseline_mse': 0.22287, 'corrected_mse': 0.28747, 'unguarded_mse': 0.65803, 'exact': 0.0, 'accepted': 0.30804, 'measurements': 5.83036}
+random_projections 8 {'detect': 0.99769, 'baseline_mse': 0.22162, 'corrected_mse': 0.2177, 'unguarded_mse': 0.26103, 'exact': 0.0, 'accepted': 0.4838, 'measurements': 9.99537}
+random_projections full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.19394, 'unguarded_mse': 7.22271, 'exact': 0.0, 'accepted': 0.52455, 'measurements': 14.25}
+orthogonalized_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22287, 'exact': 0.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.00223, 'baseline_mse': 0.22287, 'corrected_mse': 0.22287, 'unguarded_mse': 0.22291, 'exact': 0.0, 'accepted': 0.0, 'measurements': 4.00446}
+orthogonalized_harmonics 8 {'detect': 0.98611, 'baseline_mse': 0.22162, 'corrected_mse': 0.20759, 'unguarded_mse': 0.2567, 'exact': 0.0, 'accepted': 0.48148, 'measurements': 9.97222}
+orthogonalized_harmonics full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.02953, 'unguarded_mse': 0.0064, 'exact': 0.0, 'accepted': 0.89286, 'measurements': 14.25}
+direct_probes 1 {'detect': 0.59152, 'baseline_mse': 0.22287, 'corrected_mse': 0.21242, 'unguarded_mse': 0.2048, 'exact': 0.0, 'accepted': 0.32366, 'measurements': 2.18304}
+direct_probes 4 {'detect': 0.96875, 'baseline_mse': 0.22287, 'corrected_mse': 0.17108, 'unguarded_mse': 0.14675, 'exact': 0.0, 'accepted': 0.61384, 'measurements': 5.9375}
+direct_probes 8 {'detect': 1.0, 'baseline_mse': 0.22162, 'corrected_mse': 0.10709, 'unguarded_mse': 0.07791, 'exact': 0.0, 'accepted': 0.77315, 'measurements': 10.0}
+direct_probes full {'detect': 1.0, 'baseline_mse': 0.22287, 'corrected_mse': 0.02372, 'unguarded_mse': 0.0064, 'exact': 0.0, 'accepted': 0.92188, 'measurements': 14.25}
+
+ 0.08 none
+low_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+low_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+low_harmonics 8 {'detect': 0.00231, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 4e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.00463}
+low_harmonics full {'detect': 0.00446, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.00035, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25893}
+independent_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+independent_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+independent_harmonics 8 {'detect': 0.00231, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 4e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.00463}
+independent_harmonics full {'detect': 0.00446, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.00035, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25893}
+random_projections 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+random_projections 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+random_projections 8 {'detect': 0.00231, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.0}
+random_projections full {'detect': 0.00446, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.00073, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25893}
+orthogonalized_harmonics 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+orthogonalized_harmonics 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+orthogonalized_harmonics 8 {'detect': 0.00231, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 3e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.00463}
+orthogonalized_harmonics full {'detect': 0.00446, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 5e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25893}
+direct_probes 1 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 1.0}
+direct_probes 4 {'detect': 0.0, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 0.0, 'exact': 1.0, 'accepted': 0.0, 'measurements': 4.0}
+direct_probes 8 {'detect': 0.00231, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 3e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 8.00463}
+direct_probes full {'detect': 0.00446, 'baseline_mse': 0.0, 'corrected_mse': 0.0, 'unguarded_mse': 5e-05, 'exact': 1.0, 'accepted': 0.0, 'measurements': 12.25893}

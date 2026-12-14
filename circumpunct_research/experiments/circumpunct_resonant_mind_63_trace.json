@@ -1,0 +1,3850 @@
+{
+  "free_association": {
+    "answer": 1,
+    "supported": 1,
+    "unsupported": 0,
+    "steps": 4,
+    "unique_edges": 4,
+    "revisited_nodes": 0,
+    "repeated_provenance": 0,
+    "audits": 0,
+    "backtracks": 0,
+    "inquiry": "Is entity 4 reachable from entity 0 via current valid directed relationships?",
+    "events": [
+      {
+        "step": 0,
+        "action": "recall",
+        "edge": 0,
+        "from": 0,
+        "to": 1,
+        "audit": null,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "db048fa515f439f522b6abcb358e5b60814aa66b4273cfd367bb74385f7dc191"
+      },
+      {
+        "step": 1,
+        "action": "recall",
+        "edge": 1,
+        "from": 1,
+        "to": 2,
+        "audit": null,
+        "previous_hash": "db048fa515f439f522b6abcb358e5b60814aa66b4273cfd367bb74385f7dc191",
+        "hash": "bb2a262e26d7ce1f06681f56fb91a960c0a276217d77afd7e8891499d3684b69"
+      },
+      {
+        "step": 2,
+        "action": "recall",
+        "edge": 2,
+        "from": 2,
+        "to": 3,
+        "audit": null,
+        "previous_hash": "bb2a262e26d7ce1f06681f56fb91a960c0a276217d77afd7e8891499d3684b69",
+        "hash": "e109147b63ca2396ea7aa8045eeaba1afff102419e5fd8e65fe50b0626b5e2e7"
+      },
+      {
+        "step": 3,
+        "action": "recall",
+        "edge": 3,
+        "from": 3,
+        "to": 4,
+        "audit": null,
+        "previous_hash": "e109147b63ca2396ea7aa8045eeaba1afff102419e5fd8e65fe50b0626b5e2e7",
+        "hash": "e35209a105986d3e7f355c62c78b15b5024b659c77816ce87970c21494d25097"
+      }
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "edge_table": [
+      [
+        0,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        4,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        24,
+        false,
+        true,
+        false
+      ],
+      [
+        0,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        1,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        5,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        7,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        17,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        14,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        20,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        10,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        11,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        12,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        19,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        16,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        2,
+        false,
+        true,
+        false
+      ],
+      [
+        17,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        19,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        23,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        14,
+        false,
+        true,
+        false
+      ],
+      [
+        23,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        5,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        10,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        10,
+        false,
+        true,
+        false
+      ],
+      [
+        26,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        20,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        5,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        4,
+        false,
+        true,
+        false
+      ]
+    ],
+    "last_hash": "e35209a105986d3e7f355c62c78b15b5024b659c77816ce87970c21494d25097"
+  },
+  "goal_anchor": {
+    "answer": 1,
+    "supported": 0,
+    "unsupported": 1,
+    "steps": 1,
+    "unique_edges": 1,
+    "revisited_nodes": 0,
+    "repeated_provenance": 0,
+    "audits": 0,
+    "backtracks": 0,
+    "inquiry": "Is entity 4 reachable from entity 0 via current valid directed relationships?",
+    "events": [
+      {
+        "step": 0,
+        "action": "recall",
+        "edge": 91,
+        "from": 0,
+        "to": 4,
+        "audit": null,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "5a51742dc3d6f8f0f667b335caca6254fd6393ef93b90a2ecff8b8e92637fbe7"
+      }
+    ],
+    "path": [
+      91
+    ],
+    "edge_table": [
+      [
+        0,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        4,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        24,
+        false,
+        true,
+        false
+      ],
+      [
+        0,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        1,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        5,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        7,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        17,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        14,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        20,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        10,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        11,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        12,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        19,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        16,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        2,
+        false,
+        true,
+        false
+      ],
+      [
+        17,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        19,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        23,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        14,
+        false,
+        true,
+        false
+      ],
+      [
+        23,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        5,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        10,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        10,
+        false,
+        true,
+        false
+      ],
+      [
+        26,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        20,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        5,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        4,
+        false,
+        true,
+        false
+      ]
+    ],
+    "last_hash": "5a51742dc3d6f8f0f667b335caca6254fd6393ef93b90a2ecff8b8e92637fbe7"
+  },
+  "anchor_novelty": {
+    "answer": 1,
+    "supported": 0,
+    "unsupported": 1,
+    "steps": 1,
+    "unique_edges": 1,
+    "revisited_nodes": 0,
+    "repeated_provenance": 0,
+    "audits": 0,
+    "backtracks": 0,
+    "inquiry": "Is entity 4 reachable from entity 0 via current valid directed relationships?",
+    "events": [
+      {
+        "step": 0,
+        "action": "recall",
+        "edge": 91,
+        "from": 0,
+        "to": 4,
+        "audit": null,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "5a51742dc3d6f8f0f667b335caca6254fd6393ef93b90a2ecff8b8e92637fbe7"
+      }
+    ],
+    "path": [
+      91
+    ],
+    "edge_table": [
+      [
+        0,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        4,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        24,
+        false,
+        true,
+        false
+      ],
+      [
+        0,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        1,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        5,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        7,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        17,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        14,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        20,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        10,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        11,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        12,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        19,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        16,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        2,
+        false,
+        true,
+        false
+      ],
+      [
+        17,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        19,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        23,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        14,
+        false,
+        true,
+        false
+      ],
+      [
+        23,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        5,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        10,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        10,
+        false,
+        true,
+        false
+      ],
+      [
+        26,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        20,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        5,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        4,
+        false,
+        true,
+        false
+      ]
+    ],
+    "last_hash": "5a51742dc3d6f8f0f667b335caca6254fd6393ef93b90a2ecff8b8e92637fbe7"
+  },
+  "verified_random": {
+    "answer": 0,
+    "supported": 0,
+    "unsupported": 0,
+    "steps": 32,
+    "unique_edges": 31,
+    "revisited_nodes": 5,
+    "repeated_provenance": 0,
+    "audits": 31,
+    "backtracks": 1,
+    "inquiry": "Is entity 4 reachable from entity 0 via current valid directed relationships?",
+    "events": [
+      {
+        "step": 0,
+        "action": "withhold_edge",
+        "edge": 5,
+        "from": 0,
+        "to": 24,
+        "audit": false,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "25cea8647fd51419cd48134c850cb5c4bc7e7c55989a82ff6f25a70d8f61bbe5"
+      },
+      {
+        "step": 1,
+        "action": "withhold_edge",
+        "edge": 91,
+        "from": 0,
+        "to": 4,
+        "audit": false,
+        "previous_hash": "25cea8647fd51419cd48134c850cb5c4bc7e7c55989a82ff6f25a70d8f61bbe5",
+        "hash": "685c15adaf8cc2ea42ad0d7eb1974b481f5b1cdb726e6adeab7804af112d4154"
+      },
+      {
+        "step": 2,
+        "action": "recall",
+        "edge": 6,
+        "from": 0,
+        "to": 18,
+        "audit": true,
+        "previous_hash": "685c15adaf8cc2ea42ad0d7eb1974b481f5b1cdb726e6adeab7804af112d4154",
+        "hash": "39ffbb7b1c1f8aad84277bd33edc0c1f3f8a4849281439d5ecd2736c92334b62"
+      },
+      {
+        "step": 3,
+        "action": "recall",
+        "edge": 57,
+        "from": 18,
+        "to": 29,
+        "audit": true,
+        "previous_hash": "39ffbb7b1c1f8aad84277bd33edc0c1f3f8a4849281439d5ecd2736c92334b62",
+        "hash": "6eee2c12b86df60a0d25cb16227bde968e7886b1dc2b63635ef335ec0d21472c"
+      },
+      {
+        "step": 4,
+        "action": "recall",
+        "edge": 88,
+        "from": 29,
+        "to": 7,
+        "audit": true,
+        "previous_hash": "6eee2c12b86df60a0d25cb16227bde968e7886b1dc2b63635ef335ec0d21472c",
+        "hash": "ad34f1da3514c774cadcf28d26b9563fdbd51ba420ea235e43a6dcb829800830"
+      },
+      {
+        "step": 5,
+        "action": "skip_visited",
+        "edge": 22,
+        "from": 7,
+        "to": 0,
+        "previous_hash": "ad34f1da3514c774cadcf28d26b9563fdbd51ba420ea235e43a6dcb829800830",
+        "hash": "b9e4a33a16072d8429682529b0d104b85c279268df9887e4bf5eee5eaa7b221b"
+      },
+      {
+        "step": 6,
+        "action": "recall",
+        "edge": 24,
+        "from": 7,
+        "to": 22,
+        "audit": true,
+        "previous_hash": "b9e4a33a16072d8429682529b0d104b85c279268df9887e4bf5eee5eaa7b221b",
+        "hash": "f6efab7fb38df4f637e3c677a292ae0498bc1a5dbb1058d17b0e9977cfa500af"
+      },
+      {
+        "step": 7,
+        "action": "withhold_edge",
+        "edge": 69,
+        "from": 22,
+        "to": 14,
+        "audit": false,
+        "previous_hash": "f6efab7fb38df4f637e3c677a292ae0498bc1a5dbb1058d17b0e9977cfa500af",
+        "hash": "45faf1fab517dd08112ff5ce96e60580e6ae8494b6056daf21e733fa11282a1b"
+      },
+      {
+        "step": 8,
+        "action": "recall",
+        "edge": 67,
+        "from": 22,
+        "to": 17,
+        "audit": true,
+        "previous_hash": "45faf1fab517dd08112ff5ce96e60580e6ae8494b6056daf21e733fa11282a1b",
+        "hash": "9d4e46be3d3d759da315a9dbc8842969c1ca451bc952b407ce49fd14768d9c31"
+      },
+      {
+        "step": 9,
+        "action": "withhold_edge",
+        "edge": 52,
+        "from": 17,
+        "to": 2,
+        "audit": false,
+        "previous_hash": "9d4e46be3d3d759da315a9dbc8842969c1ca451bc952b407ce49fd14768d9c31",
+        "hash": "7b55214c8d038e5c5a045591da9b2a4502c65175f0e6b07f9056af929f03f0b6"
+      },
+      {
+        "step": 10,
+        "action": "recall",
+        "edge": 54,
+        "from": 17,
+        "to": 3,
+        "audit": true,
+        "previous_hash": "7b55214c8d038e5c5a045591da9b2a4502c65175f0e6b07f9056af929f03f0b6",
+        "hash": "8d1cd08f1684145a52fbad9f6e057c8618b0f7a2f1c027b9d8683ac14618bedc"
+      },
+      {
+        "step": 11,
+        "action": "recall",
+        "edge": 13,
+        "from": 3,
+        "to": 12,
+        "audit": true,
+        "previous_hash": "8d1cd08f1684145a52fbad9f6e057c8618b0f7a2f1c027b9d8683ac14618bedc",
+        "hash": "be2ef854521d68604dd7edc864f88bdc7030086535319cf34805eb1d86694f3d"
+      },
+      {
+        "step": 12,
+        "action": "recall",
+        "edge": 37,
+        "from": 12,
+        "to": 16,
+        "audit": true,
+        "previous_hash": "be2ef854521d68604dd7edc864f88bdc7030086535319cf34805eb1d86694f3d",
+        "hash": "5ed222cc8335a5a61c8a8cc8fd6031a067faa74849488c7fbef46a0cd44457bf"
+      },
+      {
+        "step": 13,
+        "action": "recall",
+        "edge": 51,
+        "from": 16,
+        "to": 8,
+        "audit": true,
+        "previous_hash": "5ed222cc8335a5a61c8a8cc8fd6031a067faa74849488c7fbef46a0cd44457bf",
+        "hash": "3f90f21d1454b52037092a8d6f4231c0245a17908af5dd042db79e1cb6aef65a"
+      },
+      {
+        "step": 14,
+        "action": "recall",
+        "edge": 26,
+        "from": 8,
+        "to": 14,
+        "audit": true,
+        "previous_hash": "3f90f21d1454b52037092a8d6f4231c0245a17908af5dd042db79e1cb6aef65a",
+        "hash": "90250a0c79b8bdb361d0c9f07cb07ae04faecd209574e008e9d01be6fa1edeb2"
+      },
+      {
+        "step": 15,
+        "action": "recall",
+        "edge": 44,
+        "from": 14,
+        "to": 9,
+        "audit": true,
+        "previous_hash": "90250a0c79b8bdb361d0c9f07cb07ae04faecd209574e008e9d01be6fa1edeb2",
+        "hash": "0f7205b94aac75c6faf59ecfdc4ee168f9fc733516eeb00ef0dcedc6502f0b72"
+      },
+      {
+        "step": 16,
+        "action": "recall",
+        "edge": 29,
+        "from": 9,
+        "to": 25,
+        "audit": true,
+        "previous_hash": "0f7205b94aac75c6faf59ecfdc4ee168f9fc733516eeb00ef0dcedc6502f0b72",
+        "hash": "702d57eddb5061bae1d75f658e4f515cacb9dac35da76640a7ce164ccb6d4639"
+      },
+      {
+        "step": 17,
+        "action": "recall",
+        "edge": 77,
+        "from": 25,
+        "to": 10,
+        "audit": true,
+        "previous_hash": "702d57eddb5061bae1d75f658e4f515cacb9dac35da76640a7ce164ccb6d4639",
+        "hash": "066e740d7e6375e180276acee58e1ee72a45141aaac6dcf82327b826a3415e7d"
+      },
+      {
+        "step": 18,
+        "action": "withhold_edge",
+        "edge": 31,
+        "from": 10,
+        "to": 16,
+        "audit": false,
+        "previous_hash": "066e740d7e6375e180276acee58e1ee72a45141aaac6dcf82327b826a3415e7d",
+        "hash": "410989aa21fa5a2e31d394b7437cf5827e525fd9cae8109be8b1ab4e2d96e6ab"
+      },
+      {
+        "step": 19,
+        "action": "skip_visited",
+        "edge": 32,
+        "from": 10,
+        "to": 17,
+        "previous_hash": "410989aa21fa5a2e31d394b7437cf5827e525fd9cae8109be8b1ab4e2d96e6ab",
+        "hash": "954bdd733fc75d09916607c5fd14d2e5796b45049843533d549e6926ebf97c3b"
+      },
+      {
+        "step": 20,
+        "action": "withhold_edge",
+        "edge": 94,
+        "from": 10,
+        "to": 4,
+        "audit": false,
+        "previous_hash": "954bdd733fc75d09916607c5fd14d2e5796b45049843533d549e6926ebf97c3b",
+        "hash": "d703e882b6161bb7c2ff4ee44ae2a8dcbe8cd3c4c6459b8d5f368d8380205e94"
+      },
+      {
+        "step": 21,
+        "action": "recall",
+        "edge": 33,
+        "from": 10,
+        "to": 26,
+        "audit": true,
+        "previous_hash": "d703e882b6161bb7c2ff4ee44ae2a8dcbe8cd3c4c6459b8d5f368d8380205e94",
+        "hash": "c2071dfae138cd271023b8c52aece0aecbd5f9ff4fe5cfbe8e71471d79843803"
+      },
+      {
+        "step": 22,
+        "action": "recall",
+        "edge": 81,
+        "from": 26,
+        "to": 13,
+        "audit": true,
+        "previous_hash": "c2071dfae138cd271023b8c52aece0aecbd5f9ff4fe5cfbe8e71471d79843803",
+        "hash": "12e96b7a5b3d92a48f0c2be592efa16d042b9a45582204bd8b4a630eb187817f"
+      },
+      {
+        "step": 23,
+        "action": "skip_visited",
+        "edge": 42,
+        "from": 13,
+        "to": 3,
+        "previous_hash": "12e96b7a5b3d92a48f0c2be592efa16d042b9a45582204bd8b4a630eb187817f",
+        "hash": "b445380c59191943c23703b5a6985b1ba9d8da832cad921483dd3546a6d599a0"
+      },
+      {
+        "step": 24,
+        "action": "recall",
+        "edge": 41,
+        "from": 13,
+        "to": 28,
+        "audit": true,
+        "previous_hash": "b445380c59191943c23703b5a6985b1ba9d8da832cad921483dd3546a6d599a0",
+        "hash": "66bb1ec4172f19190cafb77b532297d315ccecbc7d4c622ff597b8433aeba232"
+      },
+      {
+        "step": 25,
+        "action": "recall",
+        "edge": 87,
+        "from": 28,
+        "to": 15,
+        "audit": true,
+        "previous_hash": "66bb1ec4172f19190cafb77b532297d315ccecbc7d4c622ff597b8433aeba232",
+        "hash": "dbc4fbc28e88f6178e69a3f3265d1b2f2ed223780e74f6b2e80fa7302899ff4a"
+      },
+      {
+        "step": 26,
+        "action": "recall",
+        "edge": 47,
+        "from": 15,
+        "to": 19,
+        "audit": true,
+        "previous_hash": "dbc4fbc28e88f6178e69a3f3265d1b2f2ed223780e74f6b2e80fa7302899ff4a",
+        "hash": "1591280e436a448b320e962866fc400039fd7055587823e1b6c9bc1223bf35bc"
+      },
+      {
+        "step": 27,
+        "action": "withhold_edge",
+        "edge": 59,
+        "from": 19,
+        "to": 22,
+        "audit": false,
+        "previous_hash": "1591280e436a448b320e962866fc400039fd7055587823e1b6c9bc1223bf35bc",
+        "hash": "2dcc461529d42aa9d0b0da9edcdeefbf6b68e447be06dd272451b97ff6bbb23f"
+      },
+      {
+        "step": 28,
+        "action": "skip_visited",
+        "edge": 60,
+        "from": 19,
+        "to": 25,
+        "previous_hash": "2dcc461529d42aa9d0b0da9edcdeefbf6b68e447be06dd272451b97ff6bbb23f",
+        "hash": "f5372e3381ec5dd76f1165387839126845fdcb2c7f7b74c13acf9d1e8989cc51"
+      },
+      {
+        "step": 29,
+        "action": "skip_visited",
+        "edge": 58,
+        "from": 19,
+        "to": 29,
+        "previous_hash": "f5372e3381ec5dd76f1165387839126845fdcb2c7f7b74c13acf9d1e8989cc51",
+        "hash": "e8833d87d704d2a0b16c42afde69c67ef8ee77651f970b4f4d4ae71b98af27d6"
+      },
+      {
+        "step": 30,
+        "action": "backtrack",
+        "to": 15,
+        "previous_hash": "e8833d87d704d2a0b16c42afde69c67ef8ee77651f970b4f4d4ae71b98af27d6",
+        "hash": "42de95919939086506a168cb827175cf90ada93bd2b011aa67f5a82ac8e81659"
+      },
+      {
+        "step": 31,
+        "action": "recall",
+        "edge": 46,
+        "from": 15,
+        "to": 1,
+        "audit": true,
+        "previous_hash": "42de95919939086506a168cb827175cf90ada93bd2b011aa67f5a82ac8e81659",
+        "hash": "61c2ed645b86b2ac5e70e0b88b024039f980a44fbb5f66fc7c814413903fe0d9"
+      }
+    ],
+    "path": [
+      6,
+      57,
+      88,
+      24,
+      67,
+      54,
+      13,
+      37,
+      51,
+      26,
+      44,
+      29,
+      77,
+      33,
+      81,
+      41,
+      87,
+      46
+    ],
+    "edge_table": [
+      [
+        0,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        4,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        24,
+        false,
+        true,
+        false
+      ],
+      [
+        0,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        1,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        5,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        7,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        17,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        14,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        20,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        10,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        11,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        12,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        19,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        16,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        2,
+        false,
+        true,
+        false
+      ],
+      [
+        17,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        19,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        23,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        14,
+        false,
+        true,
+        false
+      ],
+      [
+        23,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        5,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        10,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        10,
+        false,
+        true,
+        false
+      ],
+      [
+        26,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        20,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        5,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        4,
+        false,
+        true,
+        false
+      ]
+    ],
+    "last_hash": "61c2ed645b86b2ac5e70e0b88b024039f980a44fbb5f66fc7c814413903fe0d9"
+  },
+  "verified_anchor": {
+    "answer": 1,
+    "supported": 1,
+    "unsupported": 0,
+    "steps": 3,
+    "unique_edges": 3,
+    "revisited_nodes": 0,
+    "repeated_provenance": 0,
+    "audits": 3,
+    "backtracks": 0,
+    "inquiry": "Is entity 4 reachable from entity 0 via current valid directed relationships?",
+    "events": [
+      {
+        "step": 0,
+        "action": "withhold_edge",
+        "edge": 91,
+        "from": 0,
+        "to": 4,
+        "audit": false,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "0450b8540b0c4b164d3275f7abd03daf3ebe8e6829753cdc50f4bd23a18cbc8a"
+      },
+      {
+        "step": 1,
+        "action": "recall",
+        "edge": 4,
+        "from": 0,
+        "to": 3,
+        "audit": true,
+        "previous_hash": "0450b8540b0c4b164d3275f7abd03daf3ebe8e6829753cdc50f4bd23a18cbc8a",
+        "hash": "62ddfe4aa0a8730fd7e6202757d0aed1cf4d78ed795459334df8d6990383f1bb"
+      },
+      {
+        "step": 2,
+        "action": "recall",
+        "edge": 3,
+        "from": 3,
+        "to": 4,
+        "audit": true,
+        "previous_hash": "62ddfe4aa0a8730fd7e6202757d0aed1cf4d78ed795459334df8d6990383f1bb",
+        "hash": "eab8b643ee0858de19642e117c60b7d818e745a16aae472f7b8685f7cfac7458"
+      }
+    ],
+    "path": [
+      4,
+      3
+    ],
+    "edge_table": [
+      [
+        0,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        4,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        24,
+        false,
+        true,
+        false
+      ],
+      [
+        0,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        1,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        1,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        2,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        3,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        5,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        5,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        6,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        7,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        7,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        17,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        14,
+        true,
+        true,
+        true
+      ],
+      [
+        8,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        21,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        9,
+        20,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        16,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        10,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        11,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        11,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        16,
+        true,
+        true,
+        true
+      ],
+      [
+        12,
+        29,
+        false,
+        true,
+        false
+      ],
+      [
+        12,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        28,
+        true,
+        true,
+        true
+      ],
+      [
+        13,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        14,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        19,
+        true,
+        true,
+        true
+      ],
+      [
+        15,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        7,
+        false,
+        true,
+        false
+      ],
+      [
+        16,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        16,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        2,
+        false,
+        true,
+        false
+      ],
+      [
+        17,
+        18,
+        true,
+        true,
+        true
+      ],
+      [
+        17,
+        3,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        18,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        19,
+        22,
+        false,
+        true,
+        false
+      ],
+      [
+        19,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        23,
+        true,
+        true,
+        true
+      ],
+      [
+        20,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        25,
+        true,
+        true,
+        true
+      ],
+      [
+        21,
+        1,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        17,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        27,
+        true,
+        true,
+        true
+      ],
+      [
+        22,
+        14,
+        false,
+        true,
+        false
+      ],
+      [
+        23,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        29,
+        true,
+        true,
+        true
+      ],
+      [
+        23,
+        5,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        9,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        6,
+        true,
+        true,
+        true
+      ],
+      [
+        24,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        24,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        10,
+        true,
+        true,
+        true
+      ],
+      [
+        25,
+        8,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        26,
+        10,
+        false,
+        true,
+        false
+      ],
+      [
+        26,
+        13,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        20,
+        true,
+        true,
+        true
+      ],
+      [
+        27,
+        5,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        22,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        12,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        26,
+        true,
+        true,
+        true
+      ],
+      [
+        28,
+        15,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        7,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        29,
+        11,
+        true,
+        true,
+        true
+      ],
+      [
+        0,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        27,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        8,
+        4,
+        false,
+        true,
+        false
+      ],
+      [
+        10,
+        4,
+        false,
+        true,
+        false
+      ]
+    ],
+    "last_hash": "eab8b643ee0858de19642e117c60b7d818e745a16aae472f7b8685f7cfac7458"
+  }
+}

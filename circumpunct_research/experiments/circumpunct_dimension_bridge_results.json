@@ -1,0 +1,115 @@
+{
+  "scope": "conditional continuum dimension test and graph harmonic linear algebra; not emergent spatial geometry or quantum measurement",
+  "dimensions": [
+    {
+      "d": 1,
+      "exterior_integral": 999.0,
+      "exact": 999.0,
+      "finite_infinite_radius": false,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": null,
+      "hartree_dilation_curvature_coefficient": null
+    },
+    {
+      "d": 2,
+      "exterior_integral": 6.907755278982137,
+      "exact": 6.907755278982137,
+      "finite_infinite_radius": false,
+      "strict_radial_stability": true,
+      "both": false,
+      "radial_curvature_coefficient": 2,
+      "hartree_dilation_curvature_coefficient": null
+    },
+    {
+      "d": 3,
+      "exterior_integral": 0.9989999999999999,
+      "exact": 0.999,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": true,
+      "both": true,
+      "radial_curvature_coefficient": 1,
+      "hartree_dilation_curvature_coefficient": 1
+    },
+    {
+      "d": 4,
+      "exterior_integral": 0.4999995,
+      "exact": 0.4999995,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": 0,
+      "hartree_dilation_curvature_coefficient": 0
+    },
+    {
+      "d": 5,
+      "exterior_integral": 0.33333333299999984,
+      "exact": 0.333333333,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": -1,
+      "hartree_dilation_curvature_coefficient": -3
+    },
+    {
+      "d": 6,
+      "exterior_integral": 0.24999999999975003,
+      "exact": 0.24999999999975,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": -2,
+      "hartree_dilation_curvature_coefficient": -8
+    },
+    {
+      "d": 7,
+      "exterior_integral": 0.19999999999999984,
+      "exact": 0.1999999999999998,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": -3,
+      "hartree_dilation_curvature_coefficient": -15
+    },
+    {
+      "d": 8,
+      "exterior_integral": 0.16666666666666663,
+      "exact": 0.16666666666666666,
+      "finite_infinite_radius": true,
+      "strict_radial_stability": false,
+      "both": false,
+      "radial_curvature_coefficient": -4,
+      "hartree_dilation_curvature_coefficient": -24
+    }
+  ],
+  "graph": {
+    "nodes": 48,
+    "edges": 146,
+    "checks": [
+      {
+        "carrier": 1.0,
+        "max_lambda": 13.777196394332984,
+        "max_x": 13.777196394332984,
+        "max_relative_dispersion_error_vs_nr": 0.5871276229355503,
+        "oscillator_to_unitary_relative_error": 1.531596591332495e-16,
+        "norm_relative_drift": 0.0
+      },
+      {
+        "carrier": 10.0,
+        "max_lambda": 13.777196394332984,
+        "max_x": 0.13777196394332983,
+        "max_relative_dispersion_error_vs_nr": 0.03225678838825422,
+        "oscillator_to_unitary_relative_error": 1.4872260811985005e-16,
+        "norm_relative_drift": 0.0
+      },
+      {
+        "carrier": 100.0,
+        "max_lambda": 13.777196394332984,
+        "max_x": 0.0013777196394332983,
+        "max_relative_dispersion_error_vs_nr": 0.00034419285003774207,
+        "oscillator_to_unitary_relative_error": 1.8023702405439094e-16,
+        "norm_relative_drift": 1.41333825875422e-16
+      }
+    ]
+  }
+}

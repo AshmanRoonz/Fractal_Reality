@@ -1,0 +1,140 @@
+{
+  "localization": {
+    "frozen": {
+      "accuracy": 0.8147187499999999,
+      "affected_worlds": 147,
+      "target_accuracy": 0.5092150170648464,
+      "early_target_accuracy": 0.5080500894454383,
+      "localization": 0.1175,
+      "probes": 0.0,
+      "hit_rate": 0.0
+    },
+    "root_only": {
+      "accuracy": 0.8520625,
+      "affected_worlds": 147,
+      "target_accuracy": 0.5883959044368601,
+      "early_target_accuracy": 0.5205724508050089,
+      "localization": 0.57478125,
+      "probes": 0.0,
+      "hit_rate": 0.0
+    },
+    "uniform": {
+      "accuracy": 0.8788125,
+      "affected_worlds": 147,
+      "target_accuracy": 0.6668941979522184,
+      "early_target_accuracy": 0.5384615384615384,
+      "localization": 0.7015625,
+      "probes": 19.9625,
+      "hit_rate": 0.12761427676894177
+    },
+    "entropy": {
+      "accuracy": 0.92546875,
+      "affected_worlds": 147,
+      "target_accuracy": 0.8197952218430035,
+      "early_target_accuracy": 0.6225402504472272,
+      "localization": 0.7961875,
+      "probes": 19.9625,
+      "hit_rate": 0.6961803381340013
+    },
+    "oracle": {
+      "accuracy": 0.9517500000000001,
+      "affected_worlds": 147,
+      "target_accuracy": 0.875085324232082,
+      "early_target_accuracy": 0.6976744186046512,
+      "localization": 0.8953125,
+      "probes": 19.9625,
+      "hit_rate": 1.0
+    }
+  },
+  "discovery": {
+    "novel_worlds": 266,
+    "control_worlds": 134,
+    "birth_rate": 0.9661654135338346,
+    "exact_discovery": 0.9661654135338346,
+    "false_birth": 0.0,
+    "unaffected_attachment": 0.0,
+    "transfer": {
+      "2": {
+        "existing_only": {
+          "novel_accuracy": 0.5048612911589319,
+          "control_accuracy": 1.0,
+          "mean_accuracy": 0.7524306455794658,
+          "candidate_count": 1.0
+        },
+        "independent_search": {
+          "novel_accuracy": 0.6349818511796734,
+          "control_accuracy": 0.9399792584910551,
+          "mean_accuracy": 0.7874805548353643,
+          "candidate_count": 19.0
+        },
+        "shared_discovery": {
+          "novel_accuracy": 0.8255120560020742,
+          "control_accuracy": 0.9866476536168008,
+          "mean_accuracy": 0.9060798548094374,
+          "candidate_count": 1.9661654135338347
+        }
+      },
+      "4": {
+        "existing_only": {
+          "novel_accuracy": 0.5048612911589319,
+          "control_accuracy": 1.0,
+          "mean_accuracy": 0.7524306455794658,
+          "candidate_count": 1.0
+        },
+        "independent_search": {
+          "novel_accuracy": 0.7269898885143894,
+          "control_accuracy": 0.9205016852476018,
+          "mean_accuracy": 0.8237457868809955,
+          "candidate_count": 19.0
+        },
+        "shared_discovery": {
+          "novel_accuracy": 0.9009268861809696,
+          "control_accuracy": 0.9935182784547576,
+          "mean_accuracy": 0.9472225823178637,
+          "candidate_count": 1.9661654135338347
+        }
+      },
+      "8": {
+        "existing_only": {
+          "novel_accuracy": 0.5048612911589319,
+          "control_accuracy": 1.0,
+          "mean_accuracy": 0.7524306455794658,
+          "candidate_count": 1.0
+        },
+        "independent_search": {
+          "novel_accuracy": 0.8717915478351049,
+          "control_accuracy": 0.9636051335234639,
+          "mean_accuracy": 0.9176983406792844,
+          "candidate_count": 19.0
+        },
+        "shared_discovery": {
+          "novel_accuracy": 0.9686932849364791,
+          "control_accuracy": 0.9979582577132486,
+          "mean_accuracy": 0.9833257713248639,
+          "candidate_count": 1.9661654135338347
+        }
+      },
+      "16": {
+        "existing_only": {
+          "novel_accuracy": 0.5048612911589319,
+          "control_accuracy": 1.0,
+          "mean_accuracy": 0.7524306455794658,
+          "candidate_count": 1.0
+        },
+        "independent_search": {
+          "novel_accuracy": 0.966521908218823,
+          "control_accuracy": 0.9872310085558723,
+          "mean_accuracy": 0.9768764583873477,
+          "candidate_count": 19.0
+        },
+        "shared_discovery": {
+          "novel_accuracy": 0.9875875032408608,
+          "control_accuracy": 0.9979582577132486,
+          "mean_accuracy": 0.9927728804770546,
+          "candidate_count": 1.9661654135338347
+        }
+      }
+    }
+  },
+  "worlds_per_experiment": 400
+}

@@ -1,0 +1,1537 @@
+environment,rep,phase,mode,accuracy,logloss,unauthorized_reads,n,selected,true_group,group_found,query_budget
+independent,0,0,full,0.8566666666666667,0.6512668005537722,0,300,"(1, 2, 3)",None,0,3
+independent,0,0,restricted possibility,0.84,0.6769912171197959,0,300,"(0, 1, 5)",None,0,3
+independent,0,0,sampled choice,0.73,0.6512668005537722,0,300,"(1, 2, 3)",None,0,3
+independent,0,0,random attention,0.8333333333333334,0.7042539079004982,0,300,"(1, 2, 3)",None,0,3
+independent,0,0,no boundary,1.0,0.04810101825674982,300,300,"(1, 3, 6)",None,0,3
+independent,0,0,independent mind,0.8466666666666667,0.667033925768402,0,300,"(1, 2, 3)",None,0,3
+independent,0,0,frozen integration,0.8566666666666667,0.6512668005537722,0,300,"(1, 2, 3)",None,0,3
+independent,0,0,monolithic,0.8566666666666667,0.6512668005537722,0,300,"(1, 2, 3)",None,0,3
+independent,0,1,full,0.7033333333333334,0.9525943558975128,0,300,"(0, 1, 2)",None,0,3
+independent,0,1,restricted possibility,0.7633333333333333,0.8767775303254799,0,300,"(2, 4, 5)",None,0,3
+independent,0,1,sampled choice,0.6533333333333333,0.9525943558975128,0,300,"(0, 1, 2)",None,0,3
+independent,0,1,random attention,0.7333333333333333,0.991499835495073,0,300,"(0, 1, 2)",None,0,3
+independent,0,1,no boundary,1.0,0.0772643054167907,300,300,"(0, 2, 6)",None,0,3
+independent,0,1,independent mind,0.7333333333333333,0.9161138280161117,0,300,"(0, 1, 2)",None,0,3
+independent,0,1,frozen integration,0.7566666666666667,0.9325862721725097,0,300,"(1, 2, 3)",None,0,3
+independent,0,1,monolithic,0.7033333333333334,0.9525943558975128,0,300,"(0, 1, 2)",None,0,3
+independent,1,0,full,0.7633333333333333,0.8253335128583035,0,300,"(0, 2, 4)",None,0,3
+independent,1,0,restricted possibility,0.74,0.9039312076014299,0,300,"(1, 3, 5)",None,0,3
+independent,1,0,sampled choice,0.6466666666666666,0.8253335128583035,0,300,"(0, 2, 4)",None,0,3
+independent,1,0,random attention,0.7766666666666666,0.86269950120835,0,300,"(0, 2, 4)",None,0,3
+independent,1,0,no boundary,1.0,0.05720987094621521,300,300,"(0, 4, 6)",None,0,3
+independent,1,0,independent mind,0.7666666666666667,0.7922382844864599,0,300,"(0, 2, 4)",None,0,3
+independent,1,0,frozen integration,0.7633333333333333,0.8253335128583035,0,300,"(0, 2, 4)",None,0,3
+independent,1,0,monolithic,0.7633333333333333,0.8253335128583035,0,300,"(0, 2, 4)",None,0,3
+independent,1,1,full,0.7733333333333333,0.8935014104707367,0,300,"(0, 2, 5)",None,0,3
+independent,1,1,restricted possibility,0.77,0.9093343805463046,0,300,"(0, 3, 4)",None,0,3
+independent,1,1,sampled choice,0.6733333333333333,0.8935014104707367,0,300,"(0, 2, 5)",None,0,3
+independent,1,1,random attention,0.7533333333333333,0.9002785344806057,0,300,"(0, 2, 5)",None,0,3
+independent,1,1,no boundary,1.0,0.05916240709400875,300,300,"(1, 2, 6)",None,0,3
+independent,1,1,independent mind,0.7833333333333333,0.8388512516356478,0,300,"(0, 1, 2)",None,0,3
+independent,1,1,frozen integration,0.75,0.9094613146802157,0,300,"(0, 2, 4)",None,0,3
+independent,1,1,monolithic,0.7733333333333333,0.8935014104707367,0,300,"(0, 2, 5)",None,0,3
+independent,2,0,full,0.7566666666666667,0.9170490756881318,0,300,"(0, 1, 5)",None,0,3
+independent,2,0,restricted possibility,0.79,0.7992766285441468,0,300,"(3, 4, 5)",None,0,3
+independent,2,0,sampled choice,0.6433333333333333,0.9170490756881318,0,300,"(0, 1, 5)",None,0,3
+independent,2,0,random attention,0.8166666666666667,0.7932118402865427,0,300,"(0, 1, 5)",None,0,3
+independent,2,0,no boundary,1.0,0.06475140003027535,300,300,"(0, 5, 6)",None,0,3
+independent,2,0,independent mind,0.7666666666666667,0.7863812012326302,0,300,"(0, 2, 5)",None,0,3
+independent,2,0,frozen integration,0.7566666666666667,0.9170490756881318,0,300,"(0, 1, 5)",None,0,3
+independent,2,0,monolithic,0.7566666666666667,0.9170490756881318,0,300,"(0, 1, 5)",None,0,3
+independent,2,1,full,0.8,0.8022967865476234,0,300,"(0, 1, 4)",None,0,3
+independent,2,1,restricted possibility,0.82,0.7123129529022872,0,300,"(0, 2, 4)",None,0,3
+independent,2,1,sampled choice,0.68,0.8022967865476234,0,300,"(0, 1, 4)",None,0,3
+independent,2,1,random attention,0.8333333333333334,0.7291063929120106,0,300,"(0, 1, 4)",None,0,3
+independent,2,1,no boundary,1.0,0.05849154362926416,300,300,"(1, 4, 6)",None,0,3
+independent,2,1,independent mind,0.7933333333333333,0.7349370043625093,0,300,"(0, 1, 4)",None,0,3
+independent,2,1,frozen integration,0.8033333333333333,0.7685573610416134,0,300,"(0, 1, 5)",None,0,3
+independent,2,1,monolithic,0.8,0.8022967865476234,0,300,"(0, 1, 4)",None,0,3
+independent,3,0,full,0.7533333333333333,0.9003960513229983,0,300,"(1, 2, 4)",None,0,3
+independent,3,0,restricted possibility,0.7933333333333333,0.8775757918963719,0,300,"(0, 1, 3)",None,0,3
+independent,3,0,sampled choice,0.6666666666666666,0.9003960513229983,0,300,"(1, 2, 4)",None,0,3
+independent,3,0,random attention,0.77,0.8802519740765972,0,300,"(1, 2, 4)",None,0,3
+independent,3,0,no boundary,1.0,0.06574716255730131,300,300,"(1, 4, 6)",None,0,3
+independent,3,0,independent mind,0.7533333333333333,0.8804119844093218,0,300,"(1, 2, 4)",None,0,3
+independent,3,0,frozen integration,0.7533333333333333,0.9003960513229983,0,300,"(1, 2, 4)",None,0,3
+independent,3,0,monolithic,0.7533333333333333,0.9003960513229983,0,300,"(1, 2, 4)",None,0,3
+independent,3,1,full,0.7733333333333333,0.8564534300925588,0,300,"(0, 2, 4)",None,0,3
+independent,3,1,restricted possibility,0.8333333333333334,0.7305748166856956,0,300,"(0, 1, 3)",None,0,3
+independent,3,1,sampled choice,0.65,0.8564534300925588,0,300,"(0, 2, 4)",None,0,3
+independent,3,1,random attention,0.8166666666666667,0.7613644722343906,0,300,"(0, 2, 4)",None,0,3
+independent,3,1,no boundary,1.0,0.06127439469274679,300,300,"(2, 4, 6)",None,0,3
+independent,3,1,independent mind,0.7633333333333333,0.8276464041556755,0,300,"(0, 2, 4)",None,0,3
+independent,3,1,frozen integration,0.7633333333333333,0.8354540546615238,0,300,"(1, 2, 4)",None,0,3
+independent,3,1,monolithic,0.7733333333333333,0.8564534300925588,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,full,0.79,0.7961185663743544,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,restricted possibility,0.7866666666666666,0.8346242691714942,0,300,"(0, 1, 3)",None,0,3
+independent,4,0,sampled choice,0.69,0.7961185663743544,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,random attention,0.7466666666666667,0.902392366326704,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,no boundary,1.0,0.0666223933157995,300,300,"(0, 2, 6)",None,0,3
+independent,4,0,independent mind,0.7966666666666666,0.774632246270748,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,frozen integration,0.79,0.7961185663743544,0,300,"(0, 2, 4)",None,0,3
+independent,4,0,monolithic,0.79,0.7961185663743544,0,300,"(0, 2, 4)",None,0,3
+independent,4,1,full,0.7733333333333333,0.841769946131535,0,300,"(0, 1, 2)",None,0,3
+independent,4,1,restricted possibility,0.81,0.8011135480101071,0,300,"(1, 3, 5)",None,0,3
+independent,4,1,sampled choice,0.6433333333333333,0.841769946131535,0,300,"(0, 1, 2)",None,0,3
+independent,4,1,random attention,0.7933333333333333,0.8144419217065231,0,300,"(0, 1, 2)",None,0,3
+independent,4,1,no boundary,1.0,0.06287858029547218,300,300,"(1, 2, 6)",None,0,3
+independent,4,1,independent mind,0.79,0.8089610953680574,0,300,"(0, 1, 2)",None,0,3
+independent,4,1,frozen integration,0.7766666666666666,0.8806779032200129,0,300,"(0, 2, 4)",None,0,3
+independent,4,1,monolithic,0.7733333333333333,0.841769946131535,0,300,"(0, 1, 2)",None,0,3
+independent,5,0,full,0.75,0.9570397371044561,0,300,"(1, 3, 5)",None,0,3
+independent,5,0,restricted possibility,0.7733333333333333,0.8701769189164391,0,300,"(0, 1, 4)",None,0,3
+independent,5,0,sampled choice,0.6233333333333333,0.9570397371044561,0,300,"(1, 3, 5)",None,0,3
+independent,5,0,random attention,0.74,1.01085024881723,0,300,"(1, 3, 5)",None,0,3
+independent,5,0,no boundary,1.0,0.06809472213230963,300,300,"(1, 5, 6)",None,0,3
+independent,5,0,independent mind,0.7666666666666667,0.8700221644514615,0,300,"(1, 3, 5)",None,0,3
+independent,5,0,frozen integration,0.75,0.9570397371044561,0,300,"(1, 3, 5)",None,0,3
+independent,5,0,monolithic,0.75,0.9570397371044561,0,300,"(1, 3, 5)",None,0,3
+independent,5,1,full,0.7966666666666666,0.8169429755084576,0,300,"(0, 3, 5)",None,0,3
+independent,5,1,restricted possibility,0.82,0.6903521951453013,0,300,"(0, 1, 4)",None,0,3
+independent,5,1,sampled choice,0.7133333333333334,0.8169429755084576,0,300,"(0, 3, 5)",None,0,3
+independent,5,1,random attention,0.83,0.651303696115886,0,300,"(0, 3, 5)",None,0,3
+independent,5,1,no boundary,1.0,0.06521536033387883,300,300,"(0, 2, 6)",None,0,3
+independent,5,1,independent mind,0.79,0.8251105150894544,0,300,"(0, 2, 3)",None,0,3
+independent,5,1,frozen integration,0.7933333333333333,0.8441260456664499,0,300,"(1, 3, 5)",None,0,3
+independent,5,1,monolithic,0.7966666666666666,0.8169429755084576,0,300,"(0, 3, 5)",None,0,3
+independent,6,0,full,0.82,0.7633155659607775,0,300,"(0, 2, 5)",None,0,3
+independent,6,0,restricted possibility,0.7966666666666666,0.7653451385956884,0,300,"(2, 3, 4)",None,0,3
+independent,6,0,sampled choice,0.6766666666666666,0.7633155659607775,0,300,"(0, 2, 5)",None,0,3
+independent,6,0,random attention,0.7866666666666666,0.8372874870486616,0,300,"(0, 2, 5)",None,0,3
+independent,6,0,no boundary,1.0,0.051778258684441865,300,300,"(0, 5, 6)",None,0,3
+independent,6,0,independent mind,0.83,0.7179126247497886,0,300,"(0, 2, 5)",None,0,3
+independent,6,0,frozen integration,0.82,0.7633155659607775,0,300,"(0, 2, 5)",None,0,3
+independent,6,0,monolithic,0.82,0.7633155659607775,0,300,"(0, 2, 5)",None,0,3
+independent,6,1,full,0.7966666666666666,0.7543991725927242,0,300,"(1, 3, 5)",None,0,3
+independent,6,1,restricted possibility,0.7833333333333333,0.7999955572705063,0,300,"(2, 3, 5)",None,0,3
+independent,6,1,sampled choice,0.7033333333333334,0.7543991725927242,0,300,"(1, 3, 5)",None,0,3
+independent,6,1,random attention,0.78,0.8196725513158833,0,300,"(1, 3, 5)",None,0,3
+independent,6,1,no boundary,1.0,0.058543754434091565,300,300,"(1, 3, 6)",None,0,3
+independent,6,1,independent mind,0.8166666666666667,0.7347492103186504,0,300,"(1, 3, 4)",None,0,3
+independent,6,1,frozen integration,0.77,0.86762368506492,0,300,"(0, 2, 5)",None,0,3
+independent,6,1,monolithic,0.7966666666666666,0.7543991725927242,0,300,"(1, 3, 5)",None,0,3
+independent,7,0,full,0.82,0.7141858467134228,0,300,"(0, 2, 4)",None,0,3
+independent,7,0,restricted possibility,0.8133333333333334,0.7466127915562617,0,300,"(2, 4, 5)",None,0,3
+independent,7,0,sampled choice,0.7,0.7141858467134228,0,300,"(0, 2, 4)",None,0,3
+independent,7,0,random attention,0.8233333333333334,0.6778432928954734,0,300,"(0, 2, 4)",None,0,3
+independent,7,0,no boundary,1.0,0.06450417389989099,300,300,"(1, 2, 6)",None,0,3
+independent,7,0,independent mind,0.81,0.6895788067876466,0,300,"(0, 2, 4)",None,0,3
+independent,7,0,frozen integration,0.82,0.7141858467134228,0,300,"(0, 2, 4)",None,0,3
+independent,7,0,monolithic,0.82,0.7141858467134228,0,300,"(0, 2, 4)",None,0,3
+independent,7,1,full,0.78,0.8844681790155435,0,300,"(3, 4, 5)",None,0,3
+independent,7,1,restricted possibility,0.7633333333333333,0.8892753498355842,0,300,"(1, 2, 3)",None,0,3
+independent,7,1,sampled choice,0.7,0.8844681790155435,0,300,"(3, 4, 5)",None,0,3
+independent,7,1,random attention,0.8033333333333333,0.7734985464376833,0,300,"(3, 4, 5)",None,0,3
+independent,7,1,no boundary,1.0,0.06117497687252516,300,300,"(0, 1, 6)",None,0,3
+independent,7,1,independent mind,0.79,0.8001363671955032,0,300,"(0, 3, 4)",None,0,3
+independent,7,1,frozen integration,0.8,0.817260705229636,0,300,"(0, 2, 4)",None,0,3
+independent,7,1,monolithic,0.78,0.8844681790155435,0,300,"(3, 4, 5)",None,0,3
+independent,8,0,full,0.7866666666666666,0.8612883545229889,0,300,"(2, 3, 5)",None,0,3
+independent,8,0,restricted possibility,0.7866666666666666,0.8505288803992045,0,300,"(0, 2, 3)",None,0,3
+independent,8,0,sampled choice,0.6566666666666666,0.8612883545229889,0,300,"(2, 3, 5)",None,0,3
+independent,8,0,random attention,0.8266666666666667,0.7426344002482173,0,300,"(2, 3, 5)",None,0,3
+independent,8,0,no boundary,1.0,0.059680672982422606,300,300,"(1, 5, 6)",None,0,3
+independent,8,0,independent mind,0.79,0.8068657938166044,0,300,"(2, 3, 5)",None,0,3
+independent,8,0,frozen integration,0.7866666666666666,0.8612883545229889,0,300,"(2, 3, 5)",None,0,3
+independent,8,0,monolithic,0.7866666666666666,0.8612883545229889,0,300,"(2, 3, 5)",None,0,3
+independent,8,1,full,0.8133333333333334,0.6915364511673248,0,300,"(0, 2, 4)",None,0,3
+independent,8,1,restricted possibility,0.8066666666666666,0.8139344938698292,0,300,"(0, 4, 5)",None,0,3
+independent,8,1,sampled choice,0.7266666666666667,0.6915364511673248,0,300,"(0, 2, 4)",None,0,3
+independent,8,1,random attention,0.8233333333333334,0.7489055265033135,0,300,"(0, 2, 4)",None,0,3
+independent,8,1,no boundary,1.0,0.05523752433631152,300,300,"(0, 2, 6)",None,0,3
+independent,8,1,independent mind,0.8366666666666667,0.6923298117502039,0,300,"(0, 2, 4)",None,0,3
+independent,8,1,frozen integration,0.8033333333333333,0.7315453638574171,0,300,"(2, 3, 5)",None,0,3
+independent,8,1,monolithic,0.8133333333333334,0.6915364511673248,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,full,0.8166666666666667,0.763953204902688,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,restricted possibility,0.8,0.7970858575018536,0,300,"(0, 1, 4)",None,0,3
+independent,9,0,sampled choice,0.6833333333333333,0.763953204902688,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,random attention,0.77,0.861288700767365,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,no boundary,1.0,0.0667716452882563,300,300,"(1, 5, 6)",None,0,3
+independent,9,0,independent mind,0.8033333333333333,0.7422592800339373,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,frozen integration,0.8166666666666667,0.763953204902688,0,300,"(0, 2, 4)",None,0,3
+independent,9,0,monolithic,0.8166666666666667,0.763953204902688,0,300,"(0, 2, 4)",None,0,3
+independent,9,1,full,0.7833333333333333,0.7958357719842709,0,300,"(0, 1, 5)",None,0,3
+independent,9,1,restricted possibility,0.7666666666666667,0.8572351922598945,0,300,"(2, 4, 5)",None,0,3
+independent,9,1,sampled choice,0.71,0.7958357719842709,0,300,"(0, 1, 5)",None,0,3
+independent,9,1,random attention,0.7866666666666666,0.8017007798066569,0,300,"(0, 1, 5)",None,0,3
+independent,9,1,no boundary,1.0,0.06355769370169269,300,300,"(0, 5, 6)",None,0,3
+independent,9,1,independent mind,0.8133333333333334,0.8058399739300245,0,300,"(0, 4, 5)",None,0,3
+independent,9,1,frozen integration,0.7866666666666666,0.8098416710333646,0,300,"(0, 2, 4)",None,0,3
+independent,9,1,monolithic,0.7833333333333333,0.7958357719842709,0,300,"(0, 1, 5)",None,0,3
+independent,10,0,full,0.81,0.7589552942370928,0,300,"(1, 2, 3)",None,0,3
+independent,10,0,restricted possibility,0.78,0.811282626845595,0,300,"(3, 4, 5)",None,0,3
+independent,10,0,sampled choice,0.7133333333333334,0.7589552942370928,0,300,"(1, 2, 3)",None,0,3
+independent,10,0,random attention,0.7833333333333333,0.8373687611954079,0,300,"(1, 2, 3)",None,0,3
+independent,10,0,no boundary,1.0,0.06031901136996849,300,300,"(1, 2, 6)",None,0,3
+independent,10,0,independent mind,0.8133333333333334,0.7041955356099896,0,300,"(1, 2, 3)",None,0,3
+independent,10,0,frozen integration,0.81,0.7589552942370928,0,300,"(1, 2, 3)",None,0,3
+independent,10,0,monolithic,0.81,0.7589552942370928,0,300,"(1, 2, 3)",None,0,3
+independent,10,1,full,0.8133333333333334,0.7061905779919226,0,300,"(0, 1, 4)",None,0,3
+independent,10,1,restricted possibility,0.8,0.8314667601863833,0,300,"(1, 2, 3)",None,0,3
+independent,10,1,sampled choice,0.6966666666666667,0.7061905779919226,0,300,"(0, 1, 4)",None,0,3
+independent,10,1,random attention,0.79,0.8269726565404633,0,300,"(0, 1, 4)",None,0,3
+independent,10,1,no boundary,1.0,0.058486518780821596,300,300,"(0, 1, 6)",None,0,3
+independent,10,1,independent mind,0.8033333333333333,0.7041731566286769,0,300,"(0, 1, 4)",None,0,3
+independent,10,1,frozen integration,0.77,0.8440852687948547,0,300,"(1, 2, 3)",None,0,3
+independent,10,1,monolithic,0.8133333333333334,0.7061905779919226,0,300,"(0, 1, 4)",None,0,3
+independent,11,0,full,0.76,0.9042939622482727,0,300,"(1, 2, 3)",None,0,3
+independent,11,0,restricted possibility,0.8,0.8394704527274,0,300,"(2, 3, 4)",None,0,3
+independent,11,0,sampled choice,0.6233333333333333,0.9042939622482727,0,300,"(1, 2, 3)",None,0,3
+independent,11,0,random attention,0.8133333333333334,0.7791161863451487,0,300,"(1, 2, 3)",None,0,3
+independent,11,0,no boundary,1.0,0.0667200177649659,300,300,"(1, 3, 6)",None,0,3
+independent,11,0,independent mind,0.7633333333333333,0.8635216416621673,0,300,"(1, 2, 3)",None,0,3
+independent,11,0,frozen integration,0.76,0.9042939622482727,0,300,"(1, 2, 3)",None,0,3
+independent,11,0,monolithic,0.76,0.9042939622482727,0,300,"(1, 2, 3)",None,0,3
+independent,11,1,full,0.7933333333333333,0.839930692943803,0,300,"(1, 2, 3)",None,0,3
+independent,11,1,restricted possibility,0.8033333333333333,0.7501585810446568,0,300,"(0, 4, 5)",None,0,3
+independent,11,1,sampled choice,0.69,0.839930692943803,0,300,"(1, 2, 3)",None,0,3
+independent,11,1,random attention,0.7533333333333333,0.902448789204337,0,300,"(1, 2, 3)",None,0,3
+independent,11,1,no boundary,1.0,0.06959794111636261,300,300,"(1, 3, 6)",None,0,3
+independent,11,1,independent mind,0.7566666666666667,0.846634542763466,0,300,"(1, 3, 5)",None,0,3
+independent,11,1,frozen integration,0.7933333333333333,0.8797111359495485,0,300,"(1, 2, 3)",None,0,3
+independent,11,1,monolithic,0.7933333333333333,0.839930692943803,0,300,"(1, 2, 3)",None,0,3
+independent,12,0,full,0.7733333333333333,0.8288164741270712,0,300,"(2, 4, 5)",None,0,3
+independent,12,0,restricted possibility,0.77,0.8287043063704469,0,300,"(1, 2, 5)",None,0,3
+independent,12,0,sampled choice,0.6833333333333333,0.8288164741270712,0,300,"(2, 4, 5)",None,0,3
+independent,12,0,random attention,0.8,0.8102381789383475,0,300,"(2, 4, 5)",None,0,3
+independent,12,0,no boundary,1.0,0.06431167136306774,300,300,"(4, 5, 6)",None,0,3
+independent,12,0,independent mind,0.7866666666666666,0.7713120847359718,0,300,"(2, 4, 5)",None,0,3
+independent,12,0,frozen integration,0.7733333333333333,0.8288164741270712,0,300,"(2, 4, 5)",None,0,3
+independent,12,0,monolithic,0.7733333333333333,0.8288164741270712,0,300,"(2, 4, 5)",None,0,3
+independent,12,1,full,0.8133333333333334,0.7299254371939228,0,300,"(0, 1, 4)",None,0,3
+independent,12,1,restricted possibility,0.8133333333333334,0.7299254371939228,0,300,"(0, 1, 4)",None,0,3
+independent,12,1,sampled choice,0.7066666666666667,0.7299254371939228,0,300,"(0, 1, 4)",None,0,3
+independent,12,1,random attention,0.81,0.7444650720574402,0,300,"(0, 1, 4)",None,0,3
+independent,12,1,no boundary,1.0,0.05464889506350462,300,300,"(0, 2, 6)",None,0,3
+independent,12,1,independent mind,0.8066666666666666,0.7222943246446973,0,300,"(0, 1, 4)",None,0,3
+independent,12,1,frozen integration,0.7933333333333333,0.7521203626204804,0,300,"(2, 4, 5)",None,0,3
+independent,12,1,monolithic,0.8133333333333334,0.7299254371939228,0,300,"(0, 1, 4)",None,0,3
+independent,13,0,full,0.8166666666666667,0.6793189094565484,0,300,"(1, 4, 5)",None,0,3
+independent,13,0,restricted possibility,0.8433333333333334,0.6685491607600426,0,300,"(0, 1, 5)",None,0,3
+independent,13,0,sampled choice,0.72,0.6793189094565484,0,300,"(1, 4, 5)",None,0,3
+independent,13,0,random attention,0.8433333333333334,0.6436893168168252,0,300,"(1, 4, 5)",None,0,3
+independent,13,0,no boundary,1.0,0.05710087104278405,300,300,"(2, 4, 6)",None,0,3
+independent,13,0,independent mind,0.82,0.6578805984580889,0,300,"(1, 4, 5)",None,0,3
+independent,13,0,frozen integration,0.8166666666666667,0.6793189094565484,0,300,"(1, 4, 5)",None,0,3
+independent,13,0,monolithic,0.8166666666666667,0.6793189094565484,0,300,"(1, 4, 5)",None,0,3
+independent,13,1,full,0.75,0.8893432205812398,0,300,"(3, 4, 5)",None,0,3
+independent,13,1,restricted possibility,0.75,0.8538905683172474,0,300,"(1, 4, 5)",None,0,3
+independent,13,1,sampled choice,0.6666666666666666,0.8893432205812398,0,300,"(3, 4, 5)",None,0,3
+independent,13,1,random attention,0.79,0.7901894007828136,0,300,"(3, 4, 5)",None,0,3
+independent,13,1,no boundary,1.0,0.06484921157515366,300,300,"(0, 5, 6)",None,0,3
+independent,13,1,independent mind,0.8233333333333334,0.7590228462161918,0,300,"(0, 4, 5)",None,0,3
+independent,13,1,frozen integration,0.7466666666666667,0.8995595091179378,0,300,"(1, 4, 5)",None,0,3
+independent,13,1,monolithic,0.75,0.8893432205812398,0,300,"(3, 4, 5)",None,0,3
+independent,14,0,full,0.78,0.804565775046536,0,300,"(0, 4, 5)",None,0,3
+independent,14,0,restricted possibility,0.7866666666666666,0.9467992414786681,0,300,"(1, 2, 3)",None,0,3
+independent,14,0,sampled choice,0.6866666666666666,0.804565775046536,0,300,"(0, 4, 5)",None,0,3
+independent,14,0,random attention,0.8133333333333334,0.8458096413933289,0,300,"(0, 4, 5)",None,0,3
+independent,14,0,no boundary,1.0,0.0605149807290715,300,300,"(0, 5, 6)",None,0,3
+independent,14,0,independent mind,0.7866666666666666,0.7738618807836836,0,300,"(0, 4, 5)",None,0,3
+independent,14,0,frozen integration,0.78,0.804565775046536,0,300,"(0, 4, 5)",None,0,3
+independent,14,0,monolithic,0.78,0.804565775046536,0,300,"(0, 4, 5)",None,0,3
+independent,14,1,full,0.81,0.726902735813998,0,300,"(3, 4, 5)",None,0,3
+independent,14,1,restricted possibility,0.8233333333333334,0.7179037472891981,0,300,"(1, 4, 5)",None,0,3
+independent,14,1,sampled choice,0.73,0.726902735813998,0,300,"(3, 4, 5)",None,0,3
+independent,14,1,random attention,0.82,0.7128476717290761,0,300,"(3, 4, 5)",None,0,3
+independent,14,1,no boundary,1.0,0.058923880451809844,300,300,"(1, 3, 6)",None,0,3
+independent,14,1,independent mind,0.8133333333333334,0.7100838737694666,0,300,"(3, 4, 5)",None,0,3
+independent,14,1,frozen integration,0.8233333333333334,0.7239305457633016,0,300,"(0, 4, 5)",None,0,3
+independent,14,1,monolithic,0.81,0.726902735813998,0,300,"(3, 4, 5)",None,0,3
+independent,15,0,full,0.79,0.7821888987127572,0,300,"(2, 4, 5)",None,0,3
+independent,15,0,restricted possibility,0.7866666666666666,0.8307795206361738,0,300,"(0, 2, 3)",None,0,3
+independent,15,0,sampled choice,0.6766666666666666,0.7821888987127572,0,300,"(2, 4, 5)",None,0,3
+independent,15,0,random attention,0.7966666666666666,0.7667703335012027,0,300,"(2, 4, 5)",None,0,3
+independent,15,0,no boundary,1.0,0.06506408150162352,300,300,"(2, 5, 6)",None,0,3
+independent,15,0,independent mind,0.8066666666666666,0.7935734434344456,0,300,"(2, 3, 5)",None,0,3
+independent,15,0,frozen integration,0.79,0.7821888987127572,0,300,"(2, 4, 5)",None,0,3
+independent,15,0,monolithic,0.79,0.7821888987127572,0,300,"(2, 4, 5)",None,0,3
+independent,15,1,full,0.81,0.7575524186200041,0,300,"(1, 2, 5)",None,0,3
+independent,15,1,restricted possibility,0.8266666666666667,0.671591448032498,0,300,"(1, 2, 3)",None,0,3
+independent,15,1,sampled choice,0.6966666666666667,0.7575524186200041,0,300,"(1, 2, 5)",None,0,3
+independent,15,1,random attention,0.8066666666666666,0.8004009089687244,0,300,"(1, 2, 5)",None,0,3
+independent,15,1,no boundary,1.0,0.06040740061270547,300,300,"(4, 5, 6)",None,0,3
+independent,15,1,independent mind,0.7866666666666666,0.746630152036423,0,300,"(1, 2, 5)",None,0,3
+independent,15,1,frozen integration,0.7866666666666666,0.7843544397572246,0,300,"(2, 4, 5)",None,0,3
+independent,15,1,monolithic,0.81,0.7575524186200041,0,300,"(1, 2, 5)",None,0,3
+independent,16,0,full,0.8133333333333334,0.7626789886509836,0,300,"(0, 1, 3)",None,0,3
+independent,16,0,restricted possibility,0.84,0.7264680442589976,0,300,"(1, 2, 4)",None,0,3
+independent,16,0,sampled choice,0.7333333333333333,0.7626789886509836,0,300,"(0, 1, 3)",None,0,3
+independent,16,0,random attention,0.82,0.7601659375513404,0,300,"(0, 1, 3)",None,0,3
+independent,16,0,no boundary,1.0,0.06296994323977606,300,300,"(0, 3, 6)",None,0,3
+independent,16,0,independent mind,0.7933333333333333,0.7275666281926437,0,300,"(0, 1, 3)",None,0,3
+independent,16,0,frozen integration,0.8133333333333334,0.7626789886509836,0,300,"(0, 1, 3)",None,0,3
+independent,16,0,monolithic,0.8133333333333334,0.7626789886509836,0,300,"(0, 1, 3)",None,0,3
+independent,16,1,full,0.8066666666666666,0.7681698636061817,0,300,"(0, 1, 3)",None,0,3
+independent,16,1,restricted possibility,0.8133333333333334,0.7992275048979985,0,300,"(0, 1, 5)",None,0,3
+independent,16,1,sampled choice,0.6866666666666666,0.7681698636061817,0,300,"(0, 1, 3)",None,0,3
+independent,16,1,random attention,0.7966666666666666,0.831717104000823,0,300,"(0, 1, 3)",None,0,3
+independent,16,1,no boundary,1.0,0.0609332900641459,300,300,"(1, 3, 6)",None,0,3
+independent,16,1,independent mind,0.7766666666666666,0.818813430146502,0,300,"(1, 3, 5)",None,0,3
+independent,16,1,frozen integration,0.8033333333333333,0.7429890543390514,0,300,"(0, 1, 3)",None,0,3
+independent,16,1,monolithic,0.8066666666666666,0.7681698636061817,0,300,"(0, 1, 3)",None,0,3
+independent,17,0,full,0.8,0.8112952232285306,0,300,"(0, 3, 4)",None,0,3
+independent,17,0,restricted possibility,0.81,0.7486169570106338,0,300,"(1, 2, 5)",None,0,3
+independent,17,0,sampled choice,0.69,0.8112952232285306,0,300,"(0, 3, 4)",None,0,3
+independent,17,0,random attention,0.7933333333333333,0.8145364459722353,0,300,"(0, 3, 4)",None,0,3
+independent,17,0,no boundary,1.0,0.06410487209875326,300,300,"(0, 4, 6)",None,0,3
+independent,17,0,independent mind,0.79,0.8059358023030841,0,300,"(0, 4, 5)",None,0,3
+independent,17,0,frozen integration,0.8,0.8112952232285306,0,300,"(0, 3, 4)",None,0,3
+independent,17,0,monolithic,0.8,0.8112952232285306,0,300,"(0, 3, 4)",None,0,3
+independent,17,1,full,0.7466666666666667,0.9147791836545184,0,300,"(2, 3, 4)",None,0,3
+independent,17,1,restricted possibility,0.7733333333333333,0.868445288073435,0,300,"(0, 1, 3)",None,0,3
+independent,17,1,sampled choice,0.6366666666666667,0.9147791836545184,0,300,"(2, 3, 4)",None,0,3
+independent,17,1,random attention,0.7866666666666666,0.8435637191580327,0,300,"(2, 3, 4)",None,0,3
+independent,17,1,no boundary,1.0,0.05979079525868457,300,300,"(2, 5, 6)",None,0,3
+independent,17,1,independent mind,0.75,0.8962589120907726,0,300,"(1, 2, 4)",None,0,3
+independent,17,1,frozen integration,0.7533333333333333,0.9525805773327517,0,300,"(0, 3, 4)",None,0,3
+independent,17,1,monolithic,0.7466666666666667,0.9147791836545184,0,300,"(2, 3, 4)",None,0,3
+independent,18,0,full,0.81,0.8231288886425312,0,300,"(0, 1, 3)",None,0,3
+independent,18,0,restricted possibility,0.7866666666666666,0.8289010326838128,0,300,"(0, 3, 4)",None,0,3
+independent,18,0,sampled choice,0.6666666666666666,0.8231288886425312,0,300,"(0, 1, 3)",None,0,3
+independent,18,0,random attention,0.7633333333333333,0.8429792579710189,0,300,"(0, 1, 3)",None,0,3
+independent,18,0,no boundary,1.0,0.06242742485051068,300,300,"(1, 3, 6)",None,0,3
+independent,18,0,independent mind,0.78,0.7730739323820818,0,300,"(2, 3, 4)",None,0,3
+independent,18,0,frozen integration,0.81,0.8231288886425312,0,300,"(0, 1, 3)",None,0,3
+independent,18,0,monolithic,0.81,0.8231288886425312,0,300,"(0, 1, 3)",None,0,3
+independent,18,1,full,0.7533333333333333,0.9386611677024358,0,300,"(0, 1, 5)",None,0,3
+independent,18,1,restricted possibility,0.76,0.8886792080822041,0,300,"(1, 2, 3)",None,0,3
+independent,18,1,sampled choice,0.67,0.9386611677024358,0,300,"(0, 1, 5)",None,0,3
+independent,18,1,random attention,0.7966666666666666,0.8655022456150503,0,300,"(0, 1, 5)",None,0,3
+independent,18,1,no boundary,1.0,0.073346502235991,300,300,"(1, 4, 6)",None,0,3
+independent,18,1,independent mind,0.75,0.9081259469977493,0,300,"(1, 4, 5)",None,0,3
+independent,18,1,frozen integration,0.7833333333333333,0.8101267898859256,0,300,"(0, 1, 3)",None,0,3
+independent,18,1,monolithic,0.7533333333333333,0.9386611677024358,0,300,"(0, 1, 5)",None,0,3
+independent,19,0,full,0.79,0.8710495182741924,0,300,"(0, 1, 2)",None,0,3
+independent,19,0,restricted possibility,0.77,0.9778824090558751,0,300,"(0, 2, 5)",None,0,3
+independent,19,0,sampled choice,0.7033333333333334,0.8710495182741924,0,300,"(0, 1, 2)",None,0,3
+independent,19,0,random attention,0.7733333333333333,0.8822623563806617,0,300,"(0, 1, 2)",None,0,3
+independent,19,0,no boundary,1.0,0.06731075684528211,300,300,"(2, 4, 6)",None,0,3
+independent,19,0,independent mind,0.76,0.8403485192824661,0,300,"(0, 1, 2)",None,0,3
+independent,19,0,frozen integration,0.79,0.8710495182741924,0,300,"(0, 1, 2)",None,0,3
+independent,19,0,monolithic,0.79,0.8710495182741924,0,300,"(0, 1, 2)",None,0,3
+independent,19,1,full,0.8233333333333334,0.7300444151024731,0,300,"(1, 3, 4)",None,0,3
+independent,19,1,restricted possibility,0.7866666666666666,0.845393295710968,0,300,"(1, 2, 5)",None,0,3
+independent,19,1,sampled choice,0.72,0.7300444151024731,0,300,"(1, 3, 4)",None,0,3
+independent,19,1,random attention,0.7866666666666666,0.799005310410849,0,300,"(1, 3, 4)",None,0,3
+independent,19,1,no boundary,1.0,0.060425001911375134,300,300,"(1, 3, 6)",None,0,3
+independent,19,1,independent mind,0.8466666666666667,0.6538399457155981,0,300,"(3, 4, 5)",None,0,3
+independent,19,1,frozen integration,0.7833333333333333,0.8163351374424956,0,300,"(0, 1, 2)",None,0,3
+independent,19,1,monolithic,0.8233333333333334,0.7300444151024731,0,300,"(1, 3, 4)",None,0,3
+independent,20,0,full,0.7533333333333333,0.9090953824464794,0,300,"(0, 3, 5)",None,0,3
+independent,20,0,restricted possibility,0.77,0.8987831981966585,0,300,"(1, 2, 4)",None,0,3
+independent,20,0,sampled choice,0.67,0.9090953824464794,0,300,"(0, 3, 5)",None,0,3
+independent,20,0,random attention,0.7766666666666666,0.8848857881550928,0,300,"(0, 3, 5)",None,0,3
+independent,20,0,no boundary,1.0,0.06323734044636996,300,300,"(3, 5, 6)",None,0,3
+independent,20,0,independent mind,0.7633333333333333,0.8157728754387443,0,300,"(1, 3, 5)",None,0,3
+independent,20,0,frozen integration,0.7533333333333333,0.9090953824464794,0,300,"(0, 3, 5)",None,0,3
+independent,20,0,monolithic,0.7533333333333333,0.9090953824464794,0,300,"(0, 3, 5)",None,0,3
+independent,20,1,full,0.7966666666666666,0.7531694763565231,0,300,"(1, 2, 4)",None,0,3
+independent,20,1,restricted possibility,0.7666666666666667,0.8969332738266658,0,300,"(0, 2, 3)",None,0,3
+independent,20,1,sampled choice,0.6933333333333334,0.7531694763565231,0,300,"(1, 2, 4)",None,0,3
+independent,20,1,random attention,0.8233333333333334,0.7160391190698999,0,300,"(1, 2, 4)",None,0,3
+independent,20,1,no boundary,1.0,0.05915627629385401,300,300,"(2, 4, 6)",None,0,3
+independent,20,1,independent mind,0.77,0.725887641276559,0,300,"(1, 2, 4)",None,0,3
+independent,20,1,frozen integration,0.8233333333333334,0.7127816722747553,0,300,"(0, 3, 5)",None,0,3
+independent,20,1,monolithic,0.7966666666666666,0.7531694763565231,0,300,"(1, 2, 4)",None,0,3
+independent,21,0,full,0.7833333333333333,0.8219378752714795,0,300,"(3, 4, 5)",None,0,3
+independent,21,0,restricted possibility,0.7633333333333333,0.9240079292897697,0,300,"(0, 2, 5)",None,0,3
+independent,21,0,sampled choice,0.6933333333333334,0.8219378752714795,0,300,"(3, 4, 5)",None,0,3
+independent,21,0,random attention,0.8,0.7964402129375344,0,300,"(3, 4, 5)",None,0,3
+independent,21,0,no boundary,1.0,0.06078037840889557,300,300,"(2, 4, 6)",None,0,3
+independent,21,0,independent mind,0.7633333333333333,0.8581101772658807,0,300,"(0, 2, 5)",None,0,3
+independent,21,0,frozen integration,0.7833333333333333,0.8219378752714795,0,300,"(3, 4, 5)",None,0,3
+independent,21,0,monolithic,0.7833333333333333,0.8219378752714795,0,300,"(3, 4, 5)",None,0,3
+independent,21,1,full,0.7966666666666666,0.7990001585444501,0,300,"(0, 2, 3)",None,0,3
+independent,21,1,restricted possibility,0.7866666666666666,0.9172552275774837,0,300,"(2, 3, 4)",None,0,3
+independent,21,1,sampled choice,0.65,0.7990001585444501,0,300,"(0, 2, 3)",None,0,3
+independent,21,1,random attention,0.7966666666666666,0.850013826493238,0,300,"(0, 2, 3)",None,0,3
+independent,21,1,no boundary,1.0,0.05726585397535777,300,300,"(0, 3, 6)",None,0,3
+independent,21,1,independent mind,0.7966666666666666,0.8055066385532411,0,300,"(0, 2, 3)",None,0,3
+independent,21,1,frozen integration,0.7866666666666666,0.8107683629352631,0,300,"(3, 4, 5)",None,0,3
+independent,21,1,monolithic,0.7966666666666666,0.7990001585444501,0,300,"(0, 2, 3)",None,0,3
+independent,22,0,full,0.7866666666666666,0.7844641737153951,0,300,"(0, 1, 4)",None,0,3
+independent,22,0,restricted possibility,0.8066666666666666,0.6893395965625247,0,300,"(1, 2, 3)",None,0,3
+independent,22,0,sampled choice,0.6666666666666666,0.7844641737153951,0,300,"(0, 1, 4)",None,0,3
+independent,22,0,random attention,0.8,0.784437498849234,0,300,"(0, 1, 4)",None,0,3
+independent,22,0,no boundary,1.0,0.057718868594430206,300,300,"(1, 4, 6)",None,0,3
+independent,22,0,independent mind,0.7833333333333333,0.7758454266267059,0,300,"(0, 1, 4)",None,0,3
+independent,22,0,frozen integration,0.7866666666666666,0.7844641737153951,0,300,"(0, 1, 4)",None,0,3
+independent,22,0,monolithic,0.7866666666666666,0.7844641737153951,0,300,"(0, 1, 4)",None,0,3
+independent,22,1,full,0.8466666666666667,0.6542220919443194,0,300,"(0, 3, 5)",None,0,3
+independent,22,1,restricted possibility,0.7966666666666666,0.7658062530108778,0,300,"(2, 3, 4)",None,0,3
+independent,22,1,sampled choice,0.7333333333333333,0.6542220919443194,0,300,"(0, 3, 5)",None,0,3
+independent,22,1,random attention,0.8066666666666666,0.8037324952311319,0,300,"(0, 3, 5)",None,0,3
+independent,22,1,no boundary,1.0,0.06024679240891345,300,300,"(0, 3, 6)",None,0,3
+independent,22,1,independent mind,0.8233333333333334,0.7195378705307119,0,300,"(0, 2, 3)",None,0,3
+independent,22,1,frozen integration,0.79,0.8179796001705006,0,300,"(0, 1, 4)",None,0,3
+independent,22,1,monolithic,0.8466666666666667,0.6542220919443194,0,300,"(0, 3, 5)",None,0,3
+independent,23,0,full,0.8033333333333333,0.7338392065914701,0,300,"(0, 1, 2)",None,0,3
+independent,23,0,restricted possibility,0.8066666666666666,0.7487508448707965,0,300,"(0, 3, 5)",None,0,3
+independent,23,0,sampled choice,0.71,0.7338392065914701,0,300,"(0, 1, 2)",None,0,3
+independent,23,0,random attention,0.8433333333333334,0.6377121120210586,0,300,"(0, 1, 2)",None,0,3
+independent,23,0,no boundary,1.0,0.054498837298526726,300,300,"(1, 2, 6)",None,0,3
+independent,23,0,independent mind,0.8,0.731295368113389,0,300,"(0, 1, 2)",None,0,3
+independent,23,0,frozen integration,0.8033333333333333,0.7338392065914701,0,300,"(0, 1, 2)",None,0,3
+independent,23,0,monolithic,0.8033333333333333,0.7338392065914701,0,300,"(0, 1, 2)",None,0,3
+independent,23,1,full,0.78,0.858971963689631,0,300,"(1, 2, 5)",None,0,3
+independent,23,1,restricted possibility,0.7866666666666666,0.7746161443210134,0,300,"(1, 3, 4)",None,0,3
+independent,23,1,sampled choice,0.6766666666666666,0.858971963689631,0,300,"(1, 2, 5)",None,0,3
+independent,23,1,random attention,0.7966666666666666,0.8146192180209967,0,300,"(1, 2, 5)",None,0,3
+independent,23,1,no boundary,1.0,0.06489239054129663,300,300,"(1, 5, 6)",None,0,3
+independent,23,1,independent mind,0.8,0.8149491513258458,0,300,"(1, 2, 5)",None,0,3
+independent,23,1,frozen integration,0.8133333333333334,0.7123169444870597,0,300,"(0, 1, 2)",None,0,3
+independent,23,1,monolithic,0.78,0.858971963689631,0,300,"(1, 2, 5)",None,0,3
+independent,24,0,full,0.7666666666666667,0.7920736279981382,0,300,"(1, 2, 3)",None,0,3
+independent,24,0,restricted possibility,0.7633333333333333,0.8856974049627486,0,300,"(1, 3, 5)",None,0,3
+independent,24,0,sampled choice,0.6833333333333333,0.7920736279981382,0,300,"(1, 2, 3)",None,0,3
+independent,24,0,random attention,0.8233333333333334,0.7091462992338633,0,300,"(1, 2, 3)",None,0,3
+independent,24,0,no boundary,1.0,0.06216115306072611,300,300,"(2, 3, 6)",None,0,3
+independent,24,0,independent mind,0.77,0.7567667999496515,0,300,"(1, 2, 3)",None,0,3
+independent,24,0,frozen integration,0.7666666666666667,0.7920736279981382,0,300,"(1, 2, 3)",None,0,3
+independent,24,0,monolithic,0.7666666666666667,0.7920736279981382,0,300,"(1, 2, 3)",None,0,3
+independent,24,1,full,0.8366666666666667,0.6893884283707766,0,300,"(0, 3, 4)",None,0,3
+independent,24,1,restricted possibility,0.81,0.7377672320276022,0,300,"(0, 2, 4)",None,0,3
+independent,24,1,sampled choice,0.71,0.6893884283707766,0,300,"(0, 3, 4)",None,0,3
+independent,24,1,random attention,0.8133333333333334,0.6644161588022383,0,300,"(0, 3, 4)",None,0,3
+independent,24,1,no boundary,1.0,0.052805172869960434,300,300,"(1, 5, 6)",None,0,3
+independent,24,1,independent mind,0.8266666666666667,0.6741941004110947,0,300,"(0, 3, 5)",None,0,3
+independent,24,1,frozen integration,0.8233333333333334,0.7256616909407622,0,300,"(1, 2, 3)",None,0,3
+independent,24,1,monolithic,0.8366666666666667,0.6893884283707766,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,full,0.7866666666666666,0.831056998201863,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,restricted possibility,0.7866666666666666,0.8163156306518154,0,300,"(2, 4, 5)",None,0,3
+independent,25,0,sampled choice,0.7166666666666667,0.831056998201863,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,random attention,0.8,0.7669390941831186,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,no boundary,1.0,0.06409333472344775,300,300,"(0, 3, 6)",None,0,3
+independent,25,0,independent mind,0.7966666666666666,0.8008317857157032,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,frozen integration,0.7866666666666666,0.831056998201863,0,300,"(0, 3, 4)",None,0,3
+independent,25,0,monolithic,0.7866666666666666,0.831056998201863,0,300,"(0, 3, 4)",None,0,3
+independent,25,1,full,0.7666666666666667,0.7869211436480147,0,300,"(0, 1, 3)",None,0,3
+independent,25,1,restricted possibility,0.7833333333333333,0.8237998683347744,0,300,"(0, 1, 4)",None,0,3
+independent,25,1,sampled choice,0.6866666666666666,0.7869211436480147,0,300,"(0, 1, 3)",None,0,3
+independent,25,1,random attention,0.82,0.7108632587229682,0,300,"(0, 1, 3)",None,0,3
+independent,25,1,no boundary,1.0,0.05913059786690336,300,300,"(2, 3, 6)",None,0,3
+independent,25,1,independent mind,0.8133333333333334,0.7288152071788797,0,300,"(0, 2, 3)",None,0,3
+independent,25,1,frozen integration,0.8033333333333333,0.7103745419139098,0,300,"(0, 3, 4)",None,0,3
+independent,25,1,monolithic,0.7666666666666667,0.7869211436480147,0,300,"(0, 1, 3)",None,0,3
+independent,26,0,full,0.7566666666666667,0.9224999251706171,0,300,"(0, 1, 2)",None,0,3
+independent,26,0,restricted possibility,0.7433333333333333,0.9656263424285823,0,300,"(0, 2, 3)",None,0,3
+independent,26,0,sampled choice,0.64,0.9224999251706171,0,300,"(0, 1, 2)",None,0,3
+independent,26,0,random attention,0.7433333333333333,0.9903193674124066,0,300,"(0, 1, 2)",None,0,3
+independent,26,0,no boundary,1.0,0.06874862903661873,300,300,"(0, 2, 6)",None,0,3
+independent,26,0,independent mind,0.75,0.8932170520556874,0,300,"(0, 2, 4)",None,0,3
+independent,26,0,frozen integration,0.7566666666666667,0.9224999251706171,0,300,"(0, 1, 2)",None,0,3
+independent,26,0,monolithic,0.7566666666666667,0.9224999251706171,0,300,"(0, 1, 2)",None,0,3
+independent,26,1,full,0.8133333333333334,0.7046690146638173,0,300,"(2, 3, 5)",None,0,3
+independent,26,1,restricted possibility,0.81,0.7682814728437641,0,300,"(1, 4, 5)",None,0,3
+independent,26,1,sampled choice,0.73,0.7046690146638173,0,300,"(2, 3, 5)",None,0,3
+independent,26,1,random attention,0.79,0.7582355886488172,0,300,"(2, 3, 5)",None,0,3
+independent,26,1,no boundary,1.0,0.05502841010314498,300,300,"(2, 3, 6)",None,0,3
+independent,26,1,independent mind,0.84,0.7041695726811645,0,300,"(3, 4, 5)",None,0,3
+independent,26,1,frozen integration,0.8166666666666667,0.7890128679275848,0,300,"(0, 1, 2)",None,0,3
+independent,26,1,monolithic,0.8133333333333334,0.7046690146638173,0,300,"(2, 3, 5)",None,0,3
+independent,27,0,full,0.7733333333333333,0.7534746189191982,0,300,"(1, 2, 3)",None,0,3
+independent,27,0,restricted possibility,0.8133333333333334,0.7319968021996524,0,300,"(0, 1, 5)",None,0,3
+independent,27,0,sampled choice,0.6933333333333334,0.7534746189191982,0,300,"(1, 2, 3)",None,0,3
+independent,27,0,random attention,0.8333333333333334,0.6650748636960554,0,300,"(1, 2, 3)",None,0,3
+independent,27,0,no boundary,1.0,0.06243170517496915,300,300,"(1, 2, 6)",None,0,3
+independent,27,0,independent mind,0.8033333333333333,0.7701671935906139,0,300,"(1, 2, 3)",None,0,3
+independent,27,0,frozen integration,0.7733333333333333,0.7534746189191982,0,300,"(1, 2, 3)",None,0,3
+independent,27,0,monolithic,0.7733333333333333,0.7534746189191982,0,300,"(1, 2, 3)",None,0,3
+independent,27,1,full,0.8,0.7941491632407441,0,300,"(0, 4, 5)",None,0,3
+independent,27,1,restricted possibility,0.8133333333333334,0.6970004861347271,0,300,"(1, 3, 5)",None,0,3
+independent,27,1,sampled choice,0.6966666666666667,0.7941491632407441,0,300,"(0, 4, 5)",None,0,3
+independent,27,1,random attention,0.8,0.7965927425414153,0,300,"(0, 4, 5)",None,0,3
+independent,27,1,no boundary,1.0,0.058894740366123924,300,300,"(4, 5, 6)",None,0,3
+independent,27,1,independent mind,0.7833333333333333,0.768189783739034,0,300,"(0, 4, 5)",None,0,3
+independent,27,1,frozen integration,0.7666666666666667,0.7865288039000338,0,300,"(1, 2, 3)",None,0,3
+independent,27,1,monolithic,0.8,0.7941491632407441,0,300,"(0, 4, 5)",None,0,3
+independent,28,0,full,0.8333333333333334,0.6893040446523248,0,300,"(0, 1, 2)",None,0,3
+independent,28,0,restricted possibility,0.8,0.8051271395898213,0,300,"(0, 2, 4)",None,0,3
+independent,28,0,sampled choice,0.6966666666666667,0.6893040446523248,0,300,"(0, 1, 2)",None,0,3
+independent,28,0,random attention,0.81,0.7568571284439483,0,300,"(0, 1, 2)",None,0,3
+independent,28,0,no boundary,1.0,0.06585782559617596,300,300,"(2, 5, 6)",None,0,3
+independent,28,0,independent mind,0.7933333333333333,0.7936583510354671,0,300,"(0, 2, 5)",None,0,3
+independent,28,0,frozen integration,0.8333333333333334,0.6893040446523248,0,300,"(0, 1, 2)",None,0,3
+independent,28,0,monolithic,0.8333333333333334,0.6893040446523248,0,300,"(0, 1, 2)",None,0,3
+independent,28,1,full,0.7466666666666667,0.907488183792349,0,300,"(0, 2, 5)",None,0,3
+independent,28,1,restricted possibility,0.76,0.9272556369420623,0,300,"(1, 4, 5)",None,0,3
+independent,28,1,sampled choice,0.69,0.907488183792349,0,300,"(0, 2, 5)",None,0,3
+independent,28,1,random attention,0.7333333333333333,0.9382199482126778,0,300,"(0, 2, 5)",None,0,3
+independent,28,1,no boundary,1.0,0.07985774265943761,300,300,"(0, 5, 6)",None,0,3
+independent,28,1,independent mind,0.78,0.8565362797408604,0,300,"(0, 2, 5)",None,0,3
+independent,28,1,frozen integration,0.7633333333333333,0.8988077207074963,0,300,"(0, 1, 2)",None,0,3
+independent,28,1,monolithic,0.7466666666666667,0.907488183792349,0,300,"(0, 2, 5)",None,0,3
+independent,29,0,full,0.8066666666666666,0.8029207728527343,0,300,"(0, 1, 2)",None,0,3
+independent,29,0,restricted possibility,0.8,0.7798613377608999,0,300,"(1, 2, 4)",None,0,3
+independent,29,0,sampled choice,0.7066666666666667,0.8029207728527343,0,300,"(0, 1, 2)",None,0,3
+independent,29,0,random attention,0.8066666666666666,0.7960054503233962,0,300,"(0, 1, 2)",None,0,3
+independent,29,0,no boundary,1.0,0.05354836897075225,300,300,"(0, 3, 6)",None,0,3
+independent,29,0,independent mind,0.81,0.7501954518029478,0,300,"(0, 1, 2)",None,0,3
+independent,29,0,frozen integration,0.8066666666666666,0.8029207728527343,0,300,"(0, 1, 2)",None,0,3
+independent,29,0,monolithic,0.8066666666666666,0.8029207728527343,0,300,"(0, 1, 2)",None,0,3
+independent,29,1,full,0.81,0.7254468352091455,0,300,"(0, 1, 2)",None,0,3
+independent,29,1,restricted possibility,0.7766666666666666,0.791064188601688,0,300,"(2, 4, 5)",None,0,3
+independent,29,1,sampled choice,0.6733333333333333,0.7254468352091455,0,300,"(0, 1, 2)",None,0,3
+independent,29,1,random attention,0.84,0.6408192289825602,0,300,"(0, 1, 2)",None,0,3
+independent,29,1,no boundary,1.0,0.05540530531050392,300,300,"(0, 1, 6)",None,0,3
+independent,29,1,independent mind,0.8133333333333334,0.713104978414826,0,300,"(0, 2, 4)",None,0,3
+independent,29,1,frozen integration,0.8133333333333334,0.7958225805611945,0,300,"(0, 1, 2)",None,0,3
+independent,29,1,monolithic,0.81,0.7254468352091455,0,300,"(0, 1, 2)",None,0,3
+independent,30,0,full,0.8033333333333333,0.7970646090735306,0,300,"(0, 3, 4)",None,0,3
+independent,30,0,restricted possibility,0.8266666666666667,0.6811629568422912,0,300,"(0, 1, 2)",None,0,3
+independent,30,0,sampled choice,0.6966666666666667,0.7970646090735306,0,300,"(0, 3, 4)",None,0,3
+independent,30,0,random attention,0.8166666666666667,0.7416850884618033,0,300,"(0, 3, 4)",None,0,3
+independent,30,0,no boundary,1.0,0.05923723802660966,300,300,"(3, 4, 6)",None,0,3
+independent,30,0,independent mind,0.7966666666666666,0.7503006050013356,0,300,"(0, 3, 4)",None,0,3
+independent,30,0,frozen integration,0.8033333333333333,0.7970646090735306,0,300,"(0, 3, 4)",None,0,3
+independent,30,0,monolithic,0.8033333333333333,0.7970646090735306,0,300,"(0, 3, 4)",None,0,3
+independent,30,1,full,0.81,0.7597274925509668,0,300,"(1, 3, 5)",None,0,3
+independent,30,1,restricted possibility,0.8066666666666666,0.76168923850346,0,300,"(0, 1, 5)",None,0,3
+independent,30,1,sampled choice,0.7033333333333334,0.7597274925509668,0,300,"(1, 3, 5)",None,0,3
+independent,30,1,random attention,0.8466666666666667,0.6669903628885564,0,300,"(1, 3, 5)",None,0,3
+independent,30,1,no boundary,1.0,0.06187859095321926,300,300,"(2, 3, 6)",None,0,3
+independent,30,1,independent mind,0.8366666666666667,0.6775498674117216,0,300,"(0, 2, 5)",None,0,3
+independent,30,1,frozen integration,0.83,0.7541910549175584,0,300,"(0, 3, 4)",None,0,3
+independent,30,1,monolithic,0.81,0.7597274925509668,0,300,"(1, 3, 5)",None,0,3
+independent,31,0,full,0.7566666666666667,0.9107637106029838,0,300,"(0, 2, 5)",None,0,3
+independent,31,0,restricted possibility,0.77,0.9261731864675393,0,300,"(2, 3, 5)",None,0,3
+independent,31,0,sampled choice,0.71,0.9107637106029838,0,300,"(0, 2, 5)",None,0,3
+independent,31,0,random attention,0.7933333333333333,0.769261424271594,0,300,"(0, 2, 5)",None,0,3
+independent,31,0,no boundary,1.0,0.05674949865947677,300,300,"(1, 3, 6)",None,0,3
+independent,31,0,independent mind,0.7533333333333333,0.8449851025282328,0,300,"(1, 2, 5)",None,0,3
+independent,31,0,frozen integration,0.7566666666666667,0.9107637106029838,0,300,"(0, 2, 5)",None,0,3
+independent,31,0,monolithic,0.7566666666666667,0.9107637106029838,0,300,"(0, 2, 5)",None,0,3
+independent,31,1,full,0.79,0.7900506110820212,0,300,"(1, 4, 5)",None,0,3
+independent,31,1,restricted possibility,0.83,0.7138605287870462,0,300,"(2, 3, 4)",None,0,3
+independent,31,1,sampled choice,0.6766666666666666,0.7900506110820212,0,300,"(1, 4, 5)",None,0,3
+independent,31,1,random attention,0.82,0.7322534246002393,0,300,"(1, 4, 5)",None,0,3
+independent,31,1,no boundary,1.0,0.06427069242464806,300,300,"(4, 5, 6)",None,0,3
+independent,31,1,independent mind,0.79,0.7246197730517303,0,300,"(1, 4, 5)",None,0,3
+independent,31,1,frozen integration,0.8266666666666667,0.7055878507907529,0,300,"(0, 2, 5)",None,0,3
+independent,31,1,monolithic,0.79,0.7900506110820212,0,300,"(1, 4, 5)",None,0,3
+synergy,0,0,full,0.8966666666666666,0.6372261397697342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,0,restricted possibility,0.82,0.7650033812209608,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,0,sampled choice,0.76,0.6372261397697342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,0,random attention,0.67,1.1490521091701595,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,0,no boundary,1.0,0.04744830783303571,300,300,"(1, 2, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,0,independent mind,0.8266666666666667,0.6612024981583857,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,0,frozen integration,0.8966666666666666,0.6372261397697342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,0,monolithic,0.8966666666666666,0.6372261397697342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,1,full,0.8966666666666666,0.5987984767830882,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,1,restricted possibility,0.8066666666666666,0.7404276707161046,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,1,sampled choice,0.77,0.5987984767830882,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,1,random attention,0.68,1.1499565777556877,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,1,no boundary,1.0,0.058052671772685284,300,300,"(0, 2, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,1,independent mind,0.7933333333333333,0.721490467523012,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+synergy,0,1,frozen integration,0.8966666666666666,0.6335783513266671,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,0,1,monolithic,0.8966666666666666,0.5987984767830882,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+synergy,1,0,full,0.8966666666666666,0.6288631446208256,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,0,restricted possibility,0.8066666666666666,0.762252964969836,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,0,sampled choice,0.7933333333333333,0.6288631446208256,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,0,random attention,0.7,1.1117274548874894,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,0,no boundary,1.0,0.05617107790014561,300,300,"(0, 5, 6)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,0,independent mind,0.7933333333333333,0.7150679665929203,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,0,frozen integration,0.8966666666666666,0.6288631446208256,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,0,monolithic,0.8966666666666666,0.6288631446208256,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,1,full,0.8966666666666666,0.604461968008227,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,1,restricted possibility,0.8266666666666667,0.7330584155226046,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,1,sampled choice,0.8266666666666667,0.604461968008227,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,1,random attention,0.7,1.0545635829771145,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,1,no boundary,1.0,0.0638799609832584,300,300,"(2, 4, 6)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,1,independent mind,0.8233333333333334,0.7233664999205959,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+synergy,1,1,frozen integration,0.8966666666666666,0.5795454597409496,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,1,1,monolithic,0.8966666666666666,0.604461968008227,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+synergy,2,0,full,0.8733333333333333,0.756243348599197,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,0,restricted possibility,0.7666666666666667,0.794594702450376,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,0,sampled choice,0.75,0.756243348599197,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,0,random attention,0.6866666666666666,1.1224606809559396,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,0,no boundary,1.0,0.0644654418522759,300,300,"(0, 5, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,0,independent mind,0.7666666666666667,0.7860287710133451,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,0,frozen integration,0.8733333333333333,0.756243348599197,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,0,monolithic,0.8733333333333333,0.756243348599197,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,1,full,0.8866666666666667,0.6448002996540528,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,1,restricted possibility,0.7533333333333333,0.9008188020037761,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,1,sampled choice,0.82,0.6448002996540528,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,1,random attention,0.7,1.0921320430068917,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,1,no boundary,1.0,0.0646088678914879,300,300,"(0, 4, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,1,independent mind,0.7633333333333333,0.8996308717813144,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,2,1,frozen integration,0.8866666666666667,0.6319303739388721,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,2,1,monolithic,0.8866666666666667,0.6448002996540528,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,3,0,full,0.9066666666666666,0.5923086168592371,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,0,restricted possibility,0.79,0.8219773768111579,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,0,sampled choice,0.8166666666666667,0.5923086168592371,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,0,random attention,0.7066666666666667,1.1421173080038587,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,0,no boundary,1.0,0.06313965908749336,300,300,"(2, 3, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,0,independent mind,0.78,0.8051562874021887,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,0,frozen integration,0.9066666666666666,0.5923086168592371,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,0,monolithic,0.9066666666666666,0.5923086168592371,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,1,full,0.8866666666666667,0.6559435568668868,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,1,restricted possibility,0.81,0.8126069024207074,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,1,sampled choice,0.7866666666666666,0.6559435568668868,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,1,random attention,0.7133333333333334,1.0632067965512113,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,1,no boundary,1.0,0.06371499633365477,300,300,"(0, 3, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,1,independent mind,0.7966666666666666,0.791358795453425,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+synergy,3,1,frozen integration,0.8866666666666667,0.6425264492758801,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,3,1,monolithic,0.8866666666666667,0.6559435568668868,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+synergy,4,0,full,0.88,0.7034521090212387,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,0,restricted possibility,0.8166666666666667,0.7938099633348916,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,0,sampled choice,0.7433333333333333,0.7034521090212387,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,0,random attention,0.7066666666666667,1.1085205241024152,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,0,no boundary,1.0,0.0635209747696057,300,300,"(4, 5, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,0,independent mind,0.7966666666666666,0.737979934997888,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,0,frozen integration,0.88,0.7034521090212387,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,0,monolithic,0.88,0.7034521090212387,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,1,full,0.9066666666666666,0.5964766765792746,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,1,restricted possibility,0.8066666666666666,0.8116011359405986,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,1,sampled choice,0.78,0.5964766765792746,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,1,random attention,0.6966666666666667,1.0960898991435648,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,1,no boundary,1.0,0.07185406544297081,300,300,"(0, 5, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,1,independent mind,0.82,0.803291825027458,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,4,1,frozen integration,0.9066666666666666,0.5625276471941252,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,4,1,monolithic,0.9066666666666666,0.5964766765792746,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,5,0,full,0.9,0.6145190648373591,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,0,restricted possibility,0.77,0.8780045656168531,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,0,sampled choice,0.7933333333333333,0.6145190648373591,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,0,random attention,0.6933333333333334,1.2074784657967144,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,0,no boundary,1.0,0.06199241876353913,300,300,"(1, 2, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,0,independent mind,0.7833333333333333,0.8122780663002087,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,0,frozen integration,0.9,0.6145190648373591,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,0,monolithic,0.9,0.6145190648373591,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,1,full,0.89,0.6608764272524331,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,1,restricted possibility,0.85,0.6525763088301091,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,1,sampled choice,0.7366666666666667,0.6608764272524331,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,1,random attention,0.7466666666666667,0.9676925558287761,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,1,no boundary,1.0,0.05686496960331785,300,300,"(0, 5, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,1,independent mind,0.8566666666666667,0.5977257426455512,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,5,1,frozen integration,0.89,0.6462961875579321,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,5,1,monolithic,0.89,0.6608764272524331,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,6,0,full,0.9233333333333333,0.4906941073272419,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,0,restricted possibility,0.7933333333333333,0.8287801115525277,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,0,sampled choice,0.83,0.4906941073272419,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,0,random attention,0.73,1.0676591744844692,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,0,no boundary,1.0,0.062367925928838414,300,300,"(3, 5, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,0,independent mind,0.7966666666666666,0.8095068836274574,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,0,frozen integration,0.9233333333333333,0.4906941073272419,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,0,monolithic,0.9233333333333333,0.4906941073272419,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,1,full,0.9,0.6153590379002528,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,1,restricted possibility,0.8066666666666666,0.7861865718185813,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,1,sampled choice,0.7733333333333333,0.6153590379002528,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,1,random attention,0.7366666666666667,1.0302002146070797,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,1,no boundary,1.0,0.06623947306545558,300,300,"(2, 4, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,1,independent mind,0.8033333333333333,0.7374559302173141,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,6,1,frozen integration,0.9,0.5769046531949671,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,6,1,monolithic,0.9,0.6153590379002528,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,7,0,full,0.8966666666666666,0.5843489184073959,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,0,restricted possibility,0.7733333333333333,0.8080997884755832,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,0,sampled choice,0.7766666666666666,0.5843489184073959,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,0,random attention,0.7433333333333333,1.001850037674693,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,0,no boundary,1.0,0.06196383836180213,300,300,"(1, 2, 6)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,0,independent mind,0.7966666666666666,0.7659814893970832,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,0,frozen integration,0.8966666666666666,0.5843489184073959,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,0,monolithic,0.8966666666666666,0.5843489184073959,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,1,full,0.8833333333333333,0.6946934568487453,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,1,restricted possibility,0.7866666666666666,0.8124047975116682,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,1,sampled choice,0.7733333333333333,0.6946934568487453,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,1,random attention,0.7033333333333334,1.1476900401056422,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,1,no boundary,1.0,0.05973784309833451,300,300,"(1, 4, 6)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,1,independent mind,0.8033333333333333,0.7725442707445875,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+synergy,7,1,frozen integration,0.8833333333333333,0.6900513969399275,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,7,1,monolithic,0.8833333333333333,0.6946934568487453,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+synergy,8,0,full,0.9066666666666666,0.5685343554829432,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,0,restricted possibility,0.76,0.8382370195085282,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,0,sampled choice,0.7633333333333333,0.5685343554829432,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,0,random attention,0.6966666666666667,1.0846309410341564,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,0,no boundary,1.0,0.06703925503228421,300,300,"(2, 5, 6)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,0,independent mind,0.74,0.8453110666384247,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,0,frozen integration,0.9066666666666666,0.5685343554829432,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,0,monolithic,0.9066666666666666,0.5685343554829432,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,1,full,0.8933333333333333,0.6525926086992293,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,1,restricted possibility,0.7966666666666666,0.8446577355210699,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,1,sampled choice,0.77,0.6525926086992293,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,1,random attention,0.7033333333333334,1.030350725359957,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,1,no boundary,1.0,0.05833655505653625,300,300,"(0, 2, 6)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,1,independent mind,0.7933333333333333,0.815030122740972,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+synergy,8,1,frozen integration,0.8933333333333333,0.6590283643359297,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,8,1,monolithic,0.8933333333333333,0.6525926086992293,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+synergy,9,0,full,0.9133333333333333,0.5454055784253491,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,0,restricted possibility,0.7566666666666667,0.9210524885013767,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,0,sampled choice,0.79,0.5454055784253491,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,0,random attention,0.7133333333333334,1.1142776247291506,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,0,no boundary,1.0,0.07519027191642345,300,300,"(3, 4, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,0,independent mind,0.77,0.9349089187705082,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,0,frozen integration,0.9133333333333333,0.5454055784253491,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,0,monolithic,0.9133333333333333,0.5454055784253491,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,1,full,0.9033333333333333,0.6095345433935745,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,1,restricted possibility,0.7866666666666666,0.8216946074012313,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,1,sampled choice,0.81,0.6095345433935745,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,1,random attention,0.6666666666666666,1.1949659162704942,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,1,no boundary,1.0,0.06472825079420104,300,300,"(1, 5, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,1,independent mind,0.7933333333333333,0.8553748699635717,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,9,1,frozen integration,0.9033333333333333,0.5977999185554304,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,9,1,monolithic,0.9033333333333333,0.6095345433935745,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,10,0,full,0.8866666666666667,0.7070849832577979,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,0,restricted possibility,0.7866666666666666,0.9488126539196264,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,0,sampled choice,0.7466666666666667,0.7070849832577979,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,0,random attention,0.69,1.1781885410888047,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,0,no boundary,1.0,0.07103809386661233,300,300,"(1, 3, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,0,independent mind,0.7766666666666666,0.8424936091150338,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,0,frozen integration,0.8866666666666667,0.7070849832577979,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,0,monolithic,0.8866666666666667,0.7070849832577979,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,1,full,0.9066666666666666,0.5824218995821837,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,1,restricted possibility,0.8166666666666667,0.7471249423641084,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,1,sampled choice,0.8033333333333333,0.5824218995821837,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,1,random attention,0.7033333333333334,1.0425135818516942,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,1,no boundary,1.0,0.06114781437728238,300,300,"(1, 2, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,1,independent mind,0.8166666666666667,0.7109426275640254,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+synergy,10,1,frozen integration,0.9066666666666666,0.6074740256322432,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,10,1,monolithic,0.9066666666666666,0.5824218995821837,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+synergy,11,0,full,0.88,0.7081773090742797,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,0,restricted possibility,0.7733333333333333,0.867536814021308,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,0,sampled choice,0.7866666666666666,0.7081773090742797,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,0,random attention,0.68,1.0797615620176135,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,0,no boundary,1.0,0.06829486581982952,300,300,"(4, 5, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,0,independent mind,0.7833333333333333,0.8578031031669282,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,0,frozen integration,0.88,0.7081773090742797,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,0,monolithic,0.88,0.7081773090742797,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,1,full,0.92,0.5312811710460562,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,1,restricted possibility,0.84,0.7374729893121869,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,1,sampled choice,0.8266666666666667,0.5312811710460562,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,1,random attention,0.73,1.0467583085356618,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,1,no boundary,1.0,0.06556299431622642,300,300,"(1, 2, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,1,independent mind,0.8266666666666667,0.6953502415323862,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,11,1,frozen integration,0.92,0.5598206352140831,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,11,1,monolithic,0.92,0.5312811710460562,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,12,0,full,0.8833333333333333,0.6783253212266306,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,0,restricted possibility,0.74,0.9089755725907311,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,0,sampled choice,0.78,0.6783253212266306,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,0,random attention,0.65,1.248490356727666,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,0,no boundary,1.0,0.06741385810474511,300,300,"(0, 5, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,0,independent mind,0.7433333333333333,0.8550379048373913,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,0,frozen integration,0.8833333333333333,0.6783253212266306,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,0,monolithic,0.8833333333333333,0.6783253212266306,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,1,full,0.92,0.5226476966009408,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,1,restricted possibility,0.7366666666666667,0.9778697861068872,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,1,sampled choice,0.8033333333333333,0.5226476966009408,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,1,random attention,0.6666666666666666,1.2037362730943455,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,1,no boundary,1.0,0.06156871147105645,300,300,"(2, 3, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,1,independent mind,0.73,0.8881197314519624,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,12,1,frozen integration,0.92,0.5297210944796492,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,12,1,monolithic,0.92,0.5226476966009408,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,13,0,full,0.89,0.6836334741665442,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,0,restricted possibility,0.7766666666666666,0.8149930438486856,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,0,sampled choice,0.8033333333333333,0.6836334741665442,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,0,random attention,0.7133333333333334,1.0548952044714002,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,0,no boundary,1.0,0.06176100863366996,300,300,"(1, 2, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,0,independent mind,0.7833333333333333,0.7898648814942766,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,0,frozen integration,0.89,0.6836334741665442,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,0,monolithic,0.89,0.6836334741665442,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,1,full,0.8833333333333333,0.7352150705218278,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,1,restricted possibility,0.79,0.7845667819260065,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,1,sampled choice,0.7366666666666667,0.7352150705218278,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,1,random attention,0.6833333333333333,1.1532639280748211,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,1,no boundary,1.0,0.0572200120704206,300,300,"(0, 2, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,1,independent mind,0.8033333333333333,0.7618518324065822,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,13,1,frozen integration,0.8833333333333333,0.7102505848519589,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,13,1,monolithic,0.8833333333333333,0.7352150705218278,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,14,0,full,0.9366666666666666,0.4526987650966464,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,0,restricted possibility,0.7266666666666667,0.9237964283150154,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,0,sampled choice,0.8066666666666666,0.4526987650966464,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,0,random attention,0.6666666666666666,1.1435941847935065,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,0,no boundary,1.0,0.06440163323241561,300,300,"(3, 5, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,0,independent mind,0.7333333333333333,0.9058500009637726,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,0,frozen integration,0.9366666666666666,0.4526987650966464,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,0,monolithic,0.9366666666666666,0.4526987650966464,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,1,full,0.9333333333333333,0.4856821088237666,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,1,restricted possibility,0.7866666666666666,0.844631299940703,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,1,sampled choice,0.8566666666666667,0.4856821088237666,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,1,random attention,0.65,1.1566584772667663,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,1,no boundary,1.0,0.058774682985766054,300,300,"(1, 4, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,1,independent mind,0.78,0.8223398613331813,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,14,1,frozen integration,0.9333333333333333,0.46045857441147137,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,14,1,monolithic,0.9333333333333333,0.4856821088237666,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,15,0,full,0.8966666666666666,0.6080266542864975,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,0,restricted possibility,0.8133333333333334,0.7828889751983776,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,0,sampled choice,0.7633333333333333,0.6080266542864975,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,0,random attention,0.7033333333333334,1.0846965290584156,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,0,no boundary,1.0,0.0677630831087555,300,300,"(0, 1, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,0,independent mind,0.7866666666666666,0.7938630230671277,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,0,frozen integration,0.8966666666666666,0.6080266542864975,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,0,monolithic,0.8966666666666666,0.6080266542864975,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,1,full,0.8833333333333333,0.734621509155286,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,1,restricted possibility,0.8133333333333334,0.7742667386653058,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,1,sampled choice,0.7366666666666667,0.734621509155286,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,1,random attention,0.6833333333333333,1.1758811913411498,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,1,no boundary,1.0,0.06396370376182306,300,300,"(3, 5, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,1,independent mind,0.8,0.7882457721678295,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+synergy,15,1,frozen integration,0.8833333333333333,0.6864418806497542,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,15,1,monolithic,0.8833333333333333,0.734621509155286,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+synergy,16,0,full,0.9,0.5907827121393114,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,0,restricted possibility,0.81,0.7698138331223623,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,0,sampled choice,0.76,0.5907827121393114,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,0,random attention,0.7266666666666667,1.0979595990888762,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,0,no boundary,1.0,0.06135288935881801,300,300,"(2, 5, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,0,independent mind,0.8233333333333334,0.7059434704016292,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,0,frozen integration,0.9,0.5907827121393114,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,0,monolithic,0.9,0.5907827121393114,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,1,full,0.8966666666666666,0.6028089462328522,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,1,restricted possibility,0.81,0.7219115963229981,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,1,sampled choice,0.7666666666666667,0.6028089462328522,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,1,random attention,0.69,1.1281451860037912,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,1,no boundary,1.0,0.05965047017160238,300,300,"(0, 3, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,1,independent mind,0.81,0.7137937047902163,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,16,1,frozen integration,0.8966666666666666,0.6347931813352293,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,16,1,monolithic,0.8966666666666666,0.6028089462328522,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,17,0,full,0.9333333333333333,0.4458954588249283,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,0,restricted possibility,0.7866666666666666,0.8585624207361426,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,0,sampled choice,0.84,0.4458954588249283,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,0,random attention,0.6966666666666667,1.0434014407517551,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,0,no boundary,1.0,0.05960475733838346,300,300,"(1, 3, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,0,independent mind,0.7733333333333333,0.8035353338202337,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,0,frozen integration,0.9333333333333333,0.4458954588249283,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,0,monolithic,0.9333333333333333,0.4458954588249283,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,1,full,0.8633333333333333,0.7393258588272876,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,1,restricted possibility,0.7666666666666667,0.8657917213807642,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,1,sampled choice,0.73,0.7393258588272876,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,1,random attention,0.6833333333333333,1.114651295737663,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,1,no boundary,1.0,0.06874945086318011,300,300,"(1, 3, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,1,independent mind,0.7666666666666667,0.8416216437352476,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+synergy,17,1,frozen integration,0.8633333333333333,0.7341262034205962,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,17,1,monolithic,0.8633333333333333,0.7393258588272876,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+synergy,18,0,full,0.9,0.614499058291309,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,0,restricted possibility,0.7666666666666667,0.8874325860577361,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,0,sampled choice,0.76,0.614499058291309,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,0,random attention,0.6866666666666666,1.1219533666302521,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,0,no boundary,1.0,0.0693157451895743,300,300,"(3, 4, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,0,independent mind,0.7666666666666667,0.8500495175485958,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,0,frozen integration,0.9,0.614499058291309,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,0,monolithic,0.9,0.614499058291309,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,1,full,0.89,0.659124484636483,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,1,restricted possibility,0.74,0.941867827105542,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,1,sampled choice,0.75,0.659124484636483,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,1,random attention,0.6966666666666667,1.2116171359508912,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,1,no boundary,1.0,0.06356926468442468,300,300,"(0, 4, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,1,independent mind,0.7566666666666667,0.8568137320831685,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,18,1,frozen integration,0.89,0.660738185129247,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,18,1,monolithic,0.89,0.659124484636483,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,19,0,full,0.9,0.602265358665522,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,0,restricted possibility,0.8066666666666666,0.7409430810364044,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,0,sampled choice,0.79,0.602265358665522,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,0,random attention,0.7066666666666667,1.0327853067648822,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,0,no boundary,1.0,0.06524241455936391,300,300,"(0, 2, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,0,independent mind,0.7966666666666666,0.7254517263425599,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,0,frozen integration,0.9,0.602265358665522,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,0,monolithic,0.9,0.602265358665522,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,1,full,0.91,0.5627619072613278,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,1,restricted possibility,0.7633333333333333,0.9147325116311371,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,1,sampled choice,0.7533333333333333,0.5627619072613278,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,1,random attention,0.7133333333333334,1.0978669530261234,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,1,no boundary,1.0,0.07026977512591874,300,300,"(1, 4, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,1,independent mind,0.7666666666666667,0.9362950642219623,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,19,1,frozen integration,0.91,0.6096816284645447,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,19,1,monolithic,0.91,0.5627619072613278,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,20,0,full,0.9066666666666666,0.585694142160094,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,0,restricted possibility,0.7766666666666666,0.8274588761159103,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,0,sampled choice,0.8033333333333333,0.585694142160094,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,0,random attention,0.64,1.2492454006456282,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,0,no boundary,1.0,0.0634277272432527,300,300,"(2, 3, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,0,independent mind,0.7466666666666667,0.8131467499806497,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,0,frozen integration,0.9066666666666666,0.585694142160094,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,0,monolithic,0.9066666666666666,0.585694142160094,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,1,full,0.9166666666666666,0.5506458805141923,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,1,restricted possibility,0.73,0.9674109623936638,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,1,sampled choice,0.82,0.5506458805141923,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,1,random attention,0.7,1.1335891219542815,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,1,no boundary,1.0,0.06554252592846513,300,300,"(0, 4, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,1,independent mind,0.73,0.9481589505431134,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+synergy,20,1,frozen integration,0.9166666666666666,0.5379237969616132,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,20,1,monolithic,0.9166666666666666,0.5506458805141923,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+synergy,21,0,full,0.9,0.5771044481640826,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,0,restricted possibility,0.81,0.7856357961977406,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,0,sampled choice,0.81,0.5771044481640826,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,0,random attention,0.68,1.1108344316436678,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,0,no boundary,1.0,0.0638436814276835,300,300,"(3, 4, 6)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,0,independent mind,0.8066666666666666,0.7811718982215262,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,0,frozen integration,0.9,0.5771044481640826,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,0,monolithic,0.9,0.5771044481640826,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,1,full,0.9033333333333333,0.6439531192693357,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,1,restricted possibility,0.8033333333333333,0.8642234110207411,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,1,sampled choice,0.8,0.6439531192693357,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,1,random attention,0.69,1.134668905367232,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,1,no boundary,1.0,0.061092676312250946,300,300,"(2, 4, 6)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,1,independent mind,0.78,0.8412011296629824,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+synergy,21,1,frozen integration,0.9033333333333333,0.5723057699908334,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,21,1,monolithic,0.9033333333333333,0.6439531192693357,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+synergy,22,0,full,0.88,0.6796354346897426,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,0,restricted possibility,0.7966666666666666,0.7874494689129995,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,0,sampled choice,0.76,0.6796354346897426,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,0,random attention,0.72,1.0430087240734716,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,0,no boundary,1.0,0.0594012553510068,300,300,"(0, 4, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,0,independent mind,0.8133333333333334,0.7300844823029977,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,0,frozen integration,0.88,0.6796354346897426,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,0,monolithic,0.88,0.6796354346897426,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,1,full,0.9,0.6176361281340541,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,1,restricted possibility,0.8033333333333333,0.7581904310537053,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,1,sampled choice,0.7633333333333333,0.6176361281340541,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,1,random attention,0.7466666666666667,1.0311996453579062,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,1,no boundary,1.0,0.05408797644021073,300,300,"(0, 1, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,1,independent mind,0.7966666666666666,0.724250036836779,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+synergy,22,1,frozen integration,0.9,0.6467424642978826,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,22,1,monolithic,0.9,0.6176361281340541,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+synergy,23,0,full,0.9066666666666666,0.5814019693727864,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,0,restricted possibility,0.8066666666666666,0.7865873911348897,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,0,sampled choice,0.8,0.5814019693727864,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,0,random attention,0.7,1.056810093393624,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,0,no boundary,1.0,0.06510393683133617,300,300,"(3, 5, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,0,independent mind,0.8,0.7648786581170077,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,0,frozen integration,0.9066666666666666,0.5814019693727864,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,0,monolithic,0.9066666666666666,0.5814019693727864,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,1,full,0.9,0.5939511869742115,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,1,restricted possibility,0.81,0.770286054401134,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,1,sampled choice,0.8033333333333333,0.5939511869742115,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,1,random attention,0.7066666666666667,1.04221326302682,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,1,no boundary,1.0,0.06569278726148364,300,300,"(2, 3, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,1,independent mind,0.7933333333333333,0.7466020436487895,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,23,1,frozen integration,0.9,0.648653869633932,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,23,1,monolithic,0.9,0.5939511869742115,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,24,0,full,0.89,0.6047746619902089,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,0,restricted possibility,0.8,0.804788332318785,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,0,sampled choice,0.79,0.6047746619902089,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,0,random attention,0.7066666666666667,1.0726584585251373,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,0,no boundary,1.0,0.05781037611566698,300,300,"(0, 2, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,0,independent mind,0.8,0.7992579398106572,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,0,frozen integration,0.89,0.6047746619902089,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,0,monolithic,0.89,0.6047746619902089,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,1,full,0.9233333333333333,0.5398952797970683,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,1,restricted possibility,0.7933333333333333,0.8199086670209936,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,1,sampled choice,0.7566666666666667,0.5398952797970683,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,1,random attention,0.6766666666666666,1.1655637959964704,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,1,no boundary,1.0,0.06412048246186866,300,300,"(0, 1, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,1,independent mind,0.7933333333333333,0.8083385691748223,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,24,1,frozen integration,0.9233333333333333,0.53574712704241,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,24,1,monolithic,0.9233333333333333,0.5398952797970683,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,0,full,0.87,0.7486791655795406,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,0,restricted possibility,0.81,0.7633575031159728,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,0,sampled choice,0.77,0.7486791655795406,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,0,random attention,0.7033333333333334,1.0348437822974916,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,0,no boundary,1.0,0.05746342578645051,300,300,"(1, 4, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,0,independent mind,0.81,0.7076857439346085,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,0,frozen integration,0.87,0.7486791655795406,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,0,monolithic,0.87,0.7486791655795406,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,1,full,0.89,0.6708239775797237,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,1,restricted possibility,0.7866666666666666,0.7911627854809555,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,1,sampled choice,0.77,0.6708239775797237,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,1,random attention,0.7233333333333334,1.052731847340672,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,1,no boundary,1.0,0.053967837391255526,300,300,"(0, 4, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,1,independent mind,0.79,0.7631242898183045,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+synergy,25,1,frozen integration,0.89,0.6123162148411662,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,25,1,monolithic,0.89,0.6708239775797237,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+synergy,26,0,full,0.9233333333333333,0.4990928194668271,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,0,restricted possibility,0.7966666666666666,0.8864012620094718,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,0,sampled choice,0.7766666666666666,0.4990928194668271,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,0,random attention,0.6766666666666666,1.0666110382008205,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,0,no boundary,1.0,0.06823436247203786,300,300,"(2, 5, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,0,independent mind,0.79,0.8303644708682169,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,0,frozen integration,0.9233333333333333,0.4990928194668271,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,0,monolithic,0.9233333333333333,0.4990928194668271,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,1,full,0.9333333333333333,0.4712097317903395,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,1,restricted possibility,0.7866666666666666,0.7787013975884511,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,1,sampled choice,0.8166666666666667,0.4712097317903395,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,1,random attention,0.6866666666666666,1.0523982111820727,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,1,no boundary,0.9833333333333333,0.08179350717183134,300,300,"(2, 5, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,1,independent mind,0.8,0.7014426364068661,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+synergy,26,1,frozen integration,0.9333333333333333,0.4736006037439071,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,26,1,monolithic,0.9333333333333333,0.4712097317903395,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+synergy,27,0,full,0.9,0.6512389823026808,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,0,restricted possibility,0.8133333333333334,0.7221421180557243,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,0,sampled choice,0.7666666666666667,0.6512389823026808,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,0,random attention,0.7233333333333334,1.0192854938900124,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,0,no boundary,1.0,0.06319078659819134,300,300,"(0, 5, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,0,independent mind,0.8066666666666666,0.7461832065262166,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,0,frozen integration,0.9,0.6512389823026808,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,0,monolithic,0.9,0.6512389823026808,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,1,full,0.92,0.5320098101595028,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,1,restricted possibility,0.8033333333333333,0.7251158453908114,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,1,sampled choice,0.85,0.5320098101595028,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,1,random attention,0.7133333333333334,1.0471784155390476,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,1,no boundary,1.0,0.06447960249894466,300,300,"(1, 3, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,1,independent mind,0.7966666666666666,0.7171098528445524,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+synergy,27,1,frozen integration,0.92,0.5445692746060045,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,27,1,monolithic,0.92,0.5320098101595028,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+synergy,28,0,full,0.9066666666666666,0.5866476373951173,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,0,restricted possibility,0.8033333333333333,0.7262083457035816,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,0,sampled choice,0.7966666666666666,0.5866476373951173,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,0,random attention,0.7033333333333334,1.0453248751565507,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,0,no boundary,1.0,0.05932065852243582,300,300,"(4, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,0,independent mind,0.8066666666666666,0.7127820079837123,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,0,frozen integration,0.9066666666666666,0.5866476373951173,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,0,monolithic,0.9066666666666666,0.5866476373951173,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,1,full,0.9066666666666666,0.5800287469793286,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,1,restricted possibility,0.81,0.7854081811108365,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,1,sampled choice,0.7133333333333334,0.5800287469793286,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,1,random attention,0.7166666666666667,1.0481182520872665,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,1,no boundary,1.0,0.06368718132625505,300,300,"(0, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,1,independent mind,0.81,0.7502966220006468,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,28,1,frozen integration,0.9066666666666666,0.565480007150517,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,28,1,monolithic,0.9066666666666666,0.5800287469793286,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,29,0,full,0.9033333333333333,0.5885110322095638,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,0,restricted possibility,0.76,0.9333211319540338,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,0,sampled choice,0.7966666666666666,0.5885110322095638,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,0,random attention,0.68,1.1857530084506962,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,0,no boundary,1.0,0.05734349885481535,300,300,"(3, 5, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,0,independent mind,0.7566666666666667,0.8593782845216174,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,0,frozen integration,0.9033333333333333,0.5885110322095638,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,0,monolithic,0.9033333333333333,0.5885110322095638,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,1,full,0.8933333333333333,0.700271415396175,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,1,restricted possibility,0.8366666666666667,0.7482237746760504,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,1,sampled choice,0.7566666666666667,0.700271415396175,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,1,random attention,0.7333333333333333,1.0401105944530975,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,1,no boundary,1.0,0.059206613084774845,300,300,"(2, 5, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,1,independent mind,0.8233333333333334,0.7572889565921769,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+synergy,29,1,frozen integration,0.8933333333333333,0.5978677797782673,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,29,1,monolithic,0.8933333333333333,0.700271415396175,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+synergy,30,0,full,0.78,0.8407655759821596,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,restricted possibility,0.78,0.8407655759821596,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,sampled choice,0.7066666666666667,0.8407655759821596,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,random attention,0.7033333333333334,1.081660599202437,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,no boundary,1.0,0.05930658130390981,300,300,"(3, 5, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,independent mind,0.79,0.7795554600809695,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,frozen integration,0.78,0.8407655759821596,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,0,monolithic,0.78,0.8407655759821596,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,1,full,0.91,0.5855162574664909,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,30,1,restricted possibility,0.8233333333333334,0.7397807479701379,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,1,sampled choice,0.78,0.5855162574664909,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,30,1,random attention,0.7,1.0805115126799603,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,30,1,no boundary,1.0,0.06168956030574873,300,300,"(3, 4, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,1,independent mind,0.8166666666666667,0.7121648642641296,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,1,frozen integration,0.81,0.7569203059745689,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+synergy,30,1,monolithic,0.91,0.5855162574664909,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+synergy,31,0,full,0.9166666666666666,0.5859302628714573,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,0,restricted possibility,0.7866666666666666,0.84360311451959,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,0,sampled choice,0.79,0.5859302628714573,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,0,random attention,0.71,1.0885359051325976,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,0,no boundary,1.0,0.05912147422255597,300,300,"(3, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,0,independent mind,0.7933333333333333,0.8033431498409381,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,0,frozen integration,0.9166666666666666,0.5859302628714573,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,0,monolithic,0.9166666666666666,0.5859302628714573,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,1,full,0.9133333333333333,0.5442581509178073,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,1,restricted possibility,0.7566666666666667,0.8422698697519492,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,1,sampled choice,0.8,0.5442581509178073,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,1,random attention,0.6633333333333333,1.1711406498559842,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,1,no boundary,1.0,0.060518939228603394,300,300,"(1, 3, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,1,independent mind,0.7833333333333333,0.8270549834867137,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+synergy,31,1,frozen integration,0.9133333333333333,0.5807708271917124,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+synergy,31,1,monolithic,0.9133333333333333,0.5442581509178073,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,0,0,full,0.9266666666666666,0.4936372065313604,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,0,0,restricted possibility,0.7733333333333333,0.8174437009565226,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,0,0,sampled choice,0.8166666666666667,0.4936372065313604,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,0,0,random attention,0.6533333333333333,1.1545229661527305,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,0,0,no boundary,1.0,0.059655376823973115,300,300,"(1, 2, 6)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,0,0,independent mind,0.7866666666666666,0.8087689677050658,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,0,0,frozen integration,0.9266666666666666,0.4936372065313604,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,0,0,monolithic,0.9266666666666666,0.4936372065313604,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,0,1,full,0.89,0.6297091558927088,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,0,1,restricted possibility,0.8066666666666666,0.7836089813232265,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,0,1,sampled choice,0.79,0.6297091558927088,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,0,1,random attention,0.6733333333333333,1.1888086814126686,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,0,1,no boundary,1.0,0.06604216431620083,300,300,"(2, 4, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,0,1,independent mind,0.8066666666666666,0.7211357898549159,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,0,1,frozen integration,0.42333333333333334,2.4818333619856023,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,0,1,monolithic,0.89,0.6297091558927088,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,1,0,full,0.9,0.615767993192094,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,1,0,restricted possibility,0.7933333333333333,0.8347389853992009,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,1,0,sampled choice,0.7866666666666666,0.615767993192094,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,1,0,random attention,0.7366666666666667,1.0023187942728304,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,1,0,no boundary,1.0,0.062113493053265335,300,300,"(3, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,1,0,independent mind,0.78,0.8317753668198745,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,1,0,frozen integration,0.9,0.615767993192094,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,1,0,monolithic,0.9,0.615767993192094,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,1,1,full,0.8966666666666666,0.6115571179473672,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,1,1,restricted possibility,0.79,0.7589466971794462,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,1,1,sampled choice,0.7966666666666666,0.6115571179473672,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,1,1,random attention,0.7166666666666667,1.0090301132272887,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,1,1,no boundary,1.0,0.06477436719186432,300,300,"(0, 3, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,1,1,independent mind,0.8033333333333333,0.7352843167803084,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,1,1,frozen integration,0.44666666666666666,2.564972419502492,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,1,1,monolithic,0.8966666666666666,0.6115571179473672,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,2,0,full,0.9066666666666666,0.5553022959086449,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,2,0,restricted possibility,0.77,0.919158180142684,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,2,0,sampled choice,0.82,0.5553022959086449,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,2,0,random attention,0.6366666666666667,1.1696329331166941,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,2,0,no boundary,1.0,0.06617890096556155,300,300,"(0, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,2,0,independent mind,0.77,0.8660586097444192,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,2,0,frozen integration,0.9066666666666666,0.5553022959086449,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,2,0,monolithic,0.9066666666666666,0.5553022959086449,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,2,1,full,0.9,0.6067714793570396,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,2,1,restricted possibility,0.79,0.7312835046338335,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,2,1,sampled choice,0.7766666666666666,0.6067714793570396,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,2,1,random attention,0.71,1.0697365312668494,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,2,1,no boundary,1.0,0.06458189754193411,300,300,"(1, 5, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,2,1,independent mind,0.82,0.6751484758471755,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,2,1,frozen integration,0.44,2.466598664608735,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,2,1,monolithic,0.9,0.6067714793570396,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,3,0,full,0.9033333333333333,0.5928441497551625,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,3,0,restricted possibility,0.8,0.8212513116077211,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,3,0,sampled choice,0.7966666666666666,0.5928441497551625,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,3,0,random attention,0.7166666666666667,1.0715742040978762,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,3,0,no boundary,1.0,0.060718459357056186,300,300,"(1, 2, 6)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,3,0,independent mind,0.7933333333333333,0.8623239593531231,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,3,0,frozen integration,0.9033333333333333,0.5928441497551625,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,3,0,monolithic,0.9033333333333333,0.5928441497551625,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,3,1,full,0.9066666666666666,0.5545834407234101,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,3,1,restricted possibility,0.8233333333333334,0.7132274391280835,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,3,1,sampled choice,0.79,0.5545834407234101,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,3,1,random attention,0.7066666666666667,1.026924705232714,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,3,1,no boundary,1.0,0.05311783693234748,300,300,"(0, 3, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,3,1,independent mind,0.8166666666666667,0.7012899533952522,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,3,1,frozen integration,0.42,2.829973310603479,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,3,1,monolithic,0.9066666666666666,0.5545834407234101,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,4,0,full,0.9066666666666666,0.5775315022230062,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,4,0,restricted possibility,0.83,0.7102915164762804,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,4,0,sampled choice,0.78,0.5775315022230062,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,4,0,random attention,0.7066666666666667,1.074320927071414,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,4,0,no boundary,1.0,0.06142066650935342,300,300,"(3, 4, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,4,0,independent mind,0.8333333333333334,0.6753142761924239,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,4,0,frozen integration,0.9066666666666666,0.5775315022230062,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,4,0,monolithic,0.9066666666666666,0.5775315022230062,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,4,1,full,0.9033333333333333,0.6212981614671711,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,4,1,restricted possibility,0.8,0.8056863416383526,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,4,1,sampled choice,0.7766666666666666,0.6212981614671711,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,4,1,random attention,0.6833333333333333,1.1594912957855597,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,4,1,no boundary,1.0,0.06839079391250058,300,300,"(0, 1, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,4,1,independent mind,0.8,0.800834324511906,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,4,1,frozen integration,0.43333333333333335,2.5567236549152703,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,4,1,monolithic,0.9033333333333333,0.6212981614671711,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,5,0,full,0.91,0.5606339288641067,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,5,0,restricted possibility,0.81,0.7547887997451513,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,5,0,sampled choice,0.7966666666666666,0.5606339288641067,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,5,0,random attention,0.7,1.0419628765822857,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,5,0,no boundary,1.0,0.06420371694128345,300,300,"(0, 4, 6)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,5,0,independent mind,0.8133333333333334,0.7453568953264437,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,5,0,frozen integration,0.91,0.5606339288641067,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,5,0,monolithic,0.91,0.5606339288641067,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,5,1,full,0.8933333333333333,0.6106534611853643,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,5,1,restricted possibility,0.7933333333333333,0.7901432307287214,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,5,1,sampled choice,0.7633333333333333,0.6106534611853643,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,5,1,random attention,0.6866666666666666,1.1321793360104615,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,5,1,no boundary,1.0,0.05918711176012965,300,300,"(3, 5, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,5,1,independent mind,0.78,0.8063894086593513,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,5,1,frozen integration,0.3566666666666667,2.6717838886244247,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,5,1,monolithic,0.8933333333333333,0.6106534611853643,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,6,0,full,0.91,0.5279582564281107,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,6,0,restricted possibility,0.7766666666666666,0.8701336691383385,0,300,"(2, 4, 5)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,6,0,sampled choice,0.7566666666666667,0.5279582564281107,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,6,0,random attention,0.7266666666666667,1.0689244641491686,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,6,0,no boundary,1.0,0.06531391301811437,300,300,"(1, 4, 6)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,6,0,independent mind,0.7766666666666666,0.8222174455831852,0,300,"(2, 4, 5)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,6,0,frozen integration,0.91,0.5279582564281107,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,6,0,monolithic,0.91,0.5279582564281107,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,6,1,full,0.9266666666666666,0.5416974351355247,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,6,1,restricted possibility,0.7866666666666666,0.8478938279617071,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,6,1,sampled choice,0.8,0.5416974351355247,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,6,1,random attention,0.6833333333333333,1.1251369284757546,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,6,1,no boundary,1.0,0.06877727443140944,300,300,"(1, 3, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,6,1,independent mind,0.7833333333333333,0.7830111838141394,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,6,1,frozen integration,0.4766666666666667,2.3532381770542643,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,6,1,monolithic,0.9266666666666666,0.5416974351355247,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,7,0,full,0.8933333333333333,0.6231714853746195,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,7,0,restricted possibility,0.7833333333333333,0.8252828807188852,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,7,0,sampled choice,0.7633333333333333,0.6231714853746195,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,7,0,random attention,0.7166666666666667,1.0320302820120526,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,7,0,no boundary,1.0,0.061274170308830034,300,300,"(0, 5, 6)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,7,0,independent mind,0.8033333333333333,0.7600933471764876,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,7,0,frozen integration,0.8933333333333333,0.6231714853746195,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,7,0,monolithic,0.8933333333333333,0.6231714853746195,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,7,1,full,0.9133333333333333,0.5370757131676188,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,7,1,restricted possibility,0.8,0.7404658389479346,0,300,"(1, 3, 4)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,7,1,sampled choice,0.8,0.5370757131676188,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,7,1,random attention,0.7,1.0542551614031166,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,7,1,no boundary,1.0,0.06350372129326752,300,300,"(3, 4, 6)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,7,1,independent mind,0.8066666666666666,0.7284155082018818,0,300,"(1, 3, 4)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,7,1,frozen integration,0.42,2.4672386590402806,0,300,"(1, 3, 4)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,7,1,monolithic,0.9133333333333333,0.5370757131676188,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,8,0,full,0.8966666666666666,0.6052714171772574,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,8,0,restricted possibility,0.8066666666666666,0.7490469499565279,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,8,0,sampled choice,0.7766666666666666,0.6052714171772574,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,8,0,random attention,0.7166666666666667,1.069557558913175,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,8,0,no boundary,1.0,0.06111259873424629,300,300,"(1, 2, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,8,0,independent mind,0.8066666666666666,0.7048258059063301,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,8,0,frozen integration,0.8966666666666666,0.6052714171772574,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,8,0,monolithic,0.8966666666666666,0.6052714171772574,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,8,1,full,0.9133333333333333,0.599836850633323,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,8,1,restricted possibility,0.7833333333333333,0.8318386798773768,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,8,1,sampled choice,0.8133333333333334,0.599836850633323,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,8,1,random attention,0.6466666666666666,1.2538526203507327,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,8,1,no boundary,1.0,0.06922708526596502,300,300,"(1, 5, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,8,1,independent mind,0.7966666666666666,0.8087319049704561,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,8,1,frozen integration,0.4066666666666667,2.448870569983378,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,8,1,monolithic,0.9133333333333333,0.599836850633323,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,9,0,full,0.9,0.6098568307627052,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,9,0,restricted possibility,0.76,0.8617416518734168,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,9,0,sampled choice,0.7766666666666666,0.6098568307627052,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,9,0,random attention,0.7166666666666667,1.074778255066374,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,9,0,no boundary,1.0,0.06407341550439272,300,300,"(1, 3, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,9,0,independent mind,0.7533333333333333,0.8652785364535824,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,9,0,frozen integration,0.9,0.6098568307627052,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,9,0,monolithic,0.9,0.6098568307627052,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,9,1,full,0.8966666666666666,0.5914191589246931,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,9,1,restricted possibility,0.79,0.8253593464707158,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,9,1,sampled choice,0.7933333333333333,0.5914191589246931,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,9,1,random attention,0.6966666666666667,1.0558050230471623,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,9,1,no boundary,1.0,0.05733709277922902,300,300,"(1, 5, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,9,1,independent mind,0.7966666666666666,0.7849081357920722,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,9,1,frozen integration,0.4533333333333333,2.35402924955883,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,9,1,monolithic,0.8966666666666666,0.5914191589246931,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,10,0,full,0.8733333333333333,0.7088944754007597,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,10,0,restricted possibility,0.7733333333333333,0.8757331615680225,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,10,0,sampled choice,0.7633333333333333,0.7088944754007597,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,10,0,random attention,0.65,1.2380314695563979,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,10,0,no boundary,1.0,0.06308276141015536,300,300,"(3, 4, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,10,0,independent mind,0.7733333333333333,0.8228233071400314,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,10,0,frozen integration,0.8733333333333333,0.7088944754007597,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,10,0,monolithic,0.8733333333333333,0.7088944754007597,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,10,1,full,0.8966666666666666,0.6036081536472003,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,10,1,restricted possibility,0.7733333333333333,0.8471711756979429,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,10,1,sampled choice,0.7566666666666667,0.6036081536472003,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,10,1,random attention,0.6633333333333333,1.1383694464401355,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,10,1,no boundary,1.0,0.06561816006338066,300,300,"(1, 5, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,10,1,independent mind,0.7766666666666666,0.806538211138165,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,10,1,frozen integration,0.4166666666666667,2.5230294087714316,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,10,1,monolithic,0.8966666666666666,0.6036081536472003,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,11,0,full,0.8733333333333333,0.7126250967115043,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,11,0,restricted possibility,0.81,0.7236297929835132,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,11,0,sampled choice,0.7433333333333333,0.7126250967115043,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,11,0,random attention,0.7433333333333333,0.9954534289098486,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,11,0,no boundary,1.0,0.0609368460767643,300,300,"(1, 2, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,11,0,independent mind,0.82,0.6674807744932904,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,11,0,frozen integration,0.8733333333333333,0.7126250967115043,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,11,0,monolithic,0.8733333333333333,0.7126250967115043,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,11,1,full,0.92,0.5105306179149117,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,11,1,restricted possibility,0.7733333333333333,0.8102112217455564,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,11,1,sampled choice,0.8133333333333334,0.5105306179149117,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,11,1,random attention,0.6633333333333333,1.1761304734535891,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,11,1,no boundary,1.0,0.06760687790976841,300,300,"(1, 3, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,11,1,independent mind,0.8,0.7430957492375881,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,11,1,frozen integration,0.4066666666666667,2.65087266555923,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,11,1,monolithic,0.92,0.5105306179149117,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,12,0,full,0.9366666666666666,0.47083072090326994,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,12,0,restricted possibility,0.8,0.7845222871292695,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,12,0,sampled choice,0.82,0.47083072090326994,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,12,0,random attention,0.6966666666666667,1.1176147590126455,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,12,0,no boundary,1.0,0.06215361485093967,300,300,"(0, 4, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,12,0,independent mind,0.8,0.789237303699054,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,12,0,frozen integration,0.9366666666666666,0.47083072090326994,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,12,0,monolithic,0.9366666666666666,0.47083072090326994,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,12,1,full,0.8866666666666667,0.6583963421015822,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,12,1,restricted possibility,0.81,0.7722938283372128,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,12,1,sampled choice,0.8066666666666666,0.6583963421015822,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,12,1,random attention,0.67,1.2089773953303915,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,12,1,no boundary,1.0,0.06992246805969932,300,300,"(1, 3, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,12,1,independent mind,0.8033333333333333,0.7756110935050251,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,12,1,frozen integration,0.38,2.584751963581253,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,12,1,monolithic,0.8866666666666667,0.6583963421015822,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,13,0,full,0.9033333333333333,0.6017129075209176,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,13,0,restricted possibility,0.7733333333333333,0.8741058308286589,0,300,"(1, 3, 4)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,13,0,sampled choice,0.8,0.6017129075209176,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,13,0,random attention,0.66,1.2041704854702102,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,13,0,no boundary,1.0,0.0665971602927205,300,300,"(1, 3, 6)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,13,0,independent mind,0.77,0.8344270568252008,0,300,"(1, 3, 4)","(np.int64(0), np.int64(2), np.int64(5))",0,3
+shift,13,0,frozen integration,0.9033333333333333,0.6017129075209176,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,13,0,monolithic,0.9033333333333333,0.6017129075209176,0,300,"(0, 2, 5)","(np.int64(0), np.int64(2), np.int64(5))",1,3
+shift,13,1,full,0.9033333333333333,0.6233531493897421,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,13,1,restricted possibility,0.8066666666666666,0.7506201450064335,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,13,1,sampled choice,0.7333333333333333,0.6233531493897421,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,13,1,random attention,0.7166666666666667,1.0065732795493052,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,13,1,no boundary,1.0,0.06987540033148171,300,300,"(0, 2, 6)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,13,1,independent mind,0.7866666666666666,0.7456884380515589,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,13,1,frozen integration,0.42333333333333334,2.327575165652758,0,300,"(0, 2, 5)","(np.int64(1), np.int64(3), np.int64(4))",0,3
+shift,13,1,monolithic,0.9033333333333333,0.6233531493897421,0,300,"(1, 3, 4)","(np.int64(1), np.int64(3), np.int64(4))",1,3
+shift,14,0,full,0.9133333333333333,0.5767908456059891,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,14,0,restricted possibility,0.78,0.8248346949806025,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,14,0,sampled choice,0.8066666666666666,0.5767908456059891,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,14,0,random attention,0.7233333333333334,1.1042212516744974,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,14,0,no boundary,1.0,0.061815021051995676,300,300,"(0, 2, 6)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,14,0,independent mind,0.7833333333333333,0.7939008517938743,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,14,0,frozen integration,0.9133333333333333,0.5767908456059891,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,14,0,monolithic,0.9133333333333333,0.5767908456059891,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,14,1,full,0.9133333333333333,0.561043898006298,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,14,1,restricted possibility,0.8033333333333333,0.8264417618728168,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,14,1,sampled choice,0.7833333333333333,0.561043898006298,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,14,1,random attention,0.6833333333333333,1.1326699636116835,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,14,1,no boundary,1.0,0.06327625813300976,300,300,"(1, 4, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,14,1,independent mind,0.8066666666666666,0.803589419323367,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,14,1,frozen integration,0.44,2.4606504075337474,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,14,1,monolithic,0.9133333333333333,0.561043898006298,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,15,0,full,0.8966666666666666,0.6381644619458074,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,15,0,restricted possibility,0.81,0.7173767290077406,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,15,0,sampled choice,0.8266666666666667,0.6381644619458074,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,15,0,random attention,0.71,1.0648559348031947,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,15,0,no boundary,1.0,0.04936934102354038,300,300,"(0, 2, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,15,0,independent mind,0.81,0.6899674790683973,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,15,0,frozen integration,0.8966666666666666,0.6381644619458074,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,15,0,monolithic,0.8966666666666666,0.6381644619458074,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,15,1,full,0.9433333333333334,0.4119754299853816,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,15,1,restricted possibility,0.8166666666666667,0.7019381911345334,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,15,1,sampled choice,0.8533333333333334,0.4119754299853816,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,15,1,random attention,0.71,1.062494838671189,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,15,1,no boundary,1.0,0.054691991804010104,300,300,"(1, 4, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,15,1,independent mind,0.83,0.6734948589552111,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,15,1,frozen integration,0.43333333333333335,2.466747542648071,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,15,1,monolithic,0.9433333333333334,0.4119754299853816,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,16,0,full,0.8966666666666666,0.6670470732019315,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,16,0,restricted possibility,0.8533333333333334,0.6877126257260494,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,16,0,sampled choice,0.7633333333333333,0.6670470732019315,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,16,0,random attention,0.6933333333333334,1.089550119339932,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,16,0,no boundary,1.0,0.060607175797321604,300,300,"(2, 5, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,16,0,independent mind,0.8333333333333334,0.6793966428848258,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,16,0,frozen integration,0.8966666666666666,0.6670470732019315,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,16,0,monolithic,0.8966666666666666,0.6670470732019315,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,16,1,full,0.86,0.801912150465505,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,16,1,restricted possibility,0.8033333333333333,0.7905412411816044,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,16,1,sampled choice,0.75,0.801912150465505,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,16,1,random attention,0.71,1.0730012284507748,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,16,1,no boundary,1.0,0.06030972704109311,300,300,"(2, 5, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,16,1,independent mind,0.79,0.7249751448953113,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,16,1,frozen integration,0.4533333333333333,2.356110900806169,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,16,1,monolithic,0.86,0.801912150465505,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,17,0,full,0.8966666666666666,0.6068570458858659,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,17,0,restricted possibility,0.7666666666666667,0.8469834814277071,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,17,0,sampled choice,0.8,0.6068570458858659,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,17,0,random attention,0.69,1.1137790780821946,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,17,0,no boundary,1.0,0.05772416262935603,300,300,"(0, 3, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,17,0,independent mind,0.77,0.8114626748216273,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,17,0,frozen integration,0.8966666666666666,0.6068570458858659,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,17,0,monolithic,0.8966666666666666,0.6068570458858659,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,17,1,full,0.91,0.5778998257489433,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,17,1,restricted possibility,0.7633333333333333,0.829130051245634,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,17,1,sampled choice,0.7833333333333333,0.5778998257489433,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,17,1,random attention,0.73,1.02923064768599,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,17,1,no boundary,1.0,0.05634140986716877,300,300,"(0, 1, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,17,1,independent mind,0.7866666666666666,0.760647022285098,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,17,1,frozen integration,0.44,2.4474384763826484,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,17,1,monolithic,0.91,0.5778998257489433,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,18,0,full,0.87,0.7587060650837342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,18,0,restricted possibility,0.8,0.7892556584889867,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,18,0,sampled choice,0.8133333333333334,0.7587060650837342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,18,0,random attention,0.7366666666666667,1.077954445558459,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,18,0,no boundary,1.0,0.06283610493052261,300,300,"(0, 1, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,18,0,independent mind,0.8,0.7859627602457266,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,18,0,frozen integration,0.87,0.7587060650837342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,18,0,monolithic,0.87,0.7587060650837342,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,18,1,full,0.91,0.5684325145914451,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,18,1,restricted possibility,0.7766666666666666,0.8173245490873877,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,18,1,sampled choice,0.7966666666666666,0.5684325145914451,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,18,1,random attention,0.6833333333333333,1.1268746666305458,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,18,1,no boundary,1.0,0.056591042642968846,300,300,"(4, 5, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,18,1,independent mind,0.7833333333333333,0.7710163474201001,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,18,1,frozen integration,0.43,2.34144667533416,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,18,1,monolithic,0.91,0.5684325145914451,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,19,0,full,0.9233333333333333,0.5403595101764173,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,19,0,restricted possibility,0.79,0.8402882289210203,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,19,0,sampled choice,0.8133333333333334,0.5403595101764173,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,19,0,random attention,0.67,1.203948423579331,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,19,0,no boundary,1.0,0.0620718951147438,300,300,"(0, 5, 6)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,19,0,independent mind,0.7733333333333333,0.8380019081121443,0,300,"(1, 3, 5)","(np.int64(0), np.int64(2), np.int64(4))",0,3
+shift,19,0,frozen integration,0.9233333333333333,0.5403595101764173,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,19,0,monolithic,0.9233333333333333,0.5403595101764173,0,300,"(0, 2, 4)","(np.int64(0), np.int64(2), np.int64(4))",1,3
+shift,19,1,full,0.8733333333333333,0.723755936653778,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,19,1,restricted possibility,0.7833333333333333,0.8895467891886453,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,19,1,sampled choice,0.7466666666666667,0.723755936653778,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,19,1,random attention,0.6866666666666666,1.13081849621033,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,19,1,no boundary,1.0,0.06648895242655811,300,300,"(0, 2, 6)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,19,1,independent mind,0.7533333333333333,0.8930459440616328,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,19,1,frozen integration,0.4066666666666667,2.6676503693728746,0,300,"(0, 2, 4)","(np.int64(1), np.int64(3), np.int64(5))",0,3
+shift,19,1,monolithic,0.8733333333333333,0.723755936653778,0,300,"(1, 3, 5)","(np.int64(1), np.int64(3), np.int64(5))",1,3
+shift,20,0,full,0.9066666666666666,0.5953064947211465,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,20,0,restricted possibility,0.7833333333333333,0.8380731209447717,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,20,0,sampled choice,0.7833333333333333,0.5953064947211465,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,20,0,random attention,0.69,1.1291212903502872,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,20,0,no boundary,1.0,0.0687120109014132,300,300,"(1, 5, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,20,0,independent mind,0.78,0.8359040092608404,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,20,0,frozen integration,0.9066666666666666,0.5953064947211465,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,20,0,monolithic,0.9066666666666666,0.5953064947211465,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,20,1,full,0.8833333333333333,0.6705373555094954,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,20,1,restricted possibility,0.7866666666666666,0.8709590216124786,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,20,1,sampled choice,0.7733333333333333,0.6705373555094954,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,20,1,random attention,0.68,1.179274197395864,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,20,1,no boundary,1.0,0.06397451259310351,300,300,"(2, 5, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,20,1,independent mind,0.78,0.7927650937523861,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,20,1,frozen integration,0.42,2.7163404874056294,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,20,1,monolithic,0.8833333333333333,0.6705373555094954,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,21,0,full,0.9166666666666666,0.5422049088698632,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,21,0,restricted possibility,0.8066666666666666,0.7923011791958688,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,21,0,sampled choice,0.75,0.5422049088698632,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,21,0,random attention,0.7033333333333334,1.0344066867876274,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,21,0,no boundary,1.0,0.05936661047686622,300,300,"(4, 5, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,21,0,independent mind,0.8233333333333334,0.7394711642025195,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,21,0,frozen integration,0.9166666666666666,0.5422049088698632,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,21,0,monolithic,0.9166666666666666,0.5422049088698632,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,21,1,full,0.92,0.5539866013038695,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,21,1,restricted possibility,0.8166666666666667,0.7472324652706879,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,21,1,sampled choice,0.7766666666666666,0.5539866013038695,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,21,1,random attention,0.7033333333333334,1.0901151755895886,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,21,1,no boundary,1.0,0.06362531930651251,300,300,"(0, 4, 6)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,21,1,independent mind,0.8166666666666667,0.7348629020967138,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,21,1,frozen integration,0.3933333333333333,2.4347166932791464,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,21,1,monolithic,0.92,0.5539866013038695,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,22,0,full,0.9066666666666666,0.6128871992839169,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,22,0,restricted possibility,0.82,0.6972555820295253,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,22,0,sampled choice,0.8033333333333333,0.6128871992839169,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,22,0,random attention,0.74,1.0391890119098037,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,22,0,no boundary,1.0,0.05926487326284895,300,300,"(3, 4, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,22,0,independent mind,0.8233333333333334,0.6704978367653738,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,22,0,frozen integration,0.9066666666666666,0.6128871992839169,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,22,0,monolithic,0.9066666666666666,0.6128871992839169,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,22,1,full,0.8933333333333333,0.6289722313665317,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,22,1,restricted possibility,0.77,0.852216445005515,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,22,1,sampled choice,0.7566666666666667,0.6289722313665317,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,22,1,random attention,0.7133333333333334,1.0802728424699948,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,22,1,no boundary,1.0,0.06156564686439315,300,300,"(0, 1, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,22,1,independent mind,0.7533333333333333,0.8426037737067337,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,22,1,frozen integration,0.44333333333333336,2.368035324373749,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,22,1,monolithic,0.8933333333333333,0.6289722313665317,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,23,0,full,0.8933333333333333,0.6233754706906867,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,23,0,restricted possibility,0.7866666666666666,0.9069177692713761,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,23,0,sampled choice,0.7566666666666667,0.6233754706906867,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,23,0,random attention,0.6766666666666666,1.1154316224736254,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,23,0,no boundary,1.0,0.058828263019037694,300,300,"(2, 5, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,23,0,independent mind,0.7833333333333333,0.8219430729825686,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,23,0,frozen integration,0.8933333333333333,0.6233754706906867,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,23,0,monolithic,0.8933333333333333,0.6233754706906867,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,23,1,full,0.9066666666666666,0.5941795876184915,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,23,1,restricted possibility,0.79,0.8448120492204314,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,23,1,sampled choice,0.8066666666666666,0.5941795876184915,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,23,1,random attention,0.72,1.1105314708113527,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,23,1,no boundary,1.0,0.0619559434177043,300,300,"(4, 5, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,23,1,independent mind,0.7933333333333333,0.7763939318022777,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,23,1,frozen integration,0.46,2.229016300442053,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,23,1,monolithic,0.9066666666666666,0.5941795876184915,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,0,full,0.92,0.5287924057994786,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,0,restricted possibility,0.8233333333333334,0.7157088764430936,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,24,0,sampled choice,0.8333333333333334,0.5287924057994786,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,0,random attention,0.7166666666666667,1.0519567536968222,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,0,no boundary,1.0,0.05758802917659359,300,300,"(0, 1, 6)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,24,0,independent mind,0.8333333333333334,0.6762662245372238,0,300,"(0, 1, 4)","(np.int64(2), np.int64(3), np.int64(5))",0,3
+shift,24,0,frozen integration,0.92,0.5287924057994786,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,0,monolithic,0.92,0.5287924057994786,0,300,"(2, 3, 5)","(np.int64(2), np.int64(3), np.int64(5))",1,3
+shift,24,1,full,0.92,0.5385738195374068,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,24,1,restricted possibility,0.7433333333333333,0.9443109908053593,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,24,1,sampled choice,0.7766666666666666,0.5385738195374068,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,24,1,random attention,0.6733333333333333,1.128759574354249,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,24,1,no boundary,1.0,0.06919039524948138,300,300,"(0, 2, 6)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,24,1,independent mind,0.77,0.8889199022288153,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,24,1,frozen integration,0.47,2.3451213658719494,0,300,"(2, 3, 5)","(np.int64(0), np.int64(1), np.int64(4))",0,3
+shift,24,1,monolithic,0.92,0.5385738195374068,0,300,"(0, 1, 4)","(np.int64(0), np.int64(1), np.int64(4))",1,3
+shift,25,0,full,0.9,0.597393243549595,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+shift,25,0,restricted possibility,0.78,0.8111392608476385,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+shift,25,0,sampled choice,0.7433333333333333,0.597393243549595,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+shift,25,0,random attention,0.6833333333333333,1.0919670556097965,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+shift,25,0,no boundary,1.0,0.060004632726904476,300,300,"(0, 4, 6)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+shift,25,0,independent mind,0.7866666666666666,0.7551604172586978,0,300,"(0, 4, 5)","(np.int64(1), np.int64(2), np.int64(3))",0,3
+shift,25,0,frozen integration,0.9,0.597393243549595,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+shift,25,0,monolithic,0.9,0.597393243549595,0,300,"(1, 2, 3)","(np.int64(1), np.int64(2), np.int64(3))",1,3
+shift,25,1,full,0.9,0.6068825479465728,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+shift,25,1,restricted possibility,0.7633333333333333,0.9071607563544152,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+shift,25,1,sampled choice,0.7833333333333333,0.6068825479465728,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+shift,25,1,random attention,0.69,1.1098847700542493,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+shift,25,1,no boundary,1.0,0.06756373733573919,300,300,"(2, 3, 6)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+shift,25,1,independent mind,0.7566666666666667,0.8803148398787907,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+shift,25,1,frozen integration,0.44333333333333336,2.342028201845905,0,300,"(1, 2, 3)","(np.int64(0), np.int64(4), np.int64(5))",0,3
+shift,25,1,monolithic,0.9,0.6068825479465728,0,300,"(0, 4, 5)","(np.int64(0), np.int64(4), np.int64(5))",1,3
+shift,26,0,full,0.9033333333333333,0.5956413431328966,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,26,0,restricted possibility,0.7533333333333333,0.8393551784563442,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,26,0,sampled choice,0.7733333333333333,0.5956413431328966,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,26,0,random attention,0.6933333333333334,1.1206947618117173,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,26,0,no boundary,1.0,0.07019786843993625,300,300,"(2, 4, 6)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,26,0,independent mind,0.79,0.8588052216347114,0,300,"(0, 3, 4)","(np.int64(1), np.int64(2), np.int64(5))",0,3
+shift,26,0,frozen integration,0.9033333333333333,0.5956413431328966,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,26,0,monolithic,0.9033333333333333,0.5956413431328966,0,300,"(1, 2, 5)","(np.int64(1), np.int64(2), np.int64(5))",1,3
+shift,26,1,full,0.91,0.5785504199236876,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,26,1,restricted possibility,0.8266666666666667,0.7511408273929681,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,26,1,sampled choice,0.8,0.5785504199236876,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,26,1,random attention,0.7266666666666667,1.0010547845217863,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,26,1,no boundary,1.0,0.05445218740831284,300,300,"(2, 5, 6)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,26,1,independent mind,0.8233333333333334,0.7205911396994356,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,26,1,frozen integration,0.4066666666666667,2.594147851488169,0,300,"(1, 2, 5)","(np.int64(0), np.int64(3), np.int64(4))",0,3
+shift,26,1,monolithic,0.91,0.5785504199236876,0,300,"(0, 3, 4)","(np.int64(0), np.int64(3), np.int64(4))",1,3
+shift,27,0,full,0.9066666666666666,0.6029659505905403,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,27,0,restricted possibility,0.84,0.7133071975706015,0,300,"(2, 4, 5)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,27,0,sampled choice,0.7366666666666667,0.6029659505905403,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,27,0,random attention,0.7066666666666667,1.002080798008187,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,27,0,no boundary,1.0,0.0655725806382205,300,300,"(0, 3, 6)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,27,0,independent mind,0.8333333333333334,0.7103478361668258,0,300,"(2, 4, 5)","(np.int64(0), np.int64(1), np.int64(3))",0,3
+shift,27,0,frozen integration,0.9066666666666666,0.6029659505905403,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,27,0,monolithic,0.9066666666666666,0.6029659505905403,0,300,"(0, 1, 3)","(np.int64(0), np.int64(1), np.int64(3))",1,3
+shift,27,1,full,0.91,0.5582590556320421,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,27,1,restricted possibility,0.8066666666666666,0.8049958322886833,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,27,1,sampled choice,0.77,0.5582590556320421,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,27,1,random attention,0.7,1.1343178808159726,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,27,1,no boundary,1.0,0.061443665502233576,300,300,"(3, 4, 6)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,27,1,independent mind,0.81,0.7688568104597969,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,27,1,frozen integration,0.43,2.500066112405043,0,300,"(0, 1, 3)","(np.int64(2), np.int64(4), np.int64(5))",0,3
+shift,27,1,monolithic,0.91,0.5582590556320421,0,300,"(2, 4, 5)","(np.int64(2), np.int64(4), np.int64(5))",1,3
+shift,28,0,full,0.8966666666666666,0.6088897883066541,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,28,0,restricted possibility,0.8333333333333334,0.7169402790889627,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,28,0,sampled choice,0.76,0.6088897883066541,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,28,0,random attention,0.7333333333333333,1.0192544857562185,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,28,0,no boundary,1.0,0.056832979463876845,300,300,"(3, 4, 6)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,28,0,independent mind,0.8433333333333334,0.6559371847591348,0,300,"(3, 4, 5)","(np.int64(0), np.int64(1), np.int64(2))",0,3
+shift,28,0,frozen integration,0.8966666666666666,0.6088897883066541,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,28,0,monolithic,0.8966666666666666,0.6088897883066541,0,300,"(0, 1, 2)","(np.int64(0), np.int64(1), np.int64(2))",1,3
+shift,28,1,full,0.9,0.6372986824411988,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,28,1,restricted possibility,0.79,0.7998258136239,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,28,1,sampled choice,0.81,0.6372986824411988,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,28,1,random attention,0.6733333333333333,1.1306212149387336,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,28,1,no boundary,1.0,0.06370443031956817,300,300,"(0, 1, 6)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,28,1,independent mind,0.77,0.7796890807049901,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,28,1,frozen integration,0.43666666666666665,2.4229949745240864,0,300,"(0, 1, 2)","(np.int64(3), np.int64(4), np.int64(5))",0,3
+shift,28,1,monolithic,0.9,0.6372986824411988,0,300,"(3, 4, 5)","(np.int64(3), np.int64(4), np.int64(5))",1,3
+shift,29,0,full,0.8833333333333333,0.6469650504463823,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,29,0,restricted possibility,0.7833333333333333,0.8676290148243933,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,29,0,sampled choice,0.8033333333333333,0.6469650504463823,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,29,0,random attention,0.6666666666666666,1.201717872758851,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,29,0,no boundary,1.0,0.06323603085587422,300,300,"(1, 4, 6)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,29,0,independent mind,0.7666666666666667,0.8656810031093898,0,300,"(1, 4, 5)","(np.int64(0), np.int64(2), np.int64(3))",0,3
+shift,29,0,frozen integration,0.8833333333333333,0.6469650504463823,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,29,0,monolithic,0.8833333333333333,0.6469650504463823,0,300,"(0, 2, 3)","(np.int64(0), np.int64(2), np.int64(3))",1,3
+shift,29,1,full,0.8666666666666667,0.7631407197887458,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,29,1,restricted possibility,0.77,0.8723868930627395,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,29,1,sampled choice,0.7633333333333333,0.7631407197887458,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,29,1,random attention,0.6566666666666666,1.110602055387938,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,29,1,no boundary,1.0,0.06762475399446584,300,300,"(0, 2, 6)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,29,1,independent mind,0.7733333333333333,0.8268067505245885,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,29,1,frozen integration,0.4033333333333333,2.704387277322841,0,300,"(0, 2, 3)","(np.int64(1), np.int64(4), np.int64(5))",0,3
+shift,29,1,monolithic,0.8666666666666667,0.7631407197887458,0,300,"(1, 4, 5)","(np.int64(1), np.int64(4), np.int64(5))",1,3
+shift,30,0,full,0.92,0.539411940196928,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,30,0,restricted possibility,0.7966666666666666,0.8525167808818386,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,30,0,sampled choice,0.81,0.539411940196928,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,30,0,random attention,0.7166666666666667,1.1349670018774478,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,30,0,no boundary,1.0,0.06379534040106419,300,300,"(1, 4, 6)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,30,0,independent mind,0.7933333333333333,0.7964031266224753,0,300,"(1, 2, 4)","(np.int64(0), np.int64(3), np.int64(5))",0,3
+shift,30,0,frozen integration,0.92,0.539411940196928,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,30,0,monolithic,0.92,0.539411940196928,0,300,"(0, 3, 5)","(np.int64(0), np.int64(3), np.int64(5))",1,3
+shift,30,1,full,0.86,0.7737575175438104,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,30,1,restricted possibility,0.78,0.8352565453612525,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,30,1,sampled choice,0.7366666666666667,0.7737575175438104,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,30,1,random attention,0.73,1.1164798190712957,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,30,1,no boundary,1.0,0.05781069168334349,300,300,"(3, 5, 6)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,30,1,independent mind,0.7733333333333333,0.808998938959207,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,30,1,frozen integration,0.46,2.4050101231659875,0,300,"(0, 3, 5)","(np.int64(1), np.int64(2), np.int64(4))",0,3
+shift,30,1,monolithic,0.86,0.7737575175438104,0,300,"(1, 2, 4)","(np.int64(1), np.int64(2), np.int64(4))",1,3
+shift,31,0,full,0.9066666666666666,0.6281921585786399,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,31,0,restricted possibility,0.8033333333333333,0.727440254479935,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,31,0,sampled choice,0.7933333333333333,0.6281921585786399,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,31,0,random attention,0.7266666666666667,1.0336930118765075,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,31,0,no boundary,1.0,0.06370091075081118,300,300,"(1, 3, 6)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,31,0,independent mind,0.8,0.7021737977010717,0,300,"(0, 1, 5)","(np.int64(2), np.int64(3), np.int64(4))",0,3
+shift,31,0,frozen integration,0.9066666666666666,0.6281921585786399,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,31,0,monolithic,0.9066666666666666,0.6281921585786399,0,300,"(2, 3, 4)","(np.int64(2), np.int64(3), np.int64(4))",1,3
+shift,31,1,full,0.92,0.5326588115359339,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,31,1,restricted possibility,0.81,0.7598421981963407,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,31,1,sampled choice,0.7966666666666666,0.5326588115359339,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,31,1,random attention,0.71,1.0533872389244532,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3
+shift,31,1,no boundary,1.0,0.057254227482742406,300,300,"(2, 4, 6)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,31,1,independent mind,0.8266666666666667,0.6997054942456056,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,31,1,frozen integration,0.42333333333333334,2.515340761925091,0,300,"(2, 3, 4)","(np.int64(0), np.int64(1), np.int64(5))",0,3
+shift,31,1,monolithic,0.92,0.5326588115359339,0,300,"(0, 1, 5)","(np.int64(0), np.int64(1), np.int64(5))",1,3

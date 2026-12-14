@@ -1,0 +1,13 @@
+Completed 8 matched seeds
+Completed 16 matched seeds
+Completed 24 matched seeds
+Completed 32 matched seeds
+field {'coherence': 0.97747, 'mae': 0.03756, 'bad_fraction': 0.09731, 'probes': 171.0, 'updates': 34.16667, 'useful': 33.70833, 'budget': 176.93097} stage mae [0.0, 0.0022, 0.0183, 0.0239, 0.1065, 0.0744]
+field_reactive {'coherence': 0.9792, 'mae': 0.06238, 'bad_fraction': 0.18183, 'probes': 69.75, 'updates': 14.29167, 'useful': 14.125, 'budget': 75.45002} stage mae [0.0, 0.0056, 0.0304, 0.0264, 0.2945, 0.0174]
+central {'coherence': 0.91593, 'mae': 0.05027, 'bad_fraction': 0.1417, 'probes': 171.0, 'updates': 22.33333, 'useful': 21.625, 'budget': 0.0} stage mae [0.0, 0.0035, 0.0211, 0.0246, 0.2059, 0.0466]
+random {'coherence': 0.95978, 'mae': 0.04626, 'bad_fraction': 0.1171, 'probes': 171.0, 'updates': 32.58333, 'useful': 32.16667, 'budget': 0.0} stage mae [0.0, 0.0237, 0.0359, 0.0315, 0.1034, 0.083]
+round_robin {'coherence': 0.97892, 'mae': 0.03294, 'bad_fraction': 0.0783, 'probes': 171.0, 'updates': 33.875, 'useful': 33.70833, 'budget': 0.0} stage mae [0.0, 0.0124, 0.025, 0.021, 0.0765, 0.0628]
+scheduled {'coherence': 0.99178, 'mae': 0.0145, 'bad_fraction': 0.02318, 'probes': 480.0, 'updates': 34.375, 'useful': 33.70833, 'budget': 0.0} stage mae [0.0, 0.0028, 0.0126, 0.0129, 0.029, 0.0297]
+none {'coherence': 0.92981, 'mae': 0.08486, 'bad_fraction': 0.25, 'probes': 0.0, 'updates': 0.0, 'useful': 0.0, 'budget': 0.0} stage mae [0.0, 0.0458, 0.1333, 0.0, 0.32, 0.01]
+field_audit {'coherence': 0.98625, 'mae': 0.02422, 'bad_fraction': 0.05272, 'probes': 138.875, 'updates': 33.95833, 'useful': 33.70833, 'budget': 130.2029} stage mae [0.0, 0.0022, 0.0163, 0.0246, 0.0593, 0.0429]
+audit_round_robin {'coherence': 0.98785, 'mae': 0.02239, 'bad_fraction': 0.04664, 'probes': 138.875, 'updates': 33.91667, 'useful': 33.70833, 'budget': 0.0} stage mae [0.0, 0.0059, 0.0191, 0.0201, 0.0495, 0.0398]

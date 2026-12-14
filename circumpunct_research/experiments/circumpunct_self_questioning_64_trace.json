@@ -1,0 +1,434 @@
+[
+  {
+    "step": 1,
+    "question": "Do entities 7 and 13 have the same hidden binary property?",
+    "origin": "gap+contradiction",
+    "memory_claims": [
+      1,
+      0
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 0.18840579710144928,
+    "coverage": 0.18840579710144928,
+    "conflicted_components": 0,
+    "previous_hash": "GENESIS",
+    "hash": "8bc3a8f2322a309fa458b240f3dee05b6a7a61d4436ac517472bd46af2245515"
+  },
+  {
+    "step": 2,
+    "question": "Do entities 0 and 11 have the same hidden binary property?",
+    "origin": "gap+contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 0.30434782608695654,
+    "coverage": 0.30434782608695654,
+    "conflicted_components": 0,
+    "previous_hash": "8bc3a8f2322a309fa458b240f3dee05b6a7a61d4436ac517472bd46af2245515",
+    "hash": "95085854c50345decd1586521d238687696466316ccfc8c80b2ce31265a89261"
+  },
+  {
+    "step": 3,
+    "question": "Do entities 0 and 18 have the same hidden binary property?",
+    "origin": "gap+contradiction",
+    "memory_claims": [
+      1,
+      0
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 0.4782608695652174,
+    "coverage": 0.4782608695652174,
+    "conflicted_components": 0,
+    "previous_hash": "95085854c50345decd1586521d238687696466316ccfc8c80b2ce31265a89261",
+    "hash": "178dc6d18bafd531986f2fac8e56be6e07f231a274bfcbf5745dd52d69240f2c"
+  },
+  {
+    "step": 4,
+    "question": "Do entities 9 and 12 have the same hidden binary property?",
+    "origin": "gap+contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 0.7101449275362319,
+    "coverage": 0.7101449275362319,
+    "conflicted_components": 0,
+    "previous_hash": "178dc6d18bafd531986f2fac8e56be6e07f231a274bfcbf5745dd52d69240f2c",
+    "hash": "2ad18c8941b13d96e51f48366ac79738e3fc86baa28f6c3fc0d1b1b6e24f236c"
+  },
+  {
+    "step": 5,
+    "question": "Do entities 17 and 19 have the same hidden binary property?",
+    "origin": "gap+contradiction",
+    "memory_claims": [
+      1,
+      0
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "2ad18c8941b13d96e51f48366ac79738e3fc86baa28f6c3fc0d1b1b6e24f236c",
+    "hash": "d600e6ccb3c032366a0b1a8de25810070cff841171c741cc638bce0140193262"
+  },
+  {
+    "step": 6,
+    "question": "Do entities 1 and 19 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      0
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "d600e6ccb3c032366a0b1a8de25810070cff841171c741cc638bce0140193262",
+    "hash": "d3cb227e4254585145664cb2c28c0506a4287baccfbc9c28487397e8aa3872b5"
+  },
+  {
+    "step": 7,
+    "question": "Do entities 1 and 12 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "d3cb227e4254585145664cb2c28c0506a4287baccfbc9c28487397e8aa3872b5",
+    "hash": "d37c5440dee1358af3c691d902a3af1fb7e36ec1a14e5fa4e7b4eff9b734ad61"
+  },
+  {
+    "step": 8,
+    "question": "Do entities 1 and 13 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      0
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "d37c5440dee1358af3c691d902a3af1fb7e36ec1a14e5fa4e7b4eff9b734ad61",
+    "hash": "3897c73d11311078769d1721e2f904173b1bf6b47f06115009289c87ff392684"
+  },
+  {
+    "step": 9,
+    "question": "Do entities 13 and 18 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "3897c73d11311078769d1721e2f904173b1bf6b47f06115009289c87ff392684",
+    "hash": "cd0a909e9835acfddc34dacb457c5029a42d09e122807404e78c4d0b658149d9"
+  },
+  {
+    "step": 10,
+    "question": "Do entities 11 and 18 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "cd0a909e9835acfddc34dacb457c5029a42d09e122807404e78c4d0b658149d9",
+    "hash": "d3aea55b054a54c80977d62c71e254caee87af79e9a73d4c08eaae4c99b02f22"
+  },
+  {
+    "step": 11,
+    "question": "Do entities 15 and 18 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      -1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "d3aea55b054a54c80977d62c71e254caee87af79e9a73d4c08eaae4c99b02f22",
+    "hash": "70155c59825555ff433955c9bd43268cecf80afcd557f7181841c7e4afa5294b"
+  },
+  {
+    "step": 12,
+    "question": "Do entities 9 and 11 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      -1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "70155c59825555ff433955c9bd43268cecf80afcd557f7181841c7e4afa5294b",
+    "hash": "14a5ad7609d805ea461c4474e5778db6d00d28f99dde25acb7a7b2e653c2c587"
+  },
+  {
+    "step": 13,
+    "question": "Do entities 11 and 17 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "14a5ad7609d805ea461c4474e5778db6d00d28f99dde25acb7a7b2e653c2c587",
+    "hash": "0f93439f250b49e8e54e23aa68c0fb10b2d1a9d550fb0601af6bfb683b3570f0"
+  },
+  {
+    "step": 14,
+    "question": "Do entities 17 and 18 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "0f93439f250b49e8e54e23aa68c0fb10b2d1a9d550fb0601af6bfb683b3570f0",
+    "hash": "e6ad8a9d48c071275103614911675499260f4cdecf0f453341138f5c9a39243c"
+  },
+  {
+    "step": 15,
+    "question": "Do entities 20 and 21 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      -1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "e6ad8a9d48c071275103614911675499260f4cdecf0f453341138f5c9a39243c",
+    "hash": "3f43256780312df2c629b34dad8d017fa5947c32dbc1e26c4bbfe127e2a821f4"
+  },
+  {
+    "step": 16,
+    "question": "Do entities 11 and 21 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "3f43256780312df2c629b34dad8d017fa5947c32dbc1e26c4bbfe127e2a821f4",
+    "hash": "c061a5d3efb35b983f24856c7225bfc71b8a166423d76903ec004cdcedaa4d2d"
+  },
+  {
+    "step": 17,
+    "question": "Do entities 2 and 21 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      -1
+    ],
+    "observations": [
+      0
+    ],
+    "accepted_relation": 0,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "c061a5d3efb35b983f24856c7225bfc71b8a166423d76903ec004cdcedaa4d2d",
+    "hash": "895bdc0268669f1798ab63a4ee9a3d3d78fc9972b604f4f60116b30a2dd18c36"
+  },
+  {
+    "step": 18,
+    "question": "Do entities 14 and 21 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "895bdc0268669f1798ab63a4ee9a3d3d78fc9972b604f4f60116b30a2dd18c36",
+    "hash": "eed6ae379082fd44e2d7986a51d25abe036149a78f18ae64b9e4e24a4d7b453b"
+  },
+  {
+    "step": 19,
+    "question": "Do entities 1 and 21 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "eed6ae379082fd44e2d7986a51d25abe036149a78f18ae64b9e4e24a4d7b453b",
+    "hash": "980e8ced71a4dafa5026131742252552788b24d1d26739ac8fea21113978f484"
+  },
+  {
+    "step": 20,
+    "question": "Do entities 14 and 16 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "980e8ced71a4dafa5026131742252552788b24d1d26739ac8fea21113978f484",
+    "hash": "a73001aa1cdcc8b6b86b596175033a979a018564ee88c3f52dde211e43b29816"
+  },
+  {
+    "step": 21,
+    "question": "Do entities 8 and 22 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      1,
+      0
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "a73001aa1cdcc8b6b86b596175033a979a018564ee88c3f52dde211e43b29816",
+    "hash": "d04c086b0152d3aef92f80c676ddca5d06a93914ed772ffcc57622f7d190f6a1"
+  },
+  {
+    "step": 22,
+    "question": "Do entities 6 and 16 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "d04c086b0152d3aef92f80c676ddca5d06a93914ed772ffcc57622f7d190f6a1",
+    "hash": "93fa08315b7672e903027e65f9cbe8dfefec5ced9a5bea354ca28c37b6243705"
+  },
+  {
+    "step": 23,
+    "question": "Do entities 15 and 16 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "93fa08315b7672e903027e65f9cbe8dfefec5ced9a5bea354ca28c37b6243705",
+    "hash": "9872ca7d17945a51c74ceece411625ed7801d52a9b7a586f8dee53d111a80b70"
+  },
+  {
+    "step": 24,
+    "question": "Do entities 0 and 19 have the same hidden binary property?",
+    "origin": "contradiction",
+    "memory_claims": [
+      0,
+      -1
+    ],
+    "observations": [
+      1
+    ],
+    "accepted_relation": 1,
+    "correct_fraction": 1.0,
+    "coverage": 1.0,
+    "conflicted_components": 0,
+    "previous_hash": "9872ca7d17945a51c74ceece411625ed7801d52a9b7a586f8dee53d111a80b70",
+    "hash": "90273536ca7058f364c8f6aedd1f2fcb6fde682ba8b41bc47aa5ae003812e1c4"
+  }
+]

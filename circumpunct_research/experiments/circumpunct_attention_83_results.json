@@ -1,0 +1,737 @@
+{
+  "primary": {
+    "uncoupled": {
+      "initial": {
+        "desired_payload": 0.1549107142857143,
+        "focus_correct": 1.0,
+        "empty": 0.07276785714285715,
+        "candidates": 2.06875
+      },
+      "switch": {
+        "desired_payload": 0.140625,
+        "focus_correct": 1.0,
+        "empty": 0.07083333333333333,
+        "candidates": 2.028125
+      },
+      "false": {
+        "desired_payload": 0.174375,
+        "focus_correct": 0.75,
+        "empty": 0.06875,
+        "candidates": 2.10625
+      },
+      "alert": {
+        "desired_payload": 0.12421875000000002,
+        "focus_correct": 0.57265625,
+        "empty": 0.07890625000000001,
+        "candidates": 2.0359375
+      },
+      "final": {
+        "desired_payload": 0.15520833333333334,
+        "focus_correct": 1.0,
+        "empty": 0.090625,
+        "candidates": 2.0197916666666664
+      },
+      "alert_detected": 0.796875,
+      "alert_latency": 6.577450980392159,
+      "false_redirect": 0.25,
+      "background_rate": 0.9941071428571427
+    },
+    "broadcast": {
+      "initial": {
+        "desired_payload": 0.17678571428571427,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "switch": {
+        "desired_payload": 0.15625,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "false": {
+        "desired_payload": 0.18937500000000002,
+        "focus_correct": 0.84375,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "alert": {
+        "desired_payload": 0.17109375,
+        "focus_correct": 0.79765625,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "final": {
+        "desired_payload": 0.159375,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "alert_detected": 0.953125,
+      "alert_latency": 4.2122950819672145,
+      "false_redirect": 0.15625,
+      "background_rate": 1.0
+    },
+    "selective": {
+      "initial": {
+        "desired_payload": 0.4370535714285714,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7446428571428574
+      },
+      "switch": {
+        "desired_payload": 0.440625,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7354166666666666
+      },
+      "false": {
+        "desired_payload": 0.43625,
+        "focus_correct": 0.859375,
+        "empty": 0.0,
+        "candidates": 2.7112499999999997
+      },
+      "alert": {
+        "desired_payload": 0.25546874999999997,
+        "focus_correct": 0.5367187499999999,
+        "empty": 0.0,
+        "candidates": 2.62265625
+      },
+      "final": {
+        "desired_payload": 0.44635416666666666,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7072916666666664
+      },
+      "alert_detected": 0.734375,
+      "alert_latency": 6.332978723404256,
+      "false_redirect": 0.140625,
+      "background_rate": 0.9941071428571427
+    },
+    "sentinel": {
+      "initial": {
+        "desired_payload": 0.4370535714285714,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7446428571428574
+      },
+      "switch": {
+        "desired_payload": 0.440625,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7354166666666666
+      },
+      "false": {
+        "desired_payload": 0.135625,
+        "focus_correct": 0.048125,
+        "empty": 0.0,
+        "candidates": 2.674375
+      },
+      "alert": {
+        "desired_payload": 0.428125,
+        "focus_correct": 0.9953125,
+        "empty": 0.0,
+        "candidates": 2.69453125
+      },
+      "final": {
+        "desired_payload": 0.44010416666666663,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.744791666666667
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 0.5138552357250095,
+      "false_redirect": 0.953125,
+      "background_rate": 0.9941071428571427
+    },
+    "confirm": {
+      "initial": {
+        "desired_payload": 0.4370535714285714,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7446428571428574
+      },
+      "switch": {
+        "desired_payload": 0.440625,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7354166666666666
+      },
+      "false": {
+        "desired_payload": 0.463125,
+        "focus_correct": 0.969375,
+        "empty": 0.0,
+        "candidates": 2.706875
+      },
+      "alert": {
+        "desired_payload": 0.4078125,
+        "focus_correct": 0.940625,
+        "empty": 0.0,
+        "candidates": 2.665625
+      },
+      "final": {
+        "desired_payload": 0.44114583333333335,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7453125
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.5347359956325373,
+      "false_redirect": 0.03125,
+      "background_rate": 0.9941071428571427
+    },
+    "address_window": {
+      "initial": {
+        "desired_payload": 0.32410714285714287,
+        "focus_correct": 1.0,
+        "empty": 0.6758928571428571,
+        "candidates": 0.32410714285714287
+      },
+      "switch": {
+        "desired_payload": 0.3125,
+        "focus_correct": 1.0,
+        "empty": 0.6875,
+        "candidates": 0.3125
+      },
+      "false": {
+        "desired_payload": 0.37437499999999996,
+        "focus_correct": 1.0,
+        "empty": 0.625625,
+        "candidates": 0.37437499999999996
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.61171875,
+        "candidates": 0.38828125
+      },
+      "final": {
+        "desired_payload": 0.34010416666666665,
+        "focus_correct": 1.0,
+        "empty": 0.6598958333333333,
+        "candidates": 0.34010416666666665
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9941071428571427
+    },
+    "address_wide": {
+      "initial": {
+        "desired_payload": 0.9151785714285714,
+        "focus_correct": 1.0,
+        "empty": 0.08482142857142858,
+        "candidates": 0.9254464285714286
+      },
+      "switch": {
+        "desired_payload": 0.9364583333333333,
+        "focus_correct": 1.0,
+        "empty": 0.06354166666666668,
+        "candidates": 0.9520833333333334
+      },
+      "false": {
+        "desired_payload": 0.9375,
+        "focus_correct": 1.0,
+        "empty": 0.0625,
+        "candidates": 0.950625
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.055468750000000004,
+        "candidates": 0.9648437499999999
+      },
+      "final": {
+        "desired_payload": 0.9359375,
+        "focus_correct": 1.0,
+        "empty": 0.0640625,
+        "candidates": 0.9526041666666667
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9941071428571427
+    },
+    "address_sync": {
+      "initial": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "switch": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "false": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "final": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9941071428571427
+    },
+    "address_wide_confirm": {
+      "initial": {
+        "desired_payload": 0.9151785714285714,
+        "focus_correct": 1.0,
+        "empty": 0.08482142857142858,
+        "candidates": 0.9254464285714286
+      },
+      "switch": {
+        "desired_payload": 0.9364583333333333,
+        "focus_correct": 1.0,
+        "empty": 0.06354166666666668,
+        "candidates": 0.9520833333333334
+      },
+      "false": {
+        "desired_payload": 0.90875,
+        "focus_correct": 0.969375,
+        "empty": 0.060625,
+        "candidates": 0.955625
+      },
+      "alert": {
+        "desired_payload": 0.8718750000000001,
+        "focus_correct": 0.940625,
+        "empty": 0.07265625,
+        "candidates": 0.9468749999999999
+      },
+      "final": {
+        "desired_payload": 0.9359375,
+        "focus_correct": 1.0,
+        "empty": 0.0640625,
+        "candidates": 0.9526041666666667
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.5347359956325373,
+      "false_redirect": 0.03125,
+      "background_rate": 0.9941071428571427
+    },
+    "correlated_false_confirm": {
+      "initial": {
+        "desired_payload": 0.4370535714285714,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7446428571428574
+      },
+      "switch": {
+        "desired_payload": 0.440625,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7354166666666666
+      },
+      "false": {
+        "desired_payload": 0.135,
+        "focus_correct": 0.04375,
+        "empty": 0.0,
+        "candidates": 2.675
+      },
+      "alert": {
+        "desired_payload": 0.3953125,
+        "focus_correct": 0.940625,
+        "empty": 0.0,
+        "candidates": 2.69375
+      },
+      "final": {
+        "desired_payload": 0.4385416666666666,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.744270833333333
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.5347359956325373,
+      "false_redirect": 1.0,
+      "background_rate": 0.9941071428571427
+    }
+  },
+  "replication": {
+    "uncoupled": {
+      "initial": {
+        "desired_payload": 0.15089285714285713,
+        "focus_correct": 1.0,
+        "empty": 0.08750000000000001,
+        "candidates": 2.0651785714285715
+      },
+      "switch": {
+        "desired_payload": 0.14375,
+        "focus_correct": 1.0,
+        "empty": 0.0875,
+        "candidates": 1.9770833333333333
+      },
+      "false": {
+        "desired_payload": 0.15375,
+        "focus_correct": 0.9375,
+        "empty": 0.08375,
+        "candidates": 2.05125
+      },
+      "alert": {
+        "desired_payload": 0.15000000000000002,
+        "focus_correct": 0.7,
+        "empty": 0.0796875,
+        "candidates": 2.1953125
+      },
+      "final": {
+        "desired_payload": 0.18020833333333333,
+        "focus_correct": 1.0,
+        "empty": 0.07916666666666666,
+        "candidates": 2.088541666666667
+      },
+      "alert_detected": 0.875,
+      "alert_latency": 4.950000000000001,
+      "false_redirect": 0.0625,
+      "background_rate": 0.9855357142857142
+    },
+    "broadcast": {
+      "initial": {
+        "desired_payload": 0.1375,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "switch": {
+        "desired_payload": 0.18333333333333335,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "false": {
+        "desired_payload": 0.16875,
+        "focus_correct": 0.78125,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "alert": {
+        "desired_payload": 0.1671875,
+        "focus_correct": 0.78125,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "final": {
+        "desired_payload": 0.15729166666666666,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 6.0
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 5.325000000000003,
+      "false_redirect": 0.21875,
+      "background_rate": 1.0
+    },
+    "selective": {
+      "initial": {
+        "desired_payload": 0.4205357142857143,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7080357142857143
+      },
+      "switch": {
+        "desired_payload": 0.4666666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.660416666666667
+      },
+      "false": {
+        "desired_payload": 0.4287500000000001,
+        "focus_correct": 0.96875,
+        "empty": 0.0,
+        "candidates": 2.6937499999999996
+      },
+      "alert": {
+        "desired_payload": 0.2765625,
+        "focus_correct": 0.5953124999999999,
+        "empty": 0.0,
+        "candidates": 2.896875
+      },
+      "final": {
+        "desired_payload": 0.4635416666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.677083333333333
+      },
+      "alert_detected": 0.84375,
+      "alert_latency": 6.83888888888889,
+      "false_redirect": 0.03125,
+      "background_rate": 0.9855357142857142
+    },
+    "sentinel": {
+      "initial": {
+        "desired_payload": 0.4205357142857143,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7080357142857143
+      },
+      "switch": {
+        "desired_payload": 0.4666666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.660416666666667
+      },
+      "false": {
+        "desired_payload": 0.125,
+        "focus_correct": 0.035,
+        "empty": 0.0,
+        "candidates": 2.7375
+      },
+      "alert": {
+        "desired_payload": 0.421875,
+        "focus_correct": 0.9906250000000001,
+        "empty": 0.0,
+        "candidates": 2.8234375
+      },
+      "final": {
+        "desired_payload": 0.45,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7104166666666667
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 0.5979663345799016,
+      "false_redirect": 0.96875,
+      "background_rate": 0.9855357142857142
+    },
+    "confirm": {
+      "initial": {
+        "desired_payload": 0.4205357142857143,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7080357142857143
+      },
+      "switch": {
+        "desired_payload": 0.4666666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.660416666666667
+      },
+      "false": {
+        "desired_payload": 0.43500000000000005,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.69
+      },
+      "alert": {
+        "desired_payload": 0.40312499999999996,
+        "focus_correct": 0.9390624999999999,
+        "empty": 0.0,
+        "candidates": 2.91875
+      },
+      "final": {
+        "desired_payload": 0.453125,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7291666666666665
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.6293969154717858,
+      "false_redirect": 0.0,
+      "background_rate": 0.9855357142857142
+    },
+    "address_window": {
+      "initial": {
+        "desired_payload": 0.3571428571428572,
+        "focus_correct": 1.0,
+        "empty": 0.6428571428571429,
+        "candidates": 0.3571428571428572
+      },
+      "switch": {
+        "desired_payload": 0.3333333333333333,
+        "focus_correct": 1.0,
+        "empty": 0.6666666666666667,
+        "candidates": 0.3333333333333333
+      },
+      "false": {
+        "desired_payload": 0.34625,
+        "focus_correct": 1.0,
+        "empty": 0.65375,
+        "candidates": 0.34625
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.6296875,
+        "candidates": 0.3703125
+      },
+      "final": {
+        "desired_payload": 0.38749999999999996,
+        "focus_correct": 1.0,
+        "empty": 0.6125,
+        "candidates": 0.38749999999999996
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9855357142857142
+    },
+    "address_wide": {
+      "initial": {
+        "desired_payload": 0.9633928571428572,
+        "focus_correct": 1.0,
+        "empty": 0.03660714285714285,
+        "candidates": 0.9857142857142858
+      },
+      "switch": {
+        "desired_payload": 0.9291666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.07083333333333333,
+        "candidates": 0.9458333333333333
+      },
+      "false": {
+        "desired_payload": 0.9312499999999999,
+        "focus_correct": 1.0,
+        "empty": 0.06875,
+        "candidates": 0.9437499999999999
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.0640625,
+        "candidates": 0.953125
+      },
+      "final": {
+        "desired_payload": 0.9364583333333334,
+        "focus_correct": 1.0,
+        "empty": 0.06354166666666666,
+        "candidates": 0.946875
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9855357142857142
+    },
+    "address_sync": {
+      "initial": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "switch": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "false": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "alert": {
+        "desired_payload": 0.0,
+        "focus_correct": 0.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "final": {
+        "desired_payload": 1.0,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 1.0
+      },
+      "alert_detected": 0.0,
+      "alert_latency": null,
+      "false_redirect": 0.0,
+      "background_rate": 0.9855357142857142
+    },
+    "address_wide_confirm": {
+      "initial": {
+        "desired_payload": 0.9633928571428572,
+        "focus_correct": 1.0,
+        "empty": 0.03660714285714285,
+        "candidates": 0.9857142857142858
+      },
+      "switch": {
+        "desired_payload": 0.9291666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.07083333333333333,
+        "candidates": 0.9458333333333333
+      },
+      "false": {
+        "desired_payload": 0.9312499999999999,
+        "focus_correct": 1.0,
+        "empty": 0.06875,
+        "candidates": 0.9437499999999999
+      },
+      "alert": {
+        "desired_payload": 0.8515625,
+        "focus_correct": 0.9390624999999999,
+        "empty": 0.0890625,
+        "candidates": 0.9171875
+      },
+      "final": {
+        "desired_payload": 0.9364583333333334,
+        "focus_correct": 1.0,
+        "empty": 0.06354166666666666,
+        "candidates": 0.946875
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.6293969154717858,
+      "false_redirect": 0.0,
+      "background_rate": 0.9855357142857142
+    },
+    "correlated_false_confirm": {
+      "initial": {
+        "desired_payload": 0.4205357142857143,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.7080357142857143
+      },
+      "switch": {
+        "desired_payload": 0.4666666666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.660416666666667
+      },
+      "false": {
+        "desired_payload": 0.1375,
+        "focus_correct": 0.04375,
+        "empty": 0.0,
+        "candidates": 2.73625
+      },
+      "alert": {
+        "desired_payload": 0.41093749999999996,
+        "focus_correct": 0.9390624999999999,
+        "empty": 0.0,
+        "candidates": 2.825
+      },
+      "final": {
+        "desired_payload": 0.4510416666666667,
+        "focus_correct": 1.0,
+        "empty": 0.0,
+        "candidates": 2.701041666666667
+      },
+      "alert_detected": 1.0,
+      "alert_latency": 1.6293969154717858,
+      "false_redirect": 1.0,
+      "background_rate": 0.9855357142857142
+    }
+  },
+  "settings": {
+    "regions": 6,
+    "cycles": 130,
+    "receive_window": [
+      0.55,
+      0.9
+    ],
+    "primary_seeds": 64,
+    "replication_seeds": 32,
+    "note": "One decoded packet per root cycle. Root oscillator fixed period, phase alignment explicit. Wide address receiver listens until .95; sentinel adds flag-only channel. No resonant memory bank or physical RF hardware."
+  }
+}

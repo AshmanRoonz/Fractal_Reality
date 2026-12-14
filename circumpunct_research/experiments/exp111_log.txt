@@ -1,0 +1,16 @@
+completed 8
+completed 16
+completed 24
+completed 32
+static {'primary': {'ring': {'single_peak': 1.0, 'full_focus_fraction': 0.508372657367112, 'branch_focus_fraction': 0.9014917025103268, 'pair_recall': 1.0, 'opposite_pair_recall': 1.0, 'condition_number': 3.71810713859098}, 'axis': {'single_peak': 0.9652777777777777, 'full_focus_fraction': 0.05144437157844267, 'branch_focus_fraction': 0.40908233530062493, 'pair_recall': 0.7659722222222222, 'opposite_pair_recall': 0.7005208333333334, 'condition_number': 210.56761311397517}}, 'replication': {'ring': {'single_peak': 1.0, 'full_focus_fraction': 0.5027584356160122, 'branch_focus_fraction': 0.911888847191672, 'pair_recall': 1.0, 'opposite_pair_recall': 1.0, 'condition_number': 3.528697087866483}, 'axis': {'single_peak': 0.9583333333333333, 'full_focus_fraction': 0.050757939549114166, 'branch_focus_fraction': 0.3810686640626533, 'pair_recall': 0.753125, 'opposite_pair_recall': 0.6541666666666668, 'condition_number': 283.4987454591259}}}
+wave {'coherence': 0.90956, 'mae': 0.06225, 'probes': 108.45833, 'useful': 26.58333} stages [0.0, 0.0045, 0.0412, 0.0423, 0.1682, 0.1173] rep 0.05937
+wave_audit {'coherence': 0.93804, 'mae': 0.04049, 'probes': 118.75, 'useful': 29.875} stages [0.0, 0.0045, 0.0372, 0.0424, 0.0918, 0.0671] rep 0.04258
+random_phase {'coherence': 0.927, 'mae': 0.05787, 'probes': 108.20833, 'useful': 28.58333} stages [0.0, 0.004, 0.0379, 0.0392, 0.1592, 0.1069] rep 0.0565
+incoherent {'coherence': 0.92675, 'mae': 0.05823, 'probes': 108.45833, 'useful': 30.66667} stages [0.0, 0.0043, 0.0392, 0.0435, 0.134, 0.1284] rep 0.05631
+axis {'coherence': 0.92465, 'mae': 0.05856, 'probes': 108.625, 'useful': 29.20833} stages [0.0, 0.0064, 0.038, 0.0385, 0.1473, 0.1212] rep 0.05642
+direct_credit {'coherence': 0.92082, 'mae': 0.05826, 'probes': 108.83333, 'useful': 28.20833} stages [0.0, 0.0035, 0.035, 0.0373, 0.1702, 0.1035] rep 0.05484
+central {'coherence': 0.89577, 'mae': 0.06129, 'probes': 108.45833, 'useful': 19.0} stages [0.0, 0.0037, 0.0456, 0.0495, 0.2291, 0.0398] rep 0.06417
+round_robin {'coherence': 0.92415, 'mae': 0.05548, 'probes': 108.45833, 'useful': 33.625} stages [0.0, 0.0179, 0.0593, 0.0396, 0.1086, 0.1074] rep 0.05408
+audit_round_robin {'coherence': 0.94649, 'mae': 0.03919, 'probes': 118.75, 'useful': 33.75} stages [0.0, 0.0179, 0.0502, 0.0385, 0.0651, 0.0634] rep 0.042
+wave_tip_budget {'coherence': 0.88923, 'mae': 0.06856, 'probes': 89.95833, 'useful': 25.875} stages [0.0, 0.0045, 0.0467, 0.0472, 0.1729, 0.1401] rep 0.06729
+tip_round_robin {'coherence': 0.91392, 'mae': 0.0646, 'probes': 89.95833, 'useful': 33.375} stages [0.0, 0.0178, 0.0637, 0.0464, 0.1254, 0.1342] rep 0.06016

@@ -1,0 +1,82 @@
+completed 13201 exact 1
+completed 13202 exact 1
+completed 13203 exact 1
+completed 13204 exact 1
+completed 13205 exact 1
+completed 13206 exact 1
+completed 13207 exact 1
+completed 13208 exact 1
+completed 13209 exact 1
+completed 13210 exact 1
+completed 13211 exact 1
+completed 13212 exact 1
+completed 13213 exact 1
+completed 13214 exact 1
+completed 13215 exact 1
+completed 13216 exact 1
+completed 13217 exact 1
+completed 13218 exact 1
+completed 13219 exact 1
+completed 13220 exact 1
+completed 13221 exact 1
+completed 13222 exact 1
+completed 13223 exact 1
+completed 13224 exact 1
+completed 13225 exact 1
+completed 13226 exact 1
+completed 13227 exact 1
+completed 13228 exact 1
+completed 13229 exact 1
+completed 13230 exact 1
+completed 13231 exact 1
+completed 13232 exact 1
+completed 13233 exact 1
+completed 13234 exact 1
+completed 13235 exact 1
+completed 13236 exact 1
+completed 13237 exact 1
+completed 13238 exact 1
+completed 13239 exact 1
+completed 13240 exact 1
+{
+  "n": 19.55,
+  "k": 3.875,
+  "found": 3.875,
+  "exact": 1.0,
+  "overlap": 1.0,
+  "random_overlap": 0.48086966153813976,
+  "modularity": 0.6643269227798138,
+  "port_recall": 0.9727083333333333,
+  "port_precision": 0.9511174936174935,
+  "reduced_n": 7.75,
+  "random_reduced_n": 19.225,
+  "transfer_mse": {
+    "reused": 0.002290452598547452,
+    "scratch": 10.55388468297085,
+    "frozen": 0.11180356769605512
+  },
+  "equivalence": 3.8961889270439086e-16,
+  "internal_edges": 32.9,
+  "training_probes": 1407.6,
+  "scratch_probes": 39.1,
+  "control": {
+    "found": 4.475,
+    "modularity": 0.3383615014575128,
+    "overlap_arbitrary_partition": 0.4203455520778932
+  },
+  "audit_n": 40,
+  "audit": {
+    "correct": 0.975,
+    "random_correct": 0.325,
+    "before": 0.031741242129767026,
+    "targeted": 0.003126622009280714,
+    "random": 0.03546364838026172,
+    "full": 0.022589427314823683,
+    "targeted_probes": 60.6,
+    "random_probes": 60.9,
+    "full_probes": 234.6,
+    "screening_probes": 46.5,
+    "hidden_port_difference": 1.8240617349896128e-16,
+    "hidden_internal_difference": 0.5
+  }
+}

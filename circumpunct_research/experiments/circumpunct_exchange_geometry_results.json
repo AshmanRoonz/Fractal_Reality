@@ -1,0 +1,465 @@
+{
+  "J": 1,
+  "distinct_sector": [
+    {
+      "n": 2,
+      "graph": "complete",
+      "dimension": 2,
+      "edges": 1,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "path",
+      "dimension": 2,
+      "edges": 1,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "cycle",
+      "dimension": 2,
+      "edges": 1,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "star",
+      "dimension": 2,
+      "edges": 1,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 1.0
+    },
+    {
+      "n": 3,
+      "graph": "complete",
+      "dimension": 6,
+      "edges": 3,
+      "ground": -5.551115123125783e-17,
+      "gap": 1.5,
+      "prediction": 1.5,
+      "singlet_residual": 1.0385185452638061e-16,
+      "equal_mean_degree_gap": 0.75
+    },
+    {
+      "n": 3,
+      "graph": "path",
+      "dimension": 6,
+      "edges": 2,
+      "ground": -2.220446049250313e-16,
+      "gap": 0.5,
+      "prediction": 0.4999999999999999,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.3749999999999999
+    },
+    {
+      "n": 3,
+      "graph": "cycle",
+      "dimension": 6,
+      "edges": 3,
+      "ground": -5.551115123125783e-17,
+      "gap": 1.5,
+      "prediction": 1.5,
+      "singlet_residual": 1.0385185452638061e-16,
+      "equal_mean_degree_gap": 0.75
+    },
+    {
+      "n": 3,
+      "graph": "star",
+      "dimension": 6,
+      "edges": 2,
+      "ground": 2.7755575615628914e-16,
+      "gap": 0.4999999999999995,
+      "prediction": 0.5,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.375
+    },
+    {
+      "n": 4,
+      "graph": "complete",
+      "dimension": 24,
+      "edges": 6,
+      "ground": -2.220446049250313e-16,
+      "gap": 1.9999999999999978,
+      "prediction": 1.9999999999999991,
+      "singlet_residual": 2.673050709148004e-16,
+      "equal_mean_degree_gap": 0.6666666666666664
+    },
+    {
+      "n": 4,
+      "graph": "path",
+      "dimension": 24,
+      "edges": 3,
+      "ground": 5.908225536227249e-17,
+      "gap": 0.2928932188134521,
+      "prediction": 0.2928932188134525,
+      "singlet_residual": 1.0659731080981682e-16,
+      "equal_mean_degree_gap": 0.19526214587563498
+    },
+    {
+      "n": 4,
+      "graph": "cycle",
+      "dimension": 24,
+      "edges": 4,
+      "ground": -1.1449174941446927e-16,
+      "gap": 0.9999999999999991,
+      "prediction": 1.0,
+      "singlet_residual": 9.205483015737869e-17,
+      "equal_mean_degree_gap": 0.5
+    },
+    {
+      "n": 4,
+      "graph": "star",
+      "dimension": 24,
+      "edges": 3,
+      "ground": -6.938893903907228e-16,
+      "gap": 0.5000000000000002,
+      "prediction": 0.5,
+      "singlet_residual": 1.0198049666328888e-16,
+      "equal_mean_degree_gap": 0.3333333333333333
+    },
+    {
+      "n": 5,
+      "graph": "complete",
+      "dimension": 120,
+      "edges": 10,
+      "ground": 2.697061324274941e-15,
+      "gap": 2.4999999999999916,
+      "prediction": 2.5,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.625
+    },
+    {
+      "n": 5,
+      "graph": "path",
+      "dimension": 120,
+      "edges": 4,
+      "ground": 2.9976021664879227e-15,
+      "gap": 0.19098300562504855,
+      "prediction": 0.1909830056250526,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.11936437851565787
+    },
+    {
+      "n": 5,
+      "graph": "cycle",
+      "dimension": 120,
+      "edges": 5,
+      "ground": -5.551115123125783e-16,
+      "gap": 0.6909830056250508,
+      "prediction": 0.6909830056250525,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.3454915028125263
+    },
+    {
+      "n": 5,
+      "graph": "star",
+      "dimension": 120,
+      "edges": 4,
+      "ground": -3.5613652088036686e-15,
+      "gap": 0.5000000000000007,
+      "prediction": 0.5,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.3125
+    },
+    {
+      "n": 6,
+      "graph": "complete",
+      "dimension": 720,
+      "edges": 15,
+      "ground": -2.6645352591003757e-15,
+      "gap": 2.999999999999988,
+      "prediction": 2.9999999999999996,
+      "singlet_residual": 8.990420938270164e-16,
+      "equal_mean_degree_gap": 0.5999999999999999
+    },
+    {
+      "n": 6,
+      "graph": "path",
+      "dimension": 720,
+      "edges": 5,
+      "ground": -4.718447854656915e-15,
+      "gap": 0.1339745962155597,
+      "prediction": 0.13397459621556135,
+      "singlet_residual": 1.8044459848467814e-16,
+      "equal_mean_degree_gap": 0.08038475772933681
+    },
+    {
+      "n": 6,
+      "graph": "cycle",
+      "dimension": 720,
+      "edges": 6,
+      "ground": 7.327471962526033e-15,
+      "gap": 0.4999999999999856,
+      "prediction": 0.49999999999999956,
+      "singlet_residual": 3.695246041294883e-16,
+      "equal_mean_degree_gap": 0.24999999999999978
+    },
+    {
+      "n": 6,
+      "graph": "star",
+      "dimension": 720,
+      "edges": 5,
+      "ground": 7.844744819018867e-16,
+      "gap": 0.4999999999999958,
+      "prediction": 0.4999999999999998,
+      "singlet_residual": 1.5670228712733345e-16,
+      "equal_mean_degree_gap": 0.2999999999999999
+    },
+    {
+      "n": 7,
+      "graph": "complete",
+      "dimension": 5040,
+      "edges": 21,
+      "ground": 1.0108672972103284e-15,
+      "gap": 3.499999999999989,
+      "prediction": 3.4999999999999982,
+      "singlet_residual": 2.125284769230414e-15,
+      "equal_mean_degree_gap": 0.583333333333333
+    },
+    {
+      "n": 7,
+      "graph": "path",
+      "dimension": 5040,
+      "edges": 6,
+      "ground": -2.2296393761927307e-16,
+      "gap": 0.09903113209757962,
+      "prediction": 0.09903113209758088,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.057768160390255514
+    },
+    {
+      "n": 7,
+      "graph": "cycle",
+      "dimension": 5040,
+      "edges": 7,
+      "ground": -5.618654353966288e-16,
+      "gap": 0.3765101981412653,
+      "prediction": 0.3765101981412664,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.18825509907063318
+    },
+    {
+      "n": 7,
+      "graph": "star",
+      "dimension": 5040,
+      "edges": 6,
+      "ground": -3.5388358909927244e-16,
+      "gap": 0.49999999999999434,
+      "prediction": 0.49999999999999967,
+      "singlet_residual": 0.0,
+      "equal_mean_degree_gap": 0.29166666666666646
+    }
+  ],
+  "full_tensor": [
+    {
+      "n": 2,
+      "graph": "complete",
+      "dimension": 4,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "path",
+      "dimension": 4,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "cycle",
+      "dimension": 4,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0
+    },
+    {
+      "n": 2,
+      "graph": "star",
+      "dimension": 4,
+      "ground": 0.0,
+      "gap": 1.0,
+      "prediction": 1.0
+    },
+    {
+      "n": 3,
+      "graph": "complete",
+      "dimension": 27,
+      "ground": -2.220446049250313e-16,
+      "gap": 1.499999999999998,
+      "prediction": 1.5
+    },
+    {
+      "n": 3,
+      "graph": "path",
+      "dimension": 27,
+      "ground": -9.255018461960837e-17,
+      "gap": 0.4999999999999995,
+      "prediction": 0.4999999999999999
+    },
+    {
+      "n": 3,
+      "graph": "cycle",
+      "dimension": 27,
+      "ground": -2.220446049250313e-16,
+      "gap": 1.499999999999998,
+      "prediction": 1.5
+    },
+    {
+      "n": 3,
+      "graph": "star",
+      "dimension": 27,
+      "ground": 4.9913980844764845e-17,
+      "gap": 0.49999999999999944,
+      "prediction": 0.5
+    },
+    {
+      "n": 4,
+      "graph": "complete",
+      "dimension": 256,
+      "ground": 2.663588203548652e-15,
+      "gap": 1.9999999999999933,
+      "prediction": 1.9999999999999991
+    },
+    {
+      "n": 4,
+      "graph": "path",
+      "dimension": 256,
+      "ground": 1.2559940067044685e-15,
+      "gap": 0.29289321881344704,
+      "prediction": 0.2928932188134525
+    },
+    {
+      "n": 4,
+      "graph": "cycle",
+      "dimension": 256,
+      "ground": -1.082928234932834e-15,
+      "gap": 0.999999999999997,
+      "prediction": 1.0
+    },
+    {
+      "n": 4,
+      "graph": "star",
+      "dimension": 256,
+      "ground": 1.7763511534996323e-15,
+      "gap": 0.49999999999999156,
+      "prediction": 0.5
+    },
+    {
+      "n": 5,
+      "graph": "complete",
+      "dimension": 3125,
+      "ground": 2.0373649235030326e-15,
+      "gap": 2.499999999999993,
+      "prediction": 2.5
+    },
+    {
+      "n": 5,
+      "graph": "path",
+      "dimension": 3125,
+      "ground": 3.83526468685895e-16,
+      "gap": 0.19098300562505047,
+      "prediction": 0.1909830056250526
+    },
+    {
+      "n": 5,
+      "graph": "cycle",
+      "dimension": 3125,
+      "ground": -1.1000325650264168e-15,
+      "gap": 0.6909830056250512,
+      "prediction": 0.6909830056250525
+    },
+    {
+      "n": 5,
+      "graph": "star",
+      "dimension": 3125,
+      "ground": -3.2884192890351695e-16,
+      "gap": 0.49999999999999944,
+      "prediction": 0.5
+    }
+  ],
+  "fixed_sites": [
+    {
+      "su": 3,
+      "sites": 3,
+      "dimension": 27,
+      "ground_degeneracy": 1,
+      "gap": 1.4999999999999978
+    },
+    {
+      "su": 4,
+      "sites": 3,
+      "dimension": 64,
+      "ground_degeneracy": 4,
+      "gap": 1.4999999999999976
+    },
+    {
+      "su": 5,
+      "sites": 3,
+      "dimension": 125,
+      "ground_degeneracy": 10,
+      "gap": 1.4999999999999967
+    },
+    {
+      "su": 6,
+      "sites": 3,
+      "dimension": 216,
+      "ground_degeneracy": 20,
+      "gap": 1.4999999999999973
+    },
+    {
+      "su": 7,
+      "sites": 3,
+      "dimension": 343,
+      "ground_degeneracy": 35,
+      "gap": 1.4999999999999962
+    }
+  ],
+  "weak_bridge": [
+    {
+      "weight": 1.0,
+      "gap": 0.2192235935955797,
+      "prediction": 0.21922359359558527
+    },
+    {
+      "weight": 0.5,
+      "gap": 0.133974596215555,
+      "prediction": 0.13397459621556074
+    },
+    {
+      "weight": 0.1,
+      "gap": 0.03188542521313622,
+      "prediction": 0.03188542521313888
+    },
+    {
+      "weight": 0.01,
+      "gap": 0.003318551512667385,
+      "prediction": 0.0033185515126769034
+    },
+    {
+      "weight": 0.001,
+      "gap": 0.0003331852181074054,
+      "prediction": 0.00033318521811397773
+    }
+  ],
+  "max_gap_error": 1.3933298959045715e-14,
+  "max_singlet_residual": 2.125284769230414e-15
+}

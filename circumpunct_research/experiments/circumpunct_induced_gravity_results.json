@@ -1,0 +1,453 @@
+{
+  "parameters": {
+    "S4_radius": 1.7320508075688772,
+    "S2xS2_radii": [
+      1,
+      1
+    ],
+    "T4_side": 6.283185307179586,
+    "mass": 0,
+    "hbar": 1,
+    "mode_cutoffs": [
+      400,
+      800,
+      1600
+    ],
+    "log_quadrature_nodes": 96
+  },
+  "coefficients": [
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "predicted_linear": 0.6666666666666666,
+      "measured_linear": 0.6666666667198621,
+      "predicted_quadratic": 0.2148148148148148,
+      "measured_quadratic": 0.21481472329736256,
+      "max_coarse_cutoff_difference": 2.0499737753532088e-05,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 1.940635152575254e-14
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "predicted_linear": 0.0,
+      "measured_linear": -1.345346691596305e-12,
+      "predicted_quadratic": -0.007407407407407418,
+      "measured_quadratic": -0.007407405468412455,
+      "max_coarse_cutoff_difference": 2.049632141520874e-05,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 5.155784162990984e-16
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "predicted_linear": -0.6666666666666666,
+      "measured_linear": -0.6666666666020888,
+      "predicted_quadratic": 0.2148148148148148,
+      "measured_quadratic": 0.21481470377169326,
+      "max_coarse_cutoff_difference": 2.0492905646429804e-05,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 2.3581830932428716e-14
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "predicted_linear": 0.6666666666666666,
+      "measured_linear": 0.6666666668428523,
+      "predicted_quadratic": 0.24444444444444444,
+      "measured_quadratic": 0.24444414204911227,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 6.445972228208419e-14
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "predicted_linear": 0.0,
+      "measured_linear": 2.091307933553257e-11,
+      "predicted_quadratic": 0.022222222222222227,
+      "measured_quadratic": 0.02222218587343209,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 8.158529286059966e-15
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "predicted_linear": -0.6666666666666666,
+      "measured_linear": -0.6666666665598672,
+      "predicted_quadratic": 0.24444444444444446,
+      "measured_quadratic": 0.2444442608904652,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 3.9272404772638936e-14
+    },
+    {
+      "geometry": "T4",
+      "xi": 0,
+      "predicted_linear": 0.0,
+      "measured_linear": -3.0267950864304315e-13,
+      "predicted_quadratic": 0.0,
+      "measured_quadratic": 1.442748325765387e-10,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 6.668220489888581e-16
+    },
+    {
+      "geometry": "T4",
+      "xi": 0.16666666666666666,
+      "predicted_linear": 0.0,
+      "measured_linear": -3.0267950864304315e-13,
+      "predicted_quadratic": 0.0,
+      "measured_quadratic": 1.442748325765387e-10,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 6.668220489888581e-16
+    },
+    {
+      "geometry": "T4",
+      "xi": 0.3333333333333333,
+      "predicted_linear": -0.0,
+      "measured_linear": -3.0267950864304315e-13,
+      "predicted_quadratic": 0.0,
+      "measured_quadratic": 1.442748325765387e-10,
+      "max_coarse_cutoff_difference": 0.0,
+      "max_refined_cutoff_difference": 0.0,
+      "max_fit_residual": 6.668220489888581e-16
+    }
+  ],
+  "shells": [
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "cutoff": 10,
+      "measured": 50.29910606978769,
+      "predicted_linear": 50.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": 0.1676636868992923,
+      "residual_after_quadratic": 0.0013095033248990973,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "cutoff": 20,
+      "measured": 200.29812311898021,
+      "predicted_linear": 200.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": 0.16691510259915018,
+      "residual_after_quadratic": 0.00032655251742319535,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "cutoff": 40,
+      "measured": 800.2978781529443,
+      "predicted_linear": 800.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": 0.16672872461519675,
+      "residual_after_quadratic": 8.158648155820458e-05,
+      "coarse_cutoff_difference": 5.918650458625052e-09,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "cutoff": 80,
+      "measured": 3200.297816956719,
+      "predicted_linear": 3200.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": 0.1666821779664958,
+      "residual_after_quadratic": 2.0390256297631026e-05,
+      "coarse_cutoff_difference": 8247.144714536402,
+      "cutoff_difference": 1.1268184607615694e-07
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "cutoff": 10,
+      "measured": -0.010297154399874166,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": -0.010268847119406612,
+      "linear_coefficient_estimate": -3.432384799958055e-05,
+      "residual_after_quadratic": -2.830728046755368e-05,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "cutoff": 20,
+      "measured": -0.010275907328629342,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": -0.010268847119406612,
+      "linear_coefficient_estimate": -8.563256107191118e-06,
+      "residual_after_quadratic": -7.060209222729125e-06,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "cutoff": 40,
+      "measured": -0.010270611431522253,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": -0.010268847119406612,
+      "linear_coefficient_estimate": -2.1397107149004694e-06,
+      "residual_after_quadratic": -1.7643121156402097e-06,
+      "coarse_cutoff_difference": 5.913817031563684e-09,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "cutoff": 80,
+      "measured": -0.010269291434828569,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": -0.010268847119406612,
+      "linear_coefficient_estimate": -5.348589288973213e-07,
+      "residual_after_quadratic": -4.4431542195640106e-07,
+      "coarse_cutoff_difference": 8246.201333370644,
+      "cutoff_difference": 1.1266055476022441e-07
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "cutoff": 10,
+      "measured": -49.70355968361491,
+      "predicted_linear": -50.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": -0.16567853227871637,
+      "residual_after_quadratic": -0.0013562500777037911,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "cutoff": 20,
+      "measured": -199.7025434893258,
+      "predicted_linear": -200.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": -0.16641878624110482,
+      "residual_after_quadratic": -0.0003400557885822053,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "cutoff": 40,
+      "measured": -799.7022885100677,
+      "predicted_linear": -800.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": -0.16660464343959744,
+      "residual_after_quadratic": -8.507653045164432e-05,
+      "coarse_cutoff_difference": 5.916035661357455e-09,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "cutoff": 80,
+      "measured": -3199.7022247099644,
+      "predicted_linear": -3200.0,
+      "predicted_quadratic": 0.2977965664627913,
+      "linear_coefficient_estimate": -0.16665115753697732,
+      "residual_after_quadratic": -2.127642720317624e-05,
+      "coarse_cutoff_difference": 8245.258061003631,
+      "cutoff_difference": 1.1266729416092858e-07
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "cutoff": 10,
+      "measured": 50.34098176757541,
+      "predicted_linear": 50.0,
+      "predicted_quadratic": 0.33887195494041766,
+      "linear_coefficient_estimate": 0.16780327255858468,
+      "residual_after_quadratic": 0.0021098126349893276,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "cutoff": 20,
+      "measured": 200.33939666923715,
+      "predicted_linear": 200.0,
+      "predicted_quadratic": 0.33887195494041766,
+      "linear_coefficient_estimate": 0.16694949722436428,
+      "residual_after_quadratic": 0.0005247142967287344,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "cutoff": 40,
+      "measured": 800.3390029634974,
+      "predicted_linear": 800.0,
+      "predicted_quadratic": 0.33887195494041766,
+      "linear_coefficient_estimate": 0.16673729228406195,
+      "residual_after_quadratic": 0.000131008556946699,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "cutoff": 80,
+      "measured": 3200.3389046928737,
+      "predicted_linear": 3200.0,
+      "predicted_quadratic": 0.33887195494041766,
+      "linear_coefficient_estimate": 0.16668431795275385,
+      "residual_after_quadratic": 3.273793329394703e-05,
+      "coarse_cutoff_difference": 2.7490204956848174e-05,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "cutoff": 10,
+      "measured": 0.03097762343915512,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": 0.030806541358219797,
+      "linear_coefficient_estimate": 0.00010325874479718373,
+      "residual_after_quadratic": 0.0001710820809353239,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "cutoff": 20,
+      "measured": 0.03084897887677808,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": 0.030806541358219797,
+      "linear_coefficient_estimate": 2.5707482397315066e-05,
+      "residual_after_quadratic": 4.2437518558282455e-05,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "cutoff": 40,
+      "measured": 0.030817129898252797,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": 0.030806541358219797,
+      "linear_coefficient_estimate": 6.420235395469333e-06,
+      "residual_after_quadratic": 1.0588540032999832e-05,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "cutoff": 80,
+      "measured": 0.03080918364506991,
+      "predicted_linear": 0.0,
+      "predicted_quadratic": 0.030806541358219797,
+      "linear_coefficient_estimate": 1.6046449815140578e-06,
+      "residual_after_quadratic": 2.642286850113723e-06,
+      "coarse_cutoff_difference": 2.7486556811784357e-05,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "cutoff": 10,
+      "measured": -49.66287588671073,
+      "predicted_linear": -50.0,
+      "predicted_quadratic": 0.3388719549404177,
+      "linear_coefficient_estimate": -0.1655429196223691,
+      "residual_after_quadratic": -0.0017478416511471084,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "cutoff": 20,
+      "measured": -199.66156664892372,
+      "predicted_linear": -200.0,
+      "predicted_quadratic": 0.3388719549404177,
+      "linear_coefficient_estimate": -0.1663846388741031,
+      "residual_after_quadratic": -0.00043860386414190655,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "cutoff": 40,
+      "measured": -799.6612377993323,
+      "predicted_linear": -800.0,
+      "predicted_quadratic": 0.3388719549404177,
+      "linear_coefficient_estimate": -0.16659609120819424,
+      "residual_after_quadratic": -0.00010975427271570082,
+      "coarse_cutoff_difference": 0.0,
+      "cutoff_difference": 0.0
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "cutoff": 80,
+      "measured": -3199.66115549402,
+      "predicted_linear": -3200.0,
+      "predicted_quadratic": 0.3388719549404177,
+      "linear_coefficient_estimate": -0.16664901851531355,
+      "residual_after_quadratic": -2.7448960439879766e-05,
+      "coarse_cutoff_difference": 2.7482401947054313e-05,
+      "cutoff_difference": 0.0
+    }
+  ],
+  "additivity": [
+    {
+      "geometry": "S4",
+      "xi": 0,
+      "whole": 4000.595695109229,
+      "parts": 4000.595695109663,
+      "error": 4.3428372009657323e-10
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.16666666666666666,
+      "whole": -0.020539903178768058,
+      "parts": -0.020539902866350823,
+      "error": 3.1241723444375147e-10
+    },
+    {
+      "geometry": "S4",
+      "xi": 0.3333333333333333,
+      "whole": -3999.404513220477,
+      "parts": -3999.404513220032,
+      "error": 4.447429091669619e-10
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0,
+      "whole": 4000.6779076557905,
+      "parts": 4000.677907656371,
+      "error": 5.807123670820147e-10
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.16666666666666666,
+      "whole": 0.06162631283050718,
+      "parts": 0.06162631354332271,
+      "error": 7.128155288249616e-10
+    },
+    {
+      "geometry": "S2xS2",
+      "xi": 0.3333333333333333,
+      "whole": -3999.3223932936553,
+      "parts": -3999.3223932933524,
+      "error": 3.028617356903851e-10
+    }
+  ]
+}

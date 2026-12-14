@@ -1,0 +1,51 @@
+rows 10368 test decisions 3110400
+
+stable
+local            accuracy=0.8977 refresh/phase=0.188 sensor=168.8 action=0.0
+flat selective   accuracy=0.8977 refresh/phase=0.188 sensor=168.8 action=0.0
+round robin      accuracy=0.8958 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.8973 refresh/phase=1.000 sensor=502.7 action=44.1
+frozen           accuracy=0.8953 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.8965 refresh/phase=2.000 sensor=900.0 action=100.0
+
+sensor drift
+local            accuracy=0.8943 refresh/phase=1.000 sensor=900.0 action=0.0
+flat selective   accuracy=0.8943 refresh/phase=1.000 sensor=900.0 action=0.0
+round robin      accuracy=0.6573 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.7215 refresh/phase=1.000 sensor=432.4 action=52.0
+frozen           accuracy=0.6573 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.8943 refresh/phase=2.000 sensor=900.0 action=100.0
+
+action drift
+local            accuracy=0.9013 refresh/phase=1.000 sensor=0.0 action=100.0
+flat selective   accuracy=0.9013 refresh/phase=1.000 sensor=0.0 action=100.0
+round robin      accuracy=0.4742 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.5016 refresh/phase=1.000 sensor=478.1 action=46.9
+frozen           accuracy=0.2618 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.8986 refresh/phase=2.000 sensor=900.0 action=100.0
+
+alternating
+local            accuracy=0.8970 refresh/phase=1.000 sensor=450.0 action=50.0
+flat selective   accuracy=0.8970 refresh/phase=1.000 sensor=450.0 action=50.0
+round robin      accuracy=0.8970 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.4375 refresh/phase=1.000 sensor=481.6 action=46.5
+frozen           accuracy=0.3077 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.8961 refresh/phase=2.000 sensor=900.0 action=100.0
+
+simultaneous
+local            accuracy=0.6649 refresh/phase=1.000 sensor=0.0 action=100.0
+flat selective   accuracy=0.6649 refresh/phase=1.000 sensor=0.0 action=100.0
+round robin      accuracy=0.2353 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.3411 refresh/phase=1.000 sensor=443.0 action=50.8
+frozen           accuracy=0.2917 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.8996 refresh/phase=2.000 sensor=900.0 action=100.0
+
+unpredictable
+local            accuracy=0.8999 refresh/phase=1.000 sensor=460.5 action=48.8
+flat selective   accuracy=0.8999 refresh/phase=1.000 sensor=460.5 action=48.8
+round robin      accuracy=0.5838 refresh/phase=1.000 sensor=450.0 action=50.0
+random           accuracy=0.5291 refresh/phase=1.000 sensor=460.5 action=48.8
+frozen           accuracy=0.3237 refresh/phase=0.000 sensor=0.0 action=0.0
+full refresh     accuracy=0.9000 refresh/phase=2.000 sensor=900.0 action=100.0
+Selective equivalence passed on every prediction batch.
+Forbidden read rejected.

@@ -1,0 +1,32 @@
+rows 1536 predictions 460800 sensor reads 1382400
+
+ independent phase 1 (second phase)
+full                     accuracy=0.7908 loss=0.7973 violations=0 group=0/32
+restricted possibility   accuracy=0.7942 loss=0.8004 violations=0 group=0/32
+sampled choice           accuracy=0.6898 loss=0.7973 violations=0 group=0/32
+random attention         accuracy=0.7993 loss=0.7876 violations=0 group=0/32
+no boundary              accuracy=1.0000 loss=0.0617 violations=9600 group=0/32
+independent mind         accuracy=0.7968 loss=0.7707 violations=0 group=0/32
+frozen integration       accuracy=0.7905 loss=0.8070 violations=0 group=0/32
+monolithic               accuracy=0.7908 loss=0.7973 violations=0 group=0/32
+
+ synergy phase 1 (second phase)
+full                     accuracy=0.9019 loss=0.6100 violations=0 group=32/32
+restricted possibility   accuracy=0.7949 loss=0.8068 violations=0 group=0/32
+sampled choice           accuracy=0.7825 loss=0.6100 violations=0 group=32/32
+random attention         accuracy=0.7001 loss=1.0987 violations=0 group=32/32
+no boundary              accuracy=0.9995 loss=0.0629 violations=9600 group=0/32
+independent mind         accuracy=0.7943 loss=0.7822 violations=0 group=0/32
+frozen integration       accuracy=0.8988 loss=0.6090 violations=0 group=31/32
+monolithic               accuracy=0.9019 loss=0.6100 violations=0 group=32/32
+
+ shift phase 1 (second phase)
+full                     accuracy=0.9015 loss=0.6057 violations=0 group=32/32
+restricted possibility   accuracy=0.7915 loss=0.8079 violations=0 group=0/32
+sampled choice           accuracy=0.7835 loss=0.6057 violations=0 group=32/32
+random attention         accuracy=0.6936 loss=1.1064 violations=0 group=32/32
+no boundary              accuracy=1.0000 loss=0.0630 violations=9600 group=0/32
+independent mind         accuracy=0.7929 loss=0.7739 violations=0 group=0/32
+frozen integration       accuracy=0.4280 loss=2.4875 violations=0 group=0/32
+monolithic               accuracy=0.9015 loss=0.6057 violations=0 group=32/32
+Monolithic equivalence: passed for all full-agent cases.

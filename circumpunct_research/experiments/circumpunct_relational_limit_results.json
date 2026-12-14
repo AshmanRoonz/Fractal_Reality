@@ -1,0 +1,130 @@
+{
+  "dispersion": [
+    {
+      "N": 16,
+      "a": 0.39269908169872414,
+      "mean_relative_omega_squared_error": 0.04296800211363204,
+      "max_relative_omega_squared_error": 0.10473683874671466,
+      "directional_splitting": 0.0609375193769494
+    },
+    {
+      "N": 32,
+      "a": 0.19634954084936207,
+      "mean_relative_omega_squared_error": 0.011016429848849206,
+      "max_relative_omega_squared_error": 0.027106684832603336,
+      "directional_splitting": 0.015990774419349894
+    },
+    {
+      "N": 64,
+      "a": 0.09817477042468103,
+      "mean_relative_omega_squared_error": 0.002771613650826641,
+      "max_relative_omega_squared_error": 0.006835679984240698,
+      "directional_splitting": 0.004046215273905426
+    },
+    {
+      "N": 128,
+      "a": 0.04908738521234052,
+      "mean_relative_omega_squared_error": 0.0006940031662761836,
+      "max_relative_omega_squared_error": 0.0017126295252546586,
+      "directional_splitting": 0.001014606219190092
+    },
+    {
+      "N": 256,
+      "a": 0.02454369260617026,
+      "mean_relative_omega_squared_error": 0.00017356961424493401,
+      "max_relative_omega_squared_error": 0.00042838956379975763,
+      "directional_splitting": 0.0002538426403922185
+    }
+  ],
+  "dispersion_error_order": 1.9891779665191178,
+  "anisotropy_order": 1.9792753053754912,
+  "stencil_residual": 1.1112671850509807e-14,
+  "graph_dimension": [
+    {
+      "graph_dimension": 1,
+      "estimated_spectral_dimension": 1.0217557390914682
+    },
+    {
+      "graph_dimension": 2,
+      "estimated_spectral_dimension": 2.0435114781829364
+    },
+    {
+      "graph_dimension": 3,
+      "estimated_spectral_dimension": 3.0652672172744047
+    },
+    {
+      "graph_dimension": 4,
+      "estimated_spectral_dimension": 4.087022956365873
+    }
+  ],
+  "gravity_probe": {
+    "max_bond_response": 0.007244513031550066,
+    "max_bond_response_outside_radius5": 0.0,
+    "max_poisson_response_outside_radius5": 0.026151106177272634,
+    "shell": [
+      {
+        "r": 1,
+        "bond_response": 0.004876458606283619,
+        "poisson_response": 0.11493051532599845
+      },
+      {
+        "r": 2,
+        "bond_response": 0.0031284905926280008,
+        "poisson_response": 0.08531219537303401
+      },
+      {
+        "r": 3,
+        "bond_response": 0.00048073085357902876,
+        "poisson_response": 0.0554071882754361
+      },
+      {
+        "r": 4,
+        "bond_response": 2.7217105406405644e-07,
+        "poisson_response": 0.03592892092719447
+      },
+      {
+        "r": 5,
+        "bond_response": 0.0,
+        "poisson_response": 0.022578528619732995
+      },
+      {
+        "r": 6,
+        "bond_response": 0.0,
+        "poisson_response": 0.014040751086742733
+      },
+      {
+        "r": 7,
+        "bond_response": 0.0,
+        "poisson_response": 0.00858272550825062
+      },
+      {
+        "r": 8,
+        "bond_response": 0.0,
+        "poisson_response": 0.004607705544276304
+      },
+      {
+        "r": 9,
+        "bond_response": 0.0,
+        "poisson_response": 0.0014869467502642473
+      },
+      {
+        "r": 10,
+        "bond_response": 0.0,
+        "poisson_response": 0.0009245372034892916
+      }
+    ],
+    "bond_linear_mode_frequency": 2.0,
+    "evolution": [
+      {
+        "dt": 0.025,
+        "max_relative_energy_error": 0.0002032658562746148,
+        "min_weight": 0.9981601633549773
+      },
+      {
+        "dt": 0.0125,
+        "max_relative_energy_error": 5.081713837074009e-05,
+        "min_weight": 0.9981603178568355
+      }
+    ]
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "summary": {
+    "0.15": {
+      "growing_wave": {
+        "branches": 8.0,
+        "purity": 0.8063020833333333,
+        "stable": 0.9931944444444445,
+        "reversal": 0.8781944444444444
+      },
+      "direct": {
+        "branches": 8.0,
+        "purity": 0.7850520833333334,
+        "stable": 0.9941666666666666,
+        "reversal": 0.8811111111111111
+      }
+    },
+    "0.35": {
+      "growing_wave": {
+        "branches": 8.0,
+        "purity": 0.6322916666666667,
+        "stable": 0.9245833333333333,
+        "reversal": 0.8097222222222222
+      },
+      "direct": {
+        "branches": 8.0,
+        "purity": 0.6478645833333334,
+        "stable": 0.928611111111111,
+        "reversal": 0.8122222222222222
+      }
+    },
+    "0.55": {
+      "growing_wave": {
+        "branches": 8.0,
+        "purity": 0.4653645833333333,
+        "stable": 0.8558333333333333,
+        "reversal": 0.7431944444444445
+      },
+      "direct": {
+        "branches": 8.0,
+        "purity": 0.47515625000000006,
+        "stable": 0.8531944444444444,
+        "reversal": 0.7491666666666666
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 9800,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.70875,
+      "stable": 0.9966666666666667,
+      "reversal": 0.8933333333333333
+    },
+    {
+      "seed": 9800,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.68375,
+      "stable": 0.9977777777777778,
+      "reversal": 0.9
+    },
+    {
+      "seed": 9800,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.5970833333333333,
+      "stable": 0.9133333333333333,
+      "reversal": 0.8044444444444444
+    },
+    {
+      "seed": 9800,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.62125,
+      "stable": 0.92,
+      "reversal": 0.808888888888889
+    },
+    {
+      "seed": 9800,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.45166666666666666,
+      "stable": 0.8622222222222221,
+      "reversal": 0.7255555555555556
+    },
+    {
+      "seed": 9800,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.46625,
+      "stable": 0.8622222222222221,
+      "reversal": 0.7188888888888889
+    },
+    {
+      "seed": 9801,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.7654166666666666,
+      "stable": 0.9855555555555554,
+      "reversal": 0.8855555555555554
+    },
+    {
+      "seed": 9801,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.7629166666666667,
+      "stable": 0.9877777777777779,
+      "reversal": 0.8833333333333333
+    },
+    {
+      "seed": 9801,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.6,
+      "stable": 0.9277777777777777,
+      "reversal": 0.7955555555555556
+    },
+    {
+      "seed": 9801,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.6025,
+      "stable": 0.9211111111111111,
+      "reversal": 0.8033333333333333
+    },
+    {
+      "seed": 9801,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.4141666666666667,
+      "stable": 0.8166666666666667,
+      "reversal": 0.7455555555555556
+    },
+    {
+      "seed": 9801,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.44166666666666665,
+      "stable": 0.821111111111111,
+      "reversal": 0.76
+    },
+    {
+      "seed": 9802,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.7379166666666667,
+      "stable": 0.9966666666666667,
+      "reversal": 0.8766666666666667
+    },
+    {
+      "seed": 9802,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.7345833333333334,
+      "stable": 0.9955555555555554,
+      "reversal": 0.88
+    },
+    {
+      "seed": 9802,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.65375,
+      "stable": 0.948888888888889,
+      "reversal": 0.8244444444444444
+    },
+    {
+      "seed": 9802,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.6620833333333334,
+      "stable": 0.9288888888888888,
+      "reversal": 0.8266666666666667
+    },
+    {
+      "seed": 9802,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.45875,
+      "stable": 0.8744444444444444,
+      "reversal": 0.7677777777777777
+    },
+    {
+      "seed": 9802,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.4725,
+      "stable": 0.8733333333333333,
+      "reversal": 0.7733333333333333
+    },
+    {
+      "seed": 9803,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.69,
+      "stable": 0.9844444444444443,
+      "reversal": 0.8988888888888887
+    },
+    {
+      "seed": 9803,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.7341666666666666,
+      "stable": 0.9888888888888889,
+      "reversal": 0.9022222222222221
+    },
+    {
+      "seed": 9803,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.6091666666666666,
+      "stable": 0.9188888888888888,
+      "reversal": 0.8477777777777777
+    },
+    {
+      "seed": 9803,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.6,
+      "stable": 0.9211111111111109,
+      "reversal": 0.83
+    },
+    {
+      "seed": 9803,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.4429166666666667,
+      "stable": 0.8322222222222222,
+      "reversal": 0.7588888888888888
+    },
+    {
+      "seed": 9803,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.4354166666666667,
+      "stable": 0.821111111111111,
+      "reversal": 0.758888888888889
+    },
+    {
+      "seed": 9804,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.8229166666666666,
+      "stable": 0.9966666666666667,
+      "reversal": 0.8444444444444443
+    },
+    {
+      "seed": 9804,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.8745833333333334,
+      "stable": 1.0,
+      "reversal": 0.8644444444444443
+    },
+    {
+      "seed": 9804,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.7020833333333333,
+      "stable": 0.9255555555555555,
+      "reversal": 0.8022222222222223
+    },
+    {
+      "seed": 9804,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.7183333333333334,
+      "stable": 0.948888888888889,
+      "reversal": 0.8011111111111111
+    },
+    {
+      "seed": 9804,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.50625,
+      "stable": 0.87,
+      "reversal": 0.7222222222222223
+    },
+    {
+      "seed": 9804,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.5141666666666667,
+      "stable": 0.8722222222222222,
+      "reversal": 0.7188888888888889
+    },
+    {
+      "seed": 9805,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.8616666666666667,
+      "stable": 0.9877777777777779,
+      "reversal": 0.8811111111111111
+    },
+    {
+      "seed": 9805,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.94625,
+      "stable": 1.0,
+      "reversal": 0.8422222222222221
+    },
+    {
+      "seed": 9805,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.5929166666666666,
+      "stable": 0.9033333333333333,
+      "reversal": 0.7877777777777777
+    },
+    {
+      "seed": 9805,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.65125,
+      "stable": 0.922222222222222,
+      "reversal": 0.7922222222222223
+    },
+    {
+      "seed": 9805,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.46375,
+      "stable": 0.8455555555555556,
+      "reversal": 0.7011111111111111
+    },
+    {
+      "seed": 9805,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.4675,
+      "stable": 0.8522222222222222,
+      "reversal": 0.7255555555555556
+    },
+    {
+      "seed": 9806,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.9408333333333333,
+      "stable": 1.0,
+      "reversal": 0.8677777777777779
+    },
+    {
+      "seed": 9806,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.76625,
+      "stable": 0.9988888888888889,
+      "reversal": 0.9022222222222223
+    },
+    {
+      "seed": 9806,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.65875,
+      "stable": 0.9255555555555556,
+      "reversal": 0.8211111111111111
+    },
+    {
+      "seed": 9806,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.6754166666666667,
+      "stable": 0.9266666666666666,
+      "reversal": 0.83
+    },
+    {
+      "seed": 9806,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.4895833333333333,
+      "stable": 0.8711111111111113,
+      "reversal": 0.7833333333333334
+    },
+    {
+      "seed": 9806,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.49375,
+      "stable": 0.8544444444444443,
+      "reversal": 0.7777777777777777
+    },
+    {
+      "seed": 9807,
+      "noise": 0.15,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.9229166666666667,
+      "stable": 0.9977777777777778,
+      "reversal": 0.8777777777777779
+    },
+    {
+      "seed": 9807,
+      "noise": 0.15,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.7779166666666667,
+      "stable": 0.9844444444444443,
+      "reversal": 0.8744444444444446
+    },
+    {
+      "seed": 9807,
+      "noise": 0.35,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.6445833333333333,
+      "stable": 0.9333333333333333,
+      "reversal": 0.7944444444444445
+    },
+    {
+      "seed": 9807,
+      "noise": 0.35,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.6520833333333333,
+      "stable": 0.94,
+      "reversal": 0.8055555555555556
+    },
+    {
+      "seed": 9807,
+      "noise": 0.55,
+      "mode": "growing_wave",
+      "branches": 8,
+      "purity": 0.49583333333333335,
+      "stable": 0.8744444444444446,
+      "reversal": 0.7411111111111112
+    },
+    {
+      "seed": 9807,
+      "noise": 0.55,
+      "mode": "direct",
+      "branches": 8,
+      "purity": 0.51,
+      "stable": 0.8688888888888887,
+      "reversal": 0.76
+    }
+  ]
+}

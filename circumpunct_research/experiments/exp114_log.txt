@@ -1,0 +1,40 @@
+completed 1
+completed 2
+completed 3
+completed 4
+completed 5
+completed 6
+completed 7
+completed 8
+completed 9
+completed 10
+completed 11
+completed 12
+stable
+fixed_wave {'mae': 0.08354, 'early': 0.07447, 'late': 0.11785, 'noise_window': 0.06456, 'coherence': 0.90977, 'probes': 240.0, 'useful': 81.0, 'updates': 81.25, 'false_updates': 0.25} rep mae 0.0859
+persistent_gain {'mae': 0.08608, 'early': 0.11366, 'late': 0.11628, 'noise_window': 0.08592, 'coherence': 0.89701, 'probes': 240.0, 'useful': 70.625, 'updates': 70.75, 'false_updates': 0.125} rep mae 0.09149
+context_wave {'mae': 0.08676, 'early': 0.10474, 'late': 0.11507, 'noise_window': 0.08287, 'coherence': 0.90856, 'probes': 240.0, 'useful': 84.0, 'updates': 84.125, 'false_updates': 0.125} rep mae 0.0822
+context_frozen {'mae': 0.08844, 'early': 0.10315, 'late': 0.12165, 'noise_window': 0.083, 'coherence': 0.89776, 'probes': 240.0, 'useful': 82.875, 'updates': 83.0, 'false_updates': 0.125} rep mae 0.08118
+context_direct {'mae': 0.08455, 'early': 0.08875, 'late': 0.11933, 'noise_window': 0.06884, 'coherence': 0.90912, 'probes': 240.0, 'useful': 84.625, 'updates': 84.75, 'false_updates': 0.125} rep mae 0.08622
+sequential {'mae': 0.08662, 'early': 0.07247, 'late': 0.10719, 'noise_window': 0.07169, 'coherence': 0.90008, 'probes': 240.0, 'useful': 73.375, 'updates': 73.375, 'false_updates': 0.0} rep mae 0.08839
+reversal
+fixed_wave {'mae': 0.08411, 'early': 0.07601, 'late': 0.11849, 'noise_window': 0.06619, 'coherence': 0.90145, 'probes': 240.0, 'useful': 80.0, 'updates': 80.125, 'false_updates': 0.125} rep mae 0.08533
+persistent_gain {'mae': 0.08774, 'early': 0.10335, 'late': 0.12344, 'noise_window': 0.0854, 'coherence': 0.89196, 'probes': 240.0, 'useful': 71.875, 'updates': 72.0, 'false_updates': 0.125} rep mae 0.09428
+context_wave {'mae': 0.08518, 'early': 0.09338, 'late': 0.11485, 'noise_window': 0.07676, 'coherence': 0.8992, 'probes': 240.0, 'useful': 82.125, 'updates': 82.25, 'false_updates': 0.125} rep mae 0.0787
+context_frozen {'mae': 0.08734, 'early': 0.09295, 'late': 0.12359, 'noise_window': 0.07666, 'coherence': 0.89858, 'probes': 240.0, 'useful': 82.5, 'updates': 82.625, 'false_updates': 0.125} rep mae 0.08222
+context_direct {'mae': 0.08556, 'early': 0.10604, 'late': 0.11365, 'noise_window': 0.07853, 'coherence': 0.8977, 'probes': 240.0, 'useful': 85.75, 'updates': 85.875, 'false_updates': 0.125} rep mae 0.08542
+sequential {'mae': 0.08849, 'early': 0.06937, 'late': 0.11018, 'noise_window': 0.07616, 'coherence': 0.89359, 'probes': 240.0, 'useful': 76.25, 'updates': 76.25, 'false_updates': 0.0} rep mae 0.09001
+unreliable_cue
+fixed_wave {'mae': 0.08308, 'early': 0.0798, 'late': 0.11885, 'noise_window': 0.06898, 'coherence': 0.91555, 'probes': 240.0, 'useful': 82.375, 'updates': 82.375, 'false_updates': 0.0} rep mae 0.08431
+persistent_gain {'mae': 0.08315, 'early': 0.08008, 'late': 0.12786, 'noise_window': 0.06773, 'coherence': 0.91142, 'probes': 240.0, 'useful': 68.0, 'updates': 68.0, 'false_updates': 0.0} rep mae 0.07656
+context_wave {'mae': 0.08365, 'early': 0.07644, 'late': 0.12465, 'noise_window': 0.06879, 'coherence': 0.90998, 'probes': 240.0, 'useful': 78.0, 'updates': 78.0, 'false_updates': 0.0} rep mae 0.08349
+context_frozen {'mae': 0.08096, 'early': 0.06906, 'late': 0.11904, 'noise_window': 0.06361, 'coherence': 0.91143, 'probes': 240.0, 'useful': 79.25, 'updates': 79.25, 'false_updates': 0.0} rep mae 0.08728
+context_direct {'mae': 0.08298, 'early': 0.07493, 'late': 0.12534, 'noise_window': 0.06381, 'coherence': 0.91206, 'probes': 240.0, 'useful': 81.25, 'updates': 81.25, 'false_updates': 0.0} rep mae 0.07734
+sequential {'mae': 0.09127, 'early': 0.07754, 'late': 0.12093, 'noise_window': 0.07496, 'coherence': 0.89975, 'probes': 240.0, 'useful': 78.875, 'updates': 78.875, 'false_updates': 0.0} rep mae 0.0885
+noise
+fixed_wave {'mae': 0.08717, 'early': 0.08416, 'late': 0.11879, 'noise_window': 0.07812, 'coherence': 0.88843, 'probes': 240.0, 'useful': 86.625, 'updates': 76.625, 'false_updates': 6.25} rep mae 0.0826
+persistent_gain {'mae': 0.09124, 'early': 0.11332, 'late': 0.12331, 'noise_window': 0.09953, 'coherence': 0.88215, 'probes': 240.0, 'useful': 82.875, 'updates': 70.0, 'false_updates': 5.625} rep mae 0.09881
+context_wave {'mae': 0.09321, 'early': 0.12209, 'late': 0.13264, 'noise_window': 0.09108, 'coherence': 0.88249, 'probes': 240.0, 'useful': 91.75, 'updates': 80.0, 'false_updates': 4.25} rep mae 0.07935
+context_frozen {'mae': 0.09236, 'early': 0.1244, 'late': 0.12366, 'noise_window': 0.0967, 'coherence': 0.88081, 'probes': 240.0, 'useful': 92.375, 'updates': 80.375, 'false_updates': 4.625} rep mae 0.07778
+context_direct {'mae': 0.09085, 'early': 0.10233, 'late': 0.13056, 'noise_window': 0.08279, 'coherence': 0.88633, 'probes': 240.0, 'useful': 91.875, 'updates': 83.75, 'false_updates': 5.25} rep mae 0.08879
+sequential {'mae': 0.08144, 'early': 0.04576, 'late': 0.10964, 'noise_window': 0.0485, 'coherence': 0.90169, 'probes': 240.0, 'useful': 80.625, 'updates': 78.0, 'false_updates': 6.0} rep mae 0.08284

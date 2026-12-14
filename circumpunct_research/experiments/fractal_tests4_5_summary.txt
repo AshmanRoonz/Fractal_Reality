@@ -1,0 +1,21 @@
+TEST 4 and TEST 5: assumed toy dynamics, dimensionless units; 40 paired trials
+autonomy_full_late_rms_mean: 0.03969941458
+autonomy_no_feedback_late_rms_mean: 1.575123855e-66
+autonomy_no_memory_late_rms_mean: 9.205854105e-28
+autonomy_full_late_temporal_std_mean: 1.612099621e-15
+wake1_full_field_rms_mean: 0.4326125318
+sleep_full_field_rms_mean: 0.002279437496
+rewake_full_field_rms_mean: 0.4326125318
+wake2_nofeedback_rms_mean: 0.4136235481
+postwake_recovery_retained_median_steps: 87
+postwake_recovery_reset_median_steps: 33
+retained_faster_fraction: 0
+reset_faster_fraction: 1
+second_harmonic_rewake_full_mean: 0.01977116322
+second_harmonic_rewake_nofeedback_mean: 1.422448023e-11
+private_memory_norm_last_sleep_mean: 1.073158648
+EXPLICIT LIMITATIONS: sleep and memory freeze are programmed, not emergent.
+A late nonzero field may be a stationary equilibrium, not oscillatory autonomy.
+The internal biases and feedback supply activity without an energy budget.
+One-dimensional spatial geometry and field dynamics are assumed.
+Nothing in these tests establishes consciousness or physical field ontology.

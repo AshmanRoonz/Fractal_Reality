@@ -1,0 +1,32 @@
+group laws 19161 19161 19161 union 57201
+flat laws 443426488243037769948249630619149892803
+finished shared 0.0
+finished shared 0.1
+finished different_operations 0.0
+finished different_operations 0.1
+finished random_table 0.0
+finished random_table 0.1
+shared 0.0 6 accuracy 53.8 accepted 100.0
+shared 0.0 12 accuracy 89.89 accepted 100.0
+shared 0.0 24 accuracy 99.44 accepted 100.0
+shared 0.0 48 accuracy 100.0 accepted 100.0
+shared 0.1 6 accuracy 50.2 accepted 100.0
+shared 0.1 12 accuracy 64.86 accepted 100.0
+shared 0.1 24 accuracy 91.58 accepted 100.0
+shared 0.1 48 accuracy 100.0 accepted 100.0
+different_operations 0.0 6 accuracy 43.5 accepted 100.0
+different_operations 0.0 12 accuracy 37.57 accepted 35.0
+different_operations 0.0 24 accuracy 33.33 accepted 0.0
+different_operations 0.0 48 accuracy 33.33 accepted 0.0
+different_operations 0.1 6 accuracy 45.93 accepted 100.0
+different_operations 0.1 12 accuracy 45.14 accepted 100.0
+different_operations 0.1 24 accuracy 52.54 accepted 100.0
+different_operations 0.1 48 accuracy 57.12 accepted 100.0
+random_table 0.0 6 accuracy 34.29 accepted 100.0
+random_table 0.0 12 accuracy 33.91 accepted 20.0
+random_table 0.0 24 accuracy 33.33 accepted 0.0
+random_table 0.0 48 accuracy 33.33 accepted 0.0
+random_table 0.1 6 accuracy 34.27 accepted 100.0
+random_table 0.1 12 accuracy 33.62 accepted 100.0
+random_table 0.1 24 accuracy 32.89 accepted 100.0
+random_table 0.1 48 accuracy 29.24 accepted 100.0

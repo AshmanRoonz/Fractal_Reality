@@ -1,0 +1,74 @@
+{
+  "seed": 3801,
+  "sectors": 8,
+  "random_networks_per_case": 24,
+  "states_per_network": 512,
+  "network_results": {
+    "disconnected": {
+      "rank": 6.0,
+      "nullity": 2.0,
+      "smallest_nonzero": 1.0167119153730437,
+      "split_rms": 4.073671919505161e-16,
+      "universal_rms": 3.8949889882299145e-16,
+      "derivative_check": 4.043062181343278e-15,
+      "ranks": [
+        6
+      ],
+      "max_derivative_error": 6.8833827526759706e-15
+    },
+    "weak bridge": {
+      "rank": 7.0,
+      "nullity": 1.0,
+      "smallest_nonzero": 0.0006141546170170264,
+      "split_rms": 0.0003925463804029526,
+      "universal_rms": 4.0326276085068967e-16,
+      "derivative_check": 4.3298697960381105e-15,
+      "ranks": [
+        7
+      ],
+      "max_derivative_error": 6.217248937900877e-15
+    },
+    "connected": {
+      "rank": 7.0,
+      "nullity": 1.0,
+      "smallest_nonzero": 0.38417177032402505,
+      "split_rms": 0.3942941985100082,
+      "universal_rms": 4.457728813413672e-16,
+      "derivative_check": 4.690692279041286e-15,
+      "ranks": [
+        7
+      ],
+      "max_derivative_error": 8.881784197001252e-15
+    }
+  },
+  "dynamical_results": {
+    "disconnected": {
+      "max_relative_total_energy_error": 2.5905203907920338e-15,
+      "max_relative_weighted_energy_change": 2.5442610980993188e-15,
+      "max_energy_fraction_right": 0.0
+    },
+    "weak bridge": {
+      "max_relative_total_energy_error": 1.4801000194976097e-15,
+      "max_relative_weighted_energy_change": 3.3300102337389386e-05,
+      "max_energy_fraction_right": 8.488867954479513e-05
+    },
+    "connected": {
+      "max_relative_total_energy_error": 1.959217102279687e-15,
+      "max_relative_weighted_energy_change": 0.17100392767648231,
+      "max_energy_fraction_right": 0.41089043933393593
+    }
+  },
+  "scattering_events": 1024,
+  "normalized_ward_residual": {
+    "0": 1.0,
+    "0.5": 0.5,
+    "0.8": 0.19999999999999993,
+    "0.99": 0.01000000000000001,
+    "1.0": 0.0,
+    "1.01": 0.010000000000000009,
+    "1.2": 0.19999999999999993,
+    "1.5": 0.4999999999999999,
+    "2.0": 1.0
+  },
+  "notes": "Classical network checks only energy component; elastic scattering checks leading soft spin-2 Ward kinematics, assuming Lorentz-invariant on-shell momenta. No microscopic gravity derived."
+}

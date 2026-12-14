@@ -1,0 +1,1216 @@
+{
+  "fixed": {
+    "work_units": 14.4,
+    "steps_at_or_above_85": 34,
+    "peak_pressure": 96.599,
+    "trace": [
+      {
+        "step": 0,
+        "synthetic_pressure": 27.559999999999995,
+        "duty": 0.12
+      },
+      {
+        "step": 1,
+        "synthetic_pressure": 32.474,
+        "duty": 0.12
+      },
+      {
+        "step": 2,
+        "synthetic_pressure": 35.668099999999995,
+        "duty": 0.12
+      },
+      {
+        "step": 3,
+        "synthetic_pressure": 37.74426499999999,
+        "duty": 0.12
+      },
+      {
+        "step": 4,
+        "synthetic_pressure": 39.093772249999994,
+        "duty": 0.12
+      },
+      {
+        "step": 5,
+        "synthetic_pressure": 39.970951962499996,
+        "duty": 0.12
+      },
+      {
+        "step": 6,
+        "synthetic_pressure": 40.541118775624994,
+        "duty": 0.12
+      },
+      {
+        "step": 7,
+        "synthetic_pressure": 40.91172720415624,
+        "duty": 0.12
+      },
+      {
+        "step": 8,
+        "synthetic_pressure": 41.152622682701555,
+        "duty": 0.12
+      },
+      {
+        "step": 9,
+        "synthetic_pressure": 41.309204743756005,
+        "duty": 0.12
+      },
+      {
+        "step": 10,
+        "synthetic_pressure": 41.4109830834414,
+        "duty": 0.12
+      },
+      {
+        "step": 11,
+        "synthetic_pressure": 41.47713900423691,
+        "duty": 0.12
+      },
+      {
+        "step": 12,
+        "synthetic_pressure": 41.52014035275399,
+        "duty": 0.12
+      },
+      {
+        "step": 13,
+        "synthetic_pressure": 41.548091229290094,
+        "duty": 0.12
+      },
+      {
+        "step": 14,
+        "synthetic_pressure": 41.566259299038556,
+        "duty": 0.12
+      },
+      {
+        "step": 15,
+        "synthetic_pressure": 41.57806854437506,
+        "duty": 0.12
+      },
+      {
+        "step": 16,
+        "synthetic_pressure": 41.58574455384378,
+        "duty": 0.12
+      },
+      {
+        "step": 17,
+        "synthetic_pressure": 41.59073395999845,
+        "duty": 0.12
+      },
+      {
+        "step": 18,
+        "synthetic_pressure": 41.59397707399899,
+        "duty": 0.12
+      },
+      {
+        "step": 19,
+        "synthetic_pressure": 41.596085098099344,
+        "duty": 0.12
+      },
+      {
+        "step": 20,
+        "synthetic_pressure": 41.59745531376457,
+        "duty": 0.12
+      },
+      {
+        "step": 21,
+        "synthetic_pressure": 41.59834595394697,
+        "duty": 0.12
+      },
+      {
+        "step": 22,
+        "synthetic_pressure": 41.598924870065524,
+        "duty": 0.12
+      },
+      {
+        "step": 23,
+        "synthetic_pressure": 41.59930116554259,
+        "duty": 0.12
+      },
+      {
+        "step": 24,
+        "synthetic_pressure": 41.599545757602684,
+        "duty": 0.12
+      },
+      {
+        "step": 25,
+        "synthetic_pressure": 41.599704742441745,
+        "duty": 0.12
+      },
+      {
+        "step": 26,
+        "synthetic_pressure": 41.59980808258713,
+        "duty": 0.12
+      },
+      {
+        "step": 27,
+        "synthetic_pressure": 41.59987525368163,
+        "duty": 0.12
+      },
+      {
+        "step": 28,
+        "synthetic_pressure": 41.59991891489306,
+        "duty": 0.12
+      },
+      {
+        "step": 29,
+        "synthetic_pressure": 41.59994729468049,
+        "duty": 0.12
+      },
+      {
+        "step": 30,
+        "synthetic_pressure": 60.84996574154231,
+        "duty": 0.12
+      },
+      {
+        "step": 31,
+        "synthetic_pressure": 73.3624777320025,
+        "duty": 0.12
+      },
+      {
+        "step": 32,
+        "synthetic_pressure": 81.49561052580162,
+        "duty": 0.12
+      },
+      {
+        "step": 33,
+        "synthetic_pressure": 86.78214684177105,
+        "duty": 0.12
+      },
+      {
+        "step": 34,
+        "synthetic_pressure": 90.21839544715118,
+        "duty": 0.12
+      },
+      {
+        "step": 35,
+        "synthetic_pressure": 92.45195704064827,
+        "duty": 0.12
+      },
+      {
+        "step": 36,
+        "synthetic_pressure": 93.90377207642138,
+        "duty": 0.12
+      },
+      {
+        "step": 37,
+        "synthetic_pressure": 94.84745184967389,
+        "duty": 0.12
+      },
+      {
+        "step": 38,
+        "synthetic_pressure": 95.46084370228803,
+        "duty": 0.12
+      },
+      {
+        "step": 39,
+        "synthetic_pressure": 95.85954840648722,
+        "duty": 0.12
+      },
+      {
+        "step": 40,
+        "synthetic_pressure": 96.1187064642167,
+        "duty": 0.12
+      },
+      {
+        "step": 41,
+        "synthetic_pressure": 96.28715920174085,
+        "duty": 0.12
+      },
+      {
+        "step": 42,
+        "synthetic_pressure": 96.39665348113155,
+        "duty": 0.12
+      },
+      {
+        "step": 43,
+        "synthetic_pressure": 96.4678247627355,
+        "duty": 0.12
+      },
+      {
+        "step": 44,
+        "synthetic_pressure": 96.51408609577808,
+        "duty": 0.12
+      },
+      {
+        "step": 45,
+        "synthetic_pressure": 96.54415596225576,
+        "duty": 0.12
+      },
+      {
+        "step": 46,
+        "synthetic_pressure": 96.56370137546624,
+        "duty": 0.12
+      },
+      {
+        "step": 47,
+        "synthetic_pressure": 96.57640589405305,
+        "duty": 0.12
+      },
+      {
+        "step": 48,
+        "synthetic_pressure": 96.58466383113449,
+        "duty": 0.12
+      },
+      {
+        "step": 49,
+        "synthetic_pressure": 96.59003149023741,
+        "duty": 0.12
+      },
+      {
+        "step": 50,
+        "synthetic_pressure": 96.5935204686543,
+        "duty": 0.12
+      },
+      {
+        "step": 51,
+        "synthetic_pressure": 96.5957883046253,
+        "duty": 0.12
+      },
+      {
+        "step": 52,
+        "synthetic_pressure": 96.59726239800645,
+        "duty": 0.12
+      },
+      {
+        "step": 53,
+        "synthetic_pressure": 96.59822055870418,
+        "duty": 0.12
+      },
+      {
+        "step": 54,
+        "synthetic_pressure": 96.59884336315773,
+        "duty": 0.12
+      },
+      {
+        "step": 55,
+        "synthetic_pressure": 77.34924818605252,
+        "duty": 0.12
+      },
+      {
+        "step": 56,
+        "synthetic_pressure": 64.83701132093414,
+        "duty": 0.12
+      },
+      {
+        "step": 57,
+        "synthetic_pressure": 56.70405735860719,
+        "duty": 0.12
+      },
+      {
+        "step": 58,
+        "synthetic_pressure": 51.41763728309467,
+        "duty": 0.12
+      },
+      {
+        "step": 59,
+        "synthetic_pressure": 47.98146423401153,
+        "duty": 0.12
+      },
+      {
+        "step": 60,
+        "synthetic_pressure": 45.7479517521075,
+        "duty": 0.12
+      },
+      {
+        "step": 61,
+        "synthetic_pressure": 44.29616863886987,
+        "duty": 0.12
+      },
+      {
+        "step": 62,
+        "synthetic_pressure": 43.35250961526541,
+        "duty": 0.12
+      },
+      {
+        "step": 63,
+        "synthetic_pressure": 42.739131249922515,
+        "duty": 0.12
+      },
+      {
+        "step": 64,
+        "synthetic_pressure": 42.340435312449635,
+        "duty": 0.12
+      },
+      {
+        "step": 65,
+        "synthetic_pressure": 42.08128295309226,
+        "duty": 0.12
+      },
+      {
+        "step": 66,
+        "synthetic_pressure": 41.91283391950997,
+        "duty": 0.12
+      },
+      {
+        "step": 67,
+        "synthetic_pressure": 41.80334204768148,
+        "duty": 0.12
+      },
+      {
+        "step": 68,
+        "synthetic_pressure": 41.73217233099296,
+        "duty": 0.12
+      },
+      {
+        "step": 69,
+        "synthetic_pressure": 41.68591201514542,
+        "duty": 0.12
+      },
+      {
+        "step": 70,
+        "synthetic_pressure": 41.65584280984452,
+        "duty": 0.12
+      },
+      {
+        "step": 71,
+        "synthetic_pressure": 41.63629782639894,
+        "duty": 0.12
+      },
+      {
+        "step": 72,
+        "synthetic_pressure": 41.623593587159306,
+        "duty": 0.12
+      },
+      {
+        "step": 73,
+        "synthetic_pressure": 41.615335831653546,
+        "duty": 0.12
+      },
+      {
+        "step": 74,
+        "synthetic_pressure": 41.609968290574805,
+        "duty": 0.12
+      },
+      {
+        "step": 75,
+        "synthetic_pressure": 41.60647938887362,
+        "duty": 0.12
+      },
+      {
+        "step": 76,
+        "synthetic_pressure": 41.604211602767855,
+        "duty": 0.12
+      },
+      {
+        "step": 77,
+        "synthetic_pressure": 41.6027375417991,
+        "duty": 0.12
+      },
+      {
+        "step": 78,
+        "synthetic_pressure": 41.60177940216941,
+        "duty": 0.12
+      },
+      {
+        "step": 79,
+        "synthetic_pressure": 41.60115661141012,
+        "duty": 0.12
+      },
+      {
+        "step": 80,
+        "synthetic_pressure": 60.85075179741658,
+        "duty": 0.12
+      },
+      {
+        "step": 81,
+        "synthetic_pressure": 73.36298866832078,
+        "duty": 0.12
+      },
+      {
+        "step": 82,
+        "synthetic_pressure": 81.49594263440851,
+        "duty": 0.12
+      },
+      {
+        "step": 83,
+        "synthetic_pressure": 86.78236271236553,
+        "duty": 0.12
+      },
+      {
+        "step": 84,
+        "synthetic_pressure": 90.21853576303758,
+        "duty": 0.12
+      },
+      {
+        "step": 85,
+        "synthetic_pressure": 92.45204824597442,
+        "duty": 0.12
+      },
+      {
+        "step": 86,
+        "synthetic_pressure": 93.90383135988337,
+        "duty": 0.12
+      },
+      {
+        "step": 87,
+        "synthetic_pressure": 94.8474903839242,
+        "duty": 0.12
+      },
+      {
+        "step": 88,
+        "synthetic_pressure": 95.46086874955073,
+        "duty": 0.12
+      },
+      {
+        "step": 89,
+        "synthetic_pressure": 95.85956468720798,
+        "duty": 0.12
+      },
+      {
+        "step": 90,
+        "synthetic_pressure": 96.11871704668519,
+        "duty": 0.12
+      },
+      {
+        "step": 91,
+        "synthetic_pressure": 96.28716608034537,
+        "duty": 0.12
+      },
+      {
+        "step": 92,
+        "synthetic_pressure": 96.39665795222449,
+        "duty": 0.12
+      },
+      {
+        "step": 93,
+        "synthetic_pressure": 96.46782766894592,
+        "duty": 0.12
+      },
+      {
+        "step": 94,
+        "synthetic_pressure": 96.51408798481484,
+        "duty": 0.12
+      },
+      {
+        "step": 95,
+        "synthetic_pressure": 77.29415719012964,
+        "duty": 0.12
+      },
+      {
+        "step": 96,
+        "synthetic_pressure": 64.80120217358427,
+        "duty": 0.12
+      },
+      {
+        "step": 97,
+        "synthetic_pressure": 56.680781412829774,
+        "duty": 0.12
+      },
+      {
+        "step": 98,
+        "synthetic_pressure": 51.402507918339346,
+        "duty": 0.12
+      },
+      {
+        "step": 99,
+        "synthetic_pressure": 47.971630146920575,
+        "duty": 0.12
+      },
+      {
+        "step": 100,
+        "synthetic_pressure": 45.74155959549837,
+        "duty": 0.12
+      },
+      {
+        "step": 101,
+        "synthetic_pressure": 44.29201373707394,
+        "duty": 0.12
+      },
+      {
+        "step": 102,
+        "synthetic_pressure": 43.34980892909806,
+        "duty": 0.12
+      },
+      {
+        "step": 103,
+        "synthetic_pressure": 42.737375803913736,
+        "duty": 0.12
+      },
+      {
+        "step": 104,
+        "synthetic_pressure": 42.339294272543924,
+        "duty": 0.12
+      },
+      {
+        "step": 105,
+        "synthetic_pressure": 42.08054127715355,
+        "duty": 0.12
+      },
+      {
+        "step": 106,
+        "synthetic_pressure": 41.9123518301498,
+        "duty": 0.12
+      },
+      {
+        "step": 107,
+        "synthetic_pressure": 41.80302868959737,
+        "duty": 0.12
+      },
+      {
+        "step": 108,
+        "synthetic_pressure": 41.731968648238286,
+        "duty": 0.12
+      },
+      {
+        "step": 109,
+        "synthetic_pressure": 41.68577962135488,
+        "duty": 0.12
+      },
+      {
+        "step": 110,
+        "synthetic_pressure": 41.655756753880674,
+        "duty": 0.12
+      },
+      {
+        "step": 111,
+        "synthetic_pressure": 41.63624189002243,
+        "duty": 0.12
+      },
+      {
+        "step": 112,
+        "synthetic_pressure": 41.62355722851458,
+        "duty": 0.12
+      },
+      {
+        "step": 113,
+        "synthetic_pressure": 41.615312198534475,
+        "duty": 0.12
+      },
+      {
+        "step": 114,
+        "synthetic_pressure": 41.60995292904741,
+        "duty": 0.12
+      },
+      {
+        "step": 115,
+        "synthetic_pressure": 41.606469403880816,
+        "duty": 0.12
+      },
+      {
+        "step": 116,
+        "synthetic_pressure": 41.60420511252253,
+        "duty": 0.12
+      },
+      {
+        "step": 117,
+        "synthetic_pressure": 41.60273332313964,
+        "duty": 0.12
+      },
+      {
+        "step": 118,
+        "synthetic_pressure": 41.60177666004076,
+        "duty": 0.12
+      },
+      {
+        "step": 119,
+        "synthetic_pressure": 41.60115482902649,
+        "duty": 0.12
+      }
+    ]
+  },
+  "feedback": {
+    "work_units": 10.62,
+    "steps_at_or_above_85": 0,
+    "peak_pressure": 80.399,
+    "trace": [
+      {
+        "step": 0,
+        "synthetic_pressure": 27.559999999999995,
+        "duty": 0.12
+      },
+      {
+        "step": 1,
+        "synthetic_pressure": 32.474,
+        "duty": 0.12
+      },
+      {
+        "step": 2,
+        "synthetic_pressure": 35.668099999999995,
+        "duty": 0.12
+      },
+      {
+        "step": 3,
+        "synthetic_pressure": 37.74426499999999,
+        "duty": 0.12
+      },
+      {
+        "step": 4,
+        "synthetic_pressure": 39.093772249999994,
+        "duty": 0.12
+      },
+      {
+        "step": 5,
+        "synthetic_pressure": 39.970951962499996,
+        "duty": 0.12
+      },
+      {
+        "step": 6,
+        "synthetic_pressure": 40.541118775624994,
+        "duty": 0.12
+      },
+      {
+        "step": 7,
+        "synthetic_pressure": 40.91172720415624,
+        "duty": 0.12
+      },
+      {
+        "step": 8,
+        "synthetic_pressure": 41.152622682701555,
+        "duty": 0.12
+      },
+      {
+        "step": 9,
+        "synthetic_pressure": 41.309204743756005,
+        "duty": 0.12
+      },
+      {
+        "step": 10,
+        "synthetic_pressure": 41.4109830834414,
+        "duty": 0.12
+      },
+      {
+        "step": 11,
+        "synthetic_pressure": 41.47713900423691,
+        "duty": 0.12
+      },
+      {
+        "step": 12,
+        "synthetic_pressure": 41.52014035275399,
+        "duty": 0.12
+      },
+      {
+        "step": 13,
+        "synthetic_pressure": 41.548091229290094,
+        "duty": 0.12
+      },
+      {
+        "step": 14,
+        "synthetic_pressure": 41.566259299038556,
+        "duty": 0.12
+      },
+      {
+        "step": 15,
+        "synthetic_pressure": 41.57806854437506,
+        "duty": 0.12
+      },
+      {
+        "step": 16,
+        "synthetic_pressure": 41.58574455384378,
+        "duty": 0.12
+      },
+      {
+        "step": 17,
+        "synthetic_pressure": 41.59073395999845,
+        "duty": 0.12
+      },
+      {
+        "step": 18,
+        "synthetic_pressure": 41.59397707399899,
+        "duty": 0.12
+      },
+      {
+        "step": 19,
+        "synthetic_pressure": 41.596085098099344,
+        "duty": 0.12
+      },
+      {
+        "step": 20,
+        "synthetic_pressure": 41.59745531376457,
+        "duty": 0.12
+      },
+      {
+        "step": 21,
+        "synthetic_pressure": 41.59834595394697,
+        "duty": 0.12
+      },
+      {
+        "step": 22,
+        "synthetic_pressure": 41.598924870065524,
+        "duty": 0.12
+      },
+      {
+        "step": 23,
+        "synthetic_pressure": 41.59930116554259,
+        "duty": 0.12
+      },
+      {
+        "step": 24,
+        "synthetic_pressure": 41.599545757602684,
+        "duty": 0.12
+      },
+      {
+        "step": 25,
+        "synthetic_pressure": 41.599704742441745,
+        "duty": 0.12
+      },
+      {
+        "step": 26,
+        "synthetic_pressure": 41.59980808258713,
+        "duty": 0.12
+      },
+      {
+        "step": 27,
+        "synthetic_pressure": 41.59987525368163,
+        "duty": 0.12
+      },
+      {
+        "step": 28,
+        "synthetic_pressure": 41.59991891489306,
+        "duty": 0.12
+      },
+      {
+        "step": 29,
+        "synthetic_pressure": 41.59994729468049,
+        "duty": 0.12
+      },
+      {
+        "step": 30,
+        "synthetic_pressure": 60.84996574154231,
+        "duty": 0.12
+      },
+      {
+        "step": 31,
+        "synthetic_pressure": 67.69247773200252,
+        "duty": 0.03
+      },
+      {
+        "step": 32,
+        "synthetic_pressure": 72.14011052580165,
+        "duty": 0.03
+      },
+      {
+        "step": 33,
+        "synthetic_pressure": 75.03107184177108,
+        "duty": 0.03
+      },
+      {
+        "step": 34,
+        "synthetic_pressure": 76.9101966971512,
+        "duty": 0.03
+      },
+      {
+        "step": 35,
+        "synthetic_pressure": 78.13162785314829,
+        "duty": 0.03
+      },
+      {
+        "step": 36,
+        "synthetic_pressure": 78.92555810454638,
+        "duty": 0.03
+      },
+      {
+        "step": 37,
+        "synthetic_pressure": 79.44161276795515,
+        "duty": 0.03
+      },
+      {
+        "step": 38,
+        "synthetic_pressure": 79.77704829917084,
+        "duty": 0.03
+      },
+      {
+        "step": 39,
+        "synthetic_pressure": 79.99508139446105,
+        "duty": 0.03
+      },
+      {
+        "step": 40,
+        "synthetic_pressure": 80.13680290639968,
+        "duty": 0.03
+      },
+      {
+        "step": 41,
+        "synthetic_pressure": 80.22892188915979,
+        "duty": 0.03
+      },
+      {
+        "step": 42,
+        "synthetic_pressure": 80.28879922795386,
+        "duty": 0.03
+      },
+      {
+        "step": 43,
+        "synthetic_pressure": 80.32771949817001,
+        "duty": 0.03
+      },
+      {
+        "step": 44,
+        "synthetic_pressure": 80.35301767381051,
+        "duty": 0.03
+      },
+      {
+        "step": 45,
+        "synthetic_pressure": 80.36946148797684,
+        "duty": 0.03
+      },
+      {
+        "step": 46,
+        "synthetic_pressure": 80.38014996718495,
+        "duty": 0.03
+      },
+      {
+        "step": 47,
+        "synthetic_pressure": 80.38709747867023,
+        "duty": 0.03
+      },
+      {
+        "step": 48,
+        "synthetic_pressure": 80.39161336113565,
+        "duty": 0.03
+      },
+      {
+        "step": 49,
+        "synthetic_pressure": 80.39454868473817,
+        "duty": 0.03
+      },
+      {
+        "step": 50,
+        "synthetic_pressure": 80.39645664507981,
+        "duty": 0.03
+      },
+      {
+        "step": 51,
+        "synthetic_pressure": 80.39769681930187,
+        "duty": 0.03
+      },
+      {
+        "step": 52,
+        "synthetic_pressure": 80.39850293254622,
+        "duty": 0.03
+      },
+      {
+        "step": 53,
+        "synthetic_pressure": 80.39902690615504,
+        "duty": 0.03
+      },
+      {
+        "step": 54,
+        "synthetic_pressure": 80.39936748900078,
+        "duty": 0.03
+      },
+      {
+        "step": 55,
+        "synthetic_pressure": 61.14958886785051,
+        "duty": 0.03
+      },
+      {
+        "step": 56,
+        "synthetic_pressure": 48.63723276410283,
+        "duty": 0.03
+      },
+      {
+        "step": 57,
+        "synthetic_pressure": 46.17420129666684,
+        "duty": 0.12
+      },
+      {
+        "step": 58,
+        "synthetic_pressure": 44.57323084283344,
+        "duty": 0.12
+      },
+      {
+        "step": 59,
+        "synthetic_pressure": 43.53260004784173,
+        "duty": 0.12
+      },
+      {
+        "step": 60,
+        "synthetic_pressure": 42.85619003109712,
+        "duty": 0.12
+      },
+      {
+        "step": 61,
+        "synthetic_pressure": 42.416523520213126,
+        "duty": 0.12
+      },
+      {
+        "step": 62,
+        "synthetic_pressure": 42.13074028813853,
+        "duty": 0.12
+      },
+      {
+        "step": 63,
+        "synthetic_pressure": 41.94498118729005,
+        "duty": 0.12
+      },
+      {
+        "step": 64,
+        "synthetic_pressure": 41.82423777173853,
+        "duty": 0.12
+      },
+      {
+        "step": 65,
+        "synthetic_pressure": 41.74575455163004,
+        "duty": 0.12
+      },
+      {
+        "step": 66,
+        "synthetic_pressure": 41.69474045855952,
+        "duty": 0.12
+      },
+      {
+        "step": 67,
+        "synthetic_pressure": 41.66158129806369,
+        "duty": 0.12
+      },
+      {
+        "step": 68,
+        "synthetic_pressure": 41.64002784374139,
+        "duty": 0.12
+      },
+      {
+        "step": 69,
+        "synthetic_pressure": 41.626018098431906,
+        "duty": 0.12
+      },
+      {
+        "step": 70,
+        "synthetic_pressure": 41.61691176398074,
+        "duty": 0.12
+      },
+      {
+        "step": 71,
+        "synthetic_pressure": 41.610992646587476,
+        "duty": 0.12
+      },
+      {
+        "step": 72,
+        "synthetic_pressure": 41.60714522028186,
+        "duty": 0.12
+      },
+      {
+        "step": 73,
+        "synthetic_pressure": 41.60464439318321,
+        "duty": 0.12
+      },
+      {
+        "step": 74,
+        "synthetic_pressure": 41.60301885556908,
+        "duty": 0.12
+      },
+      {
+        "step": 75,
+        "synthetic_pressure": 41.601962256119904,
+        "duty": 0.12
+      },
+      {
+        "step": 76,
+        "synthetic_pressure": 41.60127546647794,
+        "duty": 0.12
+      },
+      {
+        "step": 77,
+        "synthetic_pressure": 41.60082905321066,
+        "duty": 0.12
+      },
+      {
+        "step": 78,
+        "synthetic_pressure": 41.600538884586925,
+        "duty": 0.12
+      },
+      {
+        "step": 79,
+        "synthetic_pressure": 41.6003502749815,
+        "duty": 0.12
+      },
+      {
+        "step": 80,
+        "synthetic_pressure": 60.85022767873797,
+        "duty": 0.12
+      },
+      {
+        "step": 81,
+        "synthetic_pressure": 67.69264799117968,
+        "duty": 0.03
+      },
+      {
+        "step": 82,
+        "synthetic_pressure": 72.14022119426679,
+        "duty": 0.03
+      },
+      {
+        "step": 83,
+        "synthetic_pressure": 75.03114377627341,
+        "duty": 0.03
+      },
+      {
+        "step": 84,
+        "synthetic_pressure": 76.91024345457771,
+        "duty": 0.03
+      },
+      {
+        "step": 85,
+        "synthetic_pressure": 78.1316582454755,
+        "duty": 0.03
+      },
+      {
+        "step": 86,
+        "synthetic_pressure": 78.92557785955908,
+        "duty": 0.03
+      },
+      {
+        "step": 87,
+        "synthetic_pressure": 79.44162560871341,
+        "duty": 0.03
+      },
+      {
+        "step": 88,
+        "synthetic_pressure": 79.77705664566372,
+        "duty": 0.03
+      },
+      {
+        "step": 89,
+        "synthetic_pressure": 79.99508681968142,
+        "duty": 0.03
+      },
+      {
+        "step": 90,
+        "synthetic_pressure": 80.13680643279292,
+        "duty": 0.03
+      },
+      {
+        "step": 91,
+        "synthetic_pressure": 80.22892418131539,
+        "duty": 0.03
+      },
+      {
+        "step": 92,
+        "synthetic_pressure": 80.288800717855,
+        "duty": 0.03
+      },
+      {
+        "step": 93,
+        "synthetic_pressure": 80.32772046660574,
+        "duty": 0.03
+      },
+      {
+        "step": 94,
+        "synthetic_pressure": 80.35301830329374,
+        "duty": 0.03
+      },
+      {
+        "step": 95,
+        "synthetic_pressure": 61.11946189714093,
+        "duty": 0.03
+      },
+      {
+        "step": 96,
+        "synthetic_pressure": 48.6176502331416,
+        "duty": 0.03
+      },
+      {
+        "step": 97,
+        "synthetic_pressure": 46.16147265154204,
+        "duty": 0.12
+      },
+      {
+        "step": 98,
+        "synthetic_pressure": 44.564957223502326,
+        "duty": 0.12
+      },
+      {
+        "step": 99,
+        "synthetic_pressure": 43.52722219527651,
+        "duty": 0.12
+      },
+      {
+        "step": 100,
+        "synthetic_pressure": 42.85269442692973,
+        "duty": 0.12
+      },
+      {
+        "step": 101,
+        "synthetic_pressure": 42.41425137750432,
+        "duty": 0.12
+      },
+      {
+        "step": 102,
+        "synthetic_pressure": 42.129263395377805,
+        "duty": 0.12
+      },
+      {
+        "step": 103,
+        "synthetic_pressure": 41.94402120699557,
+        "duty": 0.12
+      },
+      {
+        "step": 104,
+        "synthetic_pressure": 41.82361378454712,
+        "duty": 0.12
+      },
+      {
+        "step": 105,
+        "synthetic_pressure": 41.74534895995563,
+        "duty": 0.12
+      },
+      {
+        "step": 106,
+        "synthetic_pressure": 41.69447682397116,
+        "duty": 0.12
+      },
+      {
+        "step": 107,
+        "synthetic_pressure": 41.66140993558125,
+        "duty": 0.12
+      },
+      {
+        "step": 108,
+        "synthetic_pressure": 41.63991645812781,
+        "duty": 0.12
+      },
+      {
+        "step": 109,
+        "synthetic_pressure": 41.625945697783074,
+        "duty": 0.12
+      },
+      {
+        "step": 110,
+        "synthetic_pressure": 41.616864703558996,
+        "duty": 0.12
+      },
+      {
+        "step": 111,
+        "synthetic_pressure": 41.610962057313344,
+        "duty": 0.12
+      },
+      {
+        "step": 112,
+        "synthetic_pressure": 41.60712533725367,
+        "duty": 0.12
+      },
+      {
+        "step": 113,
+        "synthetic_pressure": 41.60463146921489,
+        "duty": 0.12
+      },
+      {
+        "step": 114,
+        "synthetic_pressure": 41.60301045498967,
+        "duty": 0.12
+      },
+      {
+        "step": 115,
+        "synthetic_pressure": 41.601956795743284,
+        "duty": 0.12
+      },
+      {
+        "step": 116,
+        "synthetic_pressure": 41.601271917233134,
+        "duty": 0.12
+      },
+      {
+        "step": 117,
+        "synthetic_pressure": 41.600826746201534,
+        "duty": 0.12
+      },
+      {
+        "step": 118,
+        "synthetic_pressure": 41.600537385031,
+        "duty": 0.12
+      },
+      {
+        "step": 119,
+        "synthetic_pressure": 41.600349300270146,
+        "duty": 0.12
+      }
+    ]
+  }
+}

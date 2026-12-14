@@ -1,0 +1,41 @@
+completed seeds 1
+completed seeds 2
+completed seeds 3
+completed seeds 4
+completed seeds 5
+completed seeds 6
+completed seeds 7
+completed seeds 8
+completed seeds 9
+completed seeds 10
+completed seeds 11
+completed seeds 12
+stable
+adaptive brier 0.22694 acc 0.627 found 1.792 prec 0.901 recall 0.538 active 0.938
+fresh brier 0.23109 acc 0.6121 found 1.729 prec 0.801 recall 0.462 active 0.896
+unvalidated brier 0.22355 acc 0.6409 found 3.0 prec 0.694 recall 0.694 active 1.0
+ar48 brier 0.24009 acc 0.5965 found 0.0 prec 0.0 recall 0.0 active 0.0
+mean brier 0.25025 acc 0.4958 found 0.0 prec 0.0 recall 0.0 active 0.0
+oracle brier 0.21321 acc 0.6582 found 3.0 prec 1.0 recall 1.0 active 1.0
+shift
+adaptive brier 0.22967 acc 0.6207 found 1.854 prec 0.865 recall 0.535 active 0.958
+fresh brier 0.23384 acc 0.6046 found 1.812 prec 0.787 recall 0.476 active 0.927
+unvalidated brier 0.22639 acc 0.6321 found 3.0 prec 0.712 recall 0.712 active 1.0
+ar48 brier 0.23991 acc 0.596 found 0.0 prec 0.0 recall 0.0 active 0.0
+mean brier 0.25054 acc 0.4983 found 0.0 prec 0.0 recall 0.0 active 0.0
+oracle brier 0.21505 acc 0.6549 found 3.0 prec 1.0 recall 1.0 active 1.0
+noise
+adaptive brier 0.25154 acc 0.4941 found 0.271 prec 0.0 recall 0.0 active 0.229
+fresh brier 0.25154 acc 0.4941 found 0.271 prec 0.0 recall 0.0 active 0.229
+unvalidated brier 0.26438 acc 0.5024 found 3.0 prec 0.0 recall 0.0 active 1.0
+ar48 brier 0.25565 acc 0.5042 found 0.0 prec 0.0 recall 0.0 active 0.0
+mean brier 0.25057 acc 0.4945 found 0.0 prec 0.0 recall 0.0 active 0.0
+oracle brier 0.25057 acc 0.4945 found 0.0 prec 0.0 recall 0.0 active 0.0
+transient
+adaptive brier 0.25148 acc 0.5035 found 0.135 prec 0.0 recall 0.0 active 0.115
+fresh brier 0.25169 acc 0.5025 found 0.156 prec 0.0 recall 0.0 active 0.135
+unvalidated brier 0.27667 acc 0.5087 found 3.0 prec 0.0 recall 0.0 active 1.0
+ar48 brier 0.25744 acc 0.5024 found 0.0 prec 0.0 recall 0.0 active 0.0
+mean brier 0.25028 acc 0.5021 found 0.0 prec 0.0 recall 0.0 active 0.0
+oracle brier 0.25028 acc 0.5021 found 0.0 prec 0.0 recall 0.0 active 0.0
+synthesis check 4.440892098500626e-16

@@ -1,0 +1,44 @@
+rows 18720 held-out decisions 5616000
+
+stable
+frozen                      accuracy=0.89255 recalibration=0.00 audits=0.0000 refreshes=0.0000
+outcome only                accuracy=0.89760 recalibration=8.75 audits=0.0000 refreshes=0.0208
+truthful                    accuracy=0.89942 recalibration=277.50 audits=0.0000 refreshes=0.3083
+coarse truthful             accuracy=0.89891 recalibration=116.67 audits=0.0000 refreshes=1.0000
+privacy + verification      accuracy=0.90000 recalibration=266.25 audits=0.5083 refreshes=0.2958
+misleading                  accuracy=0.89726 recalibration=101.25 audits=0.0000 refreshes=0.1125
+misleading + verification   accuracy=0.90000 recalibration=108.75 audits=0.0312 refreshes=0.1208
+truthful + verification     accuracy=0.89942 recalibration=277.50 audits=0.0000 refreshes=0.3083
+full refresh                accuracy=0.89708 recalibration=1000.00 audits=0.0000 refreshes=2.0000
+swapped reports             accuracy=0.89255 recalibration=98.54 audits=0.0000 refreshes=0.9854
+swapped + verification      accuracy=0.89381 recalibration=100.00 audits=0.0042 refreshes=0.9833
+swapped + spot checks       accuracy=0.89792 recalibration=144.38 audits=0.2354 refreshes=0.8271
+
+single changes
+frozen                      accuracy=0.34665 recalibration=0.00 audits=0.0000 refreshes=0.0000
+outcome only                accuracy=0.57318 recalibration=405.62 audits=0.0000 refreshes=0.8063
+truthful                    accuracy=0.89724 recalibration=469.17 audits=0.0000 refreshes=0.8917
+coarse truthful             accuracy=0.89745 recalibration=458.33 audits=0.0000 refreshes=1.0000
+privacy + verification      accuracy=0.89745 recalibration=474.79 audits=0.5021 refreshes=0.8979
+misleading                  accuracy=0.46901 recalibration=362.71 audits=0.0000 refreshes=0.5437
+misleading + verification   accuracy=0.89745 recalibration=461.67 audits=0.4292 refreshes=0.8833
+truthful + verification     accuracy=0.89724 recalibration=469.17 audits=0.0292 refreshes=0.8917
+full refresh                accuracy=0.89723 recalibration=1000.00 audits=0.0000 refreshes=2.0000
+swapped reports             accuracy=0.29342 recalibration=611.46 audits=0.0000 refreshes=0.9979
+swapped + verification      accuracy=0.30109 recalibration=607.92 audits=0.0187 refreshes=0.9958
+swapped + spot checks       accuracy=0.40421 recalibration=540.21 audits=0.2083 refreshes=0.9688
+
+mixed changes
+frozen                      accuracy=0.34387 recalibration=0.00 audits=0.0000 refreshes=0.0000
+outcome only                accuracy=0.49299 recalibration=442.08 audits=0.0000 refreshes=0.8542
+truthful                    accuracy=0.78801 recalibration=350.00 audits=0.0000 refreshes=0.8667
+coarse truthful             accuracy=0.78894 recalibration=326.67 audits=0.0000 refreshes=1.0000
+privacy + verification      accuracy=0.78894 recalibration=346.25 audits=0.5042 refreshes=0.8625
+misleading                  accuracy=0.49578 recalibration=313.75 audits=0.0000 refreshes=0.5875
+misleading + verification   accuracy=0.75840 recalibration=372.08 audits=0.4917 refreshes=0.8542
+truthful + verification     accuracy=0.78801 recalibration=350.00 audits=0.0396 refreshes=0.8667
+full refresh                accuracy=0.89574 recalibration=1000.00 audits=0.0000 refreshes=2.0000
+swapped reports             accuracy=0.28077 recalibration=606.67 audits=0.0000 refreshes=1.0000
+swapped + verification      accuracy=0.28258 recalibration=611.67 audits=0.0063 refreshes=1.0000
+swapped + spot checks       accuracy=0.37457 recalibration=551.04 audits=0.2125 refreshes=0.9771
+Forbidden read rejected.

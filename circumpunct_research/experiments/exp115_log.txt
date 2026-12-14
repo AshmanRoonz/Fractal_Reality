@@ -1,0 +1,33 @@
+completed 1
+completed 2
+completed 3
+completed 4
+completed 5
+completed 6
+completed 7
+completed 8
+completed 9
+completed 10
+completed 11
+completed 12
+stable
+reactive_wave mae 0.06443 rep 0.06629 first 0.0672 latency 12.863 coh 0.9425 trained forecast 0.509 late forecast 0.547 early/late mae 0.06587 0.06698 late first 0.062
+marginal_wave mae 0.06972 rep 0.06934 first 0.0711 latency 13.875 coh 0.9331 trained forecast 0.397 late forecast 0.491 early/late mae 0.07425 0.0678 late first 0.066
+sequence_wave mae 0.06844 rep 0.0684 first 0.1031 latency 12.578 coh 0.9303 trained forecast 0.469 late forecast 0.559 early/late mae 0.07113 0.0724 late first 0.131
+frozen_sequence mae 0.06782 rep 0.06709 first 0.1539 latency 11.664 coh 0.9359 trained forecast 0.484 late forecast 0.572 early/late mae 0.07116 0.07021 late first 0.197
+sequence_direct mae 0.06524 rep 0.06544 first 0.1266 latency 11.715 coh 0.9419 trained forecast 0.519 late forecast 0.638 early/late mae 0.06927 0.06525 late first 0.119
+sequential mae 0.07935 rep 0.08648 first 0.0844 latency 15.816 coh 0.9015 trained forecast 0.062 late forecast 0.075 early/late mae 0.08254 0.08048 late first 0.088
+reversal
+reactive_wave mae 0.06456 rep 0.06569 first 0.0766 latency 13.008 coh 0.941 trained forecast 0.509 late forecast 0.425 early/late mae 0.06636 0.06741 late first 0.084
+marginal_wave mae 0.06973 rep 0.06892 first 0.0758 latency 13.656 coh 0.9289 trained forecast 0.397 late forecast 0.397 early/late mae 0.07412 0.0695 late first 0.078
+sequence_wave mae 0.06783 rep 0.06852 first 0.0938 latency 12.809 coh 0.9349 trained forecast 0.469 late forecast 0.406 early/late mae 0.07207 0.06811 late first 0.103
+frozen_sequence mae 0.06732 rep 0.06834 first 0.0977 latency 12.855 coh 0.9358 trained forecast 0.484 late forecast 0.003 early/late mae 0.07187 0.06781 late first 0.081
+sequence_direct mae 0.06508 rep 0.06489 first 0.1117 latency 12.125 coh 0.9418 trained forecast 0.519 late forecast 0.488 early/late mae 0.06602 0.06664 late first 0.109
+sequential mae 0.08148 rep 0.08311 first 0.0852 latency 15.699 coh 0.8984 trained forecast 0.062 late forecast 0.094 early/late mae 0.08239 0.0849 late first 0.084
+random
+reactive_wave mae 0.06236 rep 0.05955 first 0.0984 latency 12.574 coh 0.9396 trained forecast 0.031 late forecast 0.066 early/late mae 0.06271 0.06475 late first 0.075
+marginal_wave mae 0.06721 rep 0.0655 first 0.0906 latency 13.602 coh 0.9283 trained forecast 0.019 late forecast 0.044 early/late mae 0.06842 0.06943 late first 0.084
+sequence_wave mae 0.06498 rep 0.06162 first 0.0852 latency 12.898 coh 0.9362 trained forecast 0.028 late forecast 0.062 early/late mae 0.06552 0.06515 late first 0.072
+frozen_sequence mae 0.06437 rep 0.06304 first 0.0852 latency 13.016 coh 0.9401 trained forecast 0.031 late forecast 0.034 early/late mae 0.06361 0.06606 late first 0.081
+sequence_direct mae 0.0636 rep 0.06163 first 0.0805 latency 12.699 coh 0.9447 trained forecast 0.028 late forecast 0.075 early/late mae 0.06628 0.06728 late first 0.05
+sequential mae 0.07763 rep 0.07921 first 0.082 latency 15.961 coh 0.9014 trained forecast 0.003 late forecast 0.022 early/late mae 0.08323 0.08318 late first 0.069

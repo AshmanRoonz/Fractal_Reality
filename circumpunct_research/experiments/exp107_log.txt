@@ -1,0 +1,16 @@
+primary isolated [1.     0.4012 0.3575 1.     0.4704] 0.0 -0.0
+primary raw [0.6931 0.3842 0.3801 0.723  0.0284] 0.2565 -0.0007
+primary spatial [1.     0.3897 0.3392 1.     0.0296] 0.3319 -0.0184
+primary temporal [0.6667 0.7671 0.4018 0.6667 0.4704] 0.0688 0.146
+primary full [1.     1.     0.3835 1.     0.4704] 0.0 0.147
+primary wrong [1.     0.2947 0.3582 1.     0.0199] 0.0274 -0.0017
+primary stale [1.     0.3323 0.3656 1.     0.3189] 0.3
+primary recalibrated [1.     1.     0.399  1.     0.4704] 0.0
+replication isolated [1.     0.2717 0.3649 1.     0.4704] 0.0 -0.0
+replication raw [0.6366 0.3424 0.3769 0.6839 0.0263] 0.2 0.0316
+replication spatial [1.     0.3482 0.3511 1.     0.0264] 0.3328 0.0025
+replication temporal [0.625  0.6993 0.4018 0.625  0.4704] 0.0774 0.145
+replication full [1.     1.     0.3885 1.     0.4704] 0.0 0.147
+replication wrong [1.     0.307  0.3567 1.     0.0199] 0.027 -0.0065
+replication stale [1.     0.3323 0.3653 1.     0.3189] 0.3
+replication recalibrated [1.     1.     0.3858 1.     0.4704] 0.0

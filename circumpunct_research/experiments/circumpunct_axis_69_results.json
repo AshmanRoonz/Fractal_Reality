@@ -1,0 +1,311 @@
+{
+  "coupled": {
+    "gamma": 0.8,
+    "mismatch": 0.0,
+    "kick": "single",
+    "dt": 0.02,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "late_center_wander": {
+      "median": 3.831163255074032e-15,
+      "mean": 4.305454489580841e-15,
+      "min": 2.653037230283335e-16,
+      "max": 1.086220172122682e-14
+    },
+    "center_displacement": {
+      "median": 0.26146844280029,
+      "mean": 0.28520721157090667,
+      "min": 0.12123915859566983,
+      "max": 0.540617307309547
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999996,
+      "max": 0.9999999999999999
+    },
+    "late_radius": {
+      "median": 1.000000001602993,
+      "mean": 1.0000000017660402,
+      "min": 1.0000000011292882,
+      "max": 1.0000000041515686
+    },
+    "stationary_count": 64,
+    "rotating_count": 64,
+    "both_count": 64,
+    "pre_stationary_count": 64
+  },
+  "no_center_velocity_damping": {
+    "gamma": 0.0,
+    "mismatch": 0.0,
+    "kick": "single",
+    "dt": 0.02,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.969208746087048,
+      "mean": 0.7919201380795817,
+      "min": 0.0,
+      "max": 0.9982402485474525
+    },
+    "late_center_wander": {
+      "median": 2.821836655245191,
+      "mean": 2.30728159967623,
+      "min": 1.129336259741905e-15,
+      "max": 2.9106049092443587
+    },
+    "center_displacement": {
+      "median": 55.25865851963776,
+      "mean": 45.60421801271482,
+      "min": 0.21671491710916327,
+      "max": 59.80628424369876
+    },
+    "late_circularity": {
+      "median": 3.51025952463817e-13,
+      "mean": 0.18750000000068973,
+      "min": 6.640720277576507e-14,
+      "max": 0.9999999999999997
+    },
+    "late_radius": {
+      "median": 0.2259454577699906,
+      "mean": 0.3491678365571007,
+      "min": 0.05001004943578422,
+      "max": 1.0000000019609114
+    },
+    "stationary_count": 12,
+    "rotating_count": 12,
+    "both_count": 12,
+    "pre_stationary_count": 15
+  },
+  "mismatched": {
+    "gamma": 0.8,
+    "mismatch": 0.25,
+    "kick": "single",
+    "dt": 0.02,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0696130877057587,
+      "mean": 0.069613087711675,
+      "min": 0.06961308769199633,
+      "max": 0.0696130877964995
+    },
+    "late_center_wander": {
+      "median": 0.06853472437169048,
+      "mean": 0.06853472436645863,
+      "min": 0.06853472428813125,
+      "max": 0.06853472437523302
+    },
+    "center_displacement": {
+      "median": 0.2798980896404789,
+      "mean": 0.2951555796637157,
+      "min": 0.1182294276470532,
+      "max": 0.5427348799559015
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999993,
+      "max": 0.9999999999999997
+    },
+    "late_radius": {
+      "median": 1.0038767441271852,
+      "mean": 1.0038767443820056,
+      "min": 1.0038767434909541,
+      "max": 1.003876747461242
+    },
+    "stationary_count": 0,
+    "rotating_count": 64,
+    "both_count": 0,
+    "pre_stationary_count": 0
+  },
+  "common_kick": {
+    "gamma": 0.8,
+    "mismatch": 0.0,
+    "kick": "common",
+    "dt": 0.02,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "late_center_wander": {
+      "median": 4.010408334028578e-15,
+      "mean": 4.145901754647695e-15,
+      "min": 4.929067010247632e-16,
+      "max": 1.1155218623882213e-14
+    },
+    "center_displacement": {
+      "median": 0.6562293335099845,
+      "mean": 0.6495196609270588,
+      "min": 0.5923564991926988,
+      "max": 0.6761706028331443
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999997,
+      "max": 0.9999999999999999
+    },
+    "late_radius": {
+      "median": 1.0000000020369506,
+      "mean": 1.0000000021115563,
+      "min": 1.000000001785379,
+      "max": 1.00000000268081
+    },
+    "stationary_count": 64,
+    "rotating_count": 64,
+    "both_count": 64,
+    "pre_stationary_count": 64
+  },
+  "translation": {
+    "gamma": 0.8,
+    "mismatch": 0.0,
+    "kick": "translate",
+    "dt": 0.02,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "late_center_wander": {
+      "median": 4.470669925986855e-15,
+      "mean": 5.205064213781251e-15,
+      "min": 4.635848352326061e-16,
+      "max": 1.470601911520387e-14
+    },
+    "center_displacement": {
+      "median": 2.2360679774997894,
+      "mean": 2.2360679774997894,
+      "min": 2.2360679774997747,
+      "max": 2.2360679774998005
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999997,
+      "max": 0.9999999999999999
+    },
+    "late_radius": {
+      "median": 1.0000000016255792,
+      "mean": 1.0000000016255797,
+      "min": 1.0000000016255617,
+      "max": 1.0000000016256083
+    },
+    "stationary_count": 64,
+    "rotating_count": 64,
+    "both_count": 64,
+    "pre_stationary_count": 64
+  },
+  "fine_coupled": {
+    "gamma": 0.8,
+    "mismatch": 0.0,
+    "kick": "single",
+    "dt": 0.01,
+    "seed": 69,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "late_center_wander": {
+      "median": 4.0151933952189024e-15,
+      "mean": 4.438891973030032e-15,
+      "min": 5.178232647483524e-16,
+      "max": 1.343818107622873e-14
+    },
+    "center_displacement": {
+      "median": 0.2614688029830493,
+      "mean": 0.2852075016096345,
+      "min": 0.12123990518209257,
+      "max": 0.5406173022400782
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999996,
+      "max": 0.9999999999999999
+    },
+    "late_radius": {
+      "median": 1.000000000080331,
+      "mean": 1.0000000002433787,
+      "min": 0.9999999996066266,
+      "max": 1.0000000026289082
+    },
+    "stationary_count": 64,
+    "rotating_count": 64,
+    "both_count": 64,
+    "pre_stationary_count": 64
+  },
+  "replication": {
+    "gamma": 0.8,
+    "mismatch": 0.0,
+    "kick": "single",
+    "dt": 0.02,
+    "seed": 169,
+    "trials": 64,
+    "late_center_speed": {
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "late_center_wander": {
+      "median": 4.521409632509044e-15,
+      "mean": 5.1910920786164336e-15,
+      "min": 2.67590264851419e-16,
+      "max": 1.4341543153662183e-14
+    },
+    "center_displacement": {
+      "median": 0.27865939980090365,
+      "mean": 0.29917832121303034,
+      "min": 0.117981924073712,
+      "max": 0.5442357998403681
+    },
+    "late_circularity": {
+      "median": 0.9999999999999997,
+      "mean": 0.9999999999999998,
+      "min": 0.9999999999999996,
+      "max": 0.9999999999999999
+    },
+    "late_radius": {
+      "median": 1.0000000015426047,
+      "mean": 1.000000001838565,
+      "min": 1.0000000011251677,
+      "max": 1.0000000041998907
+    },
+    "stationary_count": 64,
+    "rotating_count": 64,
+    "both_count": 64,
+    "pre_stationary_count": 64
+  },
+  "translation_covariance_max_error": 8.348877145181177e-14,
+  "design": {
+    "k": 0.5,
+    "a": 1.0,
+    "b": 1.0,
+    "duration": 100.0,
+    "kick_time": 40.0,
+    "stationary_definition": "mean late center speed <0.01 and RMS position fluctuation <0.05 over t=90..100",
+    "rotating_definition": "mean late absolute sine between relative position and velocity >0.95",
+    "initial_center": "random uniform [-5,5]^2 plus random particle offsets",
+    "late_window": [
+      90,
+      100
+    ]
+  }
+}

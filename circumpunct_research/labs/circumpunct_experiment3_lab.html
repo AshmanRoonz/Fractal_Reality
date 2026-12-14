@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Circumpunct Experiment 3 — Self-Correcting Interface Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#08111d;--panel:#132234;--edge:#2b4156;--text:#eef6ff;--muted:#9eb5c6;--cyan:#5ae2d2;--gold:#eab56b;--pink:#ff6e98}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#133b47,transparent 45%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1250px;margin:auto;padding:30px 20px 70px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--cyan);font-size:11px;font-weight:800}h1{font-size:clamp(29px,4vw,48px);line-height:1.1;letter-spacing:-.035em;margin:6px 0 10px}h2{font-size:17px;margin:0 0 11px}h3{font-size:14px;margin:0 0 6px}p{color:var(--muted);margin:8px 0 15px}.lead{max-width:840px;font-size:16px}
+.panel{border:1px solid var(--edge);border-radius:14px;background:#112032de;padding:17px}.bar{margin:20px 0 16px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.control{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.control label{color:var(--muted);font-size:13px}button,select{font:inherit}button{border:1px solid #39556a;border-radius:9px;padding:8px 13px;background:#193047;color:#fff;font-weight:620;cursor:pointer}button:hover{background:#28455d}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}.primary{background:#155f5e;border-color:#288a80}.warn{color:#ffd5a3;border-color:#654f35;background:#2c281f}.chip{font-size:12px;color:var(--cyan);border:1px solid #28645e;padding:3px 8px;border-radius:30px;font-weight:700}input[type=range]{accent-color:var(--cyan);width:145px}select{background:#13283e;border:1px solid #39556a;border-radius:8px;padding:8px;color:#fff}.divider{height:1px;background:var(--edge);margin:13px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:14px 0}.stat{border:1px solid var(--edge);border-radius:12px;background:#102236;padding:12px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:25px;line-height:1.5;font-variant-numeric:tabular-nums}.maps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.maps canvas{width:100%;display:block;aspect-ratio:1;border-radius:8px;background:#040910;image-rendering:pixelated;touch-action:none}.maps p{font-size:12px;margin:5px 0 0}.info{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin-top:14px}.formula{font-size:12px;line-height:1.7;overflow-wrap:anywhere;background:#071524;border:1px solid #26394c;border-radius:8px;padding:12px;color:#b5f2e9}code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.helper{font-size:13px}.status{font-size:13px;margin:12px 0 0}strong{color:#f7fcff}.foot{font-size:12px;margin-top:18px}
+@media(max-width:900px){.maps{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}}
+@media(max-width:520px){main{padding:20px 11px}.panel{padding:12px}.stats{grid-template-columns:repeat(2,1fr)}.stat strong{font-size:23px}.row{gap:7px}button{padding:8px 10px}.control{width:100%}.maps{gap:8px}.maps h2{font-size:14px}}
+</style></head>
+<body><main>
+<div class="eyebrow">⊙ Circumpunct local rule · Experiment 03</div>
+<h1>Can a boundary protect<br>and still accept correction?</h1>
+<p class="lead">Every location knows only its own history and its eight neighbors. Watch random activity organize into stable structures, remove cells, and test what local memory and neighbor support actually accomplish.</p>
+<section class="panel bar" aria-label="Experiment controls">
+ <div class="row"><button id="play" class="primary">▶ Play</button><button id="step">Step +1</button><button id="settle">Advance to 80</button><button id="advance25">Advance +25</button><button id="reset">Reset same seed</button><button id="new">New seed</button><span id="seed" class="chip">Seed 1</span></div>
+ <div class="divider"></div>
+ <div class="row"><span class="chip">COMPARE RULES</span><button id="presetBase">Original</button><button id="presetOwn">Own memory</button><button id="presetNeighbors">Neighbors</button><button id="presetFull" class="primary">Combined</button></div>
+ <div class="row" style="margin-top:12px"><div class="control"><label for="gamma">Own-memory strength</label><input id="gamma" type="range" min="0" max="6" step="0.25" value="3.5"><b id="gval">3.5</b></div><div class="control"><label for="beta">Neighbor support</label><input id="beta" type="range" min="0" max="2" step="0.25" value="1"><b id="bval">1.0</b></div></div>
+ <div class="divider"></div>
+ <div class="row"><span class="chip">APPLY DAMAGE</span><button id="edge" class="warn">Remove edge cell</button><button id="core" class="warn">Remove core cell</button><button id="random" class="warn">Remove 20%</button><button id="patch" class="warn">Remove patch</button></div>
+ <div class="row" style="margin-top:11px"><label class="helper" for="hold">Hold one edge cell OFF for</label><select id="hold"><option value="3">3 generations</option><option value="10">10 generations</option><option value="40">40 generations</option><option value="80">80 generations</option></select><button id="clamp">Force change, then release</button></div>
+ <p id="status" class="status" role="status">Start by advancing to generation 80, then apply damage and advance another 25 generations.</p>
+</section>
+<div class="stats"><div class="stat"><small>Generation</small><strong id="generation">0</strong></div><div class="stat"><small>Active locations</small><strong id="active">0</strong></div><div class="stat"><small>Connected domains</small><strong id="domains">0</strong></div><div class="stat"><small>Deleted sites active now</small><strong id="recovery">—</strong></div></div>
+<div class="maps">
+ <section class="panel"><h2>• Active centers</h2><canvas id="activity" width="128" height="128" aria-label="Active cells, with marked deleted cells" ></canvas><p>Gold = active; magenta = deleted and still absent. Tap or drag to erase active locations.</p></section>
+ <section class="panel"><h2>○ Interface</h2><canvas id="boundary" width="128" height="128" aria-label="Local boundary mismatch intensity"></canvas><p>Cyan indicates a stronger activity disagreement across neighbors.</p></section>
+ <section class="panel"><h2>— Local memory</h2><canvas id="memory" width="128" height="128" aria-label="A moving average of previous center activity"></canvas><p>Bright pixels indicate centers that were recently active.</p></section>
+ <section class="panel"><h2>Φ Confidence</h2><canvas id="confidence" width="128" height="128" aria-label="Confidence in the local history"></canvas><p>Gold means the local record has been consistent over time.</p></section>
+</div>
+<div class="info">
+ <section class="panel"><h2>The precise local rule</h2><p>The new variables are <strong>m</strong>, a slow activity memory, and <strong>c</strong>, confidence in the memory. Values range from 0 to 1. All updates are simultaneous. Only eight nearest neighbors are read, on a periodic lattice.</p>
+ <div class="formula"><code>n = sum of 8 neighboring activities<br>m′ = 0.965m + 0.035a<br>c′ = 0.945c + 0.055 max(0, 1 − 4|a − m|)<br>b′ = clip[0.72b + 0.28|a − n/8| + 0.10(avg(b_neighbors) − b)]<br>f′ = clip[f + 0.18(avg(f_neighbors) − f) + 0.04(1 − f) − 0.08af]<br>score = n + 0.65(2a − 1) + 0.8b(2a − 1) + 0.5(f − 0.5) − 4.25<br>&nbsp;&nbsp; + γc(m − a)<br>&nbsp;&nbsp; + βcm max(0, sum(m_neighbors) − n)<br>a′ = 1 if score ≥ 0; otherwise 0</code></div>
+ <p class="helper">Only <strong>γ</strong> and <strong>β</strong> change with sliders. “Original” sets both to zero. The interface and field still update in every mode.</p></section>
+ <section class="panel"><h2>Things worth testing</h2>
+  <p><strong>1. Undamaged persistence.</strong> Advance to 80. The patterns should settle. Keep stepping and inspect whether the shape changes.</p>
+  <p><strong>2. Unexpected loss.</strong> Delete one exposed-edge cell. With both adaptive terms at their defaults, it should return. Try the original rule at the same seed.</p>
+  <p><strong>3. Cooperative correction.</strong> Remove 20% of the largest domain or a small patch, then advance 25 generations. Compare memory-only with neighbor-support-only and combined.</p>
+  <p><strong>4. Learning vs rigid defense.</strong> Force the same edge cell OFF for 3 generations, or 40. Release it. A short interruption may be corrected while a long interruption is eventually incorporated.</p>
+  <p class="helper">Neither this model nor these demonstrations establish consciousness, free will, living membranes, or genuine fractal self-similarity. Local memory explicitly favors retaining previous state; it does not provide a global blueprint.</p></section>
+</div><p class="foot">Reproducibility: this browser version uses the exact model update coefficients in the included Python simulation, but a different seeded random generator for initialization. Results in the CSV are from Python hold-out trials, not this browser example.</p>
+</main>
+<script>
+'use strict';
+const S=128,L=S*S,$=id=>document.getElementById(id),clip=x=>Math.max(0,Math.min(1,x));
+let a,b,f,m,c,gen=0,gamma=3.5,beta=1,seed=1,rand,paused=true,frameId=0,paint=false,lastFrame=0,removed=new Set();
+function rng(s){let z=s>>>0;return ()=>{z+=0x6D2B79F5;let t=z;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296}}
+function setStatus(msg){$('status').textContent=msg}
+function pause(){paused=true;cancelAnimationFrame(frameId);$('play').textContent='▶ Play'}
+function reset(){pause();rand=rng(seed*881);a=new Uint8Array(L);b=new Float64Array(L);f=new Float64Array(L).fill(1);m=new Float64Array(L).fill(.5);c=new Float64Array(L);
+ for(let i=16;i<S-16;i++)for(let j=16;j<S-16;j++)a[i*S+j]=rand()<.43?1:0;
+ gen=0;removed.clear();$('seed').textContent='Seed '+seed;draw();setStatus('Fresh random starting conditions. Advance to 80 before testing repair.');}
+function next(){let aa=new Uint8Array(L),bb=new Float64Array(L),ff=new Float64Array(L),mm=new Float64Array(L),cc=new Float64Array(L);
+ for(let i=0;i<S;i++){let ip=(i+1)%S,im=(i+S-1)%S;for(let j=0;j<S;j++){let jp=(j+1)%S,jm=(j+S-1)%S,k=i*S+j;
+ let ids=[im*S+jm,im*S+j,im*S+jp,i*S+jm,i*S+jp,ip*S+jm,ip*S+j,ip*S+jp];
+ let su=0,sb=0,sf=0,sm=0;for(let p=0;p<8;p++){let q=ids[p];su+=a[q];sb+=b[q];sf+=f[q];sm+=m[q]}
+ let ui=a[k],bi=b[k],fi=f[k],mi=m[k],ci=c[k],un=su/8;
+ bb[k]=clip(.72*bi+.28*Math.abs(ui-un)+.10*(sb/8-bi));
+ ff[k]=clip(fi+.18*(sf/8-fi)+.04*(1-fi)-.08*ui*fi);
+ mm[k]=.965*mi+.035*ui;
+ cc[k]=.945*ci+.055*Math.max(0,1-4*Math.abs(ui-mi));
+ let score=su+.65*(2*ui-1)+.8*bi*(2*ui-1)+.5*(fi-.5)-4.25 + gamma*ci*(mi-ui)+beta*ci*mi*Math.max(0,sm-su);
+ aa[k]=score>=0?1:0;
+ }}a=aa;b=bb;f=ff;m=mm;c=cc;gen++}
+function advance(steps,drawAfter=true){for(let k=0;k<steps;k++)next();if(drawAfter)draw()}
+function frame(t){if(paused)return;if(t-lastFrame>90){advance(1);lastFrame=t}frameId=requestAnimationFrame(frame)}
+function play(){if(!paused){pause();return}paused=false;$('play').textContent='Ⅱ Pause';lastFrame=0;frameId=requestAnimationFrame(frame)}
+function domains(){let seen=new Uint8Array(L),queue=new Int32Array(L),largest=[],count=0;for(let k=0;k<L;k++){if(!a[k]||seen[k])continue;let head=0,tail=1;queue[0]=k;seen[k]=1;let cells=[];count++;while(head<tail){let p=queue[head++],r=(p/S)|0,col=p%S;cells.push(p);
+ for(let [dr,dc] of [[-1,0],[1,0],[0,-1],[0,1]]){let rr=r+dr,cc=col+dc;if(rr<0||rr>=S||cc<0||cc>=S)continue;let q=rr*S+cc;if(a[q]&&!seen[q]){seen[q]=1;queue[tail++]=q}}
+ }if(cells.length>largest.length)largest=cells}return {count,largest}}
+function numNeighbors(k){let r=(k/S)|0,col=k%S,n=0;for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++){if(!dr&&!dc)continue;n+=a[((r+dr+S)%S)*S+(col+dc+S)%S]}return n}
+function selectedSites(typ){const {largest}=domains();if(!largest.length)return [];
+ if(typ==='edge'||typ==='core'){let options=largest.filter(k=>typ==='core'?numNeighbors(k)===8:(numNeighbors(k)>=3&&numNeighbors(k)<=5));return options.length?[options[(rand()*options.length)|0]]:[]}
+ if(typ==='random'){let arr=largest.slice();for(let i=arr.length-1;i>0;i--){let j=(rand()*(i+1))|0;[arr[i],arr[j]]=[arr[j],arr[i]]}return arr.slice(0,Math.max(1,Math.round(arr.length*.20)))}
+ if(typ==='patch'){let deep=largest.filter(k=>numNeighbors(k)===8),choices=deep.length?deep:largest,mid=choices[(rand()*choices.length)|0],rr=(mid/S)|0,cc=mid%S;return largest.filter(k=>{let r=(k/S)|0,x=k%S;return (r-rr)**2+(x-cc)**2<=8})}
+ return []}
+function injure(type){pause();let sites=selectedSites(type);if(!sites.length){setStatus('No eligible cell in the largest domain. Try another seed.');return []}
+ for(const k of sites){a[k]=0;removed.add(k)}draw();setStatus('Deleted '+sites.length+' location(s). Advance 25 steps to test whether the pattern recovers.');return sites}
+function drawMap(id,colors){const ctx=$(id).getContext('2d'),buf=ctx.createImageData(S,S);for(let k=0;k<L;k++){let q=k*4,[r,g,bl]=colors(k);buf.data[q]=r;buf.data[q+1]=g;buf.data[q+2]=bl;buf.data[q+3]=255}ctx.putImageData(buf,0,0)}
+function draw(){drawMap('activity',k=>removed.has(k)&&!a[k]?[219,54,124]:a[k]?[240,179,98]:[6,19,33]);drawMap('boundary',k=>{let v=clip(b[k]*2.8);return [Math.floor(7+26*v),Math.floor(20+215*v),Math.floor(38+194*v)]});drawMap('memory',k=>{let v=clip(m[k]);return [Math.floor(6+94*v),Math.floor(13+196*v),Math.floor(32+199*v)]});drawMap('confidence',k=>{let v=clip(c[k]);return [Math.floor(10+240*v),Math.floor(16+156*v),Math.floor(28+62*v)]});
+ let mass=0;for(let k=0;k<L;k++)mass+=a[k];$('active').textContent=mass.toLocaleString();$('domains').textContent=domains().count.toLocaleString();$('generation').textContent=gen.toLocaleString();let returned=0;for(let k of removed)returned+=a[k];$('recovery').textContent=removed.size?`${(returned/removed.size*100).toFixed(0)}%`:'—'}
+function controls(){gamma=Number($('gamma').value);beta=Number($('beta').value);$('gval').textContent=gamma.toFixed(2).replace(/0$/,'');$('bval').textContent=beta.toFixed(2).replace(/0$/,'')}
+function preset(x,y){pause();$('gamma').value=x;$('beta').value=y;controls();setStatus('Local rule changed. For matched comparison, press “Reset same seed” before another injury.');}
+$('play').addEventListener('click',play);$('step').addEventListener('click',()=>{pause();advance(1)});$('advance25').addEventListener('click',()=>{pause();advance(25);setStatus('Advanced 25 generations after the perturbation. Inspect the restored-site percentage and pattern.')});$('settle').addEventListener('click',()=>{pause();advance(Math.max(0,80-gen));setStatus('At generation '+gen+'. Apply a perturbation now.')});$('reset').addEventListener('click',reset);$('new').addEventListener('click',()=>{seed++;reset()});
+$('gamma').addEventListener('input',()=>{pause();controls()});$('beta').addEventListener('input',()=>{pause();controls()});
+$('presetBase').addEventListener('click',()=>preset(0,0));$('presetOwn').addEventListener('click',()=>preset(3.5,0));$('presetNeighbors').addEventListener('click',()=>preset(0,1));$('presetFull').addEventListener('click',()=>preset(3.5,1));
+for(let typ of ['edge','core','random','patch'])$(typ).addEventListener('click',()=>injure(typ));
+$('clamp').addEventListener('click',()=>{pause();let loc=selectedSites('edge');if(!loc.length){setStatus('No eligible edge cell; try another seed.');return}const k=loc[0],hold=Number($('hold').value);a[k]=0;removed.add(k);for(let t=0;t<hold;t++){advance(1,false);a[k]=0}draw();setStatus('Kept an edge cell OFF for '+hold+' updates, then released it. Advance +25 to see whether the system restores or accepts the change.');});
+function erase(e){if(!paint)return;let r=$('activity').getBoundingClientRect(),x=Math.floor((e.clientX-r.left)*S/r.width),y=Math.floor((e.clientY-r.top)*S/r.height);if(x<0||x>=S||y<0||y>=S)return;let k=y*S+x;if(a[k]){a[k]=0;removed.add(k);draw();setStatus('Manual deletion applied. Advance to test recovery.')}}
+$('activity').addEventListener('pointerdown',e=>{paint=true;$('activity').setPointerCapture(e.pointerId);erase(e)});$('activity').addEventListener('pointermove',erase);$('activity').addEventListener('pointerup',()=>paint=false);$('activity').addEventListener('pointercancel',()=>paint=false);
+controls();reset();
+</script></body></html>
